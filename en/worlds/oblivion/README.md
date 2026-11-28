@@ -1,0 +1,69 @@
+# Oblivion (2013 film) — Created copies and independence of understanding
+
+**Ontology version:** UWI v1.19
+
+An alien machine uses clones of humans and a false history of war to extract Earth's resources. Shared bodies and prepared memories do not make Jack-49 and Jack-52 a single carrier, and contact with survivors allows the clone to change his own understanding.
+
+## Works
+
+**Current description:** Oblivion (2013 film)
+
+## Main part
+
+**Natural language.**
+
+After the invasion, the Earth appears scorched and abandoned. Technician Jack Harper and operator Vick serve hydropower stations and combat drones as they complete Theta's missions and wait to fly to Titan. In fact, the survivors are hiding on Earth, and Teth extracts the resources of the planet. Drones without assigned understanding remain `W/O` with `D/O`, even when they find and destroy targets on their own.
+
+Tet is described as `A[tet]` — a digital medium created by an unknown civilization with a large-scale control capability. Sally's image, mission messages and picture of the outside world form the working outline of Jack and Vicky. The persuasiveness of the interface does not prove the truth of the message and does not reveal `A[tet].U` to a person.
+
+Jack-49 and Jack-52 — synthetic `H`Created from the biological traces of the original Jack. Their pre-prepared memories and identical bodies are not copies of the whole `H[jack].U`: each instance forms a local understanding in its own experience. The meeting of two technicians leads to conflict precisely because they do not automatically share decisions and intentions.
+
+Julia, records, a lake house and contact with Malcolm Beach give Jack 49 new tracks. He reports a discrepancy in official history and chooses to help survivors. His death at the destruction of Theta does not transfer `U` to Jack-52. The latter later comes to Julia as another carrier with similar tracks prepared and his own subsequent experiences.
+
+**UWI contour.**
+
+```
+E[unknown] -> +A[tet]
+A[tet] + W/O[biological_traces,bodies] + D/O[prepared_data] -> +H[jack][49] + H[jack][52] + H[vika][i]
+H[jack][49].U
+H[jack][52].U
+TRANSMIT?(H[jack].U,H[jack][49].U) = FALSE
+TRANSMIT?(H[jack].U,H[jack][52].U) = FALSE
+(H[jack][49] = H[jack][52]) = UNKNOWN
+A[tet] <> H[jack][49][false_mission] -> ~H[jack][49].U
+H[beech] + H[julia] <> H[jack][49] -> ~H[jack][49].U
+C(A[tet]) -> W/O[drones,stations] -> ~W/P[earth] + !V
+H[jack][49] + H[beech] -> !A[tet]
+H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — synthetic `H/A`, independent media with the same shapes, `O` and traces fully describe the underlying conflict. The external identity of clones to the original person is neither required nor established.
+- **Axiom 1** — is performed: the same appearance and memories do not make understanding of clones observable or comparable. Jack discovers a discrepancy within his own description of the world and communicates it through new interactions.
+- **Axiom 2** — is performed: the destruction of the Earth, the death of clones and humans, the destruction of Theta and the changes experienced are irreversible. The appearance of another copy does not roll back the death of Jack-49.
+- **Axiom 3** — is executed: each clone has its own understanding. Bodies, contours and data are prepared in advance, but not `U`. Subsequent changes occur through people, records, places, and events. Copying body and data is not copying `U`.
+
+## Gods
+
+— none. Tet creates media and manages planetary infrastructure, but remains `A` with `C`, rather than objective `G`.
+
+## Superbeings
+
+`C(A[tet])` — Through drones, hydropower stations, clones and information control alters the planetary environment and destroys many carriers. Creating people does not give it the right to determine the value of their understanding.
+
+## Answers to key questions
+
+**→ Key question 1:** A technical loop can link digital control, biological forms and planetary resources while remaining based on false tracks. Changing infrastructure is not the same as changing understanding.
+
+**→ Key question 2:** contact with the created media requires recognition of its local `U`, rather than treating it as a copy of the tool. Trust arises from actions and the ability to communicate nonconformity.
+
+**→ Key question 3:** Mass creation of controlled media enhances the possibility of mutual destruction. Sustainability requires ending the coercive role, accessing independent evidence, and distinguishing between machine, shape, and vehicle destruction.
+
+**→ Key question 4:** Jack-49 and Jack-52 form different understandings through their own experiences with the same initial traces.
+
+**→ Key question 5:** The same bodies and memories do not make the clones a single carrier or an extension of the original Jack.
+
+## Open questions
+
+The destruction of Theta as a carrier of `A` and the death of the created people raise the already open question of the ratio `!A`, `!H` and `!V`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.

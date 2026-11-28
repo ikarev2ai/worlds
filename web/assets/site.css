@@ -147,6 +147,27 @@ input:focus-visible,
   color: #ffffff;
 }
 
+.language-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.language-nav a {
+  padding: 7px 9px;
+  border: 1px solid #7183a4;
+  border-radius: 6px;
+  color: #dbe5f8;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.language-nav a:hover,
+.language-nav a[aria-current="page"] {
+  background: #263a5d;
+  color: #ffffff;
+}
+
 .search-form {
   flex: 1 1 220px;
   max-width: 300px;
@@ -524,6 +545,10 @@ tr:last-child td {
   }
 
   .main-nav {
+    margin-left: 0;
+  }
+
+  .language-nav {
     margin-left: 0;
   }
 

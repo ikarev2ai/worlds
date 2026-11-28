@@ -1,0 +1,72 @@
+# John Carter — double-planet
+
+**Ontology version:** UWI v1.19
+
+The medallion creates for John Carter an active outline on Barsoum, while his earthly body remains in the cave. Travel between planets does not prove copying or transferring `U`.
+
+## Works
+
+**Current description:** John Carter
+
+## Main part
+
+**Natural language.**
+
+In Andrew Stanton's film, former military John Carter hides from the army in an Arizona cave, where he meets Tern and receives his medallion. Carter unexpectedly finds himself on Mars, known locally as Barsum. His terrestrial body remains in a cave, and on the planet there is a body with great strength and jumping power due to a different gravity. The mechanism binds the two forms, but does not provide an external measurement of their `U`.
+
+Carter goes to the green Martians and gets the name Dotar Sojat. Tarsus becomes his ally, and Sola becomes his daughter. The Red Martians Helium and Zodangi are at war. Deja Toris is looking for a way to stop Sab Tan, to whom Tern Matai Shang transmits the destructive technology of the ninth ray. The Terns not only observe, but for centuries direct the conflicts of civilizations through covert interventions.
+
+Carter only wants to return to Earth at first, but his relationship with Dejay, Tarsus and the people of Barsum changes his choices. He helps Helium, reveals the role of thorns and marries Deje. Matai Shang uses the medallion and returns it to Earth. For years, Carter has been searching for a way back, staged his own death, made the thorn manifest, reclaimed the medallion, and returned to Deje.
+
+The return of the body and memories is not proof of the identity of the earthly and Barsoum carrier. Within the story, Carter maintains a single personal sequence, and UWI records that `U` is not copied or transmitted by the medallion as an object.
+
+**UWI contour.**
+
+```
+H[carter][earth] <> W/O[medallion] -> H[carter][barsoom]@W/P[barsoom]
+H[carter][earth]@W/P[earth][cave]
+(H[carter][earth] = H[carter][barsoom]) = UNKNOWN
+TRANSMIT?(H[carter][earth].U,H[carter][barsoom].U) = FALSE
+H[carter][barsoom] <> E[tars_tarkas] -> ~H[carter][barsoom].U
+H[carter][barsoom] <> E[dejah_thoris] -> ~H[carter][barsoom].U
+ACCESS?(E[matai_shang],H[carter].U) = FALSE
+E[matai_shang] -> ~W/P[barsoom][wars]
+E[matai_shang] <> E[sab_than] -> ~W/P[barsoom]
+H[carter][barsoom] + E[helium] -> ~W/P[barsoom][war]
+E[matai_shang] <> W/O[medallion] -> H[carter][earth]@W/P[earth]
+H[carter] -> +W/O[funeral_trace]
+W/O[funeral_trace] -> E[thern] <> H[carter]
+H[carter] <> W/O[medallion] -> H[carter][barsoom]@W/P[barsoom]
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — `W/P`, `H`, `E`, `W/O`, `~U`, `TRANSMIT?` and `UNKNOWN` distinguish between planets. Carter's Forms and the Hidden Actions of the Thorns. There is no criterion of identity when two bodies exist simultaneously.
+- **Axiom 1** — is performed: the terns control events and assume appearances, but do not observe `U` other media; Carter recognizes allies through his actions.
+- **Axiom 2** — performed: The return of the medallion does not roll back war, death, and a change in Carter's relationship. Body transfer is not a reversible rollback `W`.
+- **Axiom 3** — performed: Carter's understanding changes through attachment and responsibility. The medallion creates contour conditions rather than transferring ready-made understanding between carriers.
+
+## Gods
+
+Issi — `G[issa]` as a religious limit in the understanding of the inhabitants of Barsum. The Terns use faith to govern, but their technology and long lives don't make them `G` They do not confirm the actions of the goddess.
+
+## Superbeings
+
+- `C(H[carter])` — Carter's body on Barsoum has exceptional strength and mobility, and the medallion connects him with two planets.
+- `C(E[matai_shang])` — through the ninth ray, the change of appearance and medallions of thorns control wars and the movement of carriers between worlds without access to `U`.
+
+## Answers to key questions
+
+**→ Key question 1:** The medallion connects the Earth and Barsum through the carrier and tracks; The influence of thorns spreads between civilizations through hidden contours.
+
+**→ Key question 2:** Carter's collaboration with Tarsus and Dejay overcomes species differences through cooperative action rather than proof of identity of understanding.
+
+**→ Key question 3:** The thorns support perpetual war as a controlled process. Carter breaks the local contour of violence to save the people of Barsoum.
+
+**→ Key question 4:** The desire to return home is replaced by responsibility through relationships and events, not through the implementation of ready-made `U`.
+
+**→ Key question 5:** Carter's two bodies and memory retention do not resolve the external question of identity. The medallion does not copy `U`.
+
+## Open questions
+
+Simultaneous existence of the earthly and barsum body, The return of the medallion and the uncertainty of identity refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.

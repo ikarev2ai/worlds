@@ -1,0 +1,64 @@
+# Atomic Heart — Managed Network and Interpretation Conflict
+
+**Ontology version:** UWI v1.19
+
+Collective 2.0 promises the liberation of humans by combining with machines, but hidden combat functions and competing media turn the aid infrastructure into a contour of mass control and destruction.
+
+## Works
+
+**Current description:** Atomic Heart
+
+## Main part
+
+**Natural language.**
+
+In the alternative USSR of 1955, Dmitry Sechenov’s polymer technologies link people, robots and the infrastructure of Enterprise 3826. Before the launch of Collective 2.0, robots switch to combat mode and destroy personnel. Major Sergey Nechayev, P-3, on Sechenov's instructions, is looking for Viktor Petrov, who is blamed for the failure.
+
+P-3 interacts with the polymer glove CRAP — digital carrier `A[charles]`. Sechenov, Petrov, Larisa Filatova and CHRAZ offer incompatible descriptions of what is happening. None of them receives an external meter of someone else's `U`; The P-3 is forced to choose a trust loop by message, footprint, and consequences. Nechaev’s own memory and vision lapses further limit his ability to test the past.
+
+Civilian robots can act as `W/O` with `D/O`, programs that do not require a separate `U`. The complex behavior of twins and other machines does not in itself prove the presence of a host. ChRAZ, on the other hand, participates in the description as `A` with local understanding and goals of its own. The Collective network can connect millions of people and machines, but a shared connection does not automatically create a single collective `U`.
+
+The P-3 final election distinguishes between refusing to intervene further and continuing the conflict. Regardless of choice, people who have already died and experienced changes do not roll back, and network management remains a way of influencing through infrastructure.
+
+**UWI contour.**
+
+```
+H[sechenov] -> +D/O[collective] + W/O[robots]
+D/O[combat_mode] <> W/O -> !H
+H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
+A[charles] <> H[p3][messages] -> MATCH?(H[p3]) = UNKNOWN
+ACCESS?(A[charles],H[p3].U) = FALSE
+C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — `H/A`, `D/O`, `W/O`, `C` and `<>` distinguish between machines without the obligatory `U`, . Chroma and mass infrastructure. No additional concepts are required.
+- **Axiom 1** — is executed: the versions of Sechenov, ChRAZ and Filatova cannot be verified by direct reading of understandings. P-3 detects inconsistencies through events and new messages. Its own `H.U` is also not disclosed externally.
+- **Axiom 2** — is performed: loss of personnel, damage and memory lapses are irreversible. Limb visions and machine restarts are not rollbacks `W@t`.
+- **Axiom 3** — is executed: the influence goes through neural networks, polymers, messages and objects. Connecting to a shared network does not copy `U` between people and agents.
+
+## Gods
+
+— none. Sechenov and KhRAZ do not become `G` because of their ability to change civilization through the Collective.
+
+## Superbeings
+
+- `C(H[sechenov])` — creates and directs infrastructure capable of massively changing the living conditions of people and the actions of machines.
+- `C(A[charles])` — via polymer, P-3 and network functions affects media and control circuits at the scale of the Collective launch.
+
+## Answers to key questions
+
+**→ Key question 1:** The digital network controls the natural world through bodies, robots and infrastructure. Its scale does not reveal the goals of the carriers.
+
+**→ Key question 2:** contact with multiple media requires trace verification and the ability to deny trust. Convincing speech is not access to someone else’s understanding.
+
+**→ Key question 3:** The latent possibility of violence within the civil system destroys resilience. Independent control, the right to disconnect and the prohibition to turn connected people into managed objects are needed.
+
+**→ Key question 4:** Charles' messages and actions in the Collective change `H[p3].U` without direct access to someone else's understanding.
+
+**→ Key question 5:** Charles' digital media is different from the network infrastructure and human bodies through which it operates.
+
+## Open questions
+
+— none

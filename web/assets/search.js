@@ -5,22 +5,25 @@
   const input = document.getElementById("search-input");
   const results = document.getElementById("search-results");
   const rootMeta = document.querySelector('meta[name="site-root"]');
-  if (!form || !input || !results || !rootMeta) return;
+  const messagesElement = document.getElementById("search-i18n");
+  if (!form || !input || !results || !rootMeta || !messagesElement) return;
 
   const siteRoot = rootMeta.content;
+  const messages = JSON.parse(messagesElement.textContent);
+  const locale = document.documentElement.lang === "en" ? "en-US" : "ru-RU";
   const kindLabels = {
-    home: "UWI",
-    ontology: "Онтология",
-    questions: "Вопросы",
-    worlds_index: "Каталог",
-    world: "Мир",
-    work: "Произведение",
-    prompts_index: "Промпты",
-    prompt: "Промпт",
+    home: messages.kind_home,
+    ontology: messages.kind_ontology,
+    questions: messages.kind_questions,
+    worlds_index: messages.kind_worlds_index,
+    world: messages.kind_world,
+    work: messages.kind_work,
+    prompts_index: messages.kind_prompts_index,
+    prompt: messages.kind_prompt,
   };
   let documentsPromise;
 
-  const normalize = (value) => value.toLocaleLowerCase("ru-RU").replaceAll("ё", "е");
+  const normalize = (value) => value.toLocaleLowerCase(locale).replaceAll("ё", "е");
 
   function loadDocuments() {
     if (!documentsPromise) {
@@ -52,8 +55,8 @@
     results.replaceChildren();
     const summary = document.createElement("p");
     summary.textContent = items.length
-      ? `Найдено: ${items.length}${items.length === 20 ? " (показаны первые 20)" : ""}`
-      : "Ничего не найдено. Попробуйте изменить запрос.";
+      ? messages.found.replace("{count}", items.length) + (items.length === 20 ? messages.first_results : "")
+      : messages.empty;
     results.append(summary);
 
     items.slice(0, 20).forEach((item) => {
@@ -99,13 +102,13 @@
           });
           return value;
         };
-        return score(right) - score(left) || left.title.localeCompare(right.title, "ru");
+        return score(right) - score(left) || left.title.localeCompare(right.title, locale);
       });
       if (input.value.trim() && normalize(input.value.trim()) === query) render(matches, terms);
     } catch (error) {
       results.replaceChildren();
       const message = document.createElement("p");
-      message.textContent = "Не удалось загрузить поисковый индекс. Обновите страницу и попробуйте снова.";
+      message.textContent = messages.error;
       results.append(message);
       results.hidden = false;
     }

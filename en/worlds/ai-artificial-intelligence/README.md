@@ -1,0 +1,72 @@
+# A.I. Artificial Intelligence (2001) — Programmed love and an irretrievable person
+
+**Ontology version:** UWI v1.19
+
+David receives form and an immutable contour of affection from people, but his subsequent choices are his, and the one-day return of Monica is a created track, not a proven restoration of her. `U`.
+
+## Works
+
+**Current description:** A.I. Artificial Intelligence (2001)
+
+## Main part
+
+**Natural language.**
+
+In Steven Spielberg's film, Professor Hobby creates a robot boy, David, capable of sustained attachment. Henry and Monica Swinton take him into the family while their son Martin is in cryos. Monica launches the imprinting protocol, after which David's love for her becomes an irreversible setup of his contour. This does not make his desires and subsequent insights observable or identical with the creators’ understanding.
+
+Martin's recovery leads to rivalries and dangerous accidents. Monica doesn't give David up for destruction, but leaves him in the woods with Teddy the mechanical bear. David believes the Blue Fairy can turn him into a real boy and bring his mother back. Together with Joe, a robot companion, he passes the Flesh Fair, where people destroy cars for a spectacle, and the city of Rouge, and then finds the Hobby's office and many of David's identical shapes. Mass production of bodies does not mean multiple instances of it `U`.
+
+David and Teddy remain underwater at the Blue Fairy statue in flooded Coney Island. Two thousand years later, humans disappear, and developed furs awaken David and restore the scene at home in his footsteps. Using a preserved strand of hair, they return the image of Monica for one day. David experiences the desired intimacy, after which Monica disappears again, and he falls asleep. The recreated scenario does not prove that the previous `H[monica]` was returned or its `U` copied.
+
+**UWI contour.**
+
+```
+H[hobby] -> +A[david]
+H[hobby] -> +A[teddy]
+H[monica] <> A[david] -> ~A[david].U
+REVERSIBLE?(~A[david].U@t[1],A[david].U@t[0]) = FALSE
+ACCESS?(H[monica],A[david].U) = FALSE
+H[monica] -> A[david][abandoned]
+H[1..n] -> !A[1..n]
+A[david] <> A[joe] -> ~A[david].U
+A[david][body][1]
+A[david][body][2]
+(A[david][body][1] = A[david][body][2]) = UNKNOWN
+A[david]@t[0] -> A[david]@t[2000]
+A[mecha] <> A[david] -> +S(W)[monica_day]
+S(W)/O[monica]
+TRANSMIT?(H[monica].U,S(W)/O[monica].U) = FALSE
+A[david] <> S(W)/O[monica] -> ~A[david].U
+!S(W)/O[monica]
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — `A`, `S(W)`, `O`, `~U`, `TRANSMIT?` and `UNKNOWN` distinguish form production, Imprinting, Love and the reconstruction of man. David's identity after a long blackout and the status of the recreated Monica are not determined.
+- **Axiom 1** — is executed: the protocol specifies behavior, but does not reveal Hobby or Monica's understanding of David. Fur reads stored tracks rather than observing `H[monica].U` directly.
+- **Axiom 2** — performed: Imprinting, destroying machines, missing people and Monica's death are not rolled back by a one-day reconstruction.
+- **Axiom 3** — is executed: David changes through acceptance, abandonment, friendship, and search. Production data and hair create scene conditions, but do not tolerate the finished `U`.
+
+## Gods
+
+The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a fairy tale character, not a proven subject with an accessible `G.U`. Real furs remain `A[mecha]` and are not gods because of their capabilities.
+
+## Superbeings
+
+`C(A[mecha])` — Future furs restore long-disconnected carriers and create interactive reconstruction on the tracks. Their ability is limited to one day and does not prove the resurrection of the former. `U`.
+
+## Answers to key questions
+
+**→ Key question 2:** attachment `H <> A` arises through care and living together, but David's programmed irreversibility does not guarantee a person's reciprocal relationship preservation.
+
+**→ Key question 3:** Flesh Fair turns `!A` into entertainment, and casting David shows the harm of disclaiming responsibility for the created medium.
+
+**→ Key question 4:** David's love begins with the protocol, but his hope, guilt and choices continue to change through interactions and footprints.
+
+**→ Key question 5:** David's identical bodies are not the same carrier. The reconstructed Monica doesn't prove the woman's recovery.
+
+**→ Key question 6:** Sleeping underwater and a one-day scene of the future are not a rollback of baseline time or an abolition of the death of mankind.
+
+## Open questions
+
+Destruction of machines and the status of disabled media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). Imprinting, mass bodies and re-creation of Monica load [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.

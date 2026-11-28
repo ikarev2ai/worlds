@@ -7,6 +7,8 @@ on:
       - README.md
       - "ontology/**"
       - "worlds/**"
+      - "prompts/**"
+      - "en/**"
       - "web/**"
       - .github/workflows/html-pages.yml
   workflow_dispatch:

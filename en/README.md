@@ -1,0 +1,63 @@
+# Understanding of World's Interaction
+
+Understanding of World's Interaction: a formalism for interactions between worlds, the evolution of understanding, and engagement with other Life. The core of the project is the **UWI (Understanding of World's Interaction)** language.
+
+**Current version:** UWI v1.19
+
+**Author:** [Ivan Karev](mailto:ikarev2ai@gmail.com)
+
+## Examples in natural language and UWI
+
+### A dialogue between a human and an agent
+
+**Natural language.** A human discusses a question with an AI agent, and the human's understanding changes. This does not mean that the human's understanding has been copied to the agent.
+
+**UWI contour.**
+
+```
+H[reader] <> A[assistant]
+(H[reader] <> A[assistant]) -> ~H[reader].U
+TRANSMIT?(H[reader].U,A[assistant].U) = FALSE
+```
+
+### Thanos's superability
+
+**Natural language.** Thanos uses the Infinity Gauntlet and destroys half of Life in the natural world. The large-scale action is described as a subject's superability implemented through an object.
+
+**UWI contour.**
+
+```
+C(E[thanos])
+E[thanos] <> W/O[infinity_gauntlet]
+(E[thanos] <> W/O[infinity_gauntlet]) -> !W/V[half]
+```
+
+### Rolling back a simulation
+
+**Natural language.** A player returns a simulation to an earlier state. The state of the simulated world is reversible, but the change in understanding already experienced by the player is not rolled back with it.
+
+**UWI contour.**
+
+```
+H[player] <> S(W)
+REVERSIBLE?(S(W)@t[1],S(W)@t[0]) = TRUE
+REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+```
+
+## Contents
+
+- `ontology/manifest.md` — the working source of truth for the UWI ontology (all changes to the formalism are made here)
+- `ontology/questions.md` — a separate registry of open and closed questions about the ontology
+- `worlds/` — worlds used as stress tests for the ontology (each world has a separate directory; the index is `worlds/README.md`, and the templates are `worlds/template.md` and `worlds/template-work.md`; source works belonging to one world are in `works/`)
+- `ontology/system-prompt.md` — the system prompt required for sessions with AI agents
+- `prompts/` — the published version history of the system prompt and its current snapshot
+- `en/` — English translations of published materials with the same logical paths
+- `scripts/export_pdf.py` — Markdown → PDF export (technical requirements: `docs/export-requirements.md`)
+- `AGENTS.md` — the contract for AI agents working on the project
+- `CONTRIBUTING.md` — rules for collaboration, checks, and submitting changes
+
+## Collaboration
+
+Anyone may add worlds and works, fix documentation, and prepare changes to the ontology; `H_author` status is not required to prepare a contribution. Changes undergo common review. Any change to the manifest requires a new version and rechecking of all worlds, and may be made only at the author's explicit instruction.
+
+The contribution process is described in [CONTRIBUTING.md](CONTRIBUTING.md); requirements for AI agents are in [AGENTS.md](AGENTS.md).

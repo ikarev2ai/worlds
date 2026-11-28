@@ -4,7 +4,9 @@
   const button = document.getElementById("copy-prompt");
   const prompt = document.getElementById("agent-prompt-text");
   const status = document.getElementById("copy-status");
-  if (!button || !prompt || !status) return;
+  const messagesElement = document.getElementById("prompt-i18n");
+  if (!button || !prompt || !status || !messagesElement) return;
+  const messages = JSON.parse(messagesElement.textContent);
 
   function fallbackCopy(text) {
     const field = document.createElement("textarea");
@@ -26,9 +28,9 @@
       } else {
         fallbackCopy(text);
       }
-      status.textContent = "Промпт скопирован.";
+      status.textContent = messages.copied;
     } catch (error) {
-      status.textContent = "Не удалось скопировать автоматически. Выделите текст промпта вручную.";
+      status.textContent = messages.error;
     }
   }
 

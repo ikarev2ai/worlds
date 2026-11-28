@@ -1,0 +1,75 @@
+# Dragon Age (main games) — Veils, perfumes and false descriptions of gods
+
+**Ontology version:** UWI v1.19
+
+Thedas is connected with the Shadow through dreams, magic and the Veil. The religious descriptions of the Creator, the Ancient Gods, and the Elvish pantheon collide with the actions of specific bearers, and the destruction of the Veil endangers both worlds.
+
+## Works
+
+| Work | Author | File | Description version | Contribution to the stress test |
+|--------------|-------|------|-----------------|---------------------|
+| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.19 | Mor, Grey Guardians and Archidemon |
+| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.19 | Hawk. Kirkwall and the war of magicians with temples |
+| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.19 | Corifeius Anchor and Solas |
+| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.19 | Evanouris Hand and destruction of the veil |
+
+The description is limited to four main games. Player choices are saved as possible outcomes of one world, not as a mandatory fixed history.
+
+## Main part
+
+**Natural language.**
+
+Thedas are inhabited by people `H`, elves, dwarves, kunari and other carriers `H/E`. Sorcerers communicate with the Shadow `M[fade]`, where spirits and demons dwell `E[spirit]`. Some creatures help people, others take shape. The complexity of the spirit and human fear do not provide an external measure of its understanding.
+
+The creatures of darkness form a changing `V` contour, and the Archdemon connects them at the time of Mor. A swarm can be described as a network of forms with a control carrier `E[archdemon]`, without attributing each individual an independent `U` without additional grounds. The Grey Guardians destroy the governing center, but the price of victory includes the life of the host and irreversible land changes.
+
+The conflict of sorcerers and temple dwellers turns the danger of settlement into the basis of mass control. Hawke and his allies in Kirkwall see violence on both sides intensifying mutual annihilation. Red lyrium, ancient artifacts, and hidden plans retain their effects regardless of the researchers’ intentions.
+
+In Inquisition, the gaps link Thedas and Shadow. The corifeius uses the sphere and anchor to gain divine power, and the Inquisitor gains the ability to close the gaps. Solas first helps, then reveals himself as Fen'Harel and intends to destroy the Veil he created to restore the old world of the Elves at the cost of the present.
+
+In The Veilguard, Rook and the Allies confront Elgar'nan, Gilan'Nein and Solas' plans. The Evanuris are powerful ancient `E`, not automatically limit `G`. Their myths govern the understanding of descendants through preserved descriptions. Stopping the destruction of the Veil requires a new contour of responsibility, not a return to an unchanging past.
+
+**UWI contour.**
+
+```
+H[mage] <> M[fade] + E[spirit] -> C(H[mage]) + MAY?(~H[mage])
+E[archdemon] -> E/V[darkspawn_swarm] -> !V + ~M
+H[templar] <> H[mage] -> ~H[mage] + !H
+C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas]
+C(E[solas]) -> !M/O[veil] -> MAY?(!V)
+H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — `H/E`, `M`, `V`, `O`, `G`, `C` and the swarm describe the Shadow, More and Evanuris. Attribution of actions to the Creator remains an open question.
+- **Axiom 1** — is fulfilled: dreams, indwelling, magic and divine titles do not make `U` comparable. The motives of Solas and the spirits are learned through messages and actions.
+- **Axiom 2** — is executed: The sea, the death of carriers, the destruction of the Veil and the change of the world are irreversible. The restoration of the previous era is not a rollback `S(M)`.
+- **Axiom 3** — is performed: magic, religion, lyrium and prophecies act through interactions and traces. Spirits and gods do not copy understanding into captured bodies or followers.
+
+## Gods
+
+The Creator, Ancient Gods, and Elf Gods occupy different places in the religious descriptions of Thedas. Evanuris happens to be `E` with `C`, while the existence and actions of the Creator remain unproven through accessible traces. `G.U` not available; Religious truth is not established by the scale of force.
+
+## Superbeings
+
+- `C(E[archdemon])` — Through a swarm of creatures of darkness, the Mor leads and destroys the population of countries.
+- `C(E[corypheus])` — Through the sphere, red lyrium and breaks tends to subdue Thedas and Shadow.
+- `C(E[solas])` — created the Veil and is able to destroy it, changing both worlds and the fate of their carriers.
+- `C(E[evanuris])` — Elgar'nan and Gilan'nein through ancient magic, armies and More change the conditions of existence of Thedas.
+
+## Answers to key questions
+
+**→ Key question 1:** Shadow and Thedas interact through dreams, magicians, artifacts and the Veil. Changing the boundaries of worlds has bodily and political consequences.
+
+**→ Key question 2:** The spirit or magician is not determined by the ability to indwell. Secure contact requires distinguishing between the carrier, form, and contour of submission rather than declaring the entire group a threat.
+
+**→ Key question 3:** Restoring the lost world through the destruction of the present is not a sustainable solution. It is necessary to preserve the existing media and to challenge the divine or historical project.
+
+**→ Key question 4:** Dreams, magic and religious descriptions change understanding without access to `G.U`.
+
+**→ Key question 5:** Spirit, captured form, Evanuris and Creator differ in the status of the carrier, not the scale of the force.
+
+## Open questions
+
+The traces available to the media do not distinguish the Creator's action from the action `E`, an accidental event, or late religious attribution. The example is attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) section "Open questions"; No new question is required.

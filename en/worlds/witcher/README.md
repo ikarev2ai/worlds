@@ -1,0 +1,80 @@
+# The Witcher (books) — Spheres conjugation and independence of carriers
+
+**Ontology version:** UWI v1.19
+
+Humans, older races, witches and monsters share a world shaped by the convergence of different spheres. The Elder Blood of Ciri opens the way between the worlds, but purpose, magic and alien origin do not reveal understanding and do not justify mutual destruction.
+
+## Works
+
+| Work | Author | File | Description version | Contribution to the stress test |
+|--------------|-------|------|-----------------|---------------------|
+| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.19 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
+| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.19 | Ciri, Broquilon and Purpose |
+| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.19 | Teaching and hunting Ciri |
+| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.19 | Transverse on Tanedda and separation of media |
+| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.19 | Geralt and Ciri's squad among the Rats |
+| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.19 | Bonart, Highness and Swallow Tower |
+| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.19 | World Aen Elle, War and Rivia |
+| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.19 | Young Geralt and Magical Experiments |
+| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.19 | The Formation of Geralt and Preston Holt |
+
+It covers nine books of major literary history, including both standalone prequels. Games, series and adaptations are not used as sources.
+
+## Main part
+
+**Natural language.**
+
+The conjugation of the Spheres connected previously separated worlds and left creatures of different origins on the Continent. People are denoted `H`, elves, red people, lowlings, higher vampires, dragons and other intelligent carriers — `E`. External form and origin do not determine the presence of `U`: a dangerous monster can be `V` without understanding, and a dragon, Doppler or vampire can be an independent participant `H <> E`.
+
+Witches — modified by mutations and learning people `H[witcher]`, not a separate species and not automatically synthetic carriers. Creating body conditions does not mimic mentors' understanding or make a witcher an object. Geralt constantly faces a gap between the social image of the “mutant” and his own decisions, and his contacts with Yennifer, Ciri, Buttercup, Regis and other carriers are built through actions.
+
+Ciri possesses Senior Blood and the ability to move between spaces and times. Its `C(H[ciri])` connects `W` and other worlds, but does not guarantee control over the outcome or turn visions into reversible simulations. The purpose acts as a description of the communication of carriers and probable events; It does not negate the choices of Geralt, Yennifer and Ciri herself.
+
+The political struggles of the Northern Kingdoms, Nilfgaard, the Lodge and other groups make Ciri the object of the plans because of his background and ability. On Tanedda, the magical and political order disintegrates, after which Geralt assembles a squad of carriers with different goals. Ciri goes through violence, life among the Rats, captivity by Bonart and the world of Aen Elle. Neither common blood, nor telepathy, nor magical observation make understanding mutually accessible.
+
+The prequels show the formation of Geralt before the main saga. Preston Holt communicates experience through collaborative action, not just speech. Early mistakes and violence have irreversible consequences. Thunderstorm season further links the witching profession with political and magical experiments where creatures and humans are used as a resource.
+
+**UWI contour.**
+
+```
+M[1..n] <> W[conjunction_of_spheres] -> +V + +H/E
+H <> E[L,trade,war] -> ~H.U + ~E.U + !V
+H[witcher] <> V/E -> ((!V) = FALSE OR !V)
+C(H[ciri]) -> W <> M[1..n]
+REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
+H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — `H/E`, `V` without the obligatory `U`, `M`, `C`, traces and `@t` describe the conjugation, Senior Blood and Political Conflicts. The purpose does not require a new element of the alphabet.
+- **Axiom 1** — performed: magical observation, prophecies, kinship and telepathic contacts do not create an objective comparison `U`. Characters discover the inconsistency of plans through their own decisions and messages.
+- **Axiom 2** — is performed: the movement of Qiri between worlds and times does not make war, death and changes experienced reversible simulation. The return of the carrier does not cancel the events that occurred.
+- **Axiom 3** — Executed: Learning, Purpose, Magic and Political Plans work through interactions, artifacts and footprints. Witches’ mutations and Ciri’s abilities do not replicate the ready-made understanding of ancestors or creators.
+
+## Gods
+
+The cults of Melitele, Eternal Fire, the Great Sun and other religions offer different descriptions. `G`including personal goddesses and impersonal powers. Texts, priests, and miracles are traces and interactions within these descriptions. They do not reveal `G.U` or establish an objective hierarchy of gods.
+
+## Superbeings
+
+- `C(H[ciri])` — Older Blood allows you to cross worlds and times, affecting the conditions of existence of many carriers.
+- `C(H[vilgefortz])` — Through magic, covert operations and war, he tries to subordinate the media and the political order to his own purposes.
+- `C(H[lodge])` — Members of the Lodge, through combined magic and power, change the course of war and the fate of states. The network does not prove a collective `U`.
+
+## Answers to key questions
+
+**→ Key question 1:** The conjugation of the spheres and the Elder Blood connect the worlds through irreversible consequences and carriers. Access to the transition does not equal understanding the worlds or the ability to cancel contact.
+
+**→ Key question 2:** The distinction between man, the Other and the monster is not a sufficient criterion of understanding. Contact requires verification of actions and refusal to assign a single intention to the entire group.
+
+**→ Key question 3:** Owning a carrier of rare ability reproduces war. Sustainability requires recognition of Ciri’s autonomy, joint actions of different kinds, and the prohibition of justifying destruction by destiny or descent.
+
+**→ Key question 4:** Training and joint action change Geralt, Ciri and their allies through interaction.
+
+**→ Key question 5:** The shape of a monster or a person does not determine the presence of `U` The conjugation of spheres does not create a common carrier.
+
+## Open questions
+
+— none

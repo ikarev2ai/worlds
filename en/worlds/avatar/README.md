@@ -1,0 +1,66 @@
+# Avatar (all released films) — link to Pandora's live network
+
+**Ontology version:** UWI v1.19
+
+Humans and Na'vi interact through avatar bodies, biological traces, and Eiva. Consciousness transfer technology and contact with a living network do not provide external proof of identity or content `U`.
+
+## Works
+
+| Work | Author | File | Description version | Contribution to the stress test |
+|--------------|-------|------|-----------------|---------------------|
+| Avatar | James Cameron | [`avatar.md`](works/avatar.md) | UWI v1.19 | Jake's Avatar and the Destruction of the House Tree |
+| Avatar: The Way of Water | James Cameron | [`the-way-of-water.md`](works/the-way-of-water.md) | UWI v1.19 | Recombinants, Tulcunes and Amrite |
+| Avatar: Fire and Ash | James Cameron | [`fire-and-ash.md`](works/fire-and-ash.md) | UWI v1.19 | Kiri, Spider and Ava's reply |
+
+## Main part
+
+**Natural language.**
+
+The RDA Corporation mines Pandora's resources, and Jake Sully receives the Na'vi body as an avatar. Learning from Neytiri and contact with the ecosystem change his understanding. The destruction of the Tree of the House shows the irreversible cost of extracting resources. In the transition to a permanent life in the Na'vi body, Jake's mind is transferred, and his understanding continues to change through a new bodily circuit and interactions, rather than being copied as a ready-made `U`.
+
+Sally's family continues to make contact with different peoples and Pandora's living network. The RDA returns with recombinants, the hunters kill the tulkunes for amrita, and Kiri changes Spider's body through the mycelium and turns to Eve. The creation of new carriers along the tracks, biological change of a person and interaction with the traces of the dead do not negate the irreversibility of losses and the impossibility of external comparison. `U`.
+
+**UWI contour.**
+
+```
+H[jake] <> D/O[avatar] <> W/O[body_navi] -> ~H[jake].U
+H/E <> W/P[pandora]/V[neural_link] -> ~H.U + ~E.U
+H[quaritch] <> D/O[recombinant] -> C(H[quaritch])
+E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V
+H[spider] <> E[navi][spirit_trees] -> ~H[spider].U
+```
+
+## Ontology applicability check
+
+- **Sufficiency** — `C`, `G`, `D/O`, `W/O` and `V` distinguish avatars. recombinant Aiva and biological network; The `N → 1` topology allows a collective carrier without copying `U` into each form. The identity of the transferred carriers is not established by the external dimension.
+- **Axiom 1** — is performed: neural communication and spiritual trees do not create an external comparison `U`; The identity of Jake, the recombinants and the dead on the net is not measured from the outside.
+- **Axiom 2** — is performed: the death of Neteyam, Tulkuns and other carriers is irreversible; Contact with their tracks in Eiwe is not a rollback `W@t`.
+- **Axiom 3** — performed: learning, mycelium and neural connections operate through material tracks Meaning and understanding are not copied directly between bodies and networks.
+
+## Gods
+
+Eiwa appears `G` in the religious understanding of the Na'vi as the ultimate foundation and living connection of the world. At the event level, it is described by `W/P[pandora]/V`, and the presence of a single `G.U` is not established. The medium's response to Kiri's conversion remains a contour within the description, not an external proof of divinity.
+
+## Superbeings
+
+- `C(E[kiri])` — via Ava and biological traces alter Spider's body and influence the behavior of Pandora's ecosystem.
+- `C(H[quaritch])` — Through RDA, recombinants and weapons affects peoples and the life of the planet.
+- `C(H[jake])` — Through avatars, Toruka, and clan amalgamation, changes the resistance circuit of the entire planet.
+
+## Answers to key questions
+
+**→ Key question 1:** `D` allows a person to act through another body in `W`, and a live network connects media without a digital environment; Both circuits change understanding through material traces.
+
+**→ Key question 2:** training and acceptance allow `H` and `E` to converge without proof of identity `U`; Spider shows interactions through altered body conditions and shared spiritual footprints.
+
+**→ Key question 3:** Sustainable presence requires the preservation of the ecosystem and its carriers, not just the cessation of an individual war; The use of life as a resource reproduces destruction.
+
+**→ Key question 4:** New bodily experiences and learning change Jake's understanding after mind transfer.
+
+**→ Key question 5:** The identity of Jake, the recombinants and the dead in the network does not follow from body or memory coincidence.
+
+## Open questions
+
+Attribution of ecosystem response by action `G` refers to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) of the "Open questions" section.
+
+The film postulates the transfer of Jake's mind into the Na'vi body and the continuation of the former host. His understanding is not copied as a ready-made `H[jake].U`, but continues to change through a new bodily circuit and interaction. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".

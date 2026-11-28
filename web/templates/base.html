@@ -1,34 +1,45 @@
 <!doctype html>
-<html lang="ru">
+<html lang="{{ document.language }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="site-root" content="{{ root_prefix }}">
-  <meta name="description" content="Understanding of World's Interaction — онтология и примеры миров UWI">
+  <meta name="description" content="{{ ui.meta_description }}">
   <title>{{ document.title }} — UWI</title>
+  {% for language in nav.languages %}
+  <link rel="alternate" hreflang="{{ language.code }}" href="{{ language.url }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ nav.default_home }}">
   <link rel="stylesheet" href="{{ stylesheet }}">
   <link rel="icon" type="image/svg+xml" href="{{ favicon }}">
+  <script id="search-i18n" type="application/json">{{ ui.search | tojson }}</script>
   <script src="{{ script }}" defer></script>
   {% if document.kind == 'home' %}
+  <script id="prompt-i18n" type="application/json">{{ ui.prompt | tojson }}</script>
   <script src="{{ prompt_script }}" defer></script>
   {% endif %}
 </head>
 <body>
-  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <a class="skip-link" href="#content">{{ ui.skip_link }}</a>
   <header class="site-header">
     <div class="shell header-layout">
-      <a class="brand" href="{{ nav.home }}" aria-label="UWI — на главную">
+      <a class="brand" href="{{ nav.home }}" aria-label="{{ ui.home_aria }}">
         <span class="brand-name">UWI</span>
         <span class="brand-caption">Understanding of World's Interaction</span>
       </a>
-      <nav class="main-nav" aria-label="Основная навигация">
-        <a href="{{ nav.ontology }}"{% if document.kind == 'ontology' %} aria-current="page"{% endif %}>Онтология</a>
-        <a href="{{ nav.worlds }}"{% if document.kind in ['worlds_index', 'world', 'work'] %} aria-current="page"{% endif %}>Миры</a>
-        <a href="{{ nav.questions }}"{% if document.kind == 'questions' %} aria-current="page"{% endif %}>Вопросы</a>
+      <nav class="main-nav" aria-label="{{ ui.main_navigation }}">
+        <a href="{{ nav.ontology }}"{% if document.kind == 'ontology' %} aria-current="page"{% endif %}>{{ ui.ontology }}</a>
+        <a href="{{ nav.worlds }}"{% if document.kind in ['worlds_index', 'world', 'work'] %} aria-current="page"{% endif %}>{{ ui.worlds }}</a>
+        <a href="{{ nav.questions }}"{% if document.kind == 'questions' %} aria-current="page"{% endif %}>{{ ui.questions }}</a>
+      </nav>
+      <nav class="language-nav" aria-label="{{ ui.language_navigation }}">
+        {% for language in nav.languages %}
+        <a href="{{ language.url }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.current %} aria-current="page"{% endif %}>{{ language.label }}</a>
+        {% endfor %}
       </nav>
       <form class="search-form" id="search-form" role="search" hidden>
-        <label class="sr-only" for="search-input">Поиск по онтологии и мирам</label>
-        <input id="search-input" type="search" placeholder="Поиск по UWI…" autocomplete="off" minlength="2">
+        <label class="sr-only" for="search-input">{{ ui.search.label }}</label>
+        <input id="search-input" type="search" placeholder="{{ ui.search.placeholder }}" autocomplete="off" minlength="2">
       </form>
     </div>
     <div class="shell search-results" id="search-results" aria-live="polite" hidden></div>
@@ -36,15 +47,15 @@
 
   <main class="shell main-layout" id="content" tabindex="-1">
     {% if document.kind != 'home' %}
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+    <nav class="breadcrumbs" aria-label="{{ ui.breadcrumbs }}">
       <a href="{{ nav.home }}">UWI</a>
       <span aria-hidden="true">/</span>
       {% if document.kind == 'work' %}
-      <a href="{{ nav.worlds }}">Миры</a>
+      <a href="{{ nav.worlds }}">{{ ui.worlds }}</a>
       <span aria-hidden="true">/</span>
       <a href="{{ nav.parent }}">{{ document.parent.title }}</a>
       {% elif document.kind == 'world' %}
-      <a href="{{ nav.worlds }}">Миры</a>
+      <a href="{{ nav.worlds }}">{{ ui.worlds }}</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{{ document.title.split(' — ', 1)[0] }}</span>
       {% else %}
@@ -61,34 +72,34 @@
     {% elif document.kind != 'worlds_index' %}
     <article class="document-content">
       {% if document.kind == 'prompt' %}
-      <p class="prompt-source-link"><a href="{{ raw_source }}" download>Скачать исходный Markdown</a></p>
+      <p class="prompt-source-link"><a href="{{ raw_source }}" download>{{ ui.download_markdown }}</a></p>
       {% endif %}
       {{ content | safe }}
     </article>
     {% endif %}
 
     {% if document.kind == 'home' %}
-    <section class="card-grid" aria-label="Разделы сайта">
-      <a class="card" href="{{ nav.ontology }}"><strong>Онтология</strong><span>Алфавит, ключевые вопросы и аксиомы UWI</span></a>
-      <a class="card" href="{{ nav.worlds }}"><strong>Миры</strong><span>Примеры и стресс-тесты из различных миров</span></a>
-      <a class="card" href="{{ nav.questions }}"><strong>Вопросы</strong><span>Открытые и закрытые вопросы онтологии</span></a>
+    <section class="card-grid" aria-label="{{ ui.sections_aria }}">
+      <a class="card" href="{{ nav.ontology }}"><strong>{{ ui.ontology }}</strong><span>{{ ui.card_ontology_text }}</span></a>
+      <a class="card" href="{{ nav.worlds }}"><strong>{{ ui.worlds }}</strong><span>{{ ui.card_worlds_text }}</span></a>
+      <a class="card" href="{{ nav.questions }}"><strong>{{ ui.questions }}</strong><span>{{ ui.card_questions_text }}</span></a>
     </section>
     {% endif %}
 
     {% if document.kind == 'home' %}
-    <section class="agent-prompt-section" aria-label="Системный промпт UWI">
+    <section class="agent-prompt-section" aria-label="{{ ui.prompt_aria }}">
       <details class="agent-prompt">
-        <summary>Промпт для работы с AI-агентами · {{ prompt_version }}</summary>
+        <summary>{{ ui.prompt_summary }} · {{ prompt_version }}</summary>
         <div class="prompt-toolbar">
-          <button class="copy-button" id="copy-prompt" type="button" aria-label="Скопировать системный промпт" hidden>
+          <button class="copy-button" id="copy-prompt" type="button" aria-label="{{ ui.copy_prompt_aria }}" hidden>
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
               <rect x="8" y="8" width="12" height="12" rx="2"></rect>
               <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path>
             </svg>
-            <span>Скопировать промпт</span>
+            <span>{{ ui.copy_prompt }}</span>
           </button>
-          <a href="{{ prompt_raw }}" download>Скачать Markdown</a>
-          <a href="{{ nav.prompts }}">История версий</a>
+          <a href="{{ prompt_raw }}" download>{{ ui.download_prompt }}</a>
+          <a href="{{ nav.prompts }}">{{ ui.prompt_history }}</a>
         </div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         <pre tabindex="0"><code id="agent-prompt-text">{{ prompt_text }}</code></pre>
@@ -98,8 +109,8 @@
 
     {% if document.kind == 'worlds_index' %}
     <section class="catalog" aria-labelledby="catalog-title">
-      <h1 id="catalog-title">Каталог всех миров</h1>
-      <p class="spoiler-warning" role="note"><strong>Внимание:</strong> описания миров и произведений содержат спойлеры.</p>
+      <h1 id="catalog-title">{{ ui.catalog_title }}</h1>
+      <p class="spoiler-warning" role="note"><strong>{{ ui.spoiler_label }}</strong> {{ ui.spoiler_text }}</p>
       <div class="catalog-grid">
         {% for world in nav.world_list %}
         <a class="catalog-link" href="{{ world.url }}">{{ world.title }}</a>
@@ -110,7 +121,7 @@
 
     {% if document.kind == 'work' and nav.siblings|length > 1 %}
     <nav class="related" aria-labelledby="siblings-title">
-      <h2 id="siblings-title">Другие произведения мира</h2>
+      <h2 id="siblings-title">{{ ui.other_works }}</h2>
       <div class="related-links">
         {% for sibling in nav.siblings %}
         <a href="{{ sibling.url }}"{% if sibling.current %} aria-current="page"{% endif %}>{{ sibling.title }}</a>
@@ -122,8 +133,8 @@
 
   <footer class="site-footer">
     <div class="shell footer-layout">
-      <span>Статическое представление Markdown-источников UWI</span>
-      <span><a href="mailto:ikarev2ai@gmail.com" title="Написать письмо">Ivan Karev</a></span>
+      <span>{{ ui.footer }}</span>
+      <span><a href="mailto:ikarev2ai@gmail.com" title="{{ ui.contact_author }}">Ivan Karev</a></span>
     </div>
   </footer>
 </body>
