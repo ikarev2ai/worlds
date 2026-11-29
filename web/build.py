@@ -131,6 +131,7 @@ def discover_documents(root: Path, language: str) -> List[Document]:
         source_root / "worlds" / "README.md",
         source_root / "prompts" / "README.md",
         source_root / "ontology" / "system-prompt.md",
+        source_root / "theories" / "README.md",
     ]
     missing = [str(path.relative_to(root)) for path in required if not path.is_file()]
     if missing:
@@ -153,6 +154,7 @@ def discover_documents(root: Path, language: str) -> List[Document]:
         document(required[2], "questions", "ontology/questions"),
         document(required[3], "worlds_index", "worlds"),
         document(required[4], "prompts_index", "prompts"),
+        document(required[6], "theories_index", "theories"),
     ]
     for prompt_source in sorted((source_root / "prompts").glob("v*.md"), key=lambda path: path.name):
         documents.append(
@@ -179,6 +181,14 @@ def discover_documents(root: Path, language: str) -> List[Document]:
             work.parent = world
             world.children.append(work)
             documents.append(work)
+
+    theories_root = source_root / "theories"
+    for theory_dir in sorted(theories_root.iterdir(), key=lambda path: path.name):
+        if not theory_dir.is_dir():
+            continue
+        source = theory_dir / "README.md"
+        if source.is_file():
+            documents.append(document(source, "theory", f"theories/{theory_dir.name}"))
 
     routes: Dict[str, Document] = {}
     sources: Dict[Path, Document] = {}
@@ -493,7 +503,7 @@ def render_documents(
         document.content = document.content.replace("<pre>", '<pre tabindex="0">')
         if document.kind == "ontology":
             key_question_heading = re.compile(
-                r"<p><strong>(" + re.escape(ui["key_question_word"]) + r" \d+\.[^<]+)</strong></p>"
+                r"<p><strong>(" + re.escape(ui["key_question_word"]) + r" \d+\..*?)</strong></p>"
             )
             document.content, key_questions = key_question_heading.subn(
                 r'<p class="key-question"><strong>\1</strong></p>',
@@ -529,6 +539,7 @@ def navigation(
         "ontology": route_url(document.route, target("ontology").route),
         "questions": route_url(document.route, target("ontology/questions").route),
         "worlds": route_url(document.route, target("worlds").route),
+        "theories": route_url(document.route, target("theories").route),
         "prompts": route_url(document.route, target("prompts").route),
         "parent": route_url(document.route, parent.route) if parent else None,
         "siblings": [
@@ -770,8 +781,9 @@ def main() -> int:
         return 1
     worlds = sum(document.kind == "world" for document in documents)
     works = sum(document.kind == "work" for document in documents)
+    theories = sum(document.kind == "theory" for document in documents)
     print(f"Готово: {output.resolve()}")
-    print(f"Документы: {len(documents)}; миры: {worlds}; произведения: {works}")
+    print(f"Документы: {len(documents)}; миры: {worlds}; произведения: {works}; теории: {theories}")
     return 0
 
 

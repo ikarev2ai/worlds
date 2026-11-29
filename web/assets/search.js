@@ -18,6 +18,8 @@
     worlds_index: messages.kind_worlds_index,
     world: messages.kind_world,
     work: messages.kind_work,
+    theories_index: messages.kind_theories_index,
+    theory: messages.kind_theory,
     prompts_index: messages.kind_prompts_index,
     prompt: messages.kind_prompt,
   };

@@ -30,6 +30,7 @@
       <nav class="main-nav" aria-label="{{ ui.main_navigation }}">
         <a href="{{ nav.ontology }}"{% if document.kind == 'ontology' %} aria-current="page"{% endif %}>{{ ui.ontology }}</a>
         <a href="{{ nav.worlds }}"{% if document.kind in ['worlds_index', 'world', 'work'] %} aria-current="page"{% endif %}>{{ ui.worlds }}</a>
+        <a href="{{ nav.theories }}"{% if document.kind in ['theories_index', 'theory'] %} aria-current="page"{% endif %}>{{ ui.theories }}</a>
         <a href="{{ nav.questions }}"{% if document.kind == 'questions' %} aria-current="page"{% endif %}>{{ ui.questions }}</a>
       </nav>
       <nav class="language-nav" aria-label="{{ ui.language_navigation }}">
@@ -58,6 +59,10 @@
       <a href="{{ nav.worlds }}">{{ ui.worlds }}</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{{ document.title.split(' — ', 1)[0] }}</span>
+      {% elif document.kind == 'theory' %}
+      <a href="{{ nav.theories }}">{{ ui.theories }}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{{ document.title }}</span>
       {% else %}
       <span aria-current="page">{{ document.title }}</span>
       {% endif %}
@@ -86,6 +91,7 @@
     <section class="card-grid" aria-label="{{ ui.sections_aria }}">
       <a class="card" href="{{ nav.ontology }}"><strong>{{ ui.ontology }}</strong><span>{{ ui.card_ontology_text }}</span></a>
       <a class="card" href="{{ nav.worlds }}"><strong>{{ ui.worlds }}</strong><span>{{ ui.card_worlds_text }}</span></a>
+      <a class="card" href="{{ nav.theories }}"><strong>{{ ui.theories }}</strong><span>{{ ui.card_theories_text }}</span></a>
       <a class="card" href="{{ nav.questions }}"><strong>{{ ui.questions }}</strong><span>{{ ui.card_questions_text }}</span></a>
     </section>
     {% endif %}
