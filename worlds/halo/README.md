@@ -1,6 +1,6 @@
 # Halo — древние оружия, синтетические носители и наследие уничтожения
 
-**Версия онтологии:** UWI v1.20
+**Версия онтологии:** UWI v1.21
 
 Люди, Ковенант, Потоп и созданные разумы борются за наследие Предтеч; кольца Halo способны уничтожить разумную Жизнь галактики, а Кортана и Оружие показывают, что общий цифровой прообраз не создаёт общего понимания.
 
@@ -8,13 +8,13 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.20 | Первое кольцо, Потоп и 343 Guilty Spark |
-| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.20 | Арбитр, Гробница и распад Ковенанта |
-| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.20 | Ковчег и остановка запуска колец |
-| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.20 | Жертва Noble Team и доставка Кортаны |
-| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.20 | Дидакт, Композер и утрата Кортаны |
-| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.20 | Созданные, Стражи и принудительный мир |
-| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.20 | Изгнанные, Оружие и Zeta Halo |
+| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.21 | Первое кольцо, Потоп и 343 Guilty Spark |
+| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.21 | Арбитр, Гробница и распад Ковенанта |
+| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.21 | Ковчег и остановка запуска колец |
+| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.21 | Жертва Noble Team и доставка Кортаны |
+| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.21 | Дидакт, Композер и утрата Кортаны |
+| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.21 | Созданные, Стражи и принудительный мир |
+| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.21 | Изгнанные, Оружие и Zeta Halo |
 
 Описание ограничено кампаниями семи основных игр; романы, сериал и ответвления не используются как источники.
 

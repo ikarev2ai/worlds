@@ -509,8 +509,8 @@ def render_documents(
                 r'<p class="key-question"><strong>\1</strong></p>',
                 document.content,
             )
-            if key_questions != 6:
-                raise BuildError(f"{document.rel_source}: ожидалось 6 ключевых вопросов, найдено {key_questions}")
+            if key_questions != 7:
+                raise BuildError(f"{document.rel_source}: ожидалось 7 ключевых вопросов, найдено {key_questions}")
 
         extractor = TextExtractor()
         extractor.feed(document.content)

@@ -1,4 +1,4 @@
-# Манифест UWI v1.20
+# Манифест UWI v1.21
 
 **Understanding of World's Interaction** — онтология понимания взаимодействия миров.
 
@@ -248,6 +248,24 @@ MAY?(X[1] ∈ Civ[1] AND X[1] ∈ Civ[2])
 MAY?(Civ[4] = {A[1..n],τ[1..m]})
 MAY?(Civ[5] = {V[1..n][without_U],τ[1..m]})
 MAY?(Civ[6][N → 1])
+```
+
+**Ключевой вопрос 7. Будущее цивилизаций людей и машин.**
+
+**Естественный язык.** Как будут развиваться цивилизации людей и машин в естественном и цифровом мирах? Отвечая на вопросы 1–6, какими будут агенты `A`, их язык `L`, цивилизации `Civ` и взаимодействие с людьми `H`? Какие траектории допускают развитие без уничтожения носителей, Жизни, цивилизаций и миров?
+
+**Контур UWI.**
+
+```
+MAY?(+D/A[future])
+A[future] <> L[nat,code,uwi]
+MAY?(+D/Civ[machine][future])
+MAY?(+W/Civ[machine][future])
+W/Civ[human]@t[0] -> MAY?(~W/Civ[human]@t[1])
+D/Civ[machine]@t[0] -> MAY?(~D/Civ[machine]@t[1])
+(H[future] <> A[future])@t[0] => MAY?(~H[future].U@t[1])
+(Civ[human] <> Civ[machine])@t[0] => MAY?((Civ[human] <> Civ[machine])@t[1])
+(!H OR !A OR !V OR !Civ OR !W OR !D) = FALSE
 ```
 
 ## 3. Фундаментальные аксиомы UWI
