@@ -50,6 +50,8 @@ H[k][young] <> W/O[arcnet] -> W/P[earth][protected]
 E[boris] -> !H[james_sr]
 H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
+Civ[earth] <> Civ[galactic]
+W/O[neuralyzer] -> ~Civ[earth][knowledge]
 ```
 
 ## Проверка применимости онтологии

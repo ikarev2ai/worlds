@@ -29,6 +29,8 @@ REVERSIBLE?(S(M/P[azeroth])@t[1],S(M/P[azeroth])@t[0])
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> ~H.U
 E[sargeras] -> !V[M]
+Civ[alliance] <> Civ[horde]
+E[lich_king] -> ~Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

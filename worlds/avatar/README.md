@@ -28,6 +28,8 @@ H/E <> W/P[pandora]/V[neural_link] -> ~H.U + ~E.U
 H[quaritch] <> D/O[recombinant] -> C(H[quaritch])
 E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V
 H[spider] <> E[navi][spirit_trees] -> ~H[spider].U
+Civ[navi] <> Civ[rda]
+!W/O[home_tree] -> ~Civ[navi]
 ```
 
 ## Проверка применимости онтологии

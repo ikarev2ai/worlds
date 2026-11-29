@@ -37,6 +37,8 @@ E[slartibartfast] <> H[arthur] -> ~H[arthur].U
 E[magrathean] -> +W/P[earth][new]
 TRANSMIT?(H[arthur].U,H[human][new].U) = FALSE
 REVERSIBLE?(W/P[earth][new]@t[1],W/P[earth][original]@t[0]) = FALSE
+!W/P[earth] -> !Civ[earth]
+O[guide] -> ~Civ[earth][survivors]
 ```
 
 ## Проверка применимости онтологии

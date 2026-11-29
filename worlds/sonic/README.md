@@ -31,6 +31,8 @@ E[sonic] + E[tails] + E[knuckles] <> M/O[emeralds] -> C(E) -> (!V) = FALSE
 E[chaos] + M/O[emeralds] -> C(E[chaos]) + !V
 A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
+!Civ[echidna] -> +O[emeralds,temples]
+H[robotnik] -> ~Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

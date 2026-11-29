@@ -32,6 +32,8 @@ MATCH?(E[leeloo]) = FALSE
 H[korben] <> E[leeloo] -> ~E[leeloo].U
 C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
+Civ[earth] <> Civ[mondoshawan]
+O[elements] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

@@ -40,6 +40,8 @@ H[k] <> H[deckard] -> ~H[k].U
 H[k] -> !H[luv]
 H[deckard] <> H[ana]
 MAY?(!H[k])
+H[replicant][1..n] <> O[underground] -> MAY?(+Civ[replicant])
+Civ[earth] -> +H[replicant][1..n]
 ```
 
 ## Проверка применимости онтологии

@@ -30,6 +30,8 @@ C(E[kromagg]) -> W/O[sliding] -> ~W/P[earth][i] + !V
 H[traveler] <> E[kromagg] -> MATCH?(H[traveler]) = FALSE + ~H.U + ~E.U
 ~W/O[timer] -> ~H[traveler]
 (!H[traveler]) = UNKNOWN
+Civ[kromagg] <> Civ[earth][1..n] -> ~Civ[earth][1..n]
+(Civ[earth][1] = Civ[earth][2]) = FALSE
 ```
 
 ## Проверка применимости онтологии

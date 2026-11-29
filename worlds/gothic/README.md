@@ -31,6 +31,8 @@ H[hero] <> M/O[eye_of_innos,runes] -> C(H[hero])
 ACCESS?(H[hero],G.U) = FALSE
 G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V
 H[hero] -> ~M + ~H
+W/O[barrier] -> +Civ[colony]
+Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
 ```
 
 ## Проверка применимости онтологии

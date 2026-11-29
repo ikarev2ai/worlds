@@ -38,6 +38,8 @@ H[1..n] -> !W/O[scout_ship]
 E[ark]@W/P[earth]@t[final]
 (W/P[earth]@t[1]) = UNKNOWN
 REVERSIBLE?(~H[1..n].U@t[1],H[1..n].U@t[0]) = FALSE
+E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
+(Civ[earth]@t[1]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

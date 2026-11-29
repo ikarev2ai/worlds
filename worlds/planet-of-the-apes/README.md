@@ -34,6 +34,8 @@ H[taylor] <> W/O[artifacts] -> ~H[taylor].U
 H[taylor] <> W/O[statue_of_liberty] -> ~H[taylor].U
 REVERSIBLE?(W@t[future],W@t[past]) = FALSE
 REVERSIBLE?(~H[taylor].U@t[1],H[taylor].U@t[0]) = FALSE
+Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
+O[forbidden_zone] -> ~Civ[ape]
 ```
 
 ## Проверка применимости онтологии

@@ -37,6 +37,8 @@ W/O[shandor_building] -> M[gozer] <> W
 G[gozer] <> H[team] -> ~G[gozer][stay_puft]
 H[team] -> !W/O[gate]
 (!G[gozer]) = UNKNOWN
+Civ[earth] <> E[ghost][1..n]
+(Civ[ghost]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

@@ -26,6 +26,8 @@ H[louise] <> H[gary] -> ~H[louise].U + ~H[gary].U
 W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 ~H[louise].U@t[0][W@t[1..n]]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
+Civ[earth] <> Civ[heptapod]
+(H[louise] <> L[heptapod]) -> ~H[louise].U
 ```
 
 ## Проверка применимости онтологии

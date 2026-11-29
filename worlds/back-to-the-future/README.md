@@ -50,6 +50,7 @@ H[marty]@t[1885] -> H[marty]@t[1985]
 !W/O[delorean]
 H[marty] <> H[needles] -> ~H[marty].U
 ~W/O[fax]
+W/O[almanac]@t[1] -> W/O[almanac]@t[0] -> ~Civ[hill_valley]
 ```
 
 ## Проверка применимости онтологии

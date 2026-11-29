@@ -37,6 +37,8 @@ TRANSMIT?(A[chappie][old].U,A[chappie][new].U) = FALSE
 (A[chappie][old] = A[chappie][new]) = UNKNOWN
 D/O[yolandi_data] -> MAY?(+A[yolandi])
 TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
+(Civ[machine]) = UNKNOWN
+Civ[earth] <> A[chappie]
 ```
 
 ## Проверка применимости онтологии

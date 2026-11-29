@@ -39,6 +39,8 @@ H[jan] -> E[overlord][home_planet] -> H[jan]@W/P[earth][future]
 H[jan] <> E[karellen] -> ~E[karellen].U
 H[child][1..n][transformed] -> !W/P[earth] + !W/V + !H[jan]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[human]@t[0] -> !Civ[human]@t[1]
+!Civ[human] -> +O[overlord_records]
 ```
 
 ## Проверка применимости онтологии

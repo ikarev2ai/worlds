@@ -25,6 +25,8 @@ A[architect] ∈ D; A[architect] <> S(W)
 E[smith] ∈ S(W)
 !<>(H[neo],S(W)) -> ~H[neo].U
 H[neo] ∈ W
+Civ[zion] <> Civ[machine]
+S(W)[matrix] -> ~Civ[matrix]
 ```
 
 ## Проверка применимости онтологии

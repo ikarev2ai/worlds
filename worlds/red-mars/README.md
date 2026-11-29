@@ -29,6 +29,8 @@ H[red] <> H[green][L,research,politics] -> ~H.U
 ACCESS?(H[red],H[green].U) = FALSE
 C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
+H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
+Civ[earth] <> Civ[mars]
 ```
 
 ## Проверка применимости онтологии

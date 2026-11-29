@@ -30,6 +30,8 @@ A[hal] -> !H[poole] + !H[crew]
 H[bowman] <> A[hal] -> ~A[hal] -> MAY?(!A[hal])
 H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
+W/O[monolith] -> ~Civ[earth]
+(Civ[monolith_creators]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

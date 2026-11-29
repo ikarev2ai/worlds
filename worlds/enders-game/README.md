@@ -31,6 +31,8 @@ H[ender] <> E[formic] + E[pequenino][L,stories,philotic_traces] -> ~H.U + ~E.U
 A[jane] ∈ D[ansible] -> C(A[jane])
 V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
+!W/P[formic] -> ~Civ[formic]
+E[hivequeen] -> +Civ[formic][restored]
 ```
 
 ## Проверка применимости онтологии

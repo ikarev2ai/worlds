@@ -31,6 +31,8 @@ H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]
 (N → 1) = UNKNOWN
 H <> S(M)[heaven] -> ~H.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[earth] <> W/O[rorschach]
+(Civ[scrambler]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

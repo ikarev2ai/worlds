@@ -41,6 +41,7 @@ H -> +A[vega]
 A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
+Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

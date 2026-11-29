@@ -38,6 +38,8 @@ S(W)/O[monica]
 TRANSMIT?(H[monica].U,S(W)/O[monica].U) = FALSE
 A[david] <> S(W)/O[monica] -> ~A[david].U
 !S(W)/O[monica]
+Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[machine]@t[2]
+O[memory_traces] -> ~Civ[machine]
 ```
 
 ## Проверка применимости онтологии

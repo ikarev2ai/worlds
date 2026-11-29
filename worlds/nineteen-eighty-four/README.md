@@ -28,6 +28,8 @@ H[party] -> ~L[newspeak] -> MAY?(H[1] <> H[2][mismatch_report]) = FALSE
 H[winston] <> H[julia] -> ~H.U
 C(H[party]) -> D/W/O[surveillance] <> H -> ~H.U + MAY?(!H)
 H[party] -> +W/O[big_brother] -> G[big_brother]
+Civ[oceania] -> +O[rewritten_history] + L[newspeak]
+O[rewritten_history] -> ~Civ[oceania]
 ```
 
 ## Проверка применимости онтологии

@@ -19,6 +19,8 @@
 ```
 V[1..n] -> E[tines].U
 !V[1] -> ~E[tines].U
+Civ[human] <> Civ[tines][N → 1]
+C(E[blight]) -> !Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

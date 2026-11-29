@@ -47,6 +47,8 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 E[tiger] -> MAY?(!H)
 G[dual] -> ~H[other] + MAY?(!H) + MAY?(!V)
 H[light] + H[dark] + H[inquisition] <> G[dual]
+Civ[human] <> Civ[other]
+W/O[treaty] -> MAY?(Civ[human] <> Civ[other])
 ```
 
 ## Проверка применимости онтологии

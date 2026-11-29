@@ -44,6 +44,8 @@ E[shang_tsung] + E[quan_chi] -> !H[liu_kang] + ~V[army]
 E[onaga][false_damashi] <> H[shujinko] -> ~H.U + +W/M/O[kamidogu]
 C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
+Civ[earthrealm] <> Civ[outworld]
+C(E[shao_kahn]) -> ~Civ[earthrealm]
 ```
 
 ## Проверка применимости онтологии

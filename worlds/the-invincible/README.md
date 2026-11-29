@@ -23,6 +23,8 @@ W/O[mechanical,flies] -> ~W/P[regis3] + !H
 H[crew] <> W/O[swarm] -> MATCH?(H[crew]) = FALSE
 H[crew] <> W/P[regis3][condor,traces,dead,city] -> ~H.U
 H[crew]@W/P[regis3] -> H[crew]@W/P[earth]
+!Civ[regis] -> +W/O[dead_city]
+(Civ[swarm]) = FALSE
 ```
 
 ## Проверка применимости онтологии

@@ -30,6 +30,8 @@ H[cage] <> H[rita]@t[0][i] -> ~H[cage].U
 !H[cage]@t[1][i] -> W@t[0][i+1]
 REVERSIBLE?(~H[cage].U@t[1],H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
+Civ[human] <> Civ[mimic][N → 1]
+REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

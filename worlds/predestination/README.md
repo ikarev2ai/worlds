@@ -49,6 +49,8 @@ ACCESS?(H[doe][agent],H[doe][jane].U) = FALSE
 TRANSMIT?(H[doe][jane].U,H[doe][john].U) = FALSE
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 REVERSIBLE?(~H[doe].U@t[1],H[doe].U@t[0]) = FALSE
+W/O[time_agency] -> ~Civ[earth]
+Civ[earth]@t[0] -> Civ[earth]@t[1]
 ```
 
 ## Проверка применимости онтологии

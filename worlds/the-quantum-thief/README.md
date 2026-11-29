@@ -31,6 +31,8 @@ H[oubliette] <> D/O[privacy,memory] -> ~H.U[permitted,traces]
 A[sobornost][network,<>]
 (N → 1) = UNKNOWN
 C(A[sobornost])
+A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
+Civ[oubliette] <> D/O[privacy,memory]
 ```
 
 ## Проверка применимости онтологии

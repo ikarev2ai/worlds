@@ -45,6 +45,8 @@ H -> +A[weapon][prototype,A[cortana]]
 A[weapon].U
 TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
+Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
+W/O[halo] -> !V + !Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

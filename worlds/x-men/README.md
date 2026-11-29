@@ -32,6 +32,8 @@ C(H[magneto]) + W/O[machine] -> ~H
 C(H[stryker]) -> MAY?(!H)
 C(H[phoenix]) -> !V + ~W
 W/O[cure] -> ~H[mutant]
+MAY?(H[1] ∈ Civ[human] AND H[1] ∈ Civ[mutant])
+C(H[magneto]) -> ~Civ[human]
 ```
 
 ## Проверка применимости онтологии

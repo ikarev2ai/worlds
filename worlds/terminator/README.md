@@ -25,6 +25,8 @@ D/O[program,T,800] <> W/O[body] -> MAY?(!H[sarah])
 W@t[now] -> W@t[past]
 H[reese] <> H[sarah] -> +H[john]
 +W/O[chip] -> +D/A[skynet]
+Civ[human] <> Civ[machine]
+A[skynet] -> !V + ~Civ[human]
 ```
 
 ## Проверка применимости онтологии

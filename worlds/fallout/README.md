@@ -38,6 +38,8 @@ H <> V[altered_forms] -> ~H.U + MAY?(!V)
 H[courier] <> H[ncr] + H[legion] + H[house] -> ~W
 H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
+!W/V -> !Civ[prewar]
+H[survivor] + O[prewar_traces] -> +Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

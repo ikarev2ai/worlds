@@ -42,6 +42,8 @@ H[fima] <> W/O[courier_signal] -> W@t[2124][federation]
 W/O[letter]@t[2024] -> W/O[letter]@t[2124]
 H[professor] <> W/O[letter] -> MAY?(!H[professor]@t[2124][saved]) = FALSE
 W/O[tree_drawing]@t[2024] -> W/O[tree_drawing]@t[2124]
+Civ[earth]@t[0] -> Civ[earth]@t[1][changed]
+W/O[signal] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

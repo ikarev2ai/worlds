@@ -44,6 +44,8 @@ C(H[ciri]) -> W <> M[1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
 H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
+Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
+Civ[northern_kingdoms] <> E[elder][1..n]
 ```
 
 ## Проверка применимости онтологии

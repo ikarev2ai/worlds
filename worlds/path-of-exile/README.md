@@ -35,6 +35,8 @@ REVERSIBLE?(W/V@t[1],W/V@t[0]) = FALSE
 H[exile] <> M/O[atlas] -> M[1..n]
 C(E[elder]) + C(E[maven]) -> ~M + ~H/E
 H[exile][2] <> M/O[traces]@t[1] -> ~H.U
+!Civ[vaal] -> +O[gems,temples]
+O[gems,temples] -> ~Civ[oriath]
 ```
 
 ## Проверка применимости онтологии

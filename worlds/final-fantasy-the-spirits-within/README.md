@@ -36,6 +36,8 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 (!W/P[earth]/V) = FALSE
 !H[gray]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!Civ[alien] -> +V[phantoms]
+V[phantoms] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

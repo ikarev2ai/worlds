@@ -32,6 +32,8 @@ ACCESS?(H/E,G.U) = FALSE
 H[player] <> S(M)
 REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
+Civ[stolen_lands] <> Civ[neighbour]
 ```
 
 ## Проверка применимости онтологии

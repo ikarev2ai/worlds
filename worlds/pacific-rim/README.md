@@ -38,6 +38,8 @@ H[newton] <> M/E[kaiju][brain] -> ~H[newton].U
 TRANSMIT?(M/E[kaiju].U,H[newton].U) = FALSE
 H[stacker] -> !H[stacker] + !M/E[kaiju]
 H[raleigh] + H[mako] -> !W/O[breach]
+Civ[earth] <> Civ[precursor]
+!W/O[portal] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

@@ -30,6 +30,8 @@ C(H[jack]) -> W/O[Hyperion] <> H[angel] -> ~H[angel] + !V
 C(H[calypso]) -> H/E[followers] <> V -> ~V + !V
 H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
+!Civ[eridian] -> +O[vaults]
+O[vaults] -> ~Civ[pandora]
 ```
 
 ## Проверка применимости онтологии

@@ -26,6 +26,8 @@ H <> S(M)
 H[1] -> +D/O[planet,name,base] -> H[2] <> O -> ~H[2].U
 !S(M)/O[avatar]
 MAY?(H[player] -> (S(M)@t[1] -> S(M)@t[0])) = FALSE
+!S(M)[atlas] -> !Civ[simulated]
+(Civ[simulated][restored]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

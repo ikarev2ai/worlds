@@ -39,6 +39,8 @@ H/E <> M/O[infinity_stones,portals] -> [~W,~M,~V]
 E[thanos] <> M/O[gauntlet] -> !0.5 V
 M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M[i] -> +O[trace_in_M[j]]
+Civ[earth] <> Civ[asgard] + Civ[kree]
+!W/V[half] -> ~Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

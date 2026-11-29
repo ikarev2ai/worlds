@@ -36,6 +36,8 @@ REVERSIBLE?(~H[mal].U@t[1],H[mal].U@t[0]) = FALSE
 H[mal] -> !H[mal]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN
+(Civ[dream_team]) = FALSE
+Civ[earth] <> S(D)[shared_dream]
 ```
 
 ## Проверка применимости онтологии

@@ -38,6 +38,8 @@ E[zod] <> W/O[world_engine] -> ~W/P[earth] + MAY?(!W/V)
 E[clark] + H[lois] + H[1..n] -> !W/O[world_engine]
 E[clark] -> !E[zod]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!W/P[krypton] -> !Civ[krypton]
+E[zod] -> MAY?(!Civ[earth])
 ```
 
 ## Проверка применимости онтологии

@@ -18,6 +18,8 @@
 
 ```
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
+Civ[human] <> Civ[reservation] -> ~Civ[human]
+O[books,research] -> Civ[human] <> Civ[reservation]
 ```
 
 ## Проверка применимости онтологии

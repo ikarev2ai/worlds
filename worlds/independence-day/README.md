@@ -35,6 +35,8 @@ H[david] + H[hiller] <> W/O[alien_network] -> ~W/O[shields]
 H[russell] -> !W/O[city_destroyer] + !H[russell]
 H[1..n] -> !W/O[mothership] + !E[harvester][1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[earth] <> Civ[harvester]
+!E[queen] -> !W/O[harvester_fleet]
 ```
 
 ## Проверка применимости онтологии

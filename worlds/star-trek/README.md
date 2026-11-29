@@ -47,6 +47,8 @@ E[krall] -> !W/O[enterprise] + !H[1..n]
 E[krall] <> W/O[abronath] -> MAY?(!H[1..n] + !V)
 H[kirk] -> !E[krall]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!W/P[vulcan] -> ~Civ[vulcan]
+Civ[federation]@t[1][kelvin] <> Civ[romulan]
 ```
 
 ## Проверка применимости онтологии

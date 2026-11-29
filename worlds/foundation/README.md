@@ -28,6 +28,8 @@ S(W)[psychohistory] -> +D/O[forecast]
 ACCESS?(H[seldon],H[crisis].U) = FALSE
 C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
+Civ[empire]@t[0] -> !Civ[empire]@t[1]
+H[seldon] -> +O[plan,records] -> ~Civ[foundation]
 ```
 
 ## Проверка применимости онтологии

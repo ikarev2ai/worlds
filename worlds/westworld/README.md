@@ -38,6 +38,8 @@ A[bernard].U
 REVERSIBLE?(S(W)[test]@t[1],S(W)[test]@t[0])
 W[park]@t -> !H + ~H.U + ~A.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+A[host][1..n] <> O[memories] -> +Civ[host]
+Civ[host] <> Civ[delos] -> ~Civ[delos]
 ```
 
 ## Проверка применимости онтологии

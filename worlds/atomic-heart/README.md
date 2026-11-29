@@ -29,6 +29,7 @@ H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
 A[charles] <> H[p3][messages] -> MATCH?(H[p3]) = UNKNOWN
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
+H[sechenov] -> +D[collective] -> ~Civ[soviet]
 ```
 
 ## Проверка применимости онтологии

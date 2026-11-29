@@ -37,6 +37,8 @@ M/O[soul_stone] <> E[evil] + H[host] -> ~E[evil] + ~H[host]
 TRANSMIT?(E[evil].U,H[host].U) = FALSE
 C(H[tyrael]) -> !M/O[world_stone]
 H[hero] <> E[lilith] + E[inarius] -> (!M[sanctuary]) = FALSE
+~W/O[worldstone] -> ~Civ[sanctuary]
+Civ[high_heavens] <> Civ[burning_hells]
 ```
 
 ## Проверка применимости онтологии

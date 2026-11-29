@@ -27,6 +27,8 @@ H[scientist] <> W/O -> +D/O[models]
 ACCESS?(H[scientist],E[visitors].U) = FALSE
 H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
+(Civ[visitors]) = UNKNOWN
+W/O[zone_artifacts] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

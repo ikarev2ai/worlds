@@ -30,6 +30,8 @@ A[blazer] + A[keller] + A[terron] -> !V
 A[blazer] <> A[keller] + A[terron]
 H[ranger] <> A[dominator][combat,research,messages] -> ~H.U + ~A.U
 C(A[dominator]) -> ~W/P[x] + !V
+Civ[coalition] = {Civ[1..5],τ[1..m]}
+Civ[coalition] <> Civ[dominator][1..3]
 ```
 
 ## Проверка применимости онтологии

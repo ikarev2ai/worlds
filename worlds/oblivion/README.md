@@ -35,6 +35,9 @@ H[beech] + H[julia] <> H[jack][49] -> ~H[jack][49].U
 C(A[tet]) -> W/O[drones,stations] -> ~W/P[earth] + !V
 H[jack][49] + H[beech] -> !A[tet]
 H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
+A[tet] -> ~Civ[human]
+!A[tet] -> ~Civ[human]
+(Civ[alien]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

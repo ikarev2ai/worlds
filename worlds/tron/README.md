@@ -36,6 +36,8 @@ H[flynn] + A[tron] -> !A[mcp]
 H[flynn]@D -> H[flynn]@W
 D/O[trace] -> W/O[printout]
 H[flynn] <> W/O[printout] -> ~W/O[encom_records]
+A[clu] -> ~Civ[grid] + !E[iso][1..n]
+Civ[encom] <> H[user]
 ```
 
 ## Проверка применимости онтологии

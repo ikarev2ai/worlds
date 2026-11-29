@@ -30,6 +30,8 @@ H[anderson] <> H[emiko] -> ~H[anderson].U + ~H[emiko].U
 H[kanya] <> H[corporation] -> !H
 (!W/O[seeds]) = FALSE
 C(H[kanya]) -> W/O[dams] -> ~W + !V
+H[kanya] -> !W/O[dams] -> !Civ[bangkok]
+O[seed_bank] -> MAY?(+Civ[future])
 ```
 
 ## Проверка применимости онтологии

@@ -25,6 +25,8 @@ E[alien] -> +W/O[crystal] -> H[livingstone] <> O[join_us]
 +W/O[pan_cache] -> H[bin] <> O[warning,demons]
 H[povlov] <> H[posse][infosphere,L] -> ~H.U + ~W
 E[alien] <> H[artifacts,messages]
+(Civ[alien]) = UNKNOWN
+W/O[crystal] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

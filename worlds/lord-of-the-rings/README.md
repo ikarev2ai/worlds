@@ -22,6 +22,8 @@
 E[sauron] -> +M/O[one_ring] -> H/E <> O -> ~H.U + ~E.U
 H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
 E[valar] <> M[carriers,traces]
+Civ[gondor] <> Civ[rohan]
+!E[sauron] -> ~Civ[middle_earth]
 ```
 
 ## Проверка применимости онтологии

@@ -26,6 +26,9 @@ C(H[filitt]) <> W/O[weapon] -> !W/P[mul] + !V
 E[pearl_survivor] <> W/O[records,technology] -> +W/P[mul]/V
 H[valerian] + H[laureline] <> E[pearl] -> ~H.U + ~E.U
 (!E[pearl]) = FALSE
+Civ[alpha] = {Civ[1..n],O[1..m],τ[1..k]}
+!W/P[mul] -> !Civ[mul]
+E[pearl_survivor] <> O[records,technology] -> MAY?(+Civ[mul][new])
 ```
 
 ## Проверка применимости онтологии

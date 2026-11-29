@@ -36,6 +36,8 @@ TRANSMIT?(H[maya].U,A[maya_simulant].U) = FALSE
 H[joshua] + A[alphie] -> !W/O[nomad]
 !H[joshua] + !A[maya_simulant]
 A[alphie] -> A[nirmata][new]
+Civ[western] -> MAY?(!Civ[simulant])
+Civ[new_asia] <> Civ[simulant]
 ```
 
 ## Проверка применимости онтологии

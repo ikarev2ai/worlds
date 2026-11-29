@@ -38,6 +38,8 @@ H[templar] <> H[mage] -> ~H[mage] + !H
 C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas]
 C(E[solas]) -> !M/O[veil] -> MAY?(!V)
 H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
+V[darkspawn] -> ~Civ[1..n]
+Civ[ferelden] <> Civ[orlais]
 ```
 
 ## Проверка применимости онтологии

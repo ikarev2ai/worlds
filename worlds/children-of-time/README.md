@@ -20,6 +20,8 @@
 A[kern] ∈ D; A[kern] <> E[portia][L[spider]]
 E[portia] <> H[biological,trace] -> ~H.U
 (!V) = FALSE
+Civ[human] <> Civ[portia]
+(Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
 ```
 
 ## Проверка применимости онтологии

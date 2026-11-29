@@ -30,6 +30,8 @@ TRANSMIT?(H[flynne].U,X.U) = FALSE
 H[flynne] <> H[wilf] + H[lowbeer][L,actions] -> ~H.U
 C(H[future_faction]) -> D/W/O -> ~W[stub] + MAY?(!V)
 REVERSIBLE?(W[future]@t[1],W[future]@t[0]) = FALSE
+H[future] -> +W[stub] -> +Civ[stub]
+(Civ[stub] = Civ[past]) = FALSE
 ```
 
 ## Проверка применимости онтологии

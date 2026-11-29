@@ -29,6 +29,8 @@ W/P[earth]/V[joe]/An[22]@t[2]; E[22].U
 W/P[earth]/V[cat]/An[joe]@t[2]; E[joe].U
 M/E[22]/An[22] -> W/P[earth]/H[new]/An[22] (+H[new].U)
 An[joe] <> W/P[earth]/V[joe] -> H[joe]/An[joe]@t[3] -> ~H[joe].U
+Civ[earth] -> +O[culture,education]
+(Civ[great_before]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

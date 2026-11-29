@@ -33,6 +33,7 @@ H[goodwin] -> !H[stevens][life_support]
 H[stevens][fentress]@W[alternate]
 W/O[message]@W[alternate] -> ~H[goodwin][alternate].U
 REVERSIBLE?(W[alternate]@t[1],W@t[0]) = FALSE
+S(W)[source_code]@t[0] -> +W[source_branch]@t[1] -> +Civ[source_branch]
 ```
 
 ## Проверка применимости онтологии

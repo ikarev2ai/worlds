@@ -28,6 +28,8 @@ H[jedi] <> W[force] -> ~W + ~H.U
 H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V
 H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
+Civ[republic]@t[0] -> Civ[empire]@t[1]
+!W/P[alderaan] -> ~Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

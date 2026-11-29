@@ -43,6 +43,8 @@ D/O[kira_traces] -> +A[leucosia]
 A[leucosia] + D/O[neurodata] -> +A[copy][1..n]
 H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
+Civ[earth] <> Civ[oasis]
+!D[oasis] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

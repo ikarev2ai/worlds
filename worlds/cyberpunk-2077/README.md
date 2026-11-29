@@ -23,6 +23,8 @@ H[v] <> D/O[Relic] <> A[johnny] -> ~H[v].U + ~W/O[body]
 H[alt] -> +D/A[alt]
 !W/O[body] -> A[alt] ∈ D
 +D/O[data,implants] -> ~W + ~H.U
+Civ[night_city] ∈ Civ[earth]
+H[corporation] -> ~Civ[night_city]
 ```
 
 ## Проверка применимости онтологии

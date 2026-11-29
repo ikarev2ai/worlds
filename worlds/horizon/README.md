@@ -30,6 +30,8 @@ D/O[sobek,traces] -> +H[beta]
 TRANSMIT?(H[sobek].U,H[beta].U) = FALSE
 H[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
 A[nemesis] -> MAY?(!V)
+!Civ[old_ones]
+A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 ```
 
 ## Проверка применимости онтологии

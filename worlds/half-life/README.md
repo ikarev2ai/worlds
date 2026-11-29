@@ -41,6 +41,8 @@ C(E[gman]) -> H@t[1] -> H@t[0]
 C(E[gman]) -> !<>
 H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
+Civ[combine] -> ~Civ[earth]
+H[resistance] <> E[vortigaunt] -> ~Civ[combine]
 ```
 
 ## Проверка применимости онтологии

@@ -36,6 +36,8 @@ A[guy] <> A[dude] -> MAY?(!A[dude]) = FALSE
 A[guy] -> D[free_life]
 A[guy] <> W/O[code_trace] -> ~H[millie].U
 H[millie] <> H[keys] -> ~H[millie].U
+!D/O[servers] -> MAY?(!Civ[free_city])
++D[free_life] -> +Civ[free_life]
 ```
 
 ## Проверка применимости онтологии

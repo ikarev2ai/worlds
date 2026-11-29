@@ -31,6 +31,8 @@ E[overmind] -> E[zerg][N → 1]
 H[kerrigan] -> E[kerrigan][infestation] + ~V -> C(E[kerrigan])
 E[amon] -> !V[hybrids,swarms]
 +M/O[kel_morian_artifact] -> ~E[kerrigan]
+Civ[zerg][N → 1]
+Civ[terran] <> Civ[protoss] <> Civ[zerg]
 ```
 
 ## Проверка применимости онтологии

@@ -47,6 +47,8 @@ E[sentinel] + E[megatron] <> W/O[space_bridge] -> W/P[cybertron]@W/P[earth]
 H[sam] + E[autobot][1..n] -> !W/O[space_bridge] + !W/P[cybertron]
 E[optimus] -> !E[megatron] + !E[sentinel]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[cybertron] = {E[autobot][1..n],E[decepticon][1..m],τ[1..k]}
+C(E[megatron]) -> MAY?(!Civ[earth])
 ```
 
 ## Проверка применимости онтологии

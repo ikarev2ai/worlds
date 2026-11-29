@@ -38,6 +38,8 @@ H[dredd] <> H[hershey] -> ~H[dredd].U
 H[dredd] -> !H[rico]
 H[dredd] -> !A[abc]
 REVERSIBLE?(~H[dredd].U@t[1],H[dredd].U@t[0]) = FALSE
+H[rico] -> ~Civ[mega_city_one]
+W/O[justice_system] -> ~Civ[mega_city_one]
 ```
 
 ## Проверка применимости онтологии

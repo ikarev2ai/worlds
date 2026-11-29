@@ -37,6 +37,8 @@ E[hancock]@W/P[earth][far] -> C(E[hancock])
 E[hancock]@W/P[earth][far] -> E[mary][healed]
 E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(~E[hancock].U@t[1],E[hancock].U@t[0]) = FALSE
+(Civ[superhuman]) = FALSE
+H[hancock] <> H[1..n] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

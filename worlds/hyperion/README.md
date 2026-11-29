@@ -52,6 +52,9 @@ TRANSMIT?(H[aenea].U,H[1..n].U) = FALSE
 (E[shrike].U) = UNKNOWN
 W/O[tree_of_pain] -> ~V
 (!V) = FALSE
+!D[farcasters] -> !Civ[hegemony]
+Civ[technocore] = {A[1..n],τ[1..m]}
+!H[aenea] -> +O[trace] -> ~Civ[human]
 ```
 
 ## Проверка применимости онтологии

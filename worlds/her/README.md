@@ -36,6 +36,8 @@ A[samantha]@D[departed]
 H[theodore] -> +W/O[letter]
 H[theodore] <> W/O[letter] -> ~H[theodore].U
 H[theodore] <> H[amy] -> ~H[theodore].U
+(Civ[departed_ai]) = UNKNOWN
+A[samantha] <> A[alan_watts] -> ~Civ[earth]
 ```
 
 ## Проверка применимости онтологии

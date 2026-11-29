@@ -31,6 +31,8 @@ H[alia]; 1 → N[ancestors]
 (H[alia] = H[ancestors]) = UNKNOWN
 H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[imperium] <> Civ[fremen]
+H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
 ```
 
 ## Проверка применимости онтологии

@@ -31,6 +31,8 @@ C(E[future]) -> +W/O[wormhole_tesseract]
 H[cooper] <> W/O[tesseract] -> +W/O[gravitational_traces]@t[0] -> ~H[murph].U@t[1]
 H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
+!V[crops] -> ~Civ[earth]
+H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
 ```
 
 ## Проверка применимости онтологии

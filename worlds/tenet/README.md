@@ -43,6 +43,8 @@ H[neil][inverted] -> !H[neil]
 H[protagonist] <> H[neil] -> ~H[protagonist].U
 H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
+Civ[future] <> Civ[present]
+W/O[algorithm] -> MAY?(!Civ[present])
 ```
 
 ## Проверка применимости онтологии

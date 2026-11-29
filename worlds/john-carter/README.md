@@ -37,6 +37,8 @@ E[matai_shang] <> W/O[medallion] -> H[carter][earth]@W/P[earth]
 H[carter] -> +W/O[funeral_trace]
 W/O[funeral_trace] -> E[thern] <> H[carter]
 H[carter] <> W/O[medallion] -> H[carter][barsoom]@W/P[barsoom]
+E[thern] -> ~Civ[barsoom][1..n]
+Civ[helium] <> Civ[zodanga]
 ```
 
 ## Проверка применимости онтологии

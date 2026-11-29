@@ -32,6 +32,8 @@ ACCESS?(E[tri],H.U) = FALSE
 (H <> E[tri]) = FALSE -> MAY?(!V)
 E[x] <> W/O[dimensional_strike] -> ~W/P[solar] + !V
 H <> M[i][mini_universe] -> ((!H) = FALSE OR ~M[j])
+Civ[earth] <> Civ[trisolaris]
++W/O[coordinates] -> !Civ[1]
 ```
 
 ## Проверка применимости онтологии

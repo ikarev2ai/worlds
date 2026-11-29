@@ -36,6 +36,8 @@ H[katniss] -> ~W/O[force_field] -> H[katniss]@arena -> H[katniss]@W
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 C(H[coin]) -> +D/O[propaganda] -> !V
 H[katniss] -> !H[coin] -> MAY?(H -> +S(M)[new,games]) = FALSE
+W/O[hunger_games] -> ~Civ[panem]
+Civ[district_13] <> Civ[panem] -> ~Civ[panem]
 ```
 
 ## Проверка применимости онтологии

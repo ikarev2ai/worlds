@@ -36,6 +36,8 @@ H[wikus] + E[christopher] -> W/O[command_module]
 E[christopher]@W/P[earth] -> E[christopher]@W/P[home]
 W/O[metal_rose] -> ~H[wikus].U
 REVERSIBLE?(~H[wikus].U@t[1],H[wikus].U@t[0]) = FALSE
+Civ[earth] <> Civ[prawn]
+E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
 ```
 
 ## Проверка применимости онтологии

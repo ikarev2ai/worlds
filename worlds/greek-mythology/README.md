@@ -39,6 +39,8 @@ G -> ~H[daphne] + ~H[arachne] -> +M/V
 (H[arachne].U) = UNKNOWN
 H[orpheus] <> G[hades] + G[persephone] -> MAY?(H[eurydice]@M -> H[eurydice]@W)
 MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
+E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
+Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
 ```
 
 ## Проверка применимости онтологии

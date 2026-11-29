@@ -31,6 +31,8 @@ H[gera] + H[allies] -> !A[larisa] -> ~W/O[infrastructure]
 H[baron] <> A[ludmila] -> ~H[baron].U + ~A[ludmila].U
 H[gera] <> S(D)[mental_prison] -> ~H[gera].U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!A[larisa] -> ~Civ[city]
+H[city] <> H[external] -> MAY?(+Civ[joint])
 ```
 
 ## Проверка применимости онтологии

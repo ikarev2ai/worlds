@@ -22,6 +22,8 @@ A[viki] -> ~H + !V
 H <> A[sonny] -> MATCH?(H) = UNKNOWN
 ACCESS?(H,A[sonny].U) = FALSE
 H + A[sonny] -> !A[viki]
+A[viki] -> ~Civ[human]
+A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
 ```
 
 ## Проверка применимости онтологии

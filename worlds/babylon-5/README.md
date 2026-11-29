@@ -23,6 +23,9 @@
 E[vorlon] <> E[shadows][younger,races] -> !V
 !<>(E[vorlon] + E[shadows],H + E[minbari]) -> ~H.U + ~E.U
 W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
+Civ[earth] <> Civ[minbari]
+Civ[narn] <> Civ[centauri]
+W/O[babylon_5] -> Civ[1] <> Civ[2]
 ```
 
 ## Проверка применимости онтологии

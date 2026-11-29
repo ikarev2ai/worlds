@@ -30,6 +30,8 @@ H[traveller] <> H[weena] -> ~H.U
 W/O[machine] -> H[traveller]@t[future] -> H[traveller]@t[0]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 H[traveller] -> +W/O/L[story] -> ~H[listener].U
+Civ[human]@t[0] -> (Civ[eloi] + Civ[morlock])@t[future]
+Civ[eloi] <> Civ[morlock]
 ```
 
 ## Проверка применимости онтологии

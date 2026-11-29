@@ -28,6 +28,9 @@ H[grace] <> E[rocky] <> W/V[taumoeba] -> +W/O[stellar_cleaning]
 (!W/P[erid]/V) = FALSE
 H[grace] -> (!E[rocky]) = FALSE
 MAY?(!H[grace])
+H[grace] <> E[rocky]
+(!Civ[earth]) = FALSE
+(!Civ[erid]) = FALSE
 ```
 
 ## Проверка применимости онтологии

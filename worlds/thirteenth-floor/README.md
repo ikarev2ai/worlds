@@ -18,6 +18,8 @@
 
 ```
 W/P[earth][H[real]] -> +S(W)[1][1990s,E[1]] -> +S(S(W)[1])[2][1937,E[2]]
+!S(W)[simulated] -> !Civ[simulated]
+(Civ[simulated][restored]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

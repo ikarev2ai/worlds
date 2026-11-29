@@ -29,6 +29,8 @@ W/O[protomolecule] + D/O[miller_traces] -> +A[investigator]
 H[holden] <> A[investigator] -> ~H[holden].U
 C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
+O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
+!Civ[ring_builders]
 ```
 
 ## Проверка применимости онтологии

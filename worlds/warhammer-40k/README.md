@@ -33,6 +33,8 @@ E[necron].U
 H -> +A[men_of_iron]
 N → 1[E[tyranid],E[hive_mind]]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
+Civ[tyranid][N → 1]
+C(E[1..n]) -> !Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

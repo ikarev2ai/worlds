@@ -29,6 +29,8 @@ E[wanderers] <> W/P[x][traces]
 ACCESS?(H,E[wanderers].U) = FALSE
 H <> E[luden]
 ACCESS?(H,E[luden].U) = FALSE
+H[progressor] <> Civ[other] -> ~Civ[other]
+C(E[wanderers]) -> ~Civ[1..n]
 ```
 
 ## Проверка применимости онтологии

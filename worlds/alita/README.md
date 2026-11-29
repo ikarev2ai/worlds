@@ -27,6 +27,8 @@ H[alita] <> W/O[bodies,weapons,motorball] -> +D/O[memories] -> ~H[alita].U
 C(H[nova]) -> (D/O + W/O[zalem]) <> H -> ~H
 !H[hugo]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[zalem] <> Civ[iron_city]
+H[corporation] -> ~Civ[iron_city]
 ```
 
 ## Проверка применимости онтологии

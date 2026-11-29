@@ -24,6 +24,8 @@ H[kelvin] <> E[hari] -> ~H[kelvin].U + ~E[hari].U
 (E[hari].U) = UNKNOWN
 H[scientist] <> W/P[solaris]/V[experiments]
 MAY?(H[scientist] <> W/P[solaris]/V[dialogue]) = FALSE
+Civ[earth] -> +W/O[station,archives]
+(Civ[solaris]) = FALSE
 ```
 
 ## Проверка применимости онтологии

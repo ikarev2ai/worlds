@@ -35,6 +35,8 @@ H -> +H[sonmi][451]; H[sonmi][451].U
 C(H[corporation]) -> !H[fabricant] + !V
 H[sonmi] -> +W/O[interrogation] -> H[zachry] <> O -> ~H[zachry].U
 H[zachry] <> O -> G[sonmi]
+Civ[corpocracy]@t[0] -> !Civ[corpocracy]@t[1]
+O[diary,music,interrogation] -> +Civ[valley]
 ```
 
 ## Проверка применимости онтологии

@@ -23,6 +23,8 @@ H[constellation] <> M/O[artifacts,temples] -> ~H.U + C(H)
 H[player] <> M/O[unity] -> H[starborn]@M[i] -> H[starborn]@M[j]
 H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
 O@M[i] -> O@M[j]
+Civ[united_colonies] <> Civ[freestar]
+(Civ[1] = Civ[2]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии

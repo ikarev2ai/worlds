@@ -23,6 +23,8 @@ H[avout] <> H[saecular][books,instruments,dT]
 E[geometer] ∈ M[i] <> H ∈ M[j][ship,L[math]] -> ~H.U + ~E.U
 E[geometer]@M[i] -> E[geometer]@M[j]
 O@M[i] -> O@M[j]
+Civ[avout] ∈ Civ[arbre]
+Civ[arbre] <> Civ[geometer] -> ~Civ[arbre]
 ```
 
 ## Проверка применимости онтологии
