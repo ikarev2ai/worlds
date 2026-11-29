@@ -4,7 +4,7 @@ Understanding of World's Interaction: a formalism for interactions between world
 
 **Current version:** UWI v1.19
 
-**Author:** [Ivan Karev](mailto:ikarev2ai@gmail.com)
+**Authors:** [Ivan Karev](mailto:ikarev2ai@gmail.com), LLMs Gemini, Kimi, GLM
 
 ## Examples in natural language and UWI
 

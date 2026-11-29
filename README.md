@@ -4,7 +4,7 @@
 
 **Текущая версия:** UWI v1.19
 
-**Автор:** [Ivan Karev](mailto:ikarev2ai@gmail.com)
+**Авторы:** [Ivan Karev](mailto:ikarev2ai@gmail.com), LLM Gemini, Kimi, GLM
 
 ## Примеры на естественном языке и в UWI
 

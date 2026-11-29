@@ -29,6 +29,7 @@
   "download_markdown": "Download source Markdown",
   "other_works": "Other works in this world",
   "footer": "A static representation of the UWI Markdown sources",
+  "authors": "Authors",
   "contact_author": "Email the author",
   "prompt_aria": "UWI system prompt",
   "prompt_summary": "Prompt for working with AI agents",
