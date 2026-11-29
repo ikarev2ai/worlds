@@ -64,6 +64,10 @@
     </nav>
     {% endif %}
 
+    {% if document.kind == 'world' %}
+    <p class="spoiler-warning" role="note"><strong>{{ ui.spoiler_label }}</strong> {{ ui.spoiler_text }}</p>
+    {% endif %}
+
     {% if document.kind == 'home' %}
     <article class="document-content home-content">
       <h1>{{ document.title }}</h1>
