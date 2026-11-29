@@ -1,6 +1,6 @@
 # Mass Effect — циклы уничтожения и статус синтетиков
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Агент древней цивилизации «сохраняет» Жизнь через периодическую жатву цивилизаций; синтетики спрашивают о своём статусе.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.21 | Реле, Цитадель и первый контур гетов |
-| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.21 | Легион и консенсус гетов |
-| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.21 | Катализатор, жатва и финал «Уничтожение» |
+| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.22 | Реле, Цитадель и первый контур гетов |
+| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.22 | Легион и консенсус гетов |
+| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.22 | Катализатор, жатва и финал «Уничтожение» |
 
 ## Основная часть
 
@@ -28,6 +28,9 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
+Civ[galactic]/Basis[biological,technological]
+Civ[geth]/Basis[technological]
+Civ[reaper]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -49,6 +52,10 @@ Civ[geth][N → 1]
 ## Цивилизации
 
 - Цикл Жнецов последовательно производит `!Civ[prothean]` и уничтожение позднейших обществ, а реле заранее направляют развитие новых `Civ`. `Civ[geth]` может включать `N → 1`, но не тождественна отдельной платформе или коллективному `A.U`.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[galactic]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Цифровая или машинная природа участников `Civ[geth]` задаёт обязательный `Basis[technological]`. Живая природа участников `Civ[reaper]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

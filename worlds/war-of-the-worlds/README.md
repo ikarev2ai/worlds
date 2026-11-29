@@ -1,6 +1,6 @@
 # «Война миров» (Г. Уэллс) — отказ от контакта
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Пришельцы уничтожают местную Жизнь вместо взаимодействия — и гибнут от микрофлоры планеты.
 
@@ -20,6 +20,8 @@
 E[mars] ∈ W/P[mars] -> E[mars] ∈ W/P[earth] -> !H + !W/P[earth]/V
 E[mars] <> W/P[earth]/V[bacteria] -> !E[mars]
 Civ[martian] <> Civ[earth] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[martian]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -39,6 +41,10 @@ Civ[martian] <> Civ[earth] -> ~Civ[earth]
 ## Цивилизации
 
 - `Civ[earth]` и `Civ[martian]` сталкиваются как технологически несимметричные сети. Вторжение направлено на `~Civ[earth]`, однако гибель марсианской экспедиции от земных микробов не доказывает `!Civ[martian]` на её родной планете.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[martian]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

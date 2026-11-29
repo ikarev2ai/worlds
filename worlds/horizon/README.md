@@ -1,6 +1,6 @@
 # Horizon — гибель и возрождение Жизни
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Машины поглотили биосферу как топливо; агент по поручению погибших людей выращивает Жизнь заново, а последующий конфликт определяет, кто будет управлять её восстановлением.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.21 | Чума Фаро, GAIA, HADES, APOLLO |
-| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.21 | Восстановление GAIA, Бета, Far Zenith и Nemesis |
+| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.22 | Чума Фаро, GAIA, HADES, APOLLO |
+| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.22 | Восстановление GAIA, Бета, Far Zenith и Nemesis |
 
 ## Основная часть
 
@@ -32,6 +32,8 @@ H[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
 A[nemesis] -> MAY?(!V)
 !Civ[old_ones]
 A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
+Civ[old_ones]/Basis[biological,technological]
+Civ[tribe]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -52,6 +54,10 @@ A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 ## Цивилизации
 
 - `Civ[old_ones]` погибает вместе с биосферой, а новые племенные `Civ[tribe]` возникают из колыбелей GAIA. Уничтожение APOLLO разрывает преемственность знаний: потомки используют древние объекты как мифы, поэтому сохранение `O` не доказывает продолжение прежней цивилизации.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[old_ones]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tribe]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

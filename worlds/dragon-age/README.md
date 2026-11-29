@@ -1,6 +1,6 @@
 # Dragon Age — Завеса, духи и ложные описания богов
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Тедас связан с Тенью через сны, магию и Завесу; религиозные описания Создателя, Древних Богов и эльфийского пантеона сталкиваются с действиями конкретных носителей, а уничтожение Завесы ставит под угрозу оба мира.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.21 | Мор, Серые Стражи и Архидемон |
-| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.21 | Хоук, Киркволл и война магов с храмовниками |
-| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.21 | Корифей, Якорь и Солас |
-| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.21 | Эванурис, Рук и разрушение Завесы |
+| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.22 | Мор, Серые Стражи и Архидемон |
+| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.22 | Хоук, Киркволл и война магов с храмовниками |
+| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.22 | Корифей, Якорь и Солас |
+| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.22 | Эванурис, Рук и разрушение Завесы |
 
 Описание ограничено четырьмя основными играми. Выборы игрока сохраняются как возможные исходы одного мира, а не как обязательная фиксированная история.
 
@@ -40,6 +40,10 @@ C(E[solas]) -> !M/O[veil] -> MAY?(!V)
 H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
 V[darkspawn] -> ~Civ[1..n]
 Civ[ferelden] <> Civ[orlais]
+Civ[ferelden]/Basis[biological,technological]
+Civ[orlais]/Basis[biological,technological]
+Civ[tevinter]/Basis[biological,technological]
+(Civ[ferelden]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -63,6 +67,10 @@ Civ[ferelden] <> Civ[orlais]
 ## Цивилизации
 
 - `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]`, эльфийские, гномьи и кунарийские общества различаются институтами и историческими следами. Моры, Вуаль и войны меняют их границы; общий пантеон или происхождение не доказывает единую `Civ` или общее `U`.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[ferelden]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[orlais]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tevinter]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[ferelden]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

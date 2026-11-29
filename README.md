@@ -2,7 +2,7 @@
 
 Понимание взаимодействия миров: формализм межмировых взаимодействий, эволюции понимания и сопряжения с иной Жизнью. Ядро проекта — язык **UWI (Understanding of World's Interaction)**.
 
-**Текущая версия:** UWI v1.21
+**Текущая версия:** UWI v1.22
 
 **Авторы:** [Ivan Karev](mailto:ikarev2ai@gmail.com), LLM Gemini, Kimi, GLM
 

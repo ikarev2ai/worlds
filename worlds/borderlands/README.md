@@ -1,6 +1,6 @@
 # Borderlands — следы Эридиан и борьба за Хранилища
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Корпорации, сирены, искатели Хранилищ и машины сражаются за древние следы Пандоры; доступ к чужой силе не открывает её назначения и не оправдывает подчинение носителей.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.21 | Первое Хранилище, Ангел и Разрушитель |
-| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.21 | Красавчик Джек, Ангел и Воитель |
-| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.21 | Близнецы Калипсо и Великое Хранилище |
+| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.22 | Первое Хранилище, Ангел и Разрушитель |
+| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.22 | Красавчик Джек, Ангел и Воитель |
+| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.22 | Близнецы Калипсо и Великое Хранилище |
 
 ## Основная часть
 
@@ -32,6 +32,9 @@ H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
+Civ[eridian]/Basis[biological,technological]
+Civ[corporate]/Basis[biological,technological]
+Civ[pandora]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -52,6 +55,10 @@ O[vaults] -> ~Civ[pandora]
 ## Цивилизации
 
 - `Civ[eridian]` исчезла, оставив Хранилища и технологии; корпорации и местные общества Пандоры образуют новые `Civ[corporate]` и `Civ[pandora]`. Борьба за древние следы вызывает войны и `~Civ`, не возвращая понимания создателей артефактов.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[eridian]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[corporate]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[pandora]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

@@ -1,6 +1,6 @@
 # The Expanse (сериал) — чужой след и политика выживания
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Протомолекула связывает людей с исчезнувшей цивилизацией через разрушительные преобразования и сеть врат, а Земля, Марс и Пояс должны выбирать между использованием следа как оружия и сохранением возможности контакта.
 
@@ -31,6 +31,10 @@ C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
 O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
 !Civ[ring_builders]
+Civ[earth]/Basis[biological,technological]
+Civ[mars]/Basis[biological,technological]
+Civ[belt]/Basis[biological,technological]
+Civ[ring_builders]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -53,6 +57,10 @@ O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
 ## Цивилизации
 
 - `Civ[earth]`, `Civ[mars]` и `Civ[belt]` различаются средой, институтами и общими ресурсами. Следы `Civ[ring_builders]` через протомолекулу и врата меняют все три общества; исчезновение создателей врат не прекращает действие их инфраструктуры.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[mars]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[belt]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[ring_builders]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

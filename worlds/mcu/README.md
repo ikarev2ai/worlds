@@ -1,6 +1,6 @@
 # Кинематографическая вселенная Marvel (MCU) — взаимодействие миров и суперсуществ
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Единая сеть связанных между собой фильмов: Земля, иные планеты, космические цивилизации, божественные описания и альтернативные реальности влияют друг на друга через субъектов, артефакты и путешествия во времени.
 
@@ -8,16 +8,16 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Мстители» | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.21 | Тессеракт и межмировой портал |
-| «Эра Альтрона» | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.21 | Ультрон и Вижн |
-| «Доктор Стрэндж» | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.21 | Камень времени и Дормамму |
-| «Стражи Галактики. Часть 2» | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.21 | Эго и планетарная `C` |
-| «Война бесконечности» | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.21 | Уничтожение половины Жизни |
-| «Финал» | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.21 | Путешествия во времени и ветви |
-| «Вечные» | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.21 | Целестиалы и цена создания Жизни |
-| «ВандаВижн» | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.21 | Локальная реальность и утрата |
-| «В мультивселенной безумия» | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.21 | Альтернативные носители и миры |
-| «Тор: Любовь и гром» | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.21 | Пантеон и культурный статус `G` |
+| «Мстители» | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.22 | Тессеракт и межмировой портал |
+| «Эра Альтрона» | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.22 | Ультрон и Вижн |
+| «Доктор Стрэндж» | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.22 | Камень времени и Дормамму |
+| «Стражи Галактики. Часть 2» | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.22 | Эго и планетарная `C` |
+| «Война бесконечности» | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.22 | Уничтожение половины Жизни |
+| «Финал» | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.22 | Путешествия во времени и ветви |
+| «Вечные» | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.22 | Целестиалы и цена создания Жизни |
+| «ВандаВижн» | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.22 | Локальная реальность и утрата |
+| «В мультивселенной безумия» | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.22 | Альтернативные носители и миры |
+| «Тор: Любовь и гром» | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.22 | Пантеон и культурный статус `G` |
 
 ## Основная часть
 
@@ -41,6 +41,9 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
+Civ[earth]/Basis[biological,technological]
+Civ[asgard]/Basis[biological,technological]
+Civ[kree]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -65,6 +68,10 @@ Civ[earth] <> Civ[asgard] + Civ[kree]
 ## Цивилизации
 
 - `Civ[earth]`, `Civ[asgard]`, `Civ[kree]` и другие космические общества связаны артефактами, миграцией и войнами. Щелчок Таноса вызывает массовый `!V` и `~Civ`, но не единое `!Civ` для всех миров; гибель Асгарда не уничтожает автоматически всех его носителей и следов.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[asgard]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[kree]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

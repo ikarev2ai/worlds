@@ -1,6 +1,6 @@
 # Pathfinder (Owlcat) — носитель между властью, мифом и богами
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Правитель Украденных земель и Командир крестового похода получают возможность изменять целые народы, но их решения остаются локальными выборами носителей, а не прямым исполнением доступной воли богов.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.21 | Баронство, Нирисса и Фонарный король |
-| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.21 | Мировая Язва, мифические пути и Ареелу |
+| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.22 | Баронство, Нирисса и Фонарный король |
+| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.22 | Мировая Язва, мифические пути и Ареелу |
 
 ## Основная часть
 
@@ -34,6 +34,8 @@ REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
+Civ[stolen_lands]/Basis[biological,technological]
+(Civ[stolen_lands]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -54,6 +56,10 @@ Civ[stolen_lands] <> Civ[neighbour]
 ## Цивилизации
 
 - Баронство игрока показывает `+Civ[stolen_lands]` из поселений, решений правителя, союзов и общих законов. Соседние государства могут включать его в свои контуры, а исчезновение правителя не обязательно означает `!Civ`, если институты и следы продолжают воспроизводиться.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[stolen_lands]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[stolen_lands]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

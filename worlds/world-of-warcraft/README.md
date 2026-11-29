@@ -1,6 +1,6 @@
 # World of Warcraft — симуляция мира и следы за её пределами
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Миллионы людей живут аватарами внутри симуляции Другого мира; события симуляции оставляют необратимые следы в естественном мире.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.21 | Аватары, Corrupted Blood и социальные следы |
-| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.21 | Саргерас и угроза уничтожения Жизни |
+| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.22 | Аватары, Corrupted Blood и социальные следы |
+| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.22 | Саргерас и угроза уничтожения Жизни |
 
 ## Основная часть
 
@@ -31,6 +31,8 @@ S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> 
 E[sargeras] -> !M/Uni[great_dark]/V
 Civ[alliance] <> Civ[horde]
 E[lich_king] -> ~Civ[1..n]
+Civ[alliance]/Basis[biological,technological]
+Civ[horde]/Basis[biological,technological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -51,6 +53,10 @@ E[lich_king] -> ~Civ[1..n]
 ## Цивилизации
 
 - `Civ[alliance]`, `Civ[horde]` и другие народы Азерота имеют пересекающийся состав и собственные институты. Войны, Плеть и артефакты вызывают `~Civ` и иногда `!Civ`, но смена правителя или формы народа сама по себе не доказывает исчезновение цивилизации.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[alliance]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[horde]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
 
 ## Ответы на ключевые вопросы
 

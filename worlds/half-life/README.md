@@ -1,6 +1,6 @@
 # Half-Life — межмировое вторжение и управление ставкой носителей
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Инцидент в Чёрной Мезе связывает Землю с Зеном и открывает путь Альянсу; сопротивление людей и вортигонтов строится через совместные действия, тогда как G-Man способен изымать носителей из привычного времени и изменять уже показанные исходы.
 
@@ -8,11 +8,11 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.21 | Каскадный резонанс, Зен и Нихилант |
-| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.21 | Оккупация Земли и восстание в Сити 17 |
-| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.21 | Эвакуация и разрушение Цитадели |
-| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.21 | Белая Роща, ракета и гибель Илая |
-| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.21 | Освобождение G-Man и изменение исхода |
+| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.22 | Каскадный резонанс, Зен и Нихилант |
+| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.22 | Оккупация Земли и восстание в Сити 17 |
+| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.22 | Эвакуация и разрушение Цитадели |
+| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.22 | Белая Роща, ракета и гибель Илая |
+| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.22 | Освобождение G-Man и изменение исхода |
 
 Описание ограничено пятью основными играми Valve; самостоятельные дополнения и Portal не используются.
 
@@ -43,6 +43,8 @@ H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
+Civ[earth]/Basis[biological,technological]
+Civ[combine]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -66,6 +68,10 @@ G-Man и его наниматели могут быть пределом чел
 ## Цивилизации
 
 - `Civ[combine]` — межмировая сеть ассимиляции, а `Civ[earth]` после Семичасовой войны существует под оккупацией и через Сопротивление. Преобразование людей в синтетические формы меняет участников, но не создаёт общего `Civ.U`; вортигонты сохраняют собственные контуры.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[combine]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

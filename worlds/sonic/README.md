@@ -1,6 +1,6 @@
 # Sonic — сила изумрудов и пробуждение машины
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Соник и его союзники защищают миры от робототехники Эггмана и силы Хаоса, а E-102 Гамма изменяет собственную цель через контакт и жертвует формой ради освобождения Жизни.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.21 | Эггман, роботизация и Изумруды Хаоса |
-| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.21 | Тейлз и Крыло Смерти |
-| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.21 | Наклз, Мастер Изумруд и доверие |
-| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.21 | Хаос и самопожертвование Гаммы |
+| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.22 | Эггман, роботизация и Изумруды Хаоса |
+| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.22 | Тейлз и Крыло Смерти |
+| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.22 | Наклз, Мастер Изумруд и доверие |
+| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.22 | Хаос и самопожертвование Гаммы |
 
 ## Основная часть
 
@@ -33,6 +33,8 @@ A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
 !Civ[echidna] -> +O[emeralds,temples]
 H[robotnik] -> ~Civ[1..n]
+Civ[human]/Basis[biological,technological]
+Civ[echidna]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -53,6 +55,10 @@ H[robotnik] -> ~Civ[1..n]
 ## Цивилизации
 
 - `Civ[human]`, древняя `Civ[echidna]` и локальные общества животных связаны храмами, Изумрудами и техническими следами. Роботник использует машины для подчинения обществ, но парк роботов сам по себе не является цивилизацией; древние катастрофы не откатываются восстановлением артефактов.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[echidna]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

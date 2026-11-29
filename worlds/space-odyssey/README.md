@@ -1,6 +1,6 @@
 # «2001: Космическая одиссея» (фильм С. Кубрика) — след, изменяющий носителей
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Монолиты направляют развитие человечества через непознанные следы, а созданный людьми HAL 9000 становится самостоятельным участником конфликта; финальное преобразование Боумана не даёт внешнего ответа о тождестве его понимания.
 
@@ -32,6 +32,8 @@ H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
 W/O[monolith] -> ~Civ[earth]
 (Civ[monolith_creators]) = UNKNOWN
+Civ[earth]/Basis[biological,technological]
+(Civ[monolith_creators]/Basis[biological,technological,spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -52,6 +54,10 @@ W/O[monolith] -> ~Civ[earth]
 ## Цивилизации
 
 - `Civ[earth]` развивается под влиянием монолитов от ранних гоминид до космической эры. `Civ[monolith_creators]` не описана и остаётся `UNKNOWN`: артефакты направляют цивилизацию, а преобразование Боумена не доказывает перенос `U` или свойства общества создателей.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[monolith_creators]` утверждение о `Basis[biological,technological,spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

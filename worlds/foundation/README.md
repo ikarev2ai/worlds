@@ -1,6 +1,6 @@
 # «Основание» (Академия, А. Азимов) — модель истории без доступа к U
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Гарри Селдон оставляет после смерти план и записи, направляющие цивилизации; статистическая предсказуемость масс не открывает понимание отдельного носителя.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Основание» | Айзек Азимов | [`foundation.md`](works/foundation.md) | UWI v1.21 | План Селдона и посмертные записи |
-| «Основание и Империя» | Айзек Азимов | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.21 | Мул и предел психоистории |
-| «Вторая Академия» | Айзек Азимов | [`second-foundation.md`](works/second-foundation.md) | UWI v1.21 | Скрытая коррекция истории |
+| «Основание» | Айзек Азимов | [`foundation.md`](works/foundation.md) | UWI v1.22 | План Селдона и посмертные записи |
+| «Основание и Империя» | Айзек Азимов | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.22 | Мул и предел психоистории |
+| «Вторая Академия» | Айзек Азимов | [`second-foundation.md`](works/second-foundation.md) | UWI v1.22 | Скрытая коррекция истории |
 
 ## Основная часть
 
@@ -30,6 +30,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
+Civ[empire]/Basis[biological,technological]
+Civ[foundation]/Basis[biological,technological]
+Civ[second_foundation]/Basis[biological,technological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -51,6 +54,10 @@ H[seldon] -> +O[plan,records] -> ~Civ[foundation]
 ## Цивилизации
 
 - `Civ[empire]` распадается, а `Civ[foundation]` и `Civ[second_foundation]` создаются для сохранения и перенаправления накопленных следов. План Селдона действует через институты после смерти автора, не гарантируя тождества будущих цивилизаций исходной Империи.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[empire]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[foundation]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[second_foundation]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
 
 ## Ответы на ключевые вопросы
 

@@ -1,6 +1,6 @@
 # Star Wars — Сила и цена господства
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Галактические цивилизации связаны технологиями и Силой; могущество позволяет спасать или уничтожать миры, но не даёт объективного измерителя добра и чужого понимания.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Эпизод IV: «Новая надежда» | Джордж Лукас | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.21 | Алдераан, дроиды и начало обучения Люка |
-| Эпизод V: «Империя наносит ответный удар» | Джордж Лукас | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.21 | Йода, Вейдер и изменение понимания Люка |
-| Эпизод VI: «Возвращение джедая» | Джордж Лукас | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.21 | Изменение Анакина и необратимость жертвы |
+| Эпизод IV: «Новая надежда» | Джордж Лукас | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.22 | Алдераан, дроиды и начало обучения Люка |
+| Эпизод V: «Империя наносит ответный удар» | Джордж Лукас | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.22 | Йода, Вейдер и изменение понимания Люка |
+| Эпизод VI: «Возвращение джедая» | Джордж Лукас | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.22 | Изменение Анакина и необратимость жертвы |
 
 ## Основная часть
 
@@ -30,6 +30,9 @@ H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
 Civ[republic]@t[0] -> Civ[empire]@t[1]
 !W/P[alderaan] -> ~Civ[1..n]
+Civ[republic]/Basis[biological,technological]
+Civ[empire]/Basis[biological,technological]
+Civ[jedi]/Basis[biological,technological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -53,6 +56,10 @@ Civ[republic]@t[0] -> Civ[empire]@t[1]
 ## Цивилизации
 
 - `Civ[republic]` преобразуется в `Civ[empire]`, а повстанческая сеть поддерживает альтернативную преемственность. «Звезда Смерти» соединяет `!W/P` с `~Civ` всей галактики; смена политического строя не означает общего `Civ.U` или гибели всех локальных обществ.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[republic]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[empire]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[jedi]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
 
 ## Ответы на ключевые вопросы
 

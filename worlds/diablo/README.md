@@ -1,6 +1,6 @@
 # Diablo — Вечный Конфликт и самостоятельность Санктуария
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Ангелы и демоны используют созданный ими мир и его население в Вечном Конфликте; Камень Мироздания, камни душ и нефалемская сила меняют условия носителей, но не дают сторонам доступа к чужому пониманию.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.21 | Тристрам и камень души Диабло |
-| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.21 | Три Первозданных Зла и разрушение Камня Мироздания |
-| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.21 | Нефалем, Чёрный камень души и Малтаэль |
-| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.21 | Лилит, Инарий и конфликт родителей Санктуария |
+| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.22 | Тристрам и камень души Диабло |
+| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.22 | Три Первозданных Зла и разрушение Камня Мироздания |
+| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.22 | Нефалем, Чёрный камень души и Малтаэль |
+| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.22 | Лилит, Инарий и конфликт родителей Санктуария |
 
 Описание охватывает четыре основные игры; в Diablo III учитывается Reaper of Souls. Дополнения Diablo IV и книги не используются.
 
@@ -39,6 +39,8 @@ C(H[tyrael]) -> !M/O[world_stone]
 H[hero] <> E[lilith] + E[inarius] -> (!M[sanctuary]) = FALSE
 ~W/O[worldstone] -> ~Civ[sanctuary]
 Civ[high_heavens] <> Civ[burning_hells]
+Civ[sanctuary]/Basis[biological,technological]
+(Civ[sanctuary]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -62,6 +64,10 @@ Civ[high_heavens] <> Civ[burning_hells]
 ## Цивилизации
 
 - Людские королевства и ордена Санктуария образуют разные `Civ[sanctuary]`, а Небеса и Пылающие Преисподние — собственные долговременные сети. Войны, порча и разрушение Мирового Камня вызывают `~Civ`; возрождение носителя не откатывает гибель городов и обществ.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[sanctuary]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[sanctuary]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

@@ -1,6 +1,6 @@
 # Starfield — Единство и повторяемость миров
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Исследователи собирают артефакты и открывают переход между вселенными; повторение поиска усиливает носителей, но не делает их понимание тождественным альтернативным версиям.
 
@@ -25,6 +25,9 @@ H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
 O@M/Uni[i] -> O@M/Uni[j]
 Civ[united_colonies] <> Civ[freestar]
 (Civ[1] = Civ[2]) = UNKNOWN
+Civ[united_colonies]/Basis[biological,technological]
+Civ[freestar]/Basis[biological,technological]
+(Civ[starborn]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -47,6 +50,10 @@ Civ[united_colonies] <> Civ[freestar]
 ## Цивилизации
 
 - `Civ[united_colonies]`, `Civ[freestar]` и другие поселения воспроизводят политические различия через корабли, города и архивы. Артефакты и Единство связывают вселенные, но переход носителя не доказывает тождество цивилизаций разных ветвей.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[united_colonies]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[freestar]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[starborn]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

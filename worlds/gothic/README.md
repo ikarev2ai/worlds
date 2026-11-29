@@ -1,6 +1,6 @@
 # Gothic — выбор носителя в войне богов и людей
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Безымянный герой проходит от заключённого магического Барьера до участника войны Инноса, Аданоса и Белиара; божественные цели доступны ему только через последователей, артефакты и последствия выбора.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.21 | Барьер, лагеря и Спящий |
-| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.21 | Ксардас, Око Инноса и драконы |
-| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.21 | Война богов и три исхода |
+| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.22 | Барьер, лагеря и Спящий |
+| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.22 | Ксардас, Око Инноса и драконы |
+| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.22 | Война богов и три исхода |
 
 ## Основная часть
 
@@ -33,6 +33,8 @@ G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V
 H[hero] -> ~M + ~H
 W/O[barrier] -> +Civ[colony]
 Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
+Civ[myrtana]/Basis[biological,technological]
+(Civ[myrtana]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -53,6 +55,10 @@ Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
 ## Цивилизации
 
 - `Civ[myrtana]`, общество долины под Барьером и оркские общества имеют разные институты и источники преемственности. Барьер создаёт новую локальную сеть, а войны и культы вызывают `~Civ`; победа отдельного героя не гарантирует сохранение прежней цивилизации.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[myrtana]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[myrtana]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

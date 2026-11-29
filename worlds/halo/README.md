@@ -1,6 +1,6 @@
 # Halo — древние оружия, синтетические носители и наследие уничтожения
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Люди, Ковенант, Потоп и созданные разумы борются за наследие Предтеч; кольца Halo способны уничтожить разумную Жизнь галактики, а Кортана и Оружие показывают, что общий цифровой прообраз не создаёт общего понимания.
 
@@ -8,13 +8,13 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.21 | Первое кольцо, Потоп и 343 Guilty Spark |
-| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.21 | Арбитр, Гробница и распад Ковенанта |
-| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.21 | Ковчег и остановка запуска колец |
-| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.21 | Жертва Noble Team и доставка Кортаны |
-| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.21 | Дидакт, Композер и утрата Кортаны |
-| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.21 | Созданные, Стражи и принудительный мир |
-| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.21 | Изгнанные, Оружие и Zeta Halo |
+| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.22 | Первое кольцо, Потоп и 343 Guilty Spark |
+| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.22 | Арбитр, Гробница и распад Ковенанта |
+| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.22 | Ковчег и остановка запуска колец |
+| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.22 | Жертва Noble Team и доставка Кортаны |
+| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.22 | Дидакт, Композер и утрата Кортаны |
+| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.22 | Созданные, Стражи и принудительный мир |
+| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.22 | Изгнанные, Оружие и Zeta Halo |
 
 Описание ограничено кампаниями семи основных игр; романы, сериал и ответвления не используются как источники.
 
@@ -47,6 +47,10 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
+Civ[unsc]/Basis[biological,technological]
+Civ[covenant]/Basis[biological,technological]
+Civ[forerunner]/Basis[biological,technological]
+Civ[flood]/Basis[biological]
 ```
 
 ## Проверка применимости онтологии
@@ -71,6 +75,10 @@ W/O[halo] -> !V + !Civ[1..n]
 ## Цивилизации
 
 - `Civ[unsc]`, многовидовая `Civ[covenant]` и древняя `Civ[forerunner]` связаны религией, войной и артефактами. Раскол Ковенанта меняет его границы, а кольца способны произвести массовый `!V` и `!Civ`; Потоп с `N → 1` не тождествен отдельной форме носителя.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[unsc]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[covenant]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[forerunner]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. `Civ[flood]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`.
 
 ## Ответы на ключевые вопросы
 

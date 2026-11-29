@@ -1,6 +1,6 @@
 # StarCraft и StarCraft II — коллективная Жизнь и свобода носителей
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Терраны, протоссы и зерги взаимодействуют через войну, телепатию и артефакты; коллективное управление зергами ставит вопрос о локализации понимания и освобождении носителей.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.21 | Сверхразум и заражение Керриган |
-| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.21 | Кел-Морианский артефакт |
-| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.21 | Керриган и управление роем |
-| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.21 | Амон, зел'нага и союз видов |
+| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.22 | Сверхразум и заражение Керриган |
+| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.22 | Кел-Морианский артефакт |
+| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.22 | Керриган и управление роем |
+| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.22 | Амон, зел'нага и союз видов |
 
 ## Основная часть
 
@@ -33,6 +33,9 @@ E[amon] -> !V[hybrids,swarms]
 +M/O[kel_morian_artifact] -> ~E[kerrigan]
 Civ[zerg][N → 1]
 Civ[terran] <> Civ[protoss] <> Civ[zerg]
+Civ[terran]/Basis[biological,technological]
+Civ[protoss]/Basis[biological,technological,spiritual]
+Civ[zerg]/Basis[biological]
 ```
 
 ## Проверка применимости онтологии
@@ -56,6 +59,10 @@ Civ[terran] <> Civ[protoss] <> Civ[zerg]
 ## Цивилизации
 
 - `Civ[terran]`, `Civ[protoss]` и `Civ[zerg]` сочетают государства, кланы и роевые контуры. Зерги могут включать `N → 1` Сверхразума или Керриган, но `Civ[zerg]` не тождественна этому `U`; ассимиляция и союз видов по-разному меняют границы цивилизаций.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[terran]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[protoss]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. `Civ[zerg]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`. Терраны и протоссы биологичны даже при развитой технике; зерги сохраняют биологическое основание роевого воспроизводства.
 
 ## Ответы на ключевые вопросы
 

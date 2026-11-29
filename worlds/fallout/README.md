@@ -1,6 +1,6 @@
 # Fallout — выживание после массового уничтожения и созданные носители
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 После Великой войны люди, изменённые существа и синтетические носители восстанавливают общество среди экспериментальных убежищ и воюющих фракций; сохранение цивилизации не совпадает с управлением жителями как ресурсом.
 
@@ -8,11 +8,11 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.21 | Выходец, Создатель и водный чип |
-| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.21 | Избранный, Анклав и G.E.C.K. |
-| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.21 | Одинокий Путник и очиститель воды |
-| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.21 | Курьер, фракции и независимый Нью-Вегас |
-| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.21 | Институт, синты и согласие носителей |
+| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.22 | Выходец, Создатель и водный чип |
+| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.22 | Избранный, Анклав и G.E.C.K. |
+| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.22 | Одинокий Путник и очиститель воды |
+| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.22 | Курьер, фракции и независимый Нью-Вегас |
+| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.22 | Институт, синты и согласие носителей |
 
 Описание ограничено пятью основными одиночными играми общей непрерывности. Fallout 76, телесериал и дополнения не используются как самостоятельные источники; варианты концовок рассматриваются как возможные решения, а не как обязательный единственный исход.
 
@@ -40,6 +40,8 @@ H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
 !W/V -> !Civ[prewar]
 H[survivor] + O[prewar_traces] -> +Civ[1..n]
+Civ[postwar]/Basis[biological,technological]
+Civ[institute]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -63,6 +65,10 @@ H[survivor] + O[prewar_traces] -> +Civ[1..n]
 ## Цивилизации
 
 - Великая война производит `!Civ[prewar]`, после чего убежища, НКР, Братство Стали, Институт и другие фракции создают новые пересекающиеся `Civ`. Сохранение людей и технологий не восстанавливает прежнее общество автоматически; социальные эксперименты направляют преемственность через управление следами.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[postwar]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[institute]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

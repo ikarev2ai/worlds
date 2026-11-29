@@ -1,6 +1,6 @@
 # «Ведьмак» — Сопряжение Сфер и самостоятельность носителей
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Люди, старшие расы, ведьмаки и чудовища делят мир, сформированный сопряжением разных сфер; Старшая Кровь Цири открывает путь между мирами, но предназначение, магия и чужое происхождение не раскрывают понимания и не оправдывают взаимного уничтожения.
 
@@ -8,15 +8,15 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Последнее желание» | Анджей Сапковский | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.21 | Геральт, Йеннифэр и моральная неоднозначность чудовищ |
-| «Меч Предназначения» | Анджей Сапковский | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.21 | Цири, Брокилон и Предназначение |
-| «Кровь эльфов» | Анджей Сапковский | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.21 | Обучение Цири и начало охоты на неё |
-| «Час презрения» | Анджей Сапковский | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.21 | Переворот на Танедде и разделение носителей |
-| «Крещение огнём» | Анджей Сапковский | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.21 | Дружина Геральта и Цири среди Крыс |
-| «Башня Ласточки» | Анджей Сапковский | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.21 | Бонарт, Высогота и Башня Ласточки |
-| «Владычица Озера» | Анджей Сапковский | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.21 | Мир Aen Elle, война и Ривия |
-| «Сезон гроз» | Анджей Сапковский | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.21 | Молодой Геральт и магические эксперименты |
-| «Перекрёсток воронов» | Анджей Сапковский | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.21 | Становление Геральта и Престон Хольт |
+| «Последнее желание» | Анджей Сапковский | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.22 | Геральт, Йеннифэр и моральная неоднозначность чудовищ |
+| «Меч Предназначения» | Анджей Сапковский | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.22 | Цири, Брокилон и Предназначение |
+| «Кровь эльфов» | Анджей Сапковский | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.22 | Обучение Цири и начало охоты на неё |
+| «Час презрения» | Анджей Сапковский | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.22 | Переворот на Танедде и разделение носителей |
+| «Крещение огнём» | Анджей Сапковский | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.22 | Дружина Геральта и Цири среди Крыс |
+| «Башня Ласточки» | Анджей Сапковский | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.22 | Бонарт, Высогота и Башня Ласточки |
+| «Владычица Озера» | Анджей Сапковский | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.22 | Мир Aen Elle, война и Ривия |
+| «Сезон гроз» | Анджей Сапковский | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.22 | Молодой Геральт и магические эксперименты |
+| «Перекрёсток воронов» | Анджей Сапковский | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.22 | Становление Геральта и Престон Хольт |
 
 Описание охватывает девять книг основной литературной истории, включая оба самостоятельных приквела. Игры, сериалы и адаптации не используются как источники.
 
@@ -46,6 +46,10 @@ C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
 H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
 Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
 Civ[northern_kingdoms] <> E[elder][1..n]
+Civ[northern_kingdoms]/Basis[biological,technological]
+Civ[nilfgaard]/Basis[biological,technological]
+Civ[elder_races]/Basis[biological]
+(Civ[elder_races]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -68,6 +72,10 @@ Civ[northern_kingdoms] <> E[elder][1..n]
 ## Цивилизации
 
 - `Civ[northern_kingdoms]`, `Civ[nilfgaard]` и общества эльфов и гномов связаны войной, торговлей, магией и письменными следами. Завоевания и преследования вызывают `~Civ` и `!Civ`, но происхождение носителя или его ремесло не определяет цивилизационную принадлежность автоматически.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[northern_kingdoms]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[nilfgaard]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. `Civ[elder_races]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`. Для `Civ[elder_races]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`.
 
 ## Ответы на ключевые вопросы
 

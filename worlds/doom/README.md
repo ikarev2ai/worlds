@@ -1,6 +1,6 @@
 # DOOM (современная трилогия) — эксплуатация Ада и самостоятельность Палача
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Люди и майкры используют энергию Ада и Палача как средство спасения и власти; война миров требует различать демонические формы, носителей `U`, искусственный разум VEGA и возможность прекратить контур поглощения без нового господства.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.21 | UAC, аргент-энергия и VEGA |
-| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.21 | Хан Майкр, Урдак и Икона Греха |
-| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.21 | Давот и завершение контура Урдака |
-| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.21 | Аргент Д'Нур, Тетер и освобождение Палача |
+| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.22 | UAC, аргент-энергия и VEGA |
+| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.22 | Хан Майкр, Урдак и Икона Греха |
+| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.22 | Давот и завершение контура Урдака |
+| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.22 | Аргент Д'Нур, Тетер и освобождение Палача |
 
 Описание ограничено современной связанной трилогией и The Ancient Gods как необходимым продолжением Eternal. The Dark Ages используется как приквел к DOOM (2016); классические игры, DOOM 3 и остальные дополнения не включаются.
 
@@ -42,6 +42,8 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[argent_d_nur]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -65,6 +67,10 @@ Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
 ## Цивилизации
 
 - `Civ[earth]`, древняя `Civ[argent_d_nur]` и сети Адского и Майкрского порядка связаны энергией, войной и порталами. Вторжения производят `!V` и `!Civ`, но восстановление тела или техническое повторение боя не откатывает уничтоженные общества.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[argent_d_nur]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
 

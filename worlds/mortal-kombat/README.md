@@ -1,6 +1,6 @@
 # Mortal Kombat (исходная непрерывность) — турнир миров и Армагеддон
 
-**Версия онтологии:** UWI v1.21
+**Версия онтологии:** UWI v1.22
 
 Турнир должен ограничивать захват одних миров другими, но Шан Цзун, Шао Кан, Шиннок, Онага и другие носители используют его правила, души и артефакты для подчинения; нарастание силы приводит к Армагеддону и следу Рейдена в прошлое.
 
@@ -8,13 +8,13 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.21 | Десятый турнир и победа Лю Канга |
-| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.21 | Турнир Внешнего Мира и Шао Кан |
-| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.21 | Синдел, слияние миров и вторжение |
-| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.21 | Шиннок, Куан Чи и Эдения |
-| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.21 | Гибель Лю Канга и армия Онаги |
-| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.21 | Шуджинко, Камидогу и возвращение Онаги |
-| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.21 | Блейз, Тэйвен и сообщение Рейдена |
+| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.22 | Десятый турнир и победа Лю Канга |
+| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.22 | Турнир Внешнего Мира и Шао Кан |
+| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.22 | Синдел, слияние миров и вторжение |
+| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.22 | Шиннок, Куан Чи и Эдения |
+| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.22 | Гибель Лю Канга и армия Онаги |
+| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.22 | Шуджинко, Камидогу и возвращение Онаги |
+| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.22 | Блейз, Тэйвен и сообщение Рейдена |
 
 Описание охватывает исходную игровую непрерывность от первого турнира до Armageddon. Последующие перезапуски, фильмы и самостоятельные ответвления не включаются; возникающая после сообщения Рейдена история является другой непрерывностью.
 
@@ -46,6 +46,9 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
+Civ[earthrealm]/Basis[biological,technological,spiritual]
+Civ[outworld]/Basis[biological,technological]
+Civ[netherrealm]/Basis[biological,technological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -70,6 +73,10 @@ C(E[shao_kahn]) -> ~Civ[earthrealm]
 ## Цивилизации
 
 - `Civ[earthrealm]`, `Civ[outworld]` и `Civ[netherrealm]` сохраняются через правителей, турниры, реликвии и межмировые проходы. Слияние миров и Армагеддон вызывают `~Civ` или `!Civ`, но возрождение воинов не откатывает разрушение их обществ и не объединяет `U`.
+
+## Основания развития (`Basis`)
+
+- Живая природа участников `Civ[earthrealm]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. Живая природа участников `Civ[outworld]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[netherrealm]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
 
 ## Ответы на ключевые вопросы
 
