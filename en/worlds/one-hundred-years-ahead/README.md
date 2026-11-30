@@ -1,6 +1,6 @@
 # One Hundred Years Ahead (2024 film) — Meeting of Two Glot States
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The cosmion carries carriers for exactly a hundred years, allows you to rewrite the outcome of space war and leads to a meeting of the past and future states of the Glot, which destroys its contour.
 
@@ -42,6 +42,9 @@ H[fima] <> W/O[courier_signal] -> W@t[2124][federation]
 W/O[letter]@t[2024] -> W/O[letter]@t[2124]
 H[professor] <> W/O[letter] -> MAY?(!H[professor]@t[2124][saved]) = FALSE
 W/O[tree_drawing]@t[2024] -> W/O[tree_drawing]@t[2124]
+Civ[earth]@t[0] -> Civ[earth]@t[1][changed]
+W/O[signal] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -60,19 +63,29 @@ The Glot associates the cosmion with an undiscovered cosmic force and speaks of 
 - `C(E[glot])` — The Glot suppresses the will of the hosts, uses the cosmion to change history and claims power over many worlds; The scale of the ability does not reveal someone else's `U`.
 - `C(H[kolya])` — The cosmion in Kohli's body transports it and other carriers between epochs and allows you to participate in the restoration of the Federation branch; Ability depends on `W/O` and emotional triggering.
 
+## Civilizations
+
+- Different states of `Civ[earth]` depend on possession of the cosmion and contact with other civilizations. Intercepting the signal causes `~Civ[earth]` in a new branch but neither rolls back experienced consequences nor establishes the identity of every state of society.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The cosmion connects the states `W@t` through the transfer of carriers and traces. One intercepted signal changes the identity of the Earth and the subsequent state of civilization.
 
-**→ Key question 2:** Kolya and Alice form trust through joint actions, whereas Glot management is coercion without the understanding and consent of the other party.
+**→ Key question 2:** Kolya and Alisa form trust through joint actions, while Glot's control constitutes coercion without the other party's understanding or consent. Kolya, Alisa, and Fima's understanding changes through encounters, losses, and responsibility for the future; the letter and drawing continue this change through traces.
 
 **→ Key question 3:** The war for the cosmion puts the salvation of carriers and entire civilizations above the preservation of the artifact; The warning of the professor prevents `!H` without affirming the reversibility of his previous death.
 
-**→ Key question 4:** understanding of Kohli, Alice and Fima changes through meetings, losses and responsibility for the future. The letter and the drawing continue this change through traces.
+**→ Key question 4:** Glot's past and future states belong to one carrier, not two copies of `U`; their meeting destroys the carrier contour according to a special rule of this world.
 
-**→ Key question 5:** The past and future of the Glot state refer to one carrier, not two copies `U`; Their meeting destroys the contour of the carrier according to a special rule of the world.
+**→ Key question 5:** Jumps of exactly one hundred years, the pirate-dictatorship branch, Glot's self-contact, and the warning letter distinguish loops, branching, and carrier destruction without a reversible simulation.
 
-**→ Key question 6:** transitions of exactly one hundred years, the branch of the pirate dictatorship, the Glot self-contact and the warning letter distinguish loop, branching and destruction of the carrier without reversible simulation.
+**→ Key question 6:** States of `Civ[earth]` depend on possession of the cosmion and alien signals; the new branch changes institutions and conditions without identity among all states of society and without rolling back experienced consequences.
+
+**→ Key question 7:** Humanity retains `Basis[biological,technological]`; the cosmion opens new trajectories, but sustainability depends on choosing contact and preventing destruction, not on the artifact itself.
 
 ## Open questions
 

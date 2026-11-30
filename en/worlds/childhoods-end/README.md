@@ -1,6 +1,6 @@
 # Childhood's End (novel) — Managed World and the End of Individual Humanity
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Overlords end wars and create a safe civilization, but serve to transfer children to the Superintelligence. The preservation of life and order does not coincide with the preservation of independent carriers. `U`.
 
@@ -39,6 +39,10 @@ H[jan] -> E[overlord][home_planet] -> H[jan]@W/P[earth][future]
 H[jan] <> E[karellen] -> ~E[karellen].U
 H[child][1..n][transformed] -> !W/P[earth] + !W/V + !H[jan]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[human]@t[0] -> !Civ[human]@t[1]
+!Civ[human] -> +O[overlord_records]
+Civ[human]/Basis[biological,technological]
+(Civ[overmind]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -57,19 +61,29 @@ Superintelligence is denoted `G[overmind]` as the limit of understanding of men 
 - `C(E[overlord])` — Overlords control the entire planet, end wars, and ensure the transition of children, but are unable to make it themselves.
 - `C(H[child][1..n][transformed])` — Children control matter and destroy the planet when connected to a new circuit. This does not allow external access to their previous `U`.
 
+## Civilizations
+
+- `Civ[human]` undergoes a `~Civ` managed by the Overlords and then ceases to exist as a network of autonomous humans when the children make their transition. The Overlords' records preserve traces without `Civ.U`; merging with the Overmind proves neither the continuation of human civilization nor that of individual `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[overmind]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Overlord ships connect the Earth with another civilization, and the Supermind creates a circuit that transcends the human world and understanding.
 
-**→ Key question 2:** contact `H <> E` eliminates war, but remains asymmetric: The overlords know the purpose of the transition and do not allow people to decide on the fate of children.
+**→ Key question 2:** `H <> E` contact eliminates war but remains asymmetric: the Overlords know the purpose of the transition and do not allow humans to decide the children's fate. Control and cultural conditions change human understanding through interaction; the Overmind does not transmit a ready-made `U` to them.
 
 **→ Key question 3:** A world without violence does not equal long-term coexistence if adults are deprived of choice and humanity ends up as a form of independent carriers. Maintaining order does not justify the hidden `!W/V`.
 
-**→ Key question 4:** Governance and cultural contexts change people's understanding through interaction. The superintelligence does not give them the finished `U`.
+**→ Key question 4:** The children's collective transition does not prove that individual carriers survive. The Overlords' records preserve humanity's traces, but not its understanding.
 
-**→ Key question 5:** The collective transition of children does not prove the preservation of individual carriers. The Master Records preserve the traces of humanity, but not its understanding.
+**→ Key question 5:** Jan's relativistic journey connects different epochs without a reversible rollback; Earth's destruction is irreversible.
 
-**→ Key question 6:** Jan's relativistic journey connects different epochs without reversible rollback; Earth's destruction is irreversible.
+**→ Key question 6:** `Civ[human]` ceases to exist as an independent network when the children make their transition, despite the preserved Overlord records; merging with the Overmind proves neither continuation of human civilization nor of individual `U`.
+
+**→ Key question 7:** Humanity's technological development gives way to a spiritual transformation of carriers, but no new self-reproducing human `Civ` appears; a sustainable future cannot be equated with the disappearance of the former carriers.
 
 ## Open questions
 

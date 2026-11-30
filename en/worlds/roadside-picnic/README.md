@@ -1,6 +1,6 @@
 # Roadside Picnic — Contact with the Unfathomable through the Zone
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 After an unmanifested visit to the Earth, there are Zones with objects and processes that violate the usual laws. Humans explore, sell, and use alien tracks without getting any direct contact with aliens or proof of their intentions.
 
@@ -27,6 +27,10 @@ H[scientist] <> W/O -> +D/O[models]
 ACCESS?(H[scientist],E[visitors].U) = FALSE
 H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
+(Civ[visitors]) = UNKNOWN
+W/O[zone_artifacts] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+(Civ[visitors]/Basis[biological,technological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -44,17 +48,29 @@ Visitors and the Zone can receive the status of `G` in stalker and religious des
 
 — none. The scale of the Zone’s consequences does not allow us to attribute `C` to unobserved visitors or to the environment itself without a proven `U`. carrier.
 
+## Civilizations
+
+- `Civ[earth]` adapts to the Zones through science, institutions, stalking, and the black market. The existence of `Civ[visitors]` remains `UNKNOWN`: only abandoned traces are known; they cause `~Civ[earth]` without direct contact or access to their creators' understandings.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[visitors]`, the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Worlds can only interact through abandoned objects and altered environments. The absence of the authors does not terminate their traces and does not disclose the purpose of these traces.
 
-**→ Key question 2:** The contact does not have to be a dialog. People get the consequences of someone else's presence without being able to report a discrepancy or verify the other party's intentions.
+**→ Key question 2:** Contact need not be a dialogue. Humans experience the consequences of another presence without being able to communicate mismatch or verify the other party's intentions. The Zone and its artifacts change people through contact with traces of unknown origin.
 
 **→ Key question 3:** Unknown technology requires limiting proliferation and recognizing uncertainty. However, full state or market control also does not guarantee the safety of carriers.
 
-**→ Key question 4:** The zone and its artifacts change people through contact with traces of unknown origin.
+**→ Key question 4:** The Visitors remain hypothetical: the Zone's objects cannot establish their boundaries or the presence of `E.U`.
 
-**→ Key question 5:** Visitors remain a hypothesis: it is impossible to establish their boundaries or the presence of `E.U`. on the objects of the Zone.
+**→ Key question 5:** The Zones and artifacts create no general reversibility of time; stalker deaths and irreversible environmental changes preserve the interaction's stake.
+
+**→ Key question 6:** `Civ[earth]` adapts through science and the black market, while the existence of `Civ[visitors]` remains `UNKNOWN`; abandoned objects change Earth's network without proving contact with the previous society.
+
+**→ Key question 7:** Earth has `Basis[biological,technological]`, while the Visitors' foundations remain `UNKNOWN`; using alien technology may change the future without understanding its purpose.
 
 ## Open questions
 

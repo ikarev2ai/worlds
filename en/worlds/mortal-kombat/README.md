@@ -1,6 +1,6 @@
 # Mortal Kombat (original continuity) — Worlds Tournament and Armageddon
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The tournament should limit the capture of some worlds by others, but Shang Zong, Shao Kang, Shinnok, Onaga and other media use its rules, souls and artifacts to submit; The build-up of power leads to Armageddon and Raiden's trail into the past.
 
@@ -8,13 +8,13 @@ The tournament should limit the capture of some worlds by others, but Shang Zong
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.19 | Tenth tournament and victory of Liu Kang |
-| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.19 | Outer World Tournament and Shao Kahn |
-| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.19 | Sindel. fusion of worlds and invasion |
-| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.19 | Shinnock. Kuan Chi and Edenia |
-| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.19 | The death of Liu Kang and Onaga's army |
-| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.19 | Shujinko Kamidogu and the return of Onaga |
-| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.19 | Blaze, Taven and Raiden's message |
+| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.22 | Tenth tournament and victory of Liu Kang |
+| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.22 | Outer World Tournament and Shao Kahn |
+| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.22 | Sindel. fusion of worlds and invasion |
+| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.22 | Shinnock. Kuan Chi and Edenia |
+| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.22 | The death of Liu Kang and Onaga's army |
+| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.22 | Shujinko Kamidogu and the return of Onaga |
+| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.22 | Blaze, Taven and Raiden's message |
 
 The description covers the original game continuity from the first tournament to Armageddon. Subsequent restarts, movies and standalone offshoots are not included; The post-Rayden story is another continuity.
 
@@ -44,6 +44,11 @@ E[shang_tsung] + E[quan_chi] -> !H[liu_kang] + ~V[army]
 E[onaga][false_damashi] <> H[shujinko] -> ~H.U + +W/M/O[kamidogu]
 C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
+Civ[earthrealm] <> Civ[outworld]
+C(E[shao_kahn]) -> ~Civ[earthrealm]
+Civ[earthrealm]/Basis[biological,technological,spiritual]
+Civ[outworld]/Basis[biological,technological]
+Civ[netherrealm]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -65,19 +70,29 @@ The One Being can be described as the source of worlds without obligatory subjec
 - `C(E[onaga])` — Through Kamidoga, Shudzhinko and the reborn army gets the opportunity to destroy worlds.
 - `C(E[blaze])` — concentrates a force capable of changing or destroying the contour of all warring worlds.
 
+## Civilizations
+
+- `Civ[earthrealm]`, `Civ[outworld]`, and `Civ[netherrealm]` persist through rulers, tournaments, relics, and interworld passages. The merging of worlds and Armageddon cause `~Civ` or `!Civ`, but resurrecting warriors neither rolls back the destruction of their societies nor merges `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earthrealm]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of the participants in `Civ[outworld]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[netherrealm]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Worlds are connected by portals, tournament rules and media transfer. Even the norm of limiting invasion becomes an instrument of conquest if its execution is controlled by the interested party.
 
-**→ Key question 2:** Power, soul and divine status do not reveal understanding. Collaboration of defenders is possible through joint actions, and a false message can guide the media for decades without direct control. `U`.
+**→ Key question 2:** Power, souls, and divine status do not reveal understanding. Cooperation among defenders is possible through joint actions, while a false message can direct a carrier for decades without direct control of `U`. Damashi's false image changes Shujinko through a trace's prolonged action and subsequent mismatch.
 
 **→ Key question 3:** The winning cycle does not eliminate the structure of mutual destruction. Resilience requires independent control of the rules, limiting the use of souls and stopping the transfer of the entire fate of worlds to the winner of a single duel.
 
-**→ Key question 4:** The false image of the Lady changes Shudzhinko through prolonged action of the trace and subsequent mismatch.
+**→ Key question 4:** Absorbing `An` and restoring a body prove neither preservation of the former carrier nor of its `U`.
 
-**→ Key question 5:** Absorption of `An` and restoration of the body do not prove the preservation of the former carrier or its `U`.
+**→ Key question 5:** Raiden's message precedes its source and connects the original timeline with another continuity.
 
-**→ Key question 6:** The Raiden message precedes the source and links the source line to a different continuity.
+**→ Key question 6:** `Civ[earthrealm]`, `Civ[outworld]`, and `Civ[netherrealm]` persist through rulers, relics, and tournaments; the merging of worlds changes network boundaries, while resurrecting warriors restores neither destroyed societies nor shared `U`.
+
+**→ Key question 7:** Earthrealm combines biological, technological, and spiritual foundations; other worlds have mixed participant natures, but magical power alone does not ensure sustainable development.
 
 ## Open questions
 

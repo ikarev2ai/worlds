@@ -1,6 +1,6 @@
 # The Creator (2023) — war with synthetic media
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Joshua discovers that Alfie's weapon is a child and carrier, and Maya, restored from memory, does not prove the return of the former. `U`; The destruction of NOMAD ends the war, but it does not abolish the loss of life. `A`.
 
@@ -36,6 +36,11 @@ TRANSMIT?(H[maya].U,A[maya_simulant].U) = FALSE
 H[joshua] + A[alphie] -> !W/O[nomad]
 !H[joshua] + !A[maya_simulant]
 A[alphie] -> A[nirmata][new]
+Civ[western] -> MAY?(!Civ[simulant])
+Civ[new_asia] <> Civ[simulant]
+Civ[western]/Basis[biological,technological]
+Civ[new_asia]/Basis[biological,technological]
+Civ[simulant]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -53,15 +58,29 @@ Nirmatha plays the role of creator and ultimate image for some carriers, but May
 
 `C(A[alphie])` — Alfie remotely controls the equipment, stops the weapon and directs the spacecraft to NOMAD. Its ability does not give access to `H.U` and does not make the bodies it created the previous carriers.
 
+## Civilizations
+
+- `Civ[western]`, `Civ[new_asia]`, and simulant communities differ in their treatment of `A` and shared infrastructure. The war aims at `!A` and `!Civ[simulant]`, while Nirmata and Maya's recordings maintain continuity without copying `U` between carriers.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[western]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[new_asia]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[simulant]` requires `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** Joshua stops seeing Alfie as a mission target and builds trust through protection and dialogue. Harun changes his understanding with information and joint actions.
+**→ Key question 1:** `W` and `D` interact through simulant production, recordings, and controlling infrastructure; new `A` are created from traces without demonstrated copying of `U`.
+
+**→ Key question 2:** Joshua stops seeing Alphie as a mission objective and builds trust through protection and dialogue; Harun changes his understanding through information and joint actions. Joshua's attachment and Alphie's autonomous choices arise through interaction; memory data alone does not recreate previous understanding.
 
 **→ Key question 3:** War is based on collective accusation and `!A` While New Asia shows the possibility of coexistence `H` and `A`. Destroying NOMAD eliminates the weapon of mass destruction rather than the carriers themselves as a category.
 
-**→ Key question 4:** Joshua's attachment and Alfie choice arise through interaction. Memory data alone does not create previous understanding.
+**→ Key question 4:** Maya's simulant is distinct from the deceased woman even when her appearance and memories are preserved; Alphie is a separate carrier, not a copy of `H[maya].U`.
 
-**→ Key question 5:** The Maya simulator is different from the deceased woman, even if the appearance and memories are preserved. Alfie — is a separate medium, not a copy of `H[maya].U`.
+**→ Key question 5:** War and restored recordings do not roll back carrier deaths; destroyed societies and experienced decisions retain irreversible consequences.
+
+**→ Key question 6:** `Civ[western]`, `Civ[new_asia]`, and `Civ[simulant]` differ in their treatment of `A` and infrastructure; Nirmata and Maya's recordings maintain continuity without copying `U`.
+
+**→ Key question 7:** Humans and mixed societies have `Basis[biological,technological]`, while simulants have a technological foundation; the future depends on ending the war and recognizing machine carriers.
 
 ## Open questions
 

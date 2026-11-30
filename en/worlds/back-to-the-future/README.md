@@ -1,6 +1,6 @@
 # Back to the Future (trilogy) — The Changing History and Memory of Travelers
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Three films about Marty McFly and Doc Brown show a world where the transfer of media and traces over time changes entire biographies and branches of history, and travelers retain their own understanding of past events.
 
@@ -8,9 +8,9 @@ Three films about Marty McFly and Doc Brown show a world where the transfer of m
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Back to the Future | Robert Zemeckis Bob Gale | [`back-to-the-future.md`](works/back-to-the-future.md) | UWI v1.19 | Interference with parental acquaintance and the changed 1985 |
-| Back to the Future Part II | Robert Zemeckis Bob Gale | [`back-to-the-future-part-ii.md`](works/back-to-the-future-part-ii.md) | UWI v1.19 | Biff's Almanac, Alternative 1985 and revisit 1955 |
-| Back to the Future Part III | Robert Zemeckis Bob Gale | [`back-to-the-future-part-iii.md`](works/back-to-the-future-part-iii.md) | UWI v1.19 | Letter from 1885 Doc's rescue and an uncertain future |
+| Back to the Future | Robert Zemeckis Bob Gale | [`back-to-the-future.md`](works/back-to-the-future.md) | UWI v1.22 | Interference with parental acquaintance and the changed 1985 |
+| Back to the Future Part II | Robert Zemeckis Bob Gale | [`back-to-the-future-part-ii.md`](works/back-to-the-future-part-ii.md) | UWI v1.22 | Biff's Almanac, Alternative 1985 and revisit 1955 |
+| Back to the Future Part III | Robert Zemeckis Bob Gale | [`back-to-the-future-part-iii.md`](works/back-to-the-future-part-iii.md) | UWI v1.22 | Letter from 1885 Doc's rescue and an uncertain future |
 
 ## Main part
 
@@ -50,6 +50,8 @@ H[marty]@t[1885] -> H[marty]@t[1985]
 !W/O[delorean]
 H[marty] <> H[needles] -> ~H[marty].U
 ~W/O[fax]
+W/O[almanac]@t[1] -> W/O[almanac]@t[0] -> ~Civ[hill_valley]
+Civ[hill_valley]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -67,19 +69,29 @@ H[marty] <> H[needles] -> ~H[marty].U
 
 `C(H[doc])` — Dock via DeLorean and locomotive moves media and objects along `W@t`, changing the development of the whole world. The ability depends on `W/O`; It does not reveal someone else's `U` and does not make the consequences reversible.
 
+## Civilizations
+
+- `Civ[hill_valley]` remains a local part of human civilization in every branch. The almanac and time travel create `~Civ[hill_valley]` and alternative social conditions; restoring the familiar branch does not roll back experienced `~H.U` or make every branch a single history.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[hill_valley]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The transfer of carriers and traces connects different states `W@t`; Local interaction can change the subsequent state of the whole world.
 
-**→ Key question 2:** Marty and Doc's collaboration continues through different ages and personal sequences. Trust arises from actions, letters and warnings, not access to `U`.
+**→ Key question 2:** Marty and Doc continue cooperating across different ages and personal sequences; trust arises from actions, letters, and warnings rather than access to `U`. George's action, Doc's warnings, and Marty's refusal to race change understanding through interaction; the future changes following the carrier's new behavior.
 
 **→ Key question 3:** alternative 1985 shows the price of changing history for dissenting media: Biff's power rests on `!H[george]` and Lorraine's coercion. Rescuing Doc and Clara requires preventing `!H`, not reversing their previous experiences.
 
-**→ Key question 4:** George's action, Doc's warnings and Marty's refusal to race change understanding through interaction. The future changes with the new behavior of the host.
+**→ Key question 4:** Different visits to 1955 distinguish personal states of the same Marty and Doc; the family's alternative biographies provide no external criterion for the identity of their `U`.
 
-**→ Key question 5:** Different 1955 visits distinguish between the personal fortunes of one Marty and Doc. Alternative family biographies do not provide an external criterion for their identity. `U`.
+**→ Key question 5:** The almanac, letter, and gravestone create loops and branches in base time, while updated traces are not equivalent to a reversible rollback of `S(W)`.
 
-**→ Key question 6:** almanacs, writing and tombstones create loops and branches of base time, and updating tracks is not equivalent to reversible rollback `S(W)`.
+**→ Key question 6:** Alternative states of `Civ[hill_valley]` arise from changed traces and decisions; restoring the familiar branch neither returns society to an identical state nor erases the carriers' experienced history.
+
+**→ Key question 7:** `Basis[biological,technological]` persists in every branch; the time machine changes the conditions of development but does not replace humanity's biological nature or guarantee a sustainable future without responsibility for consequences.
 
 ## Open questions
 

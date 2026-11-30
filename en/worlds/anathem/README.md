@@ -1,6 +1,6 @@
 # Anathem — Contact of worlds through formal knowledge
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Isolated communities retain knowledge for thousands of years, and contact with aliens from parallel realities requires a common language of mathematics and a revision of the boundaries of the world.
 
@@ -23,6 +23,10 @@ H[avout] <> H[saecular][books,instruments,dT]
 E[geometer] ∈ M[i] <> H ∈ M[j][ship,L[math]] -> ~H.U + ~E.U
 E[geometer]@M[i] -> E[geometer]@M[j]
 O@M[i] -> O@M[j]
+Civ[avout] ∈ Civ[arbre]
+Civ[arbre] <> Civ[geometer] -> ~Civ[arbre]
+Civ[arbre]/Basis[biological,technological]
+Civ[avout]/Basis[biological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -40,17 +44,29 @@ O@M[i] -> O@M[j]
 
 `C(E[geometer])` — Geometers through the ship and technology carry carriers and traces between realities, affecting entire civilizations. Their `C` does not reveal motives or create an external criterion of truth.
 
+## Civilizations
+
+- `Civ[arbre]` includes secular societies and the long-lived monastic network `Civ[avout]`, which preserves knowledge through rituals and texts. Contact with the Geometers connects narrative realities and changes civilizational trajectories without establishing a shared understanding between the parties.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[arbre]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[avout]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Worlds can be contacted through transport, objects and formal models. Isolation of the environment slows down, but does not cancel the accumulation of traces of interaction.
 
-**→ Key question 2:** `H <> E` receives a common protocol via `L[math]`, but successful formalization does not guarantee coincidence of understanding; Trust is built by consistent contacts.
+**→ Key question 2:** `H <> E` establishes a shared protocol through `L[math]`, but successful formalization does not guarantee identical understanding; trust is built through successive contacts. Mathematical language and interworld contact change both sides' understanding through accessible traces.
 
 **→ Key question 3:** Preserving knowledge requires both secure repositories and manageable openness. Complete isolation prevents some conflicts, but leaves society without the means to respond to external contact.
 
-**→ Key question 4:** Mathematical language and inter-world contact change the understanding of parties through accessible traces.
+**→ Key question 4:** Contact between narrative realities does not make their carriers a single `U`; forms, objects, and ways of thinking are distinguished through interaction, while the identity of alternate people cannot be established externally.
 
-**→ Key question 6:** Transitions between narratives require a distinction between alternative outcomes and baseline returns.
+**→ Key question 5:** Transitions between narratives require distinguishing alternate outcomes from a return along base time.
+
+**→ Key question 6:** `Civ[avout]` maintains continuity through rituals and texts across generations, while secular societies and contact with the Geometers change the boundaries of `Civ[arbre]` without creating a shared `Civ.U`.
+
+**→ Key question 7:** The secular world's `Basis[technological]` and the avout's `Basis[biological,spiritual]` can be combined; sustainable development requires preserving practices of understanding and cannot be reduced to technical superiority.
 
 ## Open questions
 

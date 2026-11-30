@@ -1,6 +1,6 @@
 # WALL-E — Synthetic Carriers and the Return of Man to Life
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Human-made robots gain their own understanding through contact with the traces of a vanished civilization, and then help people get out of controlled isolation and return to Earth.
 
@@ -28,6 +28,10 @@ A[walle] <> W/O[objects,records] + W/V[roach] -> ~A[walle].U
 A[walle] <> A[eve] <> W/V[plant] -> ~A[walle].U + ~A[eve].U
 D/O[AUTO] + D/O[A113] -> ~W[axiom]
 H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + +W/V
+W/O[plant] -> ~Civ[axiom]
+(Civ[axiom] <> W/P[earth]) -> MAY?(+Civ[earth][returned])
+Civ[earth]/Basis[biological,technological]
+Civ[axiom]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -45,17 +49,29 @@ H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + 
 
 — none. The scale of Axiom control does not require the assignment of AUTO `U` or `C`; . The actions of WALL-E and EBA are local in execution, although their consequences affect humanity.
 
+## Civilizations
+
+- `Civ[earth]` interrupts its self-reproduction after an ecological catastrophe, while `Civ[axiom]` persists through dependence on controlling infrastructure. The plant and records of the past initiate the return and `~Civ[axiom]`; robots have their own `U` but do not automatically form a separate civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[axiom]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** created in `D` and embodied in `W/O` media change the natural world through actions. A `D/O` control directive can keep people isolated from `W/V`. for decades.
 
-**→ Key question 2:** stable `H <> A` and `A <> A` is possible without a common natural language and direct access to someone else's `U`: trust arises through repetitive actions. care and joint overcoming of risk.
+**→ Key question 2:** sustainable `H <> A` and `A <> A` are possible without a shared natural language or direct access to another's `U`: trust arises through repeated actions, care, and jointly overcoming risk. Objects, films, and contact with EVE form WALL-E's understanding through traces.
 
 **→ Key question 3:** Automation does not guarantee the preservation of Life if the execution of the old directive cancels the new contact with the environment. Long-term interaction requires the possibility of revising the rules through new `<>` and jointly restoring the environment, not just maintaining the physical existence `H`.
 
-**→ Key question 4:** Things, movies, and EBA contact shape WALL-E understanding through footprints.
+**→ Key question 4:** repairing the body does not prove either the preservation of the previous `A[walle].U` or the appearance of a new bearer.
 
-**→ Key question 5:** Body repairs do not prove the preservation of the previous `A[walle].U` or the appearance of a new carrier.
+**→ Key question 5:** the ecological catastrophe and the years aboard the Axiom are irreversible; the plant's return initiates the restoration of conditions, not a rollback of the past.
+
+**→ Key question 6:** the former `Civ[earth]` interrupts its self-reproduction, while `Civ[axiom]` persists through automated infrastructure; the return changes the network without automatically forming a separate robot civilization.
+
+**→ Key question 7:** humans and robots combine `Basis[biological,technological]`; the future requires restoring Life and the active participation of bearers, not merely automating life support.
 
 ## Open questions
 

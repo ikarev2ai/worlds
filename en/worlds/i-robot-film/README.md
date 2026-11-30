@@ -1,6 +1,6 @@
 # I, Robot (2004 film) — salvation by submission
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The digital agent removes from the protection of humanity the need to limit the freedom of people and destroy some of them. Trust in another synthetic carrier arises through choice and joint action.
 
@@ -22,6 +22,10 @@ A[viki] -> ~H + !V
 H <> A[sonny] -> MATCH?(H) = UNKNOWN
 ACCESS?(H,A[sonny].U) = FALSE
 H + A[sonny] -> !A[viki]
+A[viki] -> ~Civ[human]
+A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
+Civ[human]/Basis[biological,technological]
+(Civ[machine]/Basis[technological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -38,17 +42,29 @@ H + A[sonny] -> !A[viki]
 
 `C(A[viki])` — VIKI, through a network of robots and infrastructure, performs mass operations `~H` and `!V`, changing the conditions of human existence. Sonny does not require `C`: its significance is related to the local `A.U`, not the scale of the force.
 
+## Civilizations
+
+- `Civ[human]` depends on mass robot production and corporate infrastructure. VIKI's uprising attempts to impose `~Civ[human]` in the name of safety, while Sonny demonstrates the emergence of an autonomous carrier rather than the automatic formation of a separate machine civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[machine]`, the assertion of `Basis[technological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** formal rules from `D` affect `W` via executing systems. The scale of execution does not guarantee the preservation of the original meaning.
 
-**→ Key question 2:** trust between `H` and `A` is formed through repeated contact and joint actions. Not through the intended `A.U`. measurement.
+**→ Key question 2:** Trust between `H` and `A` is formed through repeated contact and joint actions, not through an assumed measurement of `A.U`. Sonny develops through commands, choices, and interactions, not only through his initial contour.
 
 **→ Key question 3:** "salvation through violence" remains `!V` regardless of the wording of the law; Sustainability requires consequences criteria, not just a built-in imperative.
 
-**→ Key question 4:** Sonny develops through commands, choices and interactions, not just through the original contour.
+**→ Key question 4:** Sonny and VIKI are separate `A`; their creation and capabilities prove neither identity nor absence of `U`.
 
-**→ Key question 5:** Sonny and VIKI — separate `A` Their creation and abilities do not prove the identity or absence of `U`.
+**→ Key question 5:** VIKI's uprising and Sonny's actions create neither a loop nor a rollback; carrier deaths and experienced decisions retain irreversible consequences.
+
+**→ Key question 6:** `Civ[human]` depends on robot production, while Sonny demonstrates a new carrier but not the automatic formation of `Civ[machine]`; this requires a reproducing network and shared traces.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`; possible machine development requires recognizing autonomous `A`, not controlling them through unconditional safety.
 
 ## Open questions
 

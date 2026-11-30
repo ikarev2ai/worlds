@@ -1,6 +1,6 @@
 # The Three-Body Problem (trilogy) — closed by H.U.
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Civilization with open thought transmission faces closed understanding of people — And space becomes a dark forest.
 
@@ -8,9 +8,9 @@ Civilization with open thought transmission faces closed understanding of people
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Three-Body Problem | Liu Cixin | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.19 | First contact and open thoughts of Trisolarians |
-| The Dark Forest | Liu Cixin | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.19 | Preventive Destruction and Deterrence |
-| Death's End | Liu Cixin | [`deaths-end.md`](works/deaths-end.md) | UWI v1.19 | Two-dimensional impact, Mini universes and the cost of survival |
+| The Three-Body Problem | Liu Cixin | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.22 | First contact and open thoughts of Trisolarians |
+| The Dark Forest | Liu Cixin | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.22 | Preventive Destruction and Deterrence |
+| Death's End | Liu Cixin | [`deaths-end.md`](works/deaths-end.md) | UWI v1.22 | Two-dimensional impact, Mini universes and the cost of survival |
 
 ## Main part
 
@@ -20,7 +20,7 @@ Rasa Trisolaris conveys thoughts openly: intentions become available to other me
 
 The openness of Trisolarian thoughts is described here as a feature of their `<>` and traces, and not as an objective measurement or copying `E.U`.
 
-In the Dark Forest, deterrence arises through the mutual vulnerability of the coordinates of the worlds, not through trust. "Eternal Life of Death" expands the price of uncertainty to two-dimensional destruction of the solar system and the choice between preserving carriers in mini-universes and returning the mass of the larger universe.
+In The Dark Forest, deterrence arises through the mutual vulnerability of worlds' coordinates, not through trust. Death's End expands the cost of uncertainty to the two-dimensional destruction of the Solar System and the choice between preserving carriers in mini-universes and returning mass to the great Universe. The great Universe is designated `W/Uni[main]`, while artificial mini-universes are `M/Uni[mini][i]`; returning mass constitutes interaction between these cosmological contours.
 
 **UWI contour.**
 
@@ -31,7 +31,12 @@ H <> E[tri][dT]
 ACCESS?(E[tri],H.U) = FALSE
 (H <> E[tri]) = FALSE -> MAY?(!V)
 E[x] <> W/O[dimensional_strike] -> ~W/P[solar] + !V
-H <> M[i][mini_universe] -> ((!H) = FALSE OR ~M[j])
+H <> M/Uni[mini][i] -> ((!H) = FALSE OR ~W/Uni[main])
+M/Uni[mini][i] -> +W/Uni[main][mass]
+Civ[earth] <> Civ[trisolaris]
++W/O[coordinates] -> !Civ[1]
+Civ[earth]/Basis[biological,technological]
+Civ[trisolaris]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,15 +53,29 @@ H <> M[i][mini_universe] -> ((!H) = FALSE OR ~M[j])
 
 `C(E[tri])` — Trisolarians are able through technology and interstellar operations `!` to threaten the life and civilization of another planet. The scale of influence does not reveal `H.U` or make them `G`.
 
+## Civilizations
+
+- `Civ[earth]`, `Civ[trisolaris]`, and later cosmic societies operate under dark forest conditions. Sophons restrict science, deterrence connects the parties' survival, and the coordinate signal leads to `!Civ` without direct access to another's `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[trisolaris]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** distance and `dT` limit the contours of the interaction of the worlds. The absence of persistent traces can turn ignorance into a strategy of preventive destruction.
 
-**→ Key question 2:** `H <> E` is hampered not only by the difference of languages, but also by the different openness of the traces of intentions. Trust requires repeatable interaction without direct access to `U`.
+**→ Key question 2:** `H <> E` is impeded not only by different languages but also by different openness of traces of intentions; trust requires repeated interaction without direct access to `U`. The Trisolarans' open thoughts and humans' concealed descriptions form different ways of changing `U`.
 
 **→ Key question 3:** "Dark Forest" shows the destructive limit of uncertainty: without the contour of the verified messages, parties choose `!V` instead of long-term coexistence.
 
-**→ Key question 4:** Trisolarian open thoughts and closed human descriptions form different ways of changing `U`.
+**→ Key question 4:** Humans and Trisolarans retain different local `U`; sophons transmit traces and restrict science but do not make another's understanding directly accessible.
+
+**→ Key question 5:** Deterrence, two-dimensional destruction, and the return of mass from mini-universes have irreversible consequences; foreknowledge of a threat is not a rollback of base time.
+
+**→ Key question 6:** `Civ[earth]`, `Civ[trisolaris]`, and cosmic societies reproduce themselves under dark forest conditions; the coordinate signal can destroy a network without direct access to another's `U`.
+
+**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; technological development without trust leads to mutual destruction, while mini-universes do not guarantee continuity of the great Universe.
 
 ## Open questions
 

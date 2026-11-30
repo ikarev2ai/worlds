@@ -1,6 +1,6 @@
 # Greek Myths and Legends — Interaction between humans and many gods
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 People, heroes, titans and Olympians connect through signs, prophecies, artifacts and metamorphoses. Divine power does not reveal the understanding of the other side and does not make the consequences of actions reversible.
 
@@ -39,6 +39,11 @@ G -> ~H[daphne] + ~H[arachne] -> +M/V
 (H[arachne].U) = UNKNOWN
 H[orpheus] <> G[hades] + G[persephone] -> MAY?(H[eurydice]@M -> H[eurydice]@W)
 MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
+E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
+Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
+Civ[human]/Basis[biological,technological]
+Civ[hellenic]/Basis[biological]
+(Civ[hellenic]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -58,17 +63,29 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 — none. `C` is only attributed to `H`, `A` or `E`, so the planetary and cosmic actions of the gods are described in `G`, rather than in the category of super-being. The exploits of mortal heroes are large-scale in consequences for individual carriers, but in the selected episodes do not require a general `C`.
 
+## Civilizations
+
+- City-states and shared cults form intersecting `Civ[hellenic]`. Prometheus's gift changes the material conditions of `Civ[human]`, while myths transmit norms through traces; gods participate in these contours but do not automatically form a single civilization with humans.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[hellenic]` has biological participants and therefore necessarily includes `Basis[biological]`. For `Civ[hellenic]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The world and its bearers are connected to the divine contours through natural processes, sacred places, objects, texts and rituals. A trace can maintain contact across generations without revealing its source completely.
 
-**→ Key question 2:** The inequality of power and the possibility of a personal phenomenon do not negate the inaccessibility of someone else's `U`. Interacting with a god or other being requires verifiable messages, actions, and the ability to communicate a discrepancy.
+**→ Key question 2:** Unequal power and the possibility of a personal manifestation do not remove the inaccessibility of another's `U`. Interaction with a god or another being requires verifiable messages, actions, and the ability to communicate mismatch. Myths, oracles, and transformations change understanding through descriptions and events.
 
 **→ Key question 3:** Victims, vows, hospitality and prohibitions of breaches of these terms support long-term contours but do not guarantee safety. Resilience also depends on limiting vengeance and recognizing the autonomy of the bearers, not just on worshiping the stronger side.
 
-**→ Key question 4:** Myths, oracles and transformations change understanding through descriptions and events.
+**→ Key question 4:** Metamorphosis creates a new form `V` but does not establish the fate of the former `H.U`.
 
-**→ Key question 5:** Metamorphosis creates a new form `V`, but does not establish the fate of the former `H.U`.
+**→ Key question 5:** Metamorphoses, returns from Hades, and seasonal cycles are not a general rollback of `W@t`; death and violations of conditions retain irreversible consequences.
+
+**→ Key question 6:** City-states and cults form intersecting `Civ[hellenic]`; myths transmit norms between generations, while divine participation does not create a single civilization with humans.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`, while the spiritual foundation of Hellenic practices remains `UNKNOWN`; development through myths and rituals requires no access to `G.U`.
 
 ## Open questions
 

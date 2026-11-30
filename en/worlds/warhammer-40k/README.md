@@ -1,6 +1,6 @@
 # Warhammer 40,000 — Galactic host and warp war
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Human Empire, alien civilizations, and Chaos forces are connected by technology, psychic influence, and warp. Nearly every side declares alien existence a threat, and religious attribution of events prevents objective access to or understanding of the gods.
 
@@ -33,6 +33,14 @@ E[necron].U
 H -> +A[men_of_iron]
 N → 1[E[tyranid],E[hive_mind]]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
+Civ[tyranid][N → 1]
+C(E[1..n]) -> !Civ[1..n]
+Civ[imperium]/Basis[biological,technological,spiritual]
+Civ[eldar]/Basis[biological,technological,spiritual]
+Civ[ork]/Basis[biological,technological]
+Civ[tau]/Basis[biological,technological]
+Civ[necron]/Basis[technological]
+Civ[tyranid]/Basis[biological]
 ```
 
 ## Ontology applicability check
@@ -54,17 +62,29 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 - `C(E[necron_dynasty])` and `C(E[ctan])` — through ancient technologies and tombs destroy or transform worlds.
 - `C(H[psyker])` — in individual psikers reaches mass `~W`, `~M` and `!V` through warp.
 
+## Civilizations
+
+- `Civ[imperium]`, the Eldar, Orks, Tau, Necrons, and Tyranids reproduce themselves in fundamentally different ways. Exterminatus and the consumption of biospheres combine `!V` with `!Civ`; the Tyranid Hive Mind may be `N → 1`, but is not identified with the entire civilization network.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[imperium]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`. The living nature of the participants in `Civ[eldar]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`. The living nature of the participants in `Civ[ork]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[tau]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The digital or machine nature of the participants in `Civ[necron]` requires `Basis[technological]`. `Civ[tyranid]` has biological participants and therefore necessarily contains `Basis[biological]`. The biological basis is mandatory for the Imperium's humans, the Eldar, the Orks, and the Tau; the Necrons' machine nature establishes a technological basis, and the Tyranids' nature establishes a biological one.
+
 ## Answers to key questions
 
 **→ Key question 1:** Warp and material worlds interact through psykers, ships, cults and ancient objects. Each channel is capable of carrying not only a message, but also submission or destruction.
 
-**→ Key question 2:** Common language and even psychic contact do not eliminate impenetrable understanding. Union is possible as a limited outline of common action, not as proof of the convergence of the aims of whole species.
+**→ Key question 2:** a shared language and even psychic contact do not remove the opacity of understanding. An alliance is possible as a limited circuit of joint actions, not as proof that the goals of entire species coincide. The Warp, cults, and psychic contacts change understanding through traces without access to `G.U`.
 
 **→ Key question 3:** constant mobilization against the absolutized enemy makes mutual destruction the norm. The minimum criterion of stability — prohibits making the origin of the carrier a sufficient basis `!H/A/E` and restricting planetary operations regardless of religious justification.
 
-**→ Key question 4:** Warp, cults and psychic contacts change understanding through traces without access to `G.U`.
+**→ Key question 4:** Necron biotransference, the Hive Mind, and the Chaos gods test the boundaries of the bearer and the status of the subject.
 
-**→ Key question 5:** Necron biotransfer, swarm intelligence, and the gods of Chaos test host boundaries and subject status.
+**→ Key question 5:** Warp distortions do not create a general reversibility of `W@t`; exterminatus, the deaths of bearers, and changes of form retain irreversible consequences.
+
+**→ Key question 6:** the Imperium, Eldar, Orks, Tau, Necrons, and Tyranids reproduce themselves in different ways; exterminatus connects `!V` with `!Civ`, while the Hive Mind is not identified with the entire civilization network.
+
+**→ Key question 7:** biological races necessarily have `biological`, while the machine Necrons have `technological`; the spiritual practices of the Imperium and the Eldar do not guarantee progress amid constant mutual destruction.
 
 ## Open questions
 

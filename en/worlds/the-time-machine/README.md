@@ -1,6 +1,6 @@
 # The Time Machine — travel through base time and the collapse of the world
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The traveler observes the possible future of mankind, divided into Eloi and Morlocks. The machine allows you to cross `W@t`, but does not turn evolution, death and experienced changes into a reversible simulation.
 
@@ -30,6 +30,11 @@ H[traveller] <> H[weena] -> ~H.U
 W/O[machine] -> H[traveller]@t[future] -> H[traveller]@t[0]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 H[traveller] -> +W/O/L[story] -> ~H[listener].U
+Civ[human]@t[0] -> (Civ[eloi] + Civ[morlock])@t[future]
+Civ[eloi] <> Civ[morlock]
+Civ[human]/Basis[biological,technological]
+Civ[eloi]/Basis[biological]
+Civ[morlock]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,17 +52,29 @@ H[traveller] -> +W/O/L[story] -> ~H[listener].U
 
 — none. The machine alters the carrier's access to the time bars, but does not itself perform mass operations on a substantial portion of the world or Life.
 
+## Civilizations
+
+- The shared human `Civ[human]` disintegrates, while the Eloi and Morlocks form the interdependent societies `Civ[eloi]` and `Civ[morlock]`. Ruins and concealed infrastructure maintain continuity, but shared origin proves neither the survival of one civilization nor mutual understanding between the groups.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[eloi]` has biological participants and therefore necessarily includes `Basis[biological]`. The living nature of the participants in `Civ[morlock]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** One medium and a technical object are capable of connecting epochs. The return trail affects the past without restoring the destroyed future.
 
-**→ Key question 2:** Common descent does not guarantee mutual understanding between descendants. Contact requires observation of specific actions and recognition of the limitations of the external model.
+**→ Key question 2:** Shared origin does not guarantee mutual understanding among descendants. Contact requires observing concrete actions and recognizing the limits of an external model. Observing epochs and his relationship with Weena change the Traveller, while his account changes his listeners.
 
 **→ Key question 3:** Long-term inequality can turn coexistence into hidden predation. Technological progress without preserving the interaction of groups does not ensure the survival of the common world.
 
-**→ Key question 4:** Observations of epochs and attitudes to wine change the Traveler, and his story — listeners.
+**→ Key question 4:** The Eloi and Morlocks are new carriers, not continuations of the original humans' `U`; shared origin and ancient ruins establish no identity.
 
-**→ Key question 6:** Moving on `W@t` saves the experience of the carrier and does not roll back the events of the visited eras.
+**→ Key question 5:** Movement along `W@t` preserves the carrier's experience and does not roll back events in the epochs visited.
+
+**→ Key question 6:** The shared `Civ[human]` disintegrates, while the Eloi and Morlocks form interdependent societies with different continuity; shared origin preserves neither a single civilization nor mutual understanding.
+
+**→ Key question 7:** Humans and Morlocks combine biological and technological foundations, while the Eloi retain a biological one; division into species is not progress and does not ensure sustainable coexistence.
 
 ## Open questions
 

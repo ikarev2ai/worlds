@@ -1,6 +1,6 @@
 # Natural world — Basic Contours of Interaction in W
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Fundamental contours of interaction in the natural world: without digital environment D and other worlds M (thing-portal — single touch M).
 
@@ -14,53 +14,31 @@ Fundamental contours of interaction in the natural world: without digital enviro
 
 Interactions in the natural world change understanding through dialogue, books, objects, contact with Life, joint action, gestures, and the urban environment. In all cases, carriers perceive traces, rather than receiving someone else’s understanding directly. Language is optional.
 
-**UWI contours.**
+**UWI contour.**
 
-[dialogue]
 ```
 H[1]@t[1] <> H[2]@t[1][L[nat]] -> ~H[2].U@t[2]
 H[2]@t[2] <> H[1]@t[2][L[nat]] -> ~H[1].U@t[3]
-```
-
-[book]
-```
 H[1] <> W@t[0] -> ~H[1].U@t[1]
 H[1] -> +W/O[book]@t[1]
 @t[1] -> @t[2][dT]
 H[2]@t[2] <> W/O@t[1] -> ~H[2].U@t[2]
-```
-
-[portal]
-```
 H[1] <> M -> +W/O[jacket,cyberpunk,2077] -> H[2] <> W/O -> ~H[2].U
-```
-
-[life,contact]
-```
 H <> W/V -> ~H.U
 H <> W/V -> ~W[garden] -> +O
-```
-
-[joint,work]
-```
 H[master] <> H[apprentice][practice,dT] -> ~H[apprentice].U
-```
-
-[gesture,silence]
-```
 H[1].U -> +O[gesture] -> H[2] <> O -> ~H[2].U
-```
-
-[city,trace]
-```
 +W/O[architecture]@t[0]
 @t[0] -> @t[k][dT]
 H[n]@t[k] <> W/O -> ~H[n].U
+Civ[earth] = {H[1..n],O[1..m],τ[1..k]}
+Civ[earth] -> +D + ~W
+Civ[earth]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
 
-- **Sufficiency** — existing concepts are sufficient to describe all seven contours and religious descriptions `G`, including contact `W` with `M` through an object and interaction without language.
+- **Sufficiency** — the existing concepts suffice to describe all seven groups of interactions and religious descriptions of `G`, including contact between `W` and `M` through an object and interaction without language.
 - **Axiom 1** — is executed: the meaning of the trace is not measured from the outside. The discrepancy is detected by the carrier itself and reported via a new `<>`.
 - **Axiom 3** — is performed: the shift of understanding occurs through `<>` or a trail (`+O`, ). `~W`); `L` is optional, `U` is not copied.
 
@@ -90,13 +68,29 @@ General outline: `+W/O[scripture,temple,icon,rite] -> H <> O -> H <> G` (within 
 
 — none
 
+## Civilizations
+
+- `Civ[earth]` — human civilization reproduces itself through education, institutions, technology, and objects that outlive individual carriers. Its development creates `D` and changes `W`, but forms neither `Civ.U` nor shared human understanding.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. Technological and spiritual paths do not cancel humanity's biological nature; all three foundations can be reproduced simultaneously.
+
 ## Answers to key questions
 
 **→ Key question 1:** worlds and carriers `U` communicate through direct contours, objects and stable tracks. The thing-portal shows the contact `W` and `M` via `W/O`.
 
+**→ Key question 2:** Dialogue, joint activity, and direct contact with Life change understanding without necessarily requiring language.
+
 **→ Key question 3:** care for `W/V` and joint action support long-term interaction without destruction; The permanent traces allow it to continue between generations.
 
-**→ Key question 4:** Dialogue, common cause, and direct contact with Life change understanding without language.
+**→ Key question 4:** Human form and contour change over time, but external observation does not establish identity of `U` during transfer or copying; each carrier retains its own understanding.
+
+**→ Key question 5:** Base `W@t` and experienced `~H.U` are irreversible; only states within `S(...)` permit local rollback without undoing the external carrier's experience.
+
+**→ Key question 6:** `Civ[earth]` reproduces itself through education, institutions, and objects as carriers change; shared traces provide continuity without `Civ.U` and without merging understandings.
+
+**→ Key question 7:** Humanity combines `Basis[biological,technological,spiritual]`; the development of `D` and `A` expands capabilities, but sustainability requires preserving Life, carrier autonomy, and the conditions of worlds.
 
 ## Open questions
 

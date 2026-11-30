@@ -1,6 +1,6 @@
 # The Hitchhiker's Guide to the Galaxy (2005 film) — Earth Destruction and Incomplete Response
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The Vogons destroy the Earth for the sake of the track, and the surviving Arthur discovers that the planet was a computational contour for the question. The answer "42" and the new Earth do not restore the lost `U`.
 
@@ -37,6 +37,11 @@ E[slartibartfast] <> H[arthur] -> ~H[arthur].U
 E[magrathean] -> +W/P[earth][new]
 TRANSMIT?(H[arthur].U,H[human][new].U) = FALSE
 REVERSIBLE?(W/P[earth][new]@t[1],W/P[earth][original]@t[0]) = FALSE
+!W/P[earth] -> !Civ[earth]
+O[guide] -> ~Civ[earth][survivors]
+Civ[earth]/Basis[biological,technological]
+Civ[vogon]/Basis[biological,technological]
+Civ[galactic]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -55,17 +60,29 @@ Deep Thought and the creators of the planets are not `G`They answer questions an
 - `C(A[deep_thought])` — computes a galactic-scale answer and designs the subsequent search loop for the question.
 - `C(E[magrathean])` — Magrateans create entire planets, but do not have power over them. `U` their future inhabitants.
 
+## Civilizations
+
+- `Civ[earth]` is destroyed for a galactic bypass, while `Civ[vogon]` and galactic institutions continue to operate. The Guide and the new Earth preserve traces and conditions for reconstruction, but neither the former carriers nor the identity of the original civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[vogon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The Earth is connected to the galactic circuits through a computational program, ships and planet planners. The destruction of the physical environment breaks the circuit of computation.
 
-**→ Key question 2:** Ford and Arthur overcome the difference of worlds through help and common footprints. Marvin is involved in a relationship whether or not he is recognized. `U` surroundings.
+**→ Key question 2:** Ford and Arthur overcome the difference between their worlds through assistance and shared traces; Marvin participates in relationships regardless of whether others recognize his `U`. The answer 42 is useless without the question: a trace becomes meaningful only within the receiving carrier's understanding and subsequent interactions.
 
 **→ Key question 3:** Vogons turn the destruction of the planet into an administrative procedure, and mice view Arthur as the source of data. Long-term interaction requires recognizing the media as the goal, not the material of the project.
 
-**→ Key question 4:** Answer 42 is useless without a question: the trace becomes meaningful only in the understanding of the sensing medium and its subsequent interactions.
+**→ Key question 4:** The new Earth is not identical to the original in its carriers; the planet project and brain data do not restore the deceased `U`.
 
-**→ Key question 5:** The new Earth is not identical to the original carrier. Planet project and brain data do not restore dead `U`.
+**→ Key question 5:** Destroying and rebuilding Earth are not a rollback of base time; former carriers and their understandings are not automatically restored.
+
+**→ Key question 6:** `Civ[earth]` disappears for a galactic bypass, while galactic institutions continue; the Guide and new Earth preserve traces and conditions without identity with the original civilization.
+
+**→ Key question 7:** Biological peoples have `Basis[biological,technological]`; technically restoring a planet guarantees neither restoration of carriers nor sustainable coexistence.
 
 ## Open questions
 

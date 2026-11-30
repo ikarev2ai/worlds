@@ -1,6 +1,6 @@
 # X-Men (original trilogy) — contact at the threat of mutual destruction
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humans and mutants remain carriers. `H.U`But fear of the abilities of another group breeds registration, weapons of mass change, and destruction projects. Telepathy does not replace trust.
 
@@ -8,9 +8,9 @@ Humans and mutants remain carriers. `H.U`But fear of the abilities of another gr
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| X-Men | Marvel / 20th Century Fox | [`x-men.md`](works/x-men.md) | UWI v1.19 | Magneto, registration and mutation machine |
-| X2 | Marvel / 20th Century Fox | [`x2.md`](works/x2.md) | UWI v1.19 | Stryker and Cerebro as weapons |
-| X-Men: The Last Stand | Marvel / 20th Century Fox | [`the-last-stand.md`](works/the-last-stand.md) | UWI v1.19 | The cure, Phoenix and the selection price |
+| X-Men | Marvel / 20th Century Fox | [`x-men.md`](works/x-men.md) | UWI v1.22 | Magneto, registration and mutation machine |
+| X2 | Marvel / 20th Century Fox | [`x2.md`](works/x2.md) | UWI v1.22 | Stryker and Cerebro as weapons |
+| X-Men: The Last Stand | Marvel / 20th Century Fox | [`the-last-stand.md`](works/the-last-stand.md) | UWI v1.22 | The cure, Phoenix and the selection price |
 
 ## Main part
 
@@ -32,6 +32,10 @@ C(H[magneto]) + W/O[machine] -> ~H
 C(H[stryker]) -> MAY?(!H)
 C(H[phoenix]) -> !V + ~W
 W/O[cure] -> ~H[mutant]
+MAY?(H[1] ∈ Civ[human] AND H[1] ∈ Civ[mutant])
+C(H[magneto]) -> ~Civ[human]
+Civ[human]/Basis[biological,technological]
+Civ[mutant]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -49,17 +53,29 @@ W/O[cure] -> ~H[mutant]
 
 `C(H[xavier])`, `C(H[magneto])`, `C(H[stryker])` and `C(H[phoenix])` through abilities, Cerebro, machines and mass circuits are able to change or destroy multiple carriers.
 
+## Civilizations
+
+- Humans and mutants form overlapping `Civ[human]` and `Civ[mutant]`, not necessarily two isolated societies. Registration, schools, and Genosha change the boundaries of participation; attempts to destroy mutants aim at `!E` and `!Civ[mutant]` without access to their `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[mutant]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** technologies enhance the abilities of individual carriers to affect the entire population without revealing the content of their understanding.
 
-**→ Key question 2:** Shared human nature does not guarantee trust. It requires secure contact, education, and cooperative action, not telepathic control.
+**→ Key question 2:** shared human nature does not guarantee trust. It requires protected contact, education, and joint actions, not telepathic control. Training and joint actions change mutants and humans, while telepathy transmits only traces of thoughts.
 
 **→ Key question 3:** Registration, compulsory medicine and preventive destruction turn fear into a circuit `!H`. Resilience requires voluntary change and prohibition of collective threat attribution.
 
-**→ Key question 4:** Learning and acting together change mutants and humans, and telepathy only transmits traces of thought.
+**→ Key question 4:** mutants remain `H`, while the machine and the cure change form without proving a change in the identity of `U`.
 
-**→ Key question 5:** Mutants remain `H`, and the machine and the drug change shape without proof of identity change `U`.
+**→ Key question 5:** mutations and political crises do not create a separate model of time; the deaths of bearers and the destruction of communities retain irreversible consequences.
+
+**→ Key question 6:** humans and mutants form overlapping `Civ[human]` and `Civ[mutant]`; registration, schools, and Genosha change the boundaries of participation without access to another's `U` and without two necessarily isolated societies.
+
+**→ Key question 7:** humans and mutants have `Basis[biological,technological]`, while inherited mutations strengthen the biological basis; a sustainable future requires recognizing bearers, not destroying them or forcibly registering them.
 
 ## Open questions
 

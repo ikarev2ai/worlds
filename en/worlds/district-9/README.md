@@ -1,6 +1,6 @@
 # District 9 — alienation
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Vicus changes biological form and position in society through contact with alien technology, and Christopher Johnson tries to preserve his people. The identity of Vikus after transformation remains an admission of description.
 
@@ -36,6 +36,10 @@ H[wikus] + E[christopher] -> W/O[command_module]
 E[christopher]@W/P[earth] -> E[christopher]@W/P[home]
 W/O[metal_rose] -> ~H[wikus].U
 REVERSIBLE?(~H[wikus].U@t[1],H[wikus].U@t[0]) = FALSE
+Civ[earth] <> Civ[prawn]
+E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
+Civ[earth]/Basis[biological,technological]
+Civ[prawn]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -53,17 +57,29 @@ REVERSIBLE?(~H[wikus].U@t[1],H[wikus].U@t[0]) = FALSE
 
 `C(E[christopher])` — through the command module and the ship Christopher is able to leave the planet and organize the rescue of the people. The ability depends on `W/O` and does not open another `U`.
 
+## Civilizations
+
+- `Civ[earth]` acts through MNU, states, and the camp, while surviving aliens preserve a remnant of `Civ[prawn]` through language, technology, and the command module. Isolating the district is not equivalent to complete `!Civ[prawn]`; Christopher's return may change both civilizations.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[prawn]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The ship connects the alien planet and Earth, and biologically limited devices make the body a condition for access to the interplanetary circuit.
 
-**→ Key question 2:** Vikus and Christopher's trust arises after coercion and mutual use. It is checked by performing a joint task, not by a match `U`.
+**→ Key question 2:** Trust between Wikus and Christopher emerges after coercion and mutual exploitation; it is tested by completing a joint task, not by identical `U`. Transformation and new relationships change Wikus's understanding; the metal flower preserves a connection with the past through a trace.
 
 **→ Key question 3:** MNU strips the aliens of the status of a party for the sake of resources and weapons. Rescuing Christopher's people requires stopping experiments and ensuring the return, not just moving the camp.
 
-**→ Key question 4:** Transformation and new relationships change the understanding of Vicus. The metal rose continues to connect with the past through the trail.
+**→ Key question 4:** Wikus's human and alien forms provide no external proof of carrier identity; preserved attachment is a trace, not a measurement of `U`.
 
-**→ Key question 5:** Human and alien forms of Vikus do not provide external evidence of the identity of the carrier; Attachment preservation is a trace, not a measurement of `U`.
+**→ Key question 5:** Biological transformation and the aliens' return do not roll back time; isolation, death, and experienced changes to carriers persist.
+
+**→ Key question 6:** `Civ[earth]` and the remnant of `Civ[prawn]` differ in institutions and reproduction; isolating the District does not mean complete `!Civ[prawn]`, while Christopher's return may change both networks.
+
+**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; sustainable contact depends on ending exploitation and recognizing carriers, not on military or technical superiority.
 
 ## Open questions
 

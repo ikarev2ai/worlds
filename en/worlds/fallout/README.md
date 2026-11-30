@@ -1,6 +1,6 @@
 # Fallout (1–4 and New Vegas) — Survival after mass destruction and created media
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 After the Great War, humans, altered beings, and synthetic carriers rebuild society among experimental shelters and warring factions. The preservation of civilization does not coincide with the management of the inhabitants as a resource.
 
@@ -8,11 +8,11 @@ After the Great War, humans, altered beings, and synthetic carriers rebuild soci
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.19 | Output, Creator and water chip |
-| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.19 | Favorites, Enclave and G.E.C.K. |
-| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.19 | Lonely Traveler and Water Purifier |
-| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.19 | Courier Factions and Independent New Vegas |
-| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.19 | Institute, synths and consent of carriers |
+| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.22 | Output, Creator and water chip |
+| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.22 | Favorites, Enclave and G.E.C.K. |
+| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.22 | Lonely Traveler and Water Purifier |
+| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.22 | Courier Factions and Independent New Vegas |
+| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.22 | Institute, synths and consent of carriers |
 
 The description is limited to five major singles of total continuity. Fallout 76, the TV series and add-ons are not used as independent sources. Options of endings are seen as possible solutions, not as a binding only outcome.
 
@@ -38,6 +38,10 @@ H <> V[altered_forms] -> ~H.U + MAY?(!V)
 H[courier] <> H[ncr] + H[legion] + H[house] -> ~W
 H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
+!W/V -> !Civ[prewar]
+H[survivor] + O[prewar_traces] -> +Civ[1..n]
+Civ[postwar]/Basis[biological,technological]
+Civ[institute]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -58,17 +62,29 @@ Wasteland religions and faction cultures may describe atoms, technologies, or le
 - `C(H[institute])` — Through the production of synths, surveillance and substitution of people controls the whole region.
 - `C(H[brotherhood])` and `C(H[enclave])` — carry out mass operations `~W` and `!V`. through military equipment and ideology.
 
+## Civilizations
+
+- The Great War produces `!Civ[prewar]`, after which vaults, the NCR, the Brotherhood of Steel, the Institute, and other factions create new intersecting `Civ`. Preserving people and technology does not automatically restore the previous society; social experiments direct continuity through the control of traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[postwar]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[institute]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Pre-war systems continue to operate through shelters, robots, and records after the creators' death. The restoration of peace depends on the recycling of these traces by new carriers.
 
-**→ Key question 2:** Human origin or artificial form does not determine the possibility of contact. Synth requires recognition of local `U`, rather than valuation as a replacement or property.
+**→ Key question 2:** Human origin or artificial form does not determine the possibility of contact. A synth requires recognition of local `U`, not treatment as a replacement or property. Propaganda, records, and personal experience shape the understanding of survivors and synths.
 
 **→ Key question 3:** Survival through hidden experiment or total order reproduces destruction. Sustainability requires exit rights, carrier autonomy, and distributed control of critical infrastructure.
 
-**→ Key question 4:** Propaganda, recordings and personal experiences form the understanding of survivors and synths.
+**→ Key question 4:** Synthetic origin and human traces determine neither carrier identity nor the cost of `!A`.
 
-**→ Key question 5:** Synthetic origin and human traces do not determine the identity of the carrier or the price `!A`.
+**→ Key question 5:** Gameplay reloading and technical restoration do not undo the Great War; carrier deaths and the collapse of prewar infrastructure are irreversible stakes of history.
+
+**→ Key question 6:** The Great War produces `!Civ[prewar]`, after which factions create new intersecting networks; preserving people and technology does not automatically restore the previous society.
+
+**→ Key question 7:** Postwar societies retain `Basis[biological,technological]`, while the Institute develops biological engineering; sustainability depends not on treating people as experiments, but on preserving their conditions and choices.
 
 ## Open questions
 

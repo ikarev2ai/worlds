@@ -1,6 +1,6 @@
 # The Fifth Element — contact as a condition for saving life
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Recreated in biological traces Lilu has the power to save the world, but the decisive action becomes possible only after interaction with man and a new shift in her understanding.
 
@@ -32,6 +32,10 @@ MATCH?(E[leeloo]) = FALSE
 H[korben] <> E[leeloo] -> ~E[leeloo].U
 C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
+Civ[earth] <> Civ[mondoshawan]
+O[elements] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[mondoshawan]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -49,17 +53,29 @@ Lilu is called a "supreme being" and can receive the status `G` in the descripti
 
 `C(E[leeloo])` — Lilu through the contour of four stones destroys the cosmic threat and saves Life on a planetary scale. `C` depends on the connection of the carrier and artifacts. The Great Evil does not receive `C`, until it is described as the carrier `U`; . It can be measured by `W/O` and its effects.
 
+## Civilizations
+
+- `Civ[earth]` and `Civ[mondoshawan]` are connected through the custody of the elements, language, and warnings about the return of Evil. Ancient traces preserve the possibility of defense across generations, but restoring Leeloo restores neither the previous civilization nor another's `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[mondoshawan]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Ancient artifacts, digital records and biological traces link different eras and civilizations. They retain the possibility of action, but the meaning and willingness to apply it arise anew in specific carriers.
 
-**→ Key question 2:** `H <> E` is not limited to knowledge transfer. A reported discrepancy and a personal response can change the other party's understanding without direct access to `U`.
+**→ Key question 2:** `H <> E` interaction is not limited to transmitting knowledge. Communicated mismatch and a personal response can change the other party's understanding without direct access to `U`. Learning and Korben's response change Leeloo through recordings and personal interaction.
 
 **→ Key question 3:** The technical ability to save the world is insufficient without the consent and trust of the carrier applying `C`. The long-term preservation of Life requires a contour in which doubt can be expressed and answered without coercion.
 
-**→ Key question 4:** Corben's learning and response alter Leela through recordings and personal interaction.
+**→ Key question 4:** Reconstruction from biological traces does not prove continuation of the former `E[leeloo].U`.
 
-**→ Key question 5:** Recreation by biological traces does not prove a continuation of the previous `E[leeloo].U`.
+**→ Key question 5:** The return of Evil and Leeloo's restoration do not roll back past destruction; ancient warnings act as traces within irreversible history.
+
+**→ Key question 6:** `Civ[earth]` and `Civ[mondoshawan]` preserve defense across generations through language and artifacts; restoring Leeloo restores neither previous civilizations nor another's `U`.
+
+**→ Key question 7:** Biological civilizations have `Basis[biological,technological]`, while the Mondoshawans add spiritual practices of responsibility for Life; sustainability depends on choosing to preserve the world.
 
 ## Open questions
 

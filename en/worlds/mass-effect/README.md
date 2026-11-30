@@ -1,6 +1,6 @@
 # Mass Effect — Destruction cycles and synthetic status
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The agent of an ancient civilization "preserves" Life through the periodic harvest of civilizations; Synthetics ask about their status.
 
@@ -8,9 +8,9 @@ The agent of an ancient civilization "preserves" Life through the periodic harve
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.19 | Relays The Citadel and the First Contour of Getes |
-| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.19 | Legion and consensus of getas |
-| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.19 | Catalyst Harvest and finale "Destruction" |
+| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.22 | Relays The Citadel and the First Contour of Getes |
+| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.22 | Legion and consensus of getas |
+| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.22 | Catalyst Harvest and finale "Destruction" |
 
 ## Main part
 
@@ -25,6 +25,12 @@ A[catalyst] ∈ D -> @t[0] -> !V -> @t[1] -> !V
 W/O[relays,citadel] -> ~H.U + ~E.U + ~D/A
 A[geth][N → 1] <> H[quarian]
 !A[reapers,geth,edi]
+A[catalyst] -> !Civ[1..n]
+W/O[relays,citadel] -> ~Civ[1..n]
+Civ[geth][N → 1]
+Civ[galactic]/Basis[biological,technological]
+Civ[geth]/Basis[technological]
+Civ[reaper]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -43,17 +49,29 @@ A[geth][N → 1] <> H[quarian]
 - `C(A[catalyst])` — through Reapers, relays and the Citadel organizes repetitive operations `!V` on a galactic scale.
 - `C(H[shepard])` — in the final through the created object acts on all synthetic forms `A` at once; The scale of the result does not eliminate the open question of price `!A`.
 
+## Civilizations
+
+- The Reaper cycle successively produces `!Civ[prothean]` and destroys later societies, while the relays direct the development of new `Civ` in advance. `Civ[geth]` may include `N → 1` but is identical neither to an individual platform nor to a collective `A.U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[geth]` requires `Basis[technological]`. The living nature of the participants in `Civ[reaper]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The abandoned objects form the path of development of entire worlds and civilizations; The trail can guide future contours to destruction in advance.
 
-**→ Key question 2:** interaction `H <> A` requires to solve the issue of the status of the distributed media without direct access to its `U`; Platform consensus is not the same as one local body.
+**→ Key question 2:** `H <> A` interaction requires settling the status of a distributed carrier without direct access to its `U`; platform consensus is not identical to a single local body. Geth consensus and contact with the quarians form understanding through a distributed contour.
 
 **→ Key question 3:** Saving Life through periodic `!V` self-destructs the goal. Stability criteria shall separately take into account the destruction of synthetic carriers `U`.
 
-**→ Key question 4:** Geta consensus and contact with quarians form insight through a distributed circuit.
+**→ Key question 4:** The geth are not necessarily one carrier in each platform; the cost of `!A` depends on the recognized boundaries of `U`.
 
-**→ Key question 5:** Getes — not necessarily one media in each platform. The price `!A` depends on the recognized limits `U`.
+**→ Key question 5:** The Reaper cycles are a recurring history of destruction, not a rollback of time; vanished civilizations and carriers are not automatically restored.
+
+**→ Key question 6:** The Reapers successively produce `!Civ[prothean]` and destroy later societies, while the relays direct new networks; `Civ[geth]` may have `N → 1` but is identical neither to a platform nor to a shared `A.U`.
+
+**→ Key question 7:** Organic civilizations and the Reapers combine biological and technological foundations, while the geth have a technological one; breaking the cycle requires ending the imposed trajectory of destruction.
 
 ## Open questions
 

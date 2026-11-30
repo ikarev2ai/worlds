@@ -1,6 +1,6 @@
 # Foundation — model of history without access to U
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Harry Seldon leaves after his death a plan and records that guide civilizations. Statistical predictability of masses does not reveal an understanding of the individual carrier.
 
@@ -8,9 +8,9 @@ Harry Seldon leaves after his death a plan and records that guide civilizations.
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Foundation | Isaac Asimov | [`foundation.md`](works/foundation.md) | UWI v1.19 | Seldon Plan and Posthumous Records |
-| Foundation and Empire | Isaac Asimov | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.19 | Mule and the limit of psychohistory |
-| Second Foundation | Isaac Asimov | [`second-foundation.md`](works/second-foundation.md) | UWI v1.19 | Hidden history correction |
+| Foundation | Isaac Asimov | [`foundation.md`](works/foundation.md) | UWI v1.22 | Seldon Plan and Posthumous Records |
+| Foundation and Empire | Isaac Asimov | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.22 | Mule and the limit of psychohistory |
+| Second Foundation | Isaac Asimov | [`second-foundation.md`](works/second-foundation.md) | UWI v1.22 | Hidden history correction |
 
 ## Main part
 
@@ -28,6 +28,11 @@ S(W)[psychohistory] -> +D/O[forecast]
 ACCESS?(H[seldon],H[crisis].U) = FALSE
 C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
+Civ[empire]@t[0] -> !Civ[empire]@t[1]
+H[seldon] -> +O[plan,records] -> ~Civ[foundation]
+Civ[empire]/Basis[biological,technological]
+Civ[foundation]/Basis[biological,technological]
+Civ[second_foundation]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -46,15 +51,29 @@ Seldon may acquire prophetic status or `G` in later cultural descriptions of the
 - `C(H[seldon])` — Through Plan, Records and Institutions influences the development of galactic civilizations after one's own death.
 - `C(H[mule])` — massively changes the state and decisions of carriers, violating the statistical contour of the Plan.
 
+## Civilizations
+
+- `Civ[empire]` disintegrates, while `Civ[foundation]` and `Civ[second_foundation]` are created to preserve and redirect accumulated traces. Seldon's Plan operates through institutions after its author's death without guaranteeing that future civilizations will be identical to the original Empire.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[foundation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[second_foundation]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Long-term traces can guide worlds through pre-established institutions. The crisis activates the meaning of the trace only with a new interaction.
 
-**→ Key question 2:** The population model does not replace interaction with the carrier `U`; Individual deviation can destroy the prognosis without revealing the internal understanding of the carrier.
+**→ Key question 2:** A population model does not replace interaction with a carrier `U`; an individual deviation can destroy the forecast without revealing that carrier's inner understanding. Seldon's recordings and institutions change generations' understanding through deferred traces.
 
 **→ Key question 3:** The preservation of civilization through covert control puts a limit on trust; A sustainable plan should leave carriers the opportunity to detect the discrepancy and change the contour.
 
-**→ Key question 4:** Seldon's records and institutions change the understanding of generations through deposited tracks.
+**→ Key question 4:** Seldon's death and generational change do not transfer his `U` into institutions; future carriers have their own understandings, while the Plan remains a set of traces and constraints.
+
+**→ Key question 5:** Psychohistory predicts probable trajectories but does not roll back `W@t`; the Empire's collapse and individual carriers' decisions retain causal consequences.
+
+**→ Key question 6:** `Civ[empire]` disintegrates, while the two Foundations create distinct networks of continuity through knowledge and practices; fulfilling the Plan does not guarantee that the future civilization will be identical to the original Empire.
+
+**→ Key question 7:** `Basis[biological,technological]` is complemented by the Second Foundation's spiritual disciplines; a sustainable future depends on preserving carrier autonomy, not only on a managed forecast.
 
 ## Open questions
 

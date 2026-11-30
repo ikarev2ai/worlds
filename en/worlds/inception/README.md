@@ -1,6 +1,6 @@
 # Inception — Introduced Dreams and Changes in Understanding
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Cobb and his team create nested dreams to change Fisher’s decision. Human projections and reality checks do not give access to someone else's `U`.
 
@@ -36,6 +36,9 @@ REVERSIBLE?(~H[mal].U@t[1],H[mal].U@t[0]) = FALSE
 H[mal] -> !H[mal]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN
+(Civ[dream_team]) = FALSE
+Civ[earth] <> S(D)[shared_dream]
+Civ[earth]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -53,19 +56,29 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 
 `C(H[cobb])` and `C(H[ariadne])` — through joint sleep, participants create and change multilevel environments, perceive projections and influence each other's decisions. The scope of `C` is limited to the session contour.
 
+## Civilizations
+
+- `Civ[earth]` is represented by corporations, families, and the market for industrial espionage. The temporary shared-dream team does not satisfy the criteria for `Civ[dream_team]`, and projections do not form a self-reproducing society; dreams change carriers through experienced traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** nested `S(W)` connect media through a common environment and footprints without creating a new type of base world.
 
-**→ Key question 2:** cooperation requires trust in asymmetric knowledge of sleep rules. Ariadne checks Cobb's actions through his messages and actions, not access to his `U`.
+**→ Key question 2:** Cooperation requires trust amid asymmetric knowledge of dream rules; Ariadne evaluates Cobb's actions through his messages and behavior, not through access to his `U`. Understanding changes through experienced scenes, memory, and dialogue; implanting an idea is not a transfer of ready-made `U`.
 
 **→ Key question 3:** Management of the environment does not remove responsibility for irreversible consequences in `W`: the thought introduced by Mol continues to act after waking up.
 
-**→ Key question 4:** understanding changes through experience, memory and dialogue. The introduction of an idea is not a transfer of the finished `U`.
+**→ Key question 4:** Mal's projection is not identical to the deceased carrier, and the shared dream does not unite its participants into one carrier.
 
-**→ Key question 5:** Mole projection is not equal to the deceased carrier, and the total dream does not unite the participants in one carrier.
+**→ Key question 5:** Waking from a dream, the different rates of its levels, and the ambiguous ending prove neither reversibility of `W` nor of experienced understanding.
 
-**→ Key question 6:** sleep exit, different levels tempoes, and uncertain endings do not prove the reversibility of `W` or the experience of understanding.
+**→ Key question 6:** `Civ[earth]` includes corporations and the dream market, but the temporary team does not satisfy the criteria for `Civ[dream_team]`; projections and brief cooperation do not form a self-reproducing society.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`; shared-dream technology changes understanding through experienced traces but creates neither shared `U` nor an independent spiritual path for civilization.
 
 ## Open questions
 

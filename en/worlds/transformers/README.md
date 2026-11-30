@@ -1,6 +1,6 @@
 # Transformers (first three films) — Autonomous media and the war for resources
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Autobots and Decepticons bring Cybertron’s war to Earth, and humans become allies and targets. Allspark, Matrix, and Body Reconstruction provide no external proof of creation or identity. `U`.
 
@@ -8,9 +8,9 @@ Autobots and Decepticons bring Cybertron’s war to Earth, and humans become all
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Transformers | Michael Bay | [`transformers.md`](works/transformers.md) | UWI v1.19 | Contact with Autobots, Allspark and Megatron Destruction |
-| Transformers: Revenge of the Fallen | Michael Bay | [`revenge-of-the-fallen.md`](works/revenge-of-the-fallen.md) | UWI v1.19 | Resurrection of Optimus, Matrix and Fallen |
-| Transformers: Dark of the Moon | Michael Bay | [`dark-of-the-moon.md`](works/dark-of-the-moon.md) | UWI v1.19 | Space Bridge, Sentinel's betrayal and the death of Cybertron |
+| Transformers | Michael Bay | [`transformers.md`](works/transformers.md) | UWI v1.22 | Contact with Autobots, Allspark and Megatron Destruction |
+| Transformers: Revenge of the Fallen | Michael Bay | [`revenge-of-the-fallen.md`](works/revenge-of-the-fallen.md) | UWI v1.22 | Resurrection of Optimus, Matrix and Fallen |
+| Transformers: Dark of the Moon | Michael Bay | [`dark-of-the-moon.md`](works/dark-of-the-moon.md) | UWI v1.22 | Space Bridge, Sentinel's betrayal and the death of Cybertron |
 
 ## Main part
 
@@ -47,6 +47,10 @@ E[sentinel] + E[megatron] <> W/O[space_bridge] -> W/P[cybertron]@W/P[earth]
 H[sam] + E[autobot][1..n] -> !W/O[space_bridge] + !W/P[cybertron]
 E[optimus] -> !E[megatron] + !E[sentinel]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[cybertron] = {E[autobot][1..n],E[decepticon][1..m],τ[1..k]}
+C(E[megatron]) -> MAY?(!Civ[earth])
+Civ[cybertron]/Basis[technological]
+Civ[earth]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -66,19 +70,29 @@ Allspark serves as the source of forms and ultimate myth of cybertrons, but in e
 - `C(E[fallen])` — Through the energy harvesting device, the Fallen One is capable of destroying the star and terrestrial Life.
 - `C(E[sentinel])` — Space bridge transports the planet and changes the conditions of existence of two worlds, not giving power over `U`.
 
+## Civilizations
+
+- `Civ[cybertron]` is divided into Autobots and Decepticons, while `Civ[earth]` becomes a resource for attempts to restore it. The AllSpark preserves conditions for creating carriers but not their shared `U`; Cybertron's destruction does not automatically mean `!Civ[cybertron]` for every survivor.
+
+## Foundations of development (`Basis`)
+
+- The digital or machine nature of the participants in `Civ[cybertron]` requires `Basis[technological]`. The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Allspark, ships and space bridge link Cybertron and Earth The war of one world rearranges the conditions of life of another.
 
-**→ Key question 2:** Sam and the Autobots build trust through protection and shared risk. The difference between the biological and mechanical body does not negate the status of the party.
+**→ Key question 2:** Sam and the Autobots build trust through protection and shared risk; the difference between biological and mechanical bodies does not remove their status as parties. Coordinates, symbols, and Optimus's speech change Sam's understanding through traces; a mechanical form does not copy its creator's understanding.
 
 **→ Key question 3:** Decepticons offer to save civilization by enslaving people and destroying the Earth. Autobots choose to preserve dissenting hosts, even at the cost of the ultimate death of Cybertron.
 
-**→ Key question 4:** Optimus coordinates, symbols and speech change Sam's understanding through footprints. The mechanical form does not copy the creator's understanding.
+**→ Key question 4:** Transformation does not change the carrier, while restoring Optimus with the Matrix leaves identity as an assumption of the description. The AllSpark's new machines do not receive another's ready-made `U`.
 
-**→ Key question 5:** The transformation does not change the carrier, and the Optimus restoration by the Matrix leaves identity as an assumption of description. Allspark's new cars don't get someone else's finished `U`.
+**→ Key question 5:** Repeated restoration of bodies is not a rollback of base time and does not restore destroyed planets.
 
-**→ Key question 6:** Re-recovery of bodies is not a setback of baseline time and does not restore destroyed planets.
+**→ Key question 6:** `Civ[cybertron]` is divided into factions, while `Civ[earth]` becomes a resource for restoring it; the AllSpark creates conditions for new carriers without shared `U`, while survivors maintain the network after their planet's destruction.
+
+**→ Key question 7:** Humans have `Basis[biological,technological]`, while Cybertronians have a technological foundation; restoring one civilization by destroying another is not sustainable development.
 
 ## Open questions
 

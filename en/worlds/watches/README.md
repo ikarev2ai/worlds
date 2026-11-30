@@ -1,6 +1,6 @@
 # The Watch series — The Treaty of Light and Darkness without Common Understanding
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The Light and Dark Others limit mutual destruction to the Treaty, the Night and Day Watch and the Inquisition, but use people and each other in covert operations. Predictions, magic and Twilight do not provide an objective measure of someone else's understanding.
 
@@ -8,12 +8,12 @@ The Light and Dark Others limit mutual destruction to the Treaty, the Night and 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Night Watch | Sergey Lukyanenko | [`night-watch.md`](works/night-watch.md) | UWI v1.19 | Contract, Anton, Svetlana and Yegor |
-| Day Watch | Sergey Lukyanenko, Vladimir Vasiliev | [`day-watch.md`](works/day-watch.md) | UWI v1.19 | Alice, Mirror and Mel Destiny |
-| Twilight Watch | Sergey Lukyanenko | [`twilight-watch.md`](works/twilight-watch.md) | UWI v1.19 | Fuaran and the transformation of man into the Other |
-| Last Watch | Sergey Lukyanenko | [`last-watch.md`](works/last-watch.md) | UWI v1.19 | Merlin and the Protection of Humanity |
-| New Watch | Sergey Lukyanenko | [`new-watch.md`](works/new-watch.md) | UWI v1.19 | Prophet Kesh and Tiger |
-| Sixth Watch | Sergey Lukyanenko | [`sixth-watch.md`](works/sixth-watch.md) | UWI v1.19 | Double and Alliance against General Annihilation |
+| Night Watch | Sergey Lukyanenko | [`night-watch.md`](works/night-watch.md) | UWI v1.22 | Contract, Anton, Svetlana and Yegor |
+| Day Watch | Sergey Lukyanenko, Vladimir Vasiliev | [`day-watch.md`](works/day-watch.md) | UWI v1.22 | Alice, Mirror and Mel Destiny |
+| Twilight Watch | Sergey Lukyanenko | [`twilight-watch.md`](works/twilight-watch.md) | UWI v1.22 | Fuaran and the transformation of man into the Other |
+| Last Watch | Sergey Lukyanenko | [`last-watch.md`](works/last-watch.md) | UWI v1.22 | Merlin and the Protection of Humanity |
+| New Watch | Sergey Lukyanenko | [`new-watch.md`](works/new-watch.md) | UWI v1.22 | Prophet Kesh and Tiger |
+| Sixth Watch | Sergey Lukyanenko | [`sixth-watch.md`](works/sixth-watch.md) | UWI v1.22 | Double and Alliance against General Annihilation |
 
 The description is limited to six completed novels of the main cycle. The unfinished Eternal Watch, short stories, works by other authors, and cinematic adaptations are not used.
 
@@ -47,6 +47,10 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 E[tiger] -> MAY?(!H)
 G[dual] -> ~H[other] + MAY?(!H) + MAY?(!V)
 H[light] + H[dark] + H[inquisition] <> G[dual]
+Civ[human] <> Civ[other]
+W/O[treaty] -> MAY?(Civ[human] <> Civ[other])
+Civ[human]/Basis[biological,technological]
+Civ[other]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -68,19 +72,29 @@ Light and Darkness are the ultimate bases in the descriptions of the Others, but
 - `C(E[tiger])` — as the creation of Twilight haunts the prophets and exceeds the capabilities of ordinary Watchers.
 - `G[dual]` captures forms and threatens humanity with operations `~` and `!` `C` is not attributed to him as it is reserved for `H/A/E`.
 
+## Civilizations
+
+- `Civ[human]` and the hidden `Civ[other]` overlap territorially and are connected by the Watches, the Inquisition, and treaties. These institutions reproduce the boundaries of contact through laws and traces but do not create a shared `Civ.U`; the Twilight is not a civilization in itself.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[other]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Twilight and the natural world are connected by media, emotions and artifacts. A multilayered environment changes the possibilities of action, but does not eliminate material and temporal consequences.
 
-**→ Key question 2:** The difference between ordinary people and Others does not determine the possibility of contact. Understanding changes through speech, magical traces, and joint action. Belonging to Light or Darkness does not reveal the whole `U`.
+**→ Key question 2:** the difference between ordinary humans and Others does not determine the possibility of contact. Understanding changes through speech, magical traces, and joint actions; affiliation with Light or Darkness does not reveal the whole `U`. The Fuaran changes the bearer's conditions, while prophecies change the understanding of possible actions through traces.
 
 **→ Key question 3:** The contract works as a limitation of escalation, but requires independent litigation and the ability of the carrier to know its own rate. A common threat permits an alliance of adversaries without a coercive unity of understanding.
 
-**→ Key question 4:** Fuaran changes the conditions of the carrier, and prophecies — understanding possible actions through traces.
+**→ Key question 4:** transformation into an Other and the emergence of a Mirror do not prove the copying or preservation of another's `U`.
 
-**→ Key question 5:** Transformation into the Other and the emergence of the Mirror do not prove copying or preserving the alien `U`.
+**→ Key question 5:** Kesha's foreknowledge does not create a proven time loop and requires a separate model.
 
-**→ Key question 6:** Kesha's prediction does not create a proven time loop and requires a separate model.
+**→ Key question 6:** `Civ[human]` and `Civ[other]` overlap territorially and reproduce their boundaries through the Watches and treaties; the Twilight is not a civilization, and shared institutions do not create a shared `U`.
+
+**→ Key question 7:** humans and Others have biological and technological bases, while training and self-control add a spiritual one; the future depends on limiting intervention, not merely on magical power.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Dragon Age (main games) — Veils, perfumes and false descriptions of gods
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Thedas is connected with the Shadow through dreams, magic and the Veil. The religious descriptions of the Creator, the Ancient Gods, and the Elvish pantheon collide with the actions of specific bearers, and the destruction of the Veil endangers both worlds.
 
@@ -8,10 +8,10 @@ Thedas is connected with the Shadow through dreams, magic and the Veil. The reli
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.19 | Mor, Grey Guardians and Archidemon |
-| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.19 | Hawk. Kirkwall and the war of magicians with temples |
-| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.19 | Corifeius Anchor and Solas |
-| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.19 | Evanouris Hand and destruction of the veil |
+| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.22 | Mor, Grey Guardians and Archidemon |
+| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.22 | Hawk. Kirkwall and the war of magicians with temples |
+| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.22 | Corifeius Anchor and Solas |
+| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.22 | Evanouris Hand and destruction of the veil |
 
 The description is limited to four main games. Player choices are saved as possible outcomes of one world, not as a mandatory fixed history.
 
@@ -38,6 +38,12 @@ H[templar] <> H[mage] -> ~H[mage] + !H
 C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas]
 C(E[solas]) -> !M/O[veil] -> MAY?(!V)
 H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
+V[darkspawn] -> ~Civ[1..n]
+Civ[ferelden] <> Civ[orlais]
+Civ[ferelden]/Basis[biological,technological]
+Civ[orlais]/Basis[biological,technological]
+Civ[tevinter]/Basis[biological,technological]
+(Civ[ferelden]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -58,17 +64,29 @@ The Creator, Ancient Gods, and Elf Gods occupy different places in the religious
 - `C(E[solas])` — created the Veil and is able to destroy it, changing both worlds and the fate of their carriers.
 - `C(E[evanuris])` — Elgar'nan and Gilan'nein through ancient magic, armies and More change the conditions of existence of Thedas.
 
+## Civilizations
+
+- `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]`, and elven, dwarven, and Qunari societies differ in institutions and historical traces. Blights, the Veil, and wars change their boundaries; a shared pantheon or origin proves neither a single `Civ` nor shared `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[ferelden]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[orlais]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[tevinter]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[ferelden]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Shadow and Thedas interact through dreams, magicians, artifacts and the Veil. Changing the boundaries of worlds has bodily and political consequences.
 
-**→ Key question 2:** The spirit or magician is not determined by the ability to indwell. Secure contact requires distinguishing between the carrier, form, and contour of submission rather than declaring the entire group a threat.
+**→ Key question 2:** A spirit or mage is not defined solely by the capacity for possession. Safe contact requires distinguishing the carrier, form, and contour of subordination rather than declaring an entire group a threat. Dreams, magic, and religious descriptions change understanding without access to `G.U`.
 
 **→ Key question 3:** Restoring the lost world through the destruction of the present is not a sustainable solution. It is necessary to preserve the existing media and to challenge the divine or historical project.
 
-**→ Key question 4:** Dreams, magic and religious descriptions change understanding without access to `G.U`.
+**→ Key question 4:** A spirit, a possessed form, the Evanuris, and the Maker differ in carrier status rather than scale of power.
 
-**→ Key question 5:** Spirit, captured form, Evanuris and Creator differ in the status of the carrier, not the scale of the force.
+**→ Key question 5:** Magic, prophecies, and breaches in the Veil do not cancel historical consequences; carrier deaths and Blights do not become a reversible simulation.
+
+**→ Key question 6:** `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]`, and other societies persist through distinct institutions and traces; wars change boundaries, but a shared pantheon or origin does not create a single `Civ`.
+
+**→ Key question 7:** Biological peoples use `Basis[biological,technological]`, while a spiritual path for entire societies remains `UNKNOWN`; magical development is sustainable only when carriers and their autonomy are preserved.
 
 ## Open questions
 

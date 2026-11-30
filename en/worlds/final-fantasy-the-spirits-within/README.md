@@ -1,6 +1,6 @@
 # Final Fantasy: The Spirits Within — Gaia and the Traces of a Lost World
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 After the appearance of Phantoms, humanity hides behind energy barriers in cities. Aki Ross and Dr. Sid gather eight spiritual patterns to stop the destruction without destroying the earthly Gaia, and General Hayne is ready to repeat the catastrophe of a lost alien planet.
 
@@ -36,6 +36,10 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 (!W/P[earth]/V) = FALSE
 !H[gray]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!Civ[alien] -> +V[phantoms]
+V[phantoms] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+(Civ[alien]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -54,17 +58,29 @@ Gaia receives the status `G[gaia]` as the ultimate image of the unity of Life in
 - `C(H[hein])` — Through the control of barriers and orbital "Zeus" massively destroys the carriers and creates a threat to the Earth's ecosystem.
 - `C(H[aki])` and `C(H[sid])` — through the collected patterns create the possibility of a planetary `~V`, Stop the destructive circuit without total `!V`.
 
+## Civilizations
+
+- Earth's fortress cities form remnants of `Civ[earth]`, while the Phantoms are consequences of the destruction of another world and its `Civ[alien]`. Energetic traces continue to act after the civilization disappears but do not preserve its carriers as a shared `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The fragment of the dead world continues to interact with the Earth through forms of Life, contamination and energy traces. The disappearance of the original civilization does not stop the operation of its remnants.
 
-**→ Key question 2:** The absence of a proven `U` in the threatening form does not make the consequences of contact less significant. Aki receives knowledge through the trail, but acquires neither the understanding of others nor the objective proof of the intelligence of each Phantom.
+**→ Key question 2:** The absence of proven `U` in a threatening form does not make the consequences of contact less significant. Aki receives knowledge through a trace but acquires neither another's understanding nor objective proof that every Phantom is sentient. Dreams and spiritual patterns change Aki through material traces.
 
 **→ Key question 3:** Destroying a threat at any cost can repeat the original disaster. A sustainable solution requires a distinction between neutralization of the destructive process, destruction of carriers and damage to the entire biosphere.
 
-**→ Key question 4:** Dreams and spiritual patterns change Aki through material traces.
+**→ Key question 4:** Phantoms may be `V` without `U`, while preservation of a spirit does not prove continuation of the former carrier.
 
-**→ Key question 5:** Phantoms can be `V` without `U`, and preservation of spirit does not prove the continuation of the previous carrier.
+**→ Key question 5:** Energetic traces of the destroyed world continue to act without rolling back its destruction; carrier deaths and the destruction of civilizations are irreversible.
+
+**→ Key question 6:** The remnant of `Civ[earth]` survives in fortress cities, while the vanished `Civ[alien]` is represented by energetic traces; these traces restore neither its carriers nor a shared `U`.
+
+**→ Key question 7:** Earth relies on `Basis[biological,technological]`, while the alien civilization's spiritual foundation remains `UNKNOWN`; survival requires understanding the consequences of energy, not merely large-scale weapons.
 
 ## Open questions
 

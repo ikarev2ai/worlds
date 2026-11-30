@@ -1,6 +1,6 @@
 # The Expanse (TV series) — Alien Footprint and Survival Politics
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The protomolecule connects humans to a vanished civilization through destructive transformations and a network of gates, and Earth, Mars and the Belt must choose between using the trail as a weapon and preserving the possibility of contact.
 
@@ -29,6 +29,12 @@ W/O[protomolecule] + D/O[miller_traces] -> +A[investigator]
 H[holden] <> A[investigator] -> ~H[holden].U
 C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
+O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
+!Civ[ring_builders]
+Civ[earth]/Basis[biological,technological]
+Civ[mars]/Basis[biological,technological]
+Civ[belt]/Basis[biological,technological]
+Civ[ring_builders]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,17 +54,29 @@ The creators of the gates and the forces that destroyed them can have the status
 - `C(H[duarte])` — Through ancient technologies and the fleet under construction creates an opportunity to change the balance of human worlds and the conditions of their existence.
 - `C(H[marco])` — through covert strikes, fleet and route control alters the survival conditions of Earth, Mars and the Belt.
 
+## Civilizations
+
+- `Civ[earth]`, `Civ[mars]`, and `Civ[belt]` differ in environment, institutions, and shared resources. Traces of `Civ[ring_builders]` in the protomolecule and gates change all three societies; the disappearance of the gate builders does not stop their infrastructure from operating.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[belt]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[ring_builders]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Traces of a vanished civilization continue to create new worlds, carriers and threats. Access to technology is not equal to understanding its purpose.
 
-**→ Key question 2:** contact with synthetic media is possible through a recognizable image, but trust requires verification of actions, not assumptions of identity to a person.
+**→ Key question 2:** Contact with a synthetic carrier is possible through a recognizable image, but trust requires testing actions rather than assuming identity with a human. The protomolecule and dialogue with the Investigator change Holden through material traces.
 
 **→ Key question 3:** Inequality of resources and closed motives make someone else's trail a weapon. Resilience requires overall risk control, maintaining party autonomy, and prohibiting the sacrifice of world populations to political ends.
 
-**→ Key question 4:** The protomolecule and dialogue with the Investigator change Holden through material traces.
+**→ Key question 4:** The Investigator is created from Miller's traces, but his identity with the former human is not established.
 
-**→ Key question 5:** The researcher was created in the footsteps of Miller, but his identity is not established.
+**→ Key question 5:** The protomolecule and gates change space and carriers but do not roll back wars and the destruction of societies; ancient infrastructure continues to operate causally.
+
+**→ Key question 6:** `Civ[earth]`, `Civ[mars]`, and `Civ[belt]` differ in environment and institutions; traces of `Civ[ring_builders]` change all three networks, while the creators' disappearance does not stop their objects from operating.
+
+**→ Key question 7:** Human societies have `Basis[biological,technological]`, while the ancient creators add biological engineering; the future depends on overcoming mutual destruction, not only on the gates.
 
 ## Open questions
 

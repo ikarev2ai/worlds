@@ -2,7 +2,7 @@
 
 Understanding of World's Interaction: a formalism for interactions between worlds, the evolution of understanding, and engagement with other Life. The core of the project is the **UWI (Understanding of World's Interaction)** language.
 
-**Current version:** UWI v1.19
+**Current version:** UWI v1.22
 
 **Authors:** [Ivan Karev](mailto:ikarev2ai@gmail.com), LLMs Gemini, Kimi, GLM
 
@@ -49,6 +49,7 @@ REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
 - `ontology/manifest.md` — the working source of truth for the UWI ontology (all changes to the formalism are made here)
 - `ontology/questions.md` — a separate registry of open and closed questions about the ontology
 - `worlds/` — worlds used as stress tests for the ontology (each world has a separate directory; the index is `worlds/README.md`, and the templates are `worlds/template.md` and `worlds/template-work.md`; source works belonging to one world are in `works/`)
+- `theories/` — UWI theory, its questions and hypotheses, and comparisons of external theories with UWI: term sufficiency, axioms, answers, open questions, and sources (index — `theories/README.md`, template — `theories/template.md`)
 - `ontology/system-prompt.md` — the system prompt required for sessions with AI agents
 - `prompts/` — the published version history of the system prompt and its current snapshot
 - `en/` — English translations of published materials with the same logical paths
@@ -58,6 +59,6 @@ REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
 
 ## Collaboration
 
-Anyone may add worlds and works, fix documentation, and prepare changes to the ontology; `H_author` status is not required to prepare a contribution. Changes undergo common review. Any change to the manifest requires a new version and rechecking of all worlds, and may be made only at the author's explicit instruction.
+Any participant may add worlds, works, and theory descriptions, correct documentation, and prepare ontology changes; the `H_author` role is not required to prepare a contribution. Changes undergo shared review. Any change to the manifest requires a new version and a recheck of all worlds, and is made only at the author's explicit instruction.
 
 The contribution process is described in [CONTRIBUTING.md](CONTRIBUTING.md); requirements for AI agents are in [AGENTS.md](AGENTS.md).

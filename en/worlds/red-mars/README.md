@@ -1,6 +1,6 @@
 # Red Mars — irreversible transformation of the planet and the rights of its inhabitants
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The First Hundred colonizes Mars and diverges between preserving the planet and terraforming it. The technical ability to create the conditions of Life intensifies political conflict, but does not give anyone an objective criterion for the right future world.
 
@@ -29,6 +29,10 @@ H[red] <> H[green][L,research,politics] -> ~H.U
 ACCESS?(H[red],H[green].U) = FALSE
 C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
+H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
+Civ[earth] <> Civ[mars]
+Civ[earth]/Basis[biological,technological]
+Civ[mars]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,15 +52,29 @@ Hiroko's areophany and other practices may describe Mars as `G[mars]` — the ul
 - `C(H[earth_corporation])` — Through capital, transport and military infrastructure subordinates the development of Mars to earthly goals.
 - `C(H[revolution])` — participants, through coordinated actions, destroy the existing control circuit and infrastructure without automatically forming a common `U`.
 
+## Civilizations
+
+- The First Hundred begins as an expedition within `Civ[earth]`, while permanent settlements, new generations, and independent institutions gradually form `Civ[mars]`. Terraforming and revolution cause `~Civ[mars]`; population size alone does not define when the civilization emerges.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Humans connect Earth and Mars through the transfer of carriers, resources and `V`. The created world continues to depend on traces of the original, even as it seeks independence.
 
-**→ Key question 2:** A general scientific problem does not eliminate differences of understanding. Prolonged contact requires institutions to communicate discrepancies before a disagreement turns into annihilation.
+**→ Key question 2:** A shared scientific task does not eliminate differences in understanding. Long-term contact requires institutions that allow mismatch to be communicated before disagreement turns into destruction. Research and political decisions change the colonists through joint work and the altered environment.
 
 **→ Key question 3:** terraforming should be evaluated not only for the future `+V`, but also for the irreversible loss of the original environment and the rates of living media. The independence of the world is incompatible with the imposed project of its future.
 
-**→ Key question 4:** Research and policy change colonists through collaborative work and a changed environment.
+**→ Key question 4:** New generations of Martians have their own `U`; shared origin and transmission of knowledge make them copies of neither the First Hundred nor Earth's carriers.
+
+**→ Key question 5:** Terraforming and revolution are irreversible; memory and technical records preserve traces without rolling back `W@t` or restoring deceased carriers.
+
+**→ Key question 6:** Permanent settlements and new generations gradually form `Civ[mars]` within the original terrestrial network; revolution changes boundaries without a moment of emergence defined by population size.
+
+**→ Key question 7:** `Civ[mars]` combines `Basis[biological,technological]`; the future depends on reproducing conditions for Life and autonomous institutions, not only on terrestrial technology.
 
 ## Open questions
 

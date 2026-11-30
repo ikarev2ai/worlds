@@ -1,6 +1,6 @@
 # The Windup Girl — Synthetic Life and the Monopoly of Reproduction
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Calorie corporations control survival through proprietary seeds and created forms of life. Emiko, a man-made carrier `U`, is considered a thing, and the fight for a genetic bank ends with the destruction of city defenses.
 
@@ -30,6 +30,11 @@ H[anderson] <> H[emiko] -> ~H[anderson].U + ~H[emiko].U
 H[kanya] <> H[corporation] -> !H
 (!W/O[seeds]) = FALSE
 C(H[kanya]) -> W/O[dams] -> ~W + !V
+H[kanya] -> !W/O[dams] -> !Civ[bangkok]
+O[seed_bank] -> MAY?(+Civ[future])
+Civ[thailand]/Basis[biological,technological]
+Civ[bangkok]/Basis[biological,technological]
+Civ[calorie_company]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,17 +53,29 @@ Religious claims about the soul of new people are descriptions of `H.U` and poss
 - `C(H[calorie_company])` — Through patents, seeds and biological risks, changes the living conditions of countries and the dependence of the population.
 - `C(H[kanya])` — Through access to the seed bank and urban infrastructure, genetic resources are conserved at the cost of mass destruction.
 
+## Civilizations
+
+- `Civ[thailand]`, urban `Civ[bangkok]`, and transnational calorie companies struggle over the reproduction of food. Destroying the dams produces `~W` and possible `!Civ[bangkok]`, while the seed bank preserves conditions for future societies but not former carriers and their `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[thailand]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[bangkok]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[calorie_company]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Technical and biological traces create a stable dependence of the worlds of nutrition, politics and life. Changing `V` becomes a way of controlling human `W`.
 
-**→ Key question 2:** The artificial origin of the carrier does not determine its right of contact and independence. Emiko cannot be described exhaustively as a product, as she is able to communicate her own inconsistency with the assigned role.
+**→ Key question 2:** A carrier's artificial origin does not determine its rights to contact and autonomy. Emiko cannot be exhaustively described as a product because she can communicate her own mismatch with an assigned role. Emiko forms her own understanding through learning and violating that assigned role.
 
 **→ Key question 3:** Resource retention does not automatically justify any `!V`. Sustainability requires independent reproduction of food, recognition of synthetic carriers and victim assessment in protecting the biosphere.
 
-**→ Key question 4:** Emiko forms his own understanding through training and disruption of the assigned role.
+**→ Key question 4:** Emiko is a synthetic `H`, while engineered pathogens may be `V` without `U`; origin does not settle a carrier's boundaries.
 
-**→ Key question 5:** Emiko — synthetic `H`, a the pathogens created can be `V` without `U`; Origin does not determine the boundaries of the carrier.
+**→ Key question 5:** The destruction of the dams and Bangkok's death are irreversible; the seed bank preserves possibilities for future societies but does not roll back carrier deaths.
+
+**→ Key question 6:** `Civ[thailand]`, `Civ[bangkok]`, and the calorie companies struggle over the reproduction of food; destroying the city does not automatically destroy every connected network, while the seed bank supports only the conditions of future continuity.
+
+**→ Key question 7:** Every major network combines `Basis[biological,technological]`; control over biology expands power but, without preserving the conditions of `V`, leads to destruction rather than sustainable development.
 
 ## Open questions
 

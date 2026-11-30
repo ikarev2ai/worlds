@@ -1,6 +1,6 @@
 # World of Warcraft — Simulation of the world and traces beyond it
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Millions of people live as avatars in a simulation of another world. Simulation events leave irreversible traces in the natural world.
 
@@ -8,14 +8,14 @@ Millions of people live as avatars in a simulation of another world. Simulation 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.19 | Avatars, Corrupted Blood and Social Traces |
-| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.19 | Sargeras and the threat of the destruction of Life |
+| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.22 | Avatars, Corrupted Blood and Social Traces |
+| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.22 | Sargeras and the threat of the destruction of Life |
 
 ## Main part
 
 **Natural language.**
 
-The WoW is two-layered. Outside. — people entering the simulation of the art world through avatars: the death of the avatar is reversible (rebirth), but time, friendship, guilds and the economy of gold generate irreversible traces and stakes in the real world. Inside. — Azeroth: A world with its own entities, where the titan Sargeras decides to "save" the universe from the Abyss, destroying all Life in it.
+WoW has two layers. Outside it, people enter the simulation of a fictional world through avatars: an avatar's death is reversible through respawning, but time, friendship, guilds, and the gold economy produce irreversible traces and stakes in the real world. Inside it is Azeroth: the world-planet `M/Uni[great_dark]/P[azeroth]` within the Great Dark universe. Here the titan Sargeras decides to 'save' this universe from the Void by destroying all Life in it.
 
 Corrupted Blood Incident (2005): The plague effect from the raid broke into the general world of the simulation and massively killed the characters. The outbreak was stopped by a change in the simulation (patch), but the event itself became the object of study by epidemiologists in the real world. — The trail from the simulation changed scientists' understanding of human behavior in epidemics.
 
@@ -24,11 +24,15 @@ NPC Azerota — Programming Figures Without Self Understanding To which players 
 **UWI contour.**
 
 ```
-H <> S(M/P[azeroth])
-REVERSIBLE?(S(M/P[azeroth])@t[1],S(M/P[azeroth])@t[0])
+H <> S(M/Uni[great_dark]/P[azeroth])
+REVERSIBLE?(S(M/Uni[great_dark]/P[azeroth])@t[1],S(M/Uni[great_dark]/P[azeroth])@t[0])
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> ~H.U
-E[sargeras] -> !V[M]
+E[sargeras] -> !M/Uni[great_dark]/V
+Civ[alliance] <> Civ[horde]
+E[lich_king] -> ~Civ[1..n]
+Civ[alliance]/Basis[biological,technological]
+Civ[horde]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -44,21 +48,31 @@ Titans and other powerful entities of Azeroth can receive the status `G` in the 
 
 ## Superbeings
 
-`C(E[sargeras])` — Sargeras and the Burning Legion perform `!V` operations on the scale of individual worlds and the universe `M`. Their origin and strength are described within `M`, but do not automatically make them `G`.
+`C(E[sargeras])` — Sargeras and the Burning Legion perform `!V` operations on the scale of individual worlds and the universe `M/Uni[great_dark]`. Their origin and power are described within `M`, but do not automatically make them `G`.
+
+## Civilizations
+
+- `Civ[alliance]`, `Civ[horde]`, and the other peoples of Azeroth have overlapping membership and their own institutions. Wars, the Scourge, and artifacts cause `~Civ` and sometimes `!Civ`, but a change of ruler or a people's form does not by itself prove the disappearance of a civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[alliance]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[horde]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`.
 
 ## Answers to key questions
 
 **→ Key question 1:** the event `S(M)` can become the object `D/O` and change the understanding of people in `W`; . Simulation has consequences beyond its technical boundary.
 
-**→ Key question 2:** Players form relationships with NPCs through behavior and cultural footprints without getting evidence `U` Collective interaction creates meaning regardless of the subjectivity of the program.
+**→ Key question 2:** players form relationships with NPCs through behavior and cultural traces without obtaining proof of `U`; collective interaction creates meaning regardless of the program's subjecthood. The virtual plague changes real researchers through a digital trace that became an event.
 
 **→ Key question 3:** Destruction `V` to save the universe repeats the error of reversibility. The scale `C` does not make the destruction of worlds a sustainable strategy.
 
-**→ Key question 4:** Virtual plague changes real researchers through the event digital footprint.
+**→ Key question 4:** the avatar, the player, and the bearers within `M` are distinguished by their circuits; Sargeras's actions do not prove a shared `U`.
 
-**→ Key question 5:** The avatar, player and media inside `M` differ in outline. Sargeras's actions do not prove the total `U`.
+**→ Key question 5:** a patch rolls back the game world's state, but not the consequences for people in `W@t`.
 
-**→ Key question 6:** The patch rolls back the state of the game world, but not the consequences for people in `W@t`.
+**→ Key question 6:** `Civ[alliance]`, `Civ[horde]`, and other peoples have overlapping membership and institutions; wars change boundaries, but a change of ruler or a people's form does not prove the disappearance of a civilization.
+
+**→ Key question 7:** biological peoples have `Basis[biological,technological]`, while the Horde's shamanic practices add the spiritual; changes of form and power do not replace sustainable conditions of coexistence.
 
 ## Open questions
 

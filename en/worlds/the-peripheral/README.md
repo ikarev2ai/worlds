@@ -1,6 +1,6 @@
 # The Peripheral — information communication with the branched past
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 People of the post-catastrophic future connect to the past through data and create an independent branch of history. Flynn Fisher controls the artificial body from a distance, but her understanding is not transferred or copied to the peripheral device.
 
@@ -30,6 +30,11 @@ TRANSMIT?(H[flynne].U,X.U) = FALSE
 H[flynne] <> H[wilf] + H[lowbeer][L,actions] -> ~H.U
 C(H[future_faction]) -> D/W/O -> ~W[stub] + MAY?(!V)
 REVERSIBLE?(W[future]@t[1],W[future]@t[0]) = FALSE
+H[future] -> +W[stub] -> +Civ[stub]
+(Civ[stub] = Civ[past]) = FALSE
+Civ[past]/Basis[biological,technological]
+Civ[future]/Basis[biological,technological]
+Civ[stub]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,19 +53,29 @@ REVERSIBLE?(W[future]@t[1],W[future]@t[0]) = FALSE
 - `C(H[future_faction])` — through channel, resources and remote technologies can change the development of an entire branch and the lives of its population.
 - `C(H[lowbeer])` — through the state circuit and access to communication between eras affects the balance of parties, not getting direct access to their `U`.
 
+## Civilizations
+
+- `Civ[past]`, the post-catastrophic `Civ[future]`, and `Civ[stub]` develop independently after the branch is created. Future factions direct the stub through data and technology; helping its inhabitants does not undo `!Civ` in the original history or make the two civilizations one.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[past]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[stub]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** for the interaction of worlds is enough to transfer information. It creates material devices, distant bodies, and new historical consequences without the physical transference of man.
 
-**→ Key question 2:** The inequality of eras and technologies increases the risk of treating the past as a game. Recognition of the independence of the carriers of the stall is a condition for responsible contact.
+**→ Key question 2:** inequality between eras and technologies increases the risk of treating the past as a game. Recognizing the independence of the stub's bearers is a condition of responsible contact. Data from the future and the experience of operating a peripheral change Flynne's understanding.
 
 **→ Key question 3:** The intervention of the future should not turn a branch into a resource of the original world. Resilience requires taking into account the stakes on both sides and not being able to fix the original disaster at the expense of new people.
 
-**→ Key question 4:** The data of the future and the experience of managing the periphery change Flynn's understanding.
+**→ Key question 4:** a peripheral body does not automatically contain `H[flynne].U`; the bearer remains connected to the original circuit.
 
-**→ Key question 5:** The peripheral body does not automatically contain `H[flynne].U`; . The carrier remains connected to the original circuit.
+**→ Key question 5:** the stub is an independent branch of the past and does not undo the future of its source.
 
-**→ Key question 6:** The tab is an independent offshoot of the past and does not negate the future of its source.
+**→ Key question 6:** `Civ[past]`, `Civ[future]`, and `Civ[stub]` develop independently after the branch; intervention by future factions changes the stub but neither undoes the original history's `!Civ` nor makes the networks one.
+
+**→ Key question 7:** humans and digital participants retain `Basis[biological,technological]`; transferring technology between branches changes the future without undoing destruction that has already occurred.
 
 ## Open questions
 

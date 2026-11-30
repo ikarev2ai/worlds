@@ -1,6 +1,6 @@
 # The Invincible — Swarm power without understanding
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Mechanical evolution creates a collective form capable of defeating people without a detectable carrier of understanding. Military superiority does not replace contact with the environment.
 
@@ -23,6 +23,11 @@ W/O[mechanical,flies] -> ~W/P[regis3] + !H
 H[crew] <> W/O[swarm] -> MATCH?(H[crew]) = FALSE
 H[crew] <> W/P[regis3][condor,traces,dead,city] -> ~H.U
 H[crew]@W/P[regis3] -> H[crew]@W/P[earth]
+!Civ[regis] -> +W/O[dead_city]
+(Civ[swarm]) = FALSE
+Civ[earth]/Basis[biological,technological]
+Civ[regis]/Basis[biological,technological]
+(Civ[swarm]/Basis[technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -40,17 +45,29 @@ H[crew]@W/P[regis3] -> H[crew]@W/P[earth]
 
 — none. The swarm has a large-scale destructive effect, but the superbeing assumes `H`, `A` or `E`; The mechanical process without the set `U` remains `W/O` and its dynamics.
 
+## Civilizations
+
+- The dead city is a trace of the vanished `Civ[regis]`, while the terrestrial expedition represents `Civ[earth]`. The mechanical swarm is not classified as `Civ[swarm]` when only evolutionary coordination and reproduction of forms are shown, without accumulated shared social traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[regis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[swarm]`, the assertion of `Basis[technological]` remains `UNKNOWN`. The mechanical swarm relates to a possible technological rather than biological foundation.
+
 ## Answers to key questions
 
 **→ Key question 1:** Artificial forms are able to evolve into `W` and create a stable contour of the environment without a subject. The effectiveness of the swarm does not require a center of understanding.
 
-**→ Key question 2:** interaction with an unknown carrier must allow the absence of `U`; Attributing intent to a swarm does not replace checking physical traces.
+**→ Key question 2:** Interaction with an unknown carrier must allow for the absence of `U`; attributing intentions to the swarm is no substitute for examining physical traces. Traces of the catastrophe and the dead city change the expedition's understanding through investigation.
 
 **→ Key question 3:** Refusing to destroy the environment and retreating can save more Life than continuing the war. Victory over an incomprehensible process is not the only criterion for sustainable action.
 
-**→ Key question 4:** Traces of the disaster and the dead city change the understanding of the expedition through exploration.
+**→ Key question 4:** The swarm of mechanical flies coordinates without demonstrated collective or individual `U`.
 
-**→ Key question 5:** A swarm of mechanical flies is coordinated without a proven collective or separate `U`.
+**→ Key question 5:** Necroevolution is irreversible; technical reproduction of the swarm restores neither the deceased crews nor a previous state of the Regis III expedition.
+
+**→ Key question 6:** The dead city is a trace of `Civ[regis]`, while the expedition represents `Civ[earth]`; the mechanical swarm is not classified as `Civ[swarm]` without accumulated shared social traces.
+
+**→ Key question 7:** Humans have `Basis[biological,technological]`, while the swarm's possible foundation is connected to its machine nature; the development of artificial forms without `U` provides no ready-made answer about coexistence with carriers.
 
 ## Open questions
 

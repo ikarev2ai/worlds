@@ -1,6 +1,6 @@
 # Alita: Battle Angel — Human Carrier in Cybernetic Body
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Alita retains the human brain and local understanding as the body changes. The restoration of the past through traces and struggle does not make it a copy of the former man, nor does it make the body a measure of the value of the bearer.
 
@@ -27,6 +27,10 @@ H[alita] <> W/O[bodies,weapons,motorball] -> +D/O[memories] -> ~H[alita].U
 C(H[nova]) -> (D/O + W/O[zalem]) <> H -> ~H
 !H[hugo]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[zalem] <> Civ[iron_city]
+H[corporation] -> ~Civ[iron_city]
+Civ[zalem]/Basis[biological,technological]
+Civ[iron_city]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -44,17 +48,29 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 
 `C(H[nova])` — through the Hall, Vector, technical systems and dependency of the Iron City affects the lives of many carriers. Alita's combat abilities are exceptional, but in the events of the film do not reach an independent scale. `C`.
 
+## Civilizations
+
+- `Civ[zalem]` and `Civ[iron_city]` form interdependent urban contours with different access to resources and bodies. War and memory loss break continuity with past societies; sport and production maintain order without creating a shared `Civ.U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[zalem]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[iron_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Digital and mechanical infrastructure changes the natural world through bodies, resources and city management, but the form being replaced does not equal understanding.
 
-**→ Key question 2:** recognition of the carrier should not depend on the proportion of the artificial body. Trust arises through care, choice, and collaborative action, not through the classification of components.
+**→ Key question 2:** Recognition of a carrier must not depend on how much of the body is artificial. Trust arises through care, choice, and joint actions, not through classifying components. Combat, relationships, and traces of the past form memories and change `H[alita].U`.
 
 **→ Key question 3:** A system that preserves the life of one city at the cost of subordination and disassembly of other media reproduces destruction. Sustainability requires access to resources and no evaluation of bodies as consumables.
 
-**→ Key question 4:** Fight, relationships and traces of the past form memories and change `H[alita].U`.
+**→ Key question 4:** Preserving the brain does not externally settle Alita's identity when her cybernetic body is replaced.
 
-**→ Key question 5:** Preservation of the brain does not externally solve the question of Alita identity when replacing the cybernetic body.
+**→ Key question 5:** The world adds no separate rule of time: wars, memory loss, and bodily destruction are irreversible, while technical restoration of a form is not a rollback of `W@t`.
+
+**→ Key question 6:** `Civ[zalem]` and `Civ[iron_city]` demonstrate nested and interdependent urban networks; changing carriers and losing memory break continuity without necessarily eliminating every object.
+
+**→ Key question 7:** Combining `Basis[biological,technological]` makes it possible to rebuild bodies and society, but does not guarantee equality or sustainability: these depend on resource distribution and refraining from destroying carriers.
 
 ## Open questions
 

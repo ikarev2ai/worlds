@@ -1,6 +1,6 @@
 # Predestination — closed biography of one carrier
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The Temporary Bureau closes the birth, recruitment and crimes of one person: Jane, John, the agent and the Bomber are states of the same carrier, coexisting in different parts of his personal sequence.
 
@@ -49,6 +49,9 @@ ACCESS?(H[doe][agent],H[doe][jane].U) = FALSE
 TRANSMIT?(H[doe][jane].U,H[doe][john].U) = FALSE
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 REVERSIBLE?(~H[doe].U@t[1],H[doe].U@t[0]) = FALSE
+W/O[time_agency] -> ~Civ[earth]
+Civ[earth]@t[0] -> Civ[earth]@t[1]
+Civ[earth]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -67,17 +70,29 @@ REVERSIBLE?(~H[doe].U@t[1],H[doe].U@t[0]) = FALSE
 - `C(H[doe])` — through the field kit, the agent moves his own states and the child along `W@t`, participates in the creation and destruction of the events of his biography. The ability depends on `W/O[field_kit]` and does not open `U`.
 - `C(H[robertson])` — Robertson directs the recruitment and closes the outline of the agent's birth through the Interim Bureau. The organization of someone else’s history is not an access to someone else’s understanding.
 
+## Civilizations
+
+- `Civ[earth]` persists through institutions and the Temporal Bureau, whose interventions reproduce its own history. One carrier's closed life cycle does not form a separate civilization; the Bureau influences `~Civ` through selection and traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The field kit connects the states `W@t` by carrier transfer; One and the same subject causes events in several epochs without the transition to `D` or `M`.
 
+**→ Key question 2:** Jane becomes John and then the Agent through interactions, bodily changes, loss, and traces of her own history. Meetings between states change subsequent understanding without transferring ready-made `U`.
+
 **→ Key question 3:** Rescuing people from disasters does not cancel the `!H` and `!V` rates in terrorist attacks. The Bureau and the Bomber treat the suffering of the host as a means of maintaining the loop or preventing more harm, but the film does not provide a criterion justifying such a choice.
 
-**→ Key question 4:** Jane becomes John and then an agent through interactions, bodily changes, loss and traces of her own history. The meeting of states changes the subsequent understanding without transmitting the finished `U`.
+**→ Key question 4:** The child, Jane, John, the Agent, the Bartender, and the Fizzle Bomber are one carrier in different personal states, not a chain of copies. Changing bodies and names is not an external measurement of `U` identity; the simultaneous presence of these states does not require multiple independent understandings.
 
-**→ Key question 5:** child, Jane, John, agent, bartender and bomber — one carrier in different personal states, not a chain of copies. The change of body and name is not an external dimension of identity. `U`; The simultaneous presence of states does not require many independent understandings.
+**→ Key question 5:** The loop of birth, recruitment, and transformation into the Fizzle Bomber is neither a reversible simulation nor branching. The possibility of not killing the future state marks a permissible choice, but whether the cycle is actually broken remains `UNKNOWN`.
 
-**→ Key question 6:** The birth, recruitment and transformation loop is not a reversible simulation or branch. The ability not to kill a future state indicates an acceptable choice, but the actual break in the cycle remains `UNKNOWN`.
+**→ Key question 6:** `Civ[earth]` reproduces itself through institutions and the Temporal Bureau, which maintains its own history through interventions; one carrier's closed cycle does not form a separate civilization.
+
+**→ Key question 7:** Humanity retains `Basis[biological,technological]`; controlling time can reproduce institutions at the cost of carrier autonomy, so sustainability cannot be equated with preserving a contour at any cost.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Atomic Heart — Managed Network and Interpretation Conflict
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Collective 2.0 promises the liberation of humans by combining with machines, but hidden combat functions and competing media turn the aid infrastructure into a contour of mass control and destruction.
 
@@ -29,6 +29,8 @@ H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
 A[charles] <> H[p3][messages] -> MATCH?(H[p3]) = UNKNOWN
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
+H[sechenov] -> +D[collective] -> ~Civ[soviet]
+Civ[soviet]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,17 +49,29 @@ C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
 - `C(H[sechenov])` — creates and directs infrastructure capable of massively changing the living conditions of people and the actions of machines.
 - `C(A[charles])` — via polymer, P-3 and network functions affects media and control circuits at the scale of the Collective launch.
 
+## Civilizations
+
+- `Civ[soviet]` depends on robotics, polymers, and the Collective network. Centralized control attempts to cause `~Civ[soviet]` through neural links, but KHRAZ and individual robots do not become a collective `Civ.U`; an infrastructure failure is not identical to the death of every participant.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[soviet]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The digital network controls the natural world through bodies, robots and infrastructure. Its scale does not reveal the goals of the carriers.
 
-**→ Key question 2:** contact with multiple media requires trace verification and the ability to deny trust. Convincing speech is not access to someone else’s understanding.
+**→ Key question 2:** Contact with multiple carriers requires examining traces and retaining the ability to refuse trust. Persuasive speech is not access to another's understanding. Charles's messages and actions within the Collective change `H[p3].U` without direct access to another's understanding.
 
 **→ Key question 3:** The latent possibility of violence within the civil system destroys resilience. Independent control, the right to disconnect and the prohibition to turn connected people into managed objects are needed.
 
-**→ Key question 4:** Charles' messages and actions in the Collective change `H[p3].U` without direct access to someone else's understanding.
+**→ Key question 4:** Charles's digital carrier is distinct from the network infrastructure and human bodies through which he acts.
 
-**→ Key question 5:** Charles' digital media is different from the network infrastructure and human bodies through which it operates.
+**→ Key question 5:** The world offers no separate model of loops or rollback: accidents, deaths, and experienced changes to carriers are irreversible even when digital infrastructure restores control.
+
+**→ Key question 6:** `Civ[soviet]` depends on a shared network and robotics; a failure or change of control changes the civilization but proves neither its complete disappearance nor the emergence of a collective `Civ.U`.
+
+**→ Key question 7:** Biological humans, neural interfaces, and machines define `Basis[biological,technological]`; centralized automation expands capabilities but, without preserving carrier autonomy, leads to destructive dependence.
 
 ## Open questions
 

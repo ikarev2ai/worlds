@@ -1,6 +1,6 @@
 # Borderlands (1–3) — Eridian footprints and Warehouse fight
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Corporations, sirens, Warehouse seekers and machines battle for the ancient footprints of Pandora. Access to foreign power does not reveal its purpose and does not justify the submission of the carriers.
 
@@ -8,9 +8,9 @@ Corporations, sirens, Warehouse seekers and machines battle for the ancient foot
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.19 | First Storage, Angel and Destroyer |
-| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.19 | Handsome Jack, Angel and Warrior |
-| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.19 | Twins of Calypso and the Great Warehouse |
+| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.22 | First Storage, Angel and Destroyer |
+| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.22 | Handsome Jack, Angel and Warrior |
+| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.22 | Twins of Calypso and the Great Warehouse |
 
 ## Main part
 
@@ -30,6 +30,11 @@ C(H[jack]) -> W/O[Hyperion] <> H[angel] -> ~H[angel] + !V
 C(H[calypso]) -> H/E[followers] <> V -> ~V + !V
 H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
+!Civ[eridian] -> +O[vaults]
+O[vaults] -> ~Civ[pandora]
+Civ[eridian]/Basis[biological,technological]
+Civ[corporate]/Basis[biological,technological]
+Civ[pandora]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,17 +52,29 @@ Calypso and other carriers of `C` can receive the status `G` in the cults of fol
 
 `C(H[jack])`, `C(H[calypso])` and `C(H[lilith])` are realized through corporations, siren forces, Warehouses and mass circuits that change the conditions of life of entire planets.
 
+## Civilizations
+
+- `Civ[eridian]` has disappeared, leaving the Vaults and technology behind; Pandora's corporations and local societies form the new `Civ[corporate]` and `Civ[pandora]`. Conflict over ancient traces causes wars and `~Civ` without restoring the artifact creators' understandings.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[eridian]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[corporate]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[pandora]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Ancient objects guide the development of civilizations and wars, preserving the consequences regardless of the disappearance of the creators.
 
-**→ Key question 2:** Trust between people, sirens and `A` is built through actions. Forcing the carrier to act as a conductor destroys the circuit.
+**→ Key question 2:** Trust among humans, Sirens, and `A` is built through actions; coercing a carrier into the role of a conduit destroys the contour. Eridian records and interactions with Claptrap change understanding through traces.
 
 **→ Key question 3:** Salvation through absolute control and appropriation of alien power reproduces destruction. Sustainability requires carrier autonomy and limited access to the planetary `C`.
 
-**→ Key question 4:** Eridian records and interactions with Zheleziaka alter comprehension through traces.
+**→ Key question 4:** Mass-producing robots does not prove shared `U`, and destroying a body is not identical to `!A`.
 
-**→ Key question 5:** Mass production of robots does not prove total `U`, and body destruction is not identical `!A`.
+**→ Key question 5:** Gameplay respawning and reopening the Vaults do not roll back world history: the disappearance of `Civ[eridian]`, wars, and carrier deaths retain irreversible consequences.
+
+**→ Key question 6:** Ancient `Civ[eridian]` survives only in traces, while Pandora's corporations and societies form new networks; using others' artifacts restores neither the previous civilization nor its creators' understandings.
+
+**→ Key question 7:** All major societies have `Basis[biological,technological]`; the future is determined not by the scale of ancient technology, but by whether new carriers prevent the cycle of war and destruction from repeating.
 
 ## Open questions
 

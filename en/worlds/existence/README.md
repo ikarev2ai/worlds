@@ -1,6 +1,6 @@
 # Existence (David Brin) — Invitation through an Alien Trail
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humanity receives an invitation from alien artifacts to “Join Us” and must verify its consequences without knowing the intentions of the senders or having access to their understanding.
 
@@ -25,6 +25,10 @@ E[alien] -> +W/O[crystal] -> H[livingstone] <> O[join_us]
 +W/O[pan_cache] -> H[bin] <> O[warning,demons]
 H[povlov] <> H[posse][infosphere,L] -> ~H.U + ~W
 E[alien] <> H[artifacts,messages]
+(Civ[alien]) = UNKNOWN
+W/O[crystal] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+(Civ[alien]/Basis[biological,technological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -42,17 +46,29 @@ Alien sources may receive statuses `G` or demons in human descriptions because o
 
 `C(E[alien])` — Unknown creators of artifacts are able to change the development of earthly civilization and the capabilities of many carriers through instructions and technologies. Their origin, mechanism and intentions remain open. The `C` scale does not confirm a good or evil goal.
 
+## Civilizations
+
+- `Civ[earth]` receives contradictory alien instructions and tests them through a distributed infosphere. The existence of `Civ[alien]` is inferred only from artifacts and remains `UNKNOWN`; adopting the technologies may cause `~Civ[earth]` or `!Civ[earth]` without revealing the source's intentions.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]`, the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** interstellar contact is possible through transferred objects without direct presence `E`; The artifact becomes an impact on technology and culture `W`.
 
-**→ Key question 2:** A distributed group of people is able to check tracks in different ways, but the number of participants does not create an external meter `U`; Consent requires new message contours of inconsistencies.
+**→ Key question 2:** A distributed group of humans can test traces in different ways, but the number of participants does not create an external measure of `U`; agreement requires new contours for communicating mismatches. Artifacts and messages in the infosphere change understanding without direct contact with the source.
 
 **→ Key question 3:** Adopting an unknown `C` before checking the consequences could destroy civilization. Sustainable contact requires reversible testing and preservation of independent solution carriers.
 
-**→ Key question 4:** Artifacts and messages in the infosphere change understanding without direct contact with the source.
+**→ Key question 4:** The crystal's contents may be an autonomous `A`, a trace of the sender, or a program without `U`.
 
-**→ Key question 5:** The contents of the crystal can be independent `A`, followed by the sender or a program without `U`.
+**→ Key question 5:** Receiving alien instructions creates neither foreknowledge nor reversibility; testing artifacts and the consequences of adopting technologies unfold irreversibly in time.
+
+**→ Key question 6:** `Civ[earth]` may change or disappear after adopting foreign instructions, while the existence of `Civ[alien]` is inferred only from artifacts and remains `UNKNOWN`; traces do not prove continuity between the parties.
+
+**→ Key question 7:** Earth's `Basis[biological,technological]` can be restructured through foreign technology, but without testing the consequences this may destroy civilization; the source's foundations remain `UNKNOWN`.
 
 ## Open questions
 

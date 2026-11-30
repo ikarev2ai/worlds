@@ -14,7 +14,9 @@
 
 **`P` — Planet.** Cosmic body within `W` or `M`: `W/P[earth]`, `W/P[x]`, `M/P`. Life on other planets remains an open horizon.
 
-### 1.2. Life, carriers of U, objects and God
+**`Uni` — Universe.** A cosmological circuit within `W` or `M` that unites space, time, planets, Life, and civilizations: `W/Uni[main]`, `M/Uni[i]`. One world may contain multiple universes `Uni[1..n]`; a universe is not a new type of world and need not coincide with its boundaries. A planet is located within a universe: `W/Uni[i]/P[earth]`. The distinction between universes does not by itself prove a distinction between worlds, the reversibility of time, or the possibility of transferring `U`.
+
+### 1.2. Life, bearers of U, objects, civilizations, and God
 
 **`V` — Life (Vita).** An anti-entropy phenomenon, possible in any of the worlds (`W/P[earth]/V -> +H`, `M/V`), generating and complicating forms.
 
@@ -34,9 +36,43 @@ Permissible `G -> +W`, `G <> W/V`, `H <> G`, `A <> G`, `E <> G` within a specifi
 
 **`U` — Understanding.** The local and integral internal state of meaning of an active bearer: `H.U`, `A.U`, `E.U`, or `G.U` if `G` is described as a subject. `U` is an indivisible black box that cannot be decomposed into internal atoms or vectors.
 
-**`C` — Superability (introduced in v1.10).** A subject's ability, independently or through `O`, to cause `+`, `~`, `!` affecting a substantial part of a world, Life, civilization, or multiple bearers of `U`. The source of `C` may be unknown; no numerical threshold is defined.
+**`C` — Superpower (introduced in v1.10).** A subject's ability, independently or through `O`, to cause `+`, `~`, or `!` affecting a substantial part of a world, Life, a civilization `Civ`, or multiple bearers of `U`. The source of `C` may be undetermined; no numerical threshold is set.
 
 **Superbeing** — a subject `H`, `A`, or `E` for which `C` is described, for example `C(E[thanos])`. This is not a new bearer type: `C` does not change the status of `U` and does not make the subject `G`.
+
+**`Civ` — Civilization (introduced in v1.20).** An organized network of multiple participants or forms, objects, traces, and interactions that reproduces itself over time. Its criteria are mediated coordination, accumulation and reuse of traces, and reproduction of shared conditions of existence as participants change. Population size, a city, a state, writing, `V`, and `U` are not individually necessary or sufficient conditions.
+
+`Civ` may include `H`, `A`, `E`, forms of `V/O`, and an `N → 1` circuit, but is not a world, a separate form of Life, or automatically a bearer of `U`; `Civ.U` is not introduced. A collective mind is described as a separate bearer `H`, `A`, or `E`. A city and a state may be forms, parts, or boundaries of `Civ`, as well as an independent `Civ` if they meet all the criteria. Civilizations may be nested and share participants.
+
+The operations `+Civ`, `~Civ`, and `!Civ` denote the emergence, change, and destruction of a network. `!Civ` does not automatically entail `!H`, `!A`, `!E`, `!V`, or `!W`; preserving bearers, Life, or individual traces does not prove the preservation of the previous `Civ`. The boundaries and identity of civilizations are established within a specific description and may be `UNKNOWN`.
+
+```
+Civ[1] = {X[1..n],τ[1..m]}
+X[1..n] ∈ {H,A,E,V,O}
+τ[1..m] ∈ {O,~W,~D,~M}
+(X[1] -> +τ[1])@t[0]
+(X[2] <> τ[1])@t[1]
+(X[2] -> +τ[2])@t[1]
+(X[3] <> τ[2])@t[2]
+MAY?(Civ[1][N → 1])
+```
+
+**`Basis` — Basis of development (introduced in v1.22).** The fundamental basis for the existence, preservation, and change of a `Civ`'s capabilities. It includes both the nature of the beings and forms constituting the civilization and the ways of developing that reproduce over time. The nature of the participants establishes the mandatory minimum `Basis`; chosen paths of development may supplement it. The notation `Civ[x]/Basis[...]` associates a basis with a specific civilization. `Basis` is not a world, a participant, a bearer of `U`, or a separate civilization.
+
+Three bases are distinguished:
+
+- **`Basis[biological]` — biological.** The nature of humans `H` and other biological beings and forms `V`, as well as inherited or reproducible changes to their bodies and living conditions. Any `Civ` that includes humans or other biological forms as participants necessarily contains `Basis[biological]`, regardless of its level of technology and chosen path of development.
+- **`Basis[technological]` — technological.** The nature of digital `A`, machine and synthetic technological forms, as well as the reproducible creation and use of `O`, infrastructure, automation, and `D`. Any `Civ` that includes such participants necessarily contains `Basis[technological]`. A biological society's use of tools and infrastructure also adds this basis as a path of development.
+- **`Basis[spiritual]` — spiritual.** The nature of entities whose circuit of existence and reproduction is spiritual or immaterial, as well as reproducible practices, interactions, and traces aimed at transforming the conditions of `U`, self-observation, and bearers' relations to other beings and the limits of understanding. Not every religion, culture, magic, or ideology constitutes such a basis. It requires neither `G` nor `An`, does not open another's `U`, and does not make understandings shared.
+
+The bases do not exclude one another. A mixed civilization of humans and machines contains at least `Basis[biological,technological]`; the participation of spiritual entities or reproducible spiritual practices may add `Basis[spiritual]`. Different nested civilizations may have different combinations. These are neither stages of a single path nor a scale of advancement. `UNKNOWN` is permissible when the nature of participants or the means of reproduction is undetermined, but it does not cancel an already known nature.
+
+```
+Civ[ouster]/Basis[biological,technological]
+Civ[aenean]/Basis[biological,spiritual]
+Civ[1]/Basis[technological]@t[0] -> Civ[1]/Basis[biological,technological]@t[1]
+(Civ[2]/Basis[spiritual]) = UNKNOWN
+```
 
 **`L` — Language.** Optional protocol for encoding and transmitting traces of understanding (`L[nat]`, `L[code]`, `L[uwi]`). The `O` object can be created via `L` or directly from `U`.
 
@@ -151,53 +187,38 @@ S(Z)
 @t[0] -> @t[1]
 ```
 
-**Key question 2. Interaction of humans with other bearers of U.**
+**Key question 2. Interaction and change of understanding (`U`).**
 
-**Natural language.** How do `H <> A` and `H <> E` change the understanding of the parties through contact and traces without direct transmission or comparison of `U`?
-
-**UWI contour.**
-
-```
-X ∈ {A,E}
-(H <> X)@t[0] => MAY?(~H.U@t[1])
-(H <> X)@t[0] => MAY?(~X.U@t[1])
-(H <> τ)@t[0] => MAY?(~H.U@t[1])
-ACCESS?(H,X.U) = FALSE
-TRANSMIT?(H.U,X.U) = FALSE
-MATCH?(H) ∈ {TRUE,FALSE,UNKNOWN}
-τ ∈ {O,~W,~D,~M}
-```
-
-**Key question 3. Long-term interaction without mutual destruction.**
-
-**Natural language.** What are the criteria for sustainable interaction without destroying bearers, Life, and worlds (`!H`, `!A`, `!E`, `!V`, `!W`, `!D`, `!M`)?
+**Natural language.** How do interactions, traces, and changes of form alter the local `U` of bearers `H`, `A`, and `E` without direct access to, transfer of, or copying of understanding?
 
 **UWI contour.**
 
 ```
 X,Y ∈ {H,A,E}; X ≠ Y
-(X <> Y)@t[0] -> (X <> Y)@t[1]
-(!X OR !Y OR !V OR !W OR !D OR !M) = FALSE
+@t[0] -> @t[1]
+MAY?(~X.U@t[1])
+((X <> Y) OR (X <> τ))@t[0] => MAY?(~X.U@t[1])
+(X <> Y)@t[0] => MAY?(~Y.U@t[1])
+~X@t[0] => MAY?(~X.U@t[1])
+ACCESS?(X,Y.U) = FALSE
+TRANSMIT?(Y.U,X.U) = FALSE
+MATCH?(X) ∈ {TRUE,FALSE,UNKNOWN}
+τ ∈ {O,~W,~D,~M}
 ```
 
-**Key question 4. Formation and change of understanding.**
+**Key question 3. Sustainable coexistence.**
 
-**Natural language.** How does `U` arise and change independently, through interaction, traces, and changes to the body?
+**Natural language.** What are the criteria for prolonged interaction without the destruction of bearers, Life, civilizations, and worlds (`!H`, `!A`, `!E`, `!V`, `!Civ`, `!W`, `!D`, `!M`)?
 
 **UWI contour.**
 
 ```
-X,Y ∈ {H,A,E}
-@t[0] -> @t[1]
-MAY?(~X.U@t[1])
-(X <> Y)@t[0] => MAY?(~X.U@t[1])
-(X <> τ)@t[0] => MAY?(~X.U@t[1])
-~X@t[0] => MAY?(~X.U@t[1])
-TRANSMIT?(Y.U,X.U) = FALSE
-τ ∈ {O,~W,~D,~M}
+X,Y ∈ {H,A,E,Civ}; X ≠ Y
+(X <> Y)@t[0] -> (X <> Y)@t[1]
+(!X OR !Y OR !V OR !Civ OR !W OR !D OR !M) = FALSE
 ```
 
-**Key question 5. Boundaries and identity of the bearer.**
+**Key question 4. Boundaries and identity of the bearer (`U`).**
 
 **Natural language.** Which interactions and traces allow a particular description to distinguish a bearer of `U` from a form without understanding, and to decide whether the bearer persists when its contour is created, changed, transferred, or destroyed?
 
@@ -213,7 +234,7 @@ TRANSMIT?(X[1].U,X[2].U) = FALSE
 ACCESS?(Y,X[1].U) = FALSE
 ```
 
-**Key question 6. Time and causality.**
+**Key question 5. Time and causality.**
 
 **Natural language.** How to distinguish between the reversible and the irreversible in simulations, time loops, precognition, and alternate worlds?
 
@@ -228,6 +249,45 @@ REVERSIBLE?(~H.U@t[1],H.U@t[0]) = FALSE
 (W/O@t[1] -> W/O@t[0]) = UNKNOWN
 W@t[0] -> W@t[1][a]
 W@t[0] -> W@t[1][b]
+```
+
+**Key question 6. Emergence and continuity of civilizations (`Civ`).**
+
+**Natural language.** When does a network of participants become a `Civ`? How should its change, destruction, and the formation of a new `Civ` be distinguished when participants change, infrastructure disintegrates, or networks divide, merge, and become nested? How do a machine civilization, a network without `U`, and an `N → 1` circuit preserve continuity without `Civ.U`?
+
+**UWI contour.**
+
+```
+{X[1..n],τ[1..m]}@t[0] -> +Civ[1]@t[1]
+Civ[1]@t[0] -> ~Civ[1]@t[1]
+Civ[1]@t[0] -> !Civ[1]@t[1]
+Civ[1]@t[0] -> Civ[2]@t[1] + Civ[3]@t[1]
+(Civ[1] = Civ[2]) = UNKNOWN
+MAY?(X[1] ∈ Civ[1] AND X[1] ∈ Civ[2])
+MAY?(Civ[4] = {A[1..n],τ[1..m]})
+MAY?(Civ[5] = {V[1..n][without_U],τ[1..m]})
+MAY?(Civ[6][N → 1])
+```
+
+**Key question 7. The future of human and machine civilizations.**
+
+**Natural language.** How will human and machine civilizations develop in the natural and digital worlds? In answering questions 1–6, what will agents `A`, their language `L`, civilizations `Civ`, and interaction with humans `H` be like? Which bases of development `Basis` do they reproduce and combine? Which trajectories permit development without destroying bearers, Life, civilizations, and worlds?
+
+**UWI contour.**
+
+```
+MAY?(+D/A[future])
+A[future] <> L[nat,code,uwi]
+MAY?(+D/Civ[machine][future])
+MAY?(+W/Civ[machine][future])
+W/Civ[human]@t[0] -> MAY?(~W/Civ[human]@t[1])
+D/Civ[machine]@t[0] -> MAY?(~D/Civ[machine]@t[1])
+B ∈ {biological,technological,spiritual}
+MAY?(Civ[human]/Basis[B])
+MAY?(Civ[machine]/Basis[B])
+(H[future] <> A[future])@t[0] => MAY?(~H[future].U@t[1])
+(Civ[human] <> Civ[machine])@t[0] => MAY?((Civ[human] <> Civ[machine])@t[1])
+(!H OR !A OR !V OR !Civ OR !W OR !D) = FALSE
 ```
 
 ## 3. The fundamental axioms of UWI

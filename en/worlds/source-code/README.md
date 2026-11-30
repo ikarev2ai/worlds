@@ -1,6 +1,6 @@
 # Source Code — repeatable simulation and new branch
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Colter Stevens repeatedly enters the reconstructed eight minutes of a train passenger's life, but discovers within the repeatable circuit a distinct branch of the world, not just a record of the past.
 
@@ -33,6 +33,9 @@ H[goodwin] -> !H[stevens][life_support]
 H[stevens][fentress]@W[alternate]
 W/O[message]@W[alternate] -> ~H[goodwin][alternate].U
 REVERSIBLE?(W[alternate]@t[1],W@t[0]) = FALSE
+S(W)[source_code]@t[0] -> +W[source_branch]@t[1] -> +Civ[source_branch]
+Civ[earth]/Basis[biological,technological]
+Civ[source_branch]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -50,17 +53,29 @@ REVERSIBLE?(W[alternate]@t[1],W@t[0]) = FALSE
 
 `C(H[stevens])` — Through Source Code, Stevens acts within the reconstructed past and creates the conditions for the continuation of the alternative branch. The ability depends on `D/O` and does not make it available to operators.
 
+## Civilizations
+
+- `Civ[earth]` uses the Source Code program to prevent a terrorist attack, while a stable alternative branch may develop its own `Civ[source_branch]`. The repeatable train reconstructions are not a civilization in themselves; preserving Stevens's experience does not roll back the original world.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[source_branch]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** digital circuit connects the laboratory, train reconstruction and alternative branch `W`; The message becomes a trail between the states of the world.
 
+**→ Key question 2:** Repeated interactions change Stevens through experienced events, while transferring a body or memory is not a transfer of `U`.
+
 **→ Key question 3:** Preventing a second explosion requires preserving the host and giving it the right to complete the suffering. Using Stevens as a resource without consent creates a separate conflict.
 
-**→ Key question 4:** Repeated interactions change Stevens through experience, and body or memory transfer is not `U`. transmission.
+**→ Key question 4:** Stevens in Fentress's body does not prove identity between the two carriers; the new branch contains its own Goodwin and passengers, not restored copies of their `U` from the original world.
 
-**→ Key question 5:** Stevens in Fentress' body does not prove the identity of two carriers; The new branch contains its own Goodwin and passengers, not restored copies of them. `U` from the original world.
+**→ Key question 5:** Resetting the session, preserving memory, and the emergence of a branch distinguish reversible reconstruction from irreversible base time.
 
-**→ Key question 6:** session reset, memory retention, and branch appearance distinguish between reversible reconstruction and irreversible baseline time.
+**→ Key question 6:** `Civ[earth]` uses the program to prevent a terrorist attack, while a stable alternative branch may develop `Civ[source_branch]`; the repeatable train reconstructions are not a civilization in themselves.
+
+**→ Key question 7:** Both human branches retain `Basis[biological,technological]`; technical repetition of the scenario expands the possibilities for rescue but undoes neither the original world's irreversibility nor Stevens's experienced history.
 
 ## Open questions
 

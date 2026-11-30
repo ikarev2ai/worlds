@@ -1,6 +1,6 @@
 # Radar (Okko series) — mediators in the human body
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Aliens connect to residents of Radiogorsk and use their bodies to transmit coordinates of the Earth. Children find the frequency of liberation, but the final Ark shows that the destruction of the local circuit does not complete the invasion.
 
@@ -38,6 +38,10 @@ H[1..n] -> !W/O[scout_ship]
 E[ark]@W/P[earth]@t[final]
 (W/P[earth]@t[1]) = UNKNOWN
 REVERSIBLE?(~H[1..n].U@t[1],H[1..n].U@t[0]) = FALSE
+E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
+(Civ[earth]@t[1]) = UNKNOWN
+Civ[earth]/Basis[biological,technological]
+Civ[path]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -55,17 +59,29 @@ The way — is the collective principle and ultimate goal of the aliens, but the
 
 `C(E[mediator])` — Intermediaries connect to the human nervous system, use the infrastructure of the planet and call the Ark. The ability controls the body, but does not copy or measure the `U` of the carrier.
 
+## Civilizations
+
+- `Civ[earth]` and the distant `Civ[path]` are connected through intermediaries, the radar, and the coordinate signal. Seizure of urban institutions causes local `~Civ[earth]`, while destroying the scouts does not prevent the Ark's arrival or prove `!Civ[path]`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[path]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** radar turns local contact into a signal for the interplanetary circuit. The technical trace connects the Earth with a distant civilization.
 
-**→ Key question 2:** Children build resistance through trust and verifiable footprints, while aliens substitute consent for body control. Contact without freedom of parties is not sustainable coexistence.
+**→ Key question 2:** The children build resistance through trust and verifiable traces, while the aliens replace consent with bodily control. Contact without freedom for either party does not form sustainable coexistence. Photographs, rumors, the cassette, and direct contact change the heroes' understanding through traces; using bodily memory is not a transfer of `U`.
 
 **→ Key question 3:** Killing the possessed destroys both the person and the intermediary, so infrasound is the best strategy: it breaks the coercion without mass `!H`.
 
-**→ Key question 4:** Photos, rumors, tapes and direct contact change the understanding of the characters through traces; The use of body memory is not a transfer of `U`.
+**→ Key question 4:** A possessed human and an intermediary form `1 → N` within one form, not one hybrid carrier; liberation restores the human's autonomous contour.
 
-**→ Key question 5:** The possessed person and the mediator form `1 → N` in one form, rather than one mixed medium. Liberation restores the independent contour of man.
+**→ Key question 5:** The signals and the Ark's arrival create no rollback of time; seizure of institutions and the scouts' deaths retain irreversible consequences.
+
+**→ Key question 6:** `Civ[earth]` and `Civ[path]` are connected through intermediaries and the radar; local seizure changes Earth's network, while destroying the scouts does not prove destruction of the distant civilization.
+
+**→ Key question 7:** Both sides have `Basis[biological,technological]`; the future of contact depends on examining signals and stakes, not only on the technical possibility of coordination.
 
 ## Open questions
 

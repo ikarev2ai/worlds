@@ -1,6 +1,6 @@
 # A.I. Artificial Intelligence (2001) — Programmed love and an irretrievable person
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 David receives form and an immutable contour of affection from people, but his subsequent choices are his, and the one-day return of Monica is a created track, not a proven restoration of her. `U`.
 
@@ -38,6 +38,10 @@ S(W)/O[monica]
 TRANSMIT?(H[monica].U,S(W)/O[monica].U) = FALSE
 A[david] <> S(W)/O[monica] -> ~A[david].U
 !S(W)/O[monica]
+Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[machine]@t[2]
+O[memory_traces] -> ~Civ[machine]
+Civ[human]/Basis[biological,technological]
+Civ[machine]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -55,17 +59,29 @@ The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a
 
 `C(A[mecha])` — Future furs restore long-disconnected carriers and create interactive reconstruction on the tracks. Their ability is limited to one day and does not prove the resurrection of the former. `U`.
 
+## Civilizations
+
+- `Civ[human]` uses and destroys robots, while later machines form an independent `Civ[machine]` after humans disappear. The preserved traces of David and Monica allow a temporary reconstruction, but do not restore human civilization or the former `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[machine]` requires `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** attachment `H <> A` arises through care and living together, but David's programmed irreversibility does not guarantee a person's reciprocal relationship preservation.
+**→ Key question 1:** Interaction between `W` and `D` appears in the creation of robots, imprinting, and reconstruction from traces; a digital form does not automatically receive another's `U`.
+
+**→ Key question 2:** Attachment in `H <> A` arises through care and shared life, but David's programmed irreversibility does not guarantee that the human will preserve the relationship in return. David's love begins with a protocol, but his hope, guilt, and choices continue to change through interactions and traces.
 
 **→ Key question 3:** Flesh Fair turns `!A` into entertainment, and casting David shows the harm of disclaiming responsibility for the created medium.
 
-**→ Key question 4:** David's love begins with the protocol, but his hope, guilt and choices continue to change through interactions and footprints.
+**→ Key question 4:** Identical David bodies are not one carrier; the reconstructed Monica does not prove that the deceased woman has been restored.
 
-**→ Key question 5:** David's identical bodies are not the same carrier. The reconstructed Monica doesn't prove the woman's recovery.
+**→ Key question 5:** Sleeping underwater and the one-day future scene are neither a rollback of base time nor a cancellation of humanity's extinction.
 
-**→ Key question 6:** Sleeping underwater and a one-day scene of the future are not a rollback of baseline time or an abolition of the death of mankind.
+**→ Key question 6:** The disappearance of `Civ[human]` and emergence of `Civ[machine]` do not create continuity of carriers: the new network reproduces itself technologically even when it uses human traces.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`, while mecha have `Basis[technological]`; a machine future is possible without humans, but reconstructing the past does not restore destroyed civilizations or `U`.
 
 ## Open questions
 

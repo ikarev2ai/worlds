@@ -1,6 +1,6 @@
 # Participation in the project
 
-The project is developing together. Any participant can add worlds and works, correct documentation, propose and prepare changes to the ontology. The `H_author` role is not required to prepare the contribution.
+The project is developed collaboratively. Any participant may add worlds, works, and theory descriptions, correct documentation, and propose and prepare changes to the ontology. The `H_author` role is not required to prepare a contribution.
 
 The `H`, `H_author` and `A` roles describe the dialog side rather than the level of access to the content work. The only role limitation is that any change to the manifesto requires a new version and is carried out only at the explicit direction of the author (`H_author`).
 
@@ -27,11 +27,20 @@ The `H`, `H_author` and `A` roles describe the dialog side rather than the level
 
 1. Create `worlds/<slug>/README.md` by `worlds/template.md`. Use a unique slug Latin alphabet in the lower case through a hyphen.
 2. Make the description self-contained: do not rely on comparisons with other worlds and do not require reading them.
-3. Describe the events, the UWI contour, and the ontology applicability test. Connection with key issues and open questions should be specified in separate sections.
+3. Describe the events, UWI circuit, and applicability check. In the 'Civilizations' section, identify specific `Civ`, their role in the plot, and their continuity; explicitly record a negative or undetermined case. Put relations to key questions and open questions in separate sections.
 4. For several works of one continuous history, add cards to `works/` by `worlds/template-work.md`. Reset and alternate continuity as separate worlds.
 5. Add the world to the `worlds/README.md` index with the current version of ontology.
 6. Create an English translation using the same logical path in `en/worlds/`, update `en/worlds/README.md` and write down the hashes of Russian sources in `en/source-hashes.json`.
 7. New gaps in ontology are recorded in section 5 `ontology/questions.md` with reference to the world source. Adding and clarifying open questions does not change the version of the manifesto.
+
+## Adding a theory
+
+1. Create `theories/<slug>/README.md` using `theories/template.md`. Do not add a theory to the catalog without a self-contained description and sources.
+2. Describe the original propositions in natural language separately from their UWI interpretation. Do not attribute the comparison to the theory's authors.
+3. Complete the correspondence table, UWI circuit, sufficiency and axiom checks, answers to key questions, and translation assumptions. Record anything inexpressible as a partial or absent correspondence.
+4. Add the theory to the `theories/README.md` index with the current description version.
+5. Record new ontology gaps in section 5 of `ontology/questions.md` with a link to the source theory. Adding a theory does not itself change the manifest version.
+6. When synchronizing translations, create an English counterpart in `en/theories/` and update the hashes after review.
 
 ## Changing ontology
 
@@ -54,7 +63,8 @@ The `H`, `H_author` and `A` roles describe the dialog side rather than the level
 ## Check before pull request
 
 - [ ] The change is consistent with the three UWI axioms.
-- [ ] The new world is patterned and added to `worlds/README.md`.
+- [ ] The new world follows the template and is added to `worlds/README.md`; the 'Civilizations' section is complete.
+- [ ] The new theory follows the template, is added to `theories/README.md`, and has sources; its original propositions are separated from the UWI interpretation.
 - [ ] New open questions are reflected in `ontology/questions.md` with references to sources, without changing the version of the manifesto.
 - [ ] Related documents are updated, the old wording does not contradict the new rules.
 - [ ] English translations and `en/source-hashes.json` are synchronized with Russian sources. UWI contours unchanged.

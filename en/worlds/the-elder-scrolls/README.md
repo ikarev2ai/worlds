@@ -1,6 +1,6 @@
 # The Elder Scrolls — Sleeper's Sleep and Reversible Errors
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 World, which is a dream (simulation): its inhabitants can realize it from the inside, the player on the outside makes reversible mistakes for the sake of irreversible understanding, and Numidium branches time itself.
 
@@ -8,8 +8,8 @@ World, which is a dream (simulation): its inhabitants can realize it from the in
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.19 | Numidium and the Dragon Rupture |
-| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.19 | CHIM, Lorhan's heart and player kickbacks |
+| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.22 | Numidium and the Dragon Rupture |
+| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.22 | CHIM, Lorhan's heart and player kickbacks |
 
 ## Main part
 
@@ -30,6 +30,10 @@ REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
 E <> M/O[heart] -> C(E) + ~E.U
 M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
+Civ[empire]@t[0] -> Civ[empire]@t[1][a]
+Civ[empire]@t[0] -> Civ[empire]@t[1][b]
+Civ[empire]/Basis[biological,technological]
+(Civ[empire]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -50,19 +54,29 @@ The dead Lorhan and the inhabitants of the Tribunal are given the status `G` in 
 - `C(E[dagothur])` — Dagot Ur uses the same source for large-scale effects on carriers and the environment.
 - `C(E[vivec])` — combines influence on the world with awareness of its simulated nature. `C` and CHIM describe different properties and are not identified.
 
+## Civilizations
+
+- `Civ[empire]`, provincial societies, and the Aldmeri Dominion are connected by religion, magic, and written traces. The Dragon Break permits incompatible histories of `Civ` within one event; the identity of their previous and subsequent states remains a matter for the description.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[empire]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** sleep or simulation allows both the inner contour of the inhabitant and the outer contour of the player; Their attitude towards reversibility differs.
 
-**→ Key question 2:** contact with the divine description occurs through artifacts and traces. It changes `E.U` and the capabilities of the carrier without opening `G.U` to objective observation.
+**→ Key question 2:** Contact with a divine description occurs through artifacts and traces; it changes `E.U` and a carrier's capabilities without opening `G.U` to objective observation. CHIM and recognizing the simulation's error change understanding through realization and lived experience.
 
 **→ Key question 3:** The acquisition of `C` through murder remains `!V`; . The divine status does not make the destruction of the carrier a stable basis of interaction.
 
-**→ Key question 4:** CHIM and the way out of the simulation error change understanding through awareness and experience.
+**→ Key question 4:** Vivec remains `E` even with divine status; recognizing the simulation does not make him `G`.
 
-**→ Key question 5:** Vivec remains `E` even under divine status. Awareness of the simulation does not make it `G`.
+**→ Key question 5:** Reloading and the Dragon Break distinguish rollback of `S(M)` from branching of base time.
 
-**→ Key question 6:** Dragon Loading and Rupture distinguish between retrace `S(M)` and branch base time.
+**→ Key question 6:** `Civ[empire]` and provincial societies persist through religion, magic, and written traces; the Dragon Break permits incompatible histories without automatically identifying previous and subsequent states.
+
+**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while a single spiritual path remains `UNKNOWN`; magical complexity defines no sustainable future without preserving carriers.
 
 ## Open questions
 

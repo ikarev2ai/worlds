@@ -1,6 +1,6 @@
 # Ghostbusters (1984 film) — Technological contact with ghosts
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Scientists are creating technology to detect and retain ghosts, but devices only record traces of their presence. Obsession, capture and closure of the Goser crossing do not provide an external dimension of the understanding or identity of the carriers.
 
@@ -37,6 +37,10 @@ W/O[shandor_building] -> M[gozer] <> W
 G[gozer] <> H[team] -> ~G[gozer][stay_puft]
 H[team] -> !W/O[gate]
 (!G[gozer]) = UNKNOWN
+Civ[earth] <> E[ghost][1..n]
+(Civ[ghost]) = UNKNOWN
+Civ[earth]/Basis[biological,technological]
+(Civ[ghost]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -54,17 +58,29 @@ Goser is described as subjective `G[gozer]`: he is worshipped, he enters into co
 
 — none. Proton packets and traps affect individual manifestations, and closing the transition is a joint technological operation of people to prevent mass destruction. It does not require the attribution of `C` to an individual hunter. The goser is described by `G`, to which `C` does not apply.
 
+## Civilizations
+
+- New York is an urban part of `Civ[earth]`, not automatically a separate civilization. Ghosts and artifacts preserve traces of past carriers but do not by themselves form `Civ[ghost]`; Gozer's actions affect the city without establishing a civilization of its followers.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[ghost]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** `W` and `M[gozer]` are connected through the transition building, possessed bodies, manifestations of entities and technological objects. Breaking the transition stops a particular circuit without rolling back events.
 
-**→ Key question 2:** contact `H <> E` occurs through speech, actions, bodies and instrument tracks. Registration of an entity and the ability to influence it do not give access to its understanding.
+**→ Key question 2:** `H <> E` contact occurs through speech, actions, bodies, and instrumental traces. Registering an entity and being able to affect it do not provide access to its understanding. Investigating paranormal traces and shared practice change the Ghostbusters' understanding. Instruments create accessible traces for new `<>`, rather than transmitting the ghosts' ready-made understanding.
 
 **→ Key question 3:** Retaining dangerous entities requires not only technical capacity, but also secure access rules, control and emergency procedures. Disabling storage by an external solution shows how localizing a threat without agreed liability replicates it on a larger scale.
 
-**→ Key question 4:** The study of paranormal tracks and collaborative practice change the understanding of hunters. Devices create accessible traces for new `<>`, rather than convey ready-made apprehension of ghosts.
+**→ Key question 4:** A postmortem form, a possessed body, and containment in a trap do not respectively prove continuation of the former human, replacement of their carrier, or destruction of the entity. These states require separate descriptions of form, contour, and available interactions.
 
-**→ Key question 5:** The postmortem form, the possessed body and the retention in the trap do not prove, respectively, the continuation of the former person, the replacement of his carrier or the destruction of the essence. These states require a separate description of the shape, contour, and available interactions.
+**→ Key question 5:** Ghostly traces and Gozer's return do not roll back base time; building destruction, death, and experienced events retain their consequences.
+
+**→ Key question 6:** New York remains part of `Civ[earth]`, while ghosts by themselves do not form `Civ[ghost]`; artifacts and cults preserve traces without a demonstrated self-reproducing network.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`; contact with spiritual entities requires investigating their nature and stakes, but does not automatically change the foundation of humanity's future.
 
 ## Open questions
 

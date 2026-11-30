@@ -1,6 +1,6 @@
 # Blindsight (and Echopraxia) — mind without consciousness and carrier limits
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Two Rain of Fire novels explore the unconscious mind: language. Learning and complex purposeful behavior can occur without understanding. While modified humans and vampires do not lose their carrier status. `U` It's because of their unusual way of thinking.
 
@@ -8,8 +8,8 @@ Two Rain of Fire novels explore the unconscious mind: language. Learning and com
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Blindsight | Peter Watts | [`blindsight.md`](works/blindsight.md) | UWI v1.19 | Mind and language without `U` James' personalities, destruction of scramblers |
-| Echopraxia | Peter Watts | [`echopraxia.md`](works/echopraxia.md) | UWI v1.19 | Bicamerals, Valerie, Portia, religious description `G` |
+| Blindsight | Peter Watts | [`blindsight.md`](works/blindsight.md) | UWI v1.22 | Mind and language without `U` James' personalities, destruction of scramblers |
+| Echopraxia | Peter Watts | [`echopraxia.md`](works/echopraxia.md) | UWI v1.22 | Bicamerals, Valerie, Portia, religious description `G` |
 
 ## Main part
 
@@ -31,6 +31,10 @@ H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]
 (N → 1) = UNKNOWN
 H <> S(M)[heaven] -> ~H.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[earth] <> W/O[rorschach]
+(Civ[scrambler]) = UNKNOWN
+Civ[earth]/Basis[biological,technological]
+(Civ[scrambler]/Basis[biological,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -48,17 +52,29 @@ Bicamerals describe scientific revelation through religious imagery and allow th
 
 — none. The scale of the impact of Rorschach and Portia does not give them `C`, since they are not described as carriers `U`. The abilities of Sarasti, Valerie, and bicamerals alone do not require `C`. operations.
 
+## Civilizations
+
+- `Civ[earth]` includes humans, digital Heavens, and networks of bicamerals without necessarily forming `N → 1`. The status of `Civ[scrambler]` remains `UNKNOWN`: language and technology are possible without `U`, but the description does not establish a self-reproducing network or accumulation of shared traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[scrambler]`, the assertion of `Basis[biological,technological]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** biological `V` and technical systems without `U` can change `W`, Create traces and manage complex processes.
 
-**→ Key question 2:** Language exchange does not prove understanding, and unusual neurology does not prove its absence. Multiple media can share a form, and a network of media — mental operations without automatic single `U`.
+**→ Key question 2:** Linguistic exchange does not prove understanding, and unusual neurology does not prove its absence. Multiple carriers can share a form, and a network of carriers can share cognitive operations without automatically forming a single `U`. Contact with Rorschach changes humans even if the other party has no `U`.
 
 **→ Key question 3:** The consequences must be assessed regardless of the source's intention. Protection of `U` media from `V` without `U` requires separate criteria for the permissible `!V`.
 
-**→ Key question 4:** Contact with Rorschach changes people, even if the other party does not have `U`.
+**→ Key question 4:** Scramblers, Portia, and James's personalities distinguish a form without `U`, a network of carriers, and `1 → N`.
 
-**→ Key question 5:** The Scramblers, Portia, and James personalities distinguish between form without `U`, media network, and `1 → N`.
+**→ Key question 5:** Digital Heavens permit reversible local states, but `W@t`, death, and experienced changes remain irreversible; the world introduces no separate base-time loop.
+
+**→ Key question 6:** `Civ[earth]` includes biological and digital participants, while the status of `Civ[scrambler]` remains `UNKNOWN`: technical and linguistic abilities without demonstrated reproduction of shared traces are insufficient.
+
+**→ Key question 7:** `Basis[biological,technological]` permits digital and bodily transformations, but development without preserving the conditions of `U` may destroy subjectivity; contact with another form of Life requires investigation rather than assigning it a human model.
 
 ## Open questions
 

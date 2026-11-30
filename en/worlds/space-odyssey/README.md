@@ -1,6 +1,6 @@
 # 2001: A Space Odyssey — trace that changes media
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Monoliths guide the development of mankind through unknown traces, and the man-made HAL 9000 becomes an independent participant in the conflict. Bowman's final transformation does not give an external answer as to the identity of his understanding.
 
@@ -30,6 +30,10 @@ A[hal] -> !H[poole] + !H[crew]
 H[bowman] <> A[hal] -> ~A[hal] -> MAY?(!A[hal])
 H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
+W/O[monolith] -> ~Civ[earth]
+(Civ[monolith_creators]) = UNKNOWN
+Civ[earth]/Basis[biological,technological]
+(Civ[monolith_creators]/Basis[biological,technological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -47,17 +51,29 @@ The creators of monoliths and the Star Child can be given the status `G` in huma
 
 — none. The effect of monoliths cannot be uniquely attributed to the shown carrier `H`, `A` or `E`. HAL operates within the ship, and operations of `C` scale are not described for Star Child.
 
+## Civilizations
+
+- `Civ[earth]` develops under the monoliths' influence from early hominids to the space age. `Civ[monolith_creators]` is undescribed and remains `UNKNOWN`: artifacts guide civilization, while Bowman's transformation proves neither transfer of `U` nor properties of the creators' society.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[monolith_creators]`, the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Unknown objects connect the stages of development `W/V`, the digital medium and a possible other creature. A trail can guide a story long before carriers can describe its source.
 
-**→ Key question 2:** prolonged `H <> A` interaction and functional dependency do not guarantee mutual understanding. Trust requires the contours of checking messages and inconsistencies, not just managed dialogue.
+**→ Key question 2:** Prolonged `H <> A` interaction and functional dependence do not guarantee mutual understanding. Trust requires contours for testing messages and mismatches, not only managed dialogue. Monoliths and objects change humans through traces, while HAL changes through interaction with the crew.
 
 **→ Key question 3:** Hiding the mission bet and the dependence of the crew on one agent create conditions for mutual destruction. A stable circuit should separate the control of systems, the ability to report nonconformity and the protection of both `H`, and `A`.
 
-**→ Key question 4:** Monoliths and objects change people through footprints, and HAL — through interaction with the crew.
+**→ Key question 4:** Disconnecting HAL and the appearance of the Star Child establish neither loss nor continuation of the former `U`.
 
-**→ Key question 5:** Disabling HAL and the appearance of a Star Child does not establish the loss or continuation of the previous `U`.
+**→ Key question 5:** The monoliths and Bowman's transformation are not demonstrated rollback of time; changes in carrier and civilization forms retain historical consequences.
+
+**→ Key question 6:** `Civ[earth]` develops under the monoliths' influence, while `Civ[monolith_creators]` remains `UNKNOWN`; artifacts direct continuity but neither describe the creators' society nor transfer their `U`.
+
+**→ Key question 7:** Humanity combines `Basis[biological,technological]`, while the monolith creators' foundations are unknown; an individual carrier's transition does not automatically define the entire civilization's future.
 
 ## Open questions
 

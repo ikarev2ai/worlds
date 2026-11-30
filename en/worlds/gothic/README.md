@@ -1,6 +1,6 @@
 # Gothic (1–3) — The choice of carrier in the war of gods and people
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The unnamed hero goes from the prisoner of the magical Barrier to the participant of the war Innos, Adanos and Beliar; God’s purposes are available to him only through followers, artifacts, and the consequences of choice.
 
@@ -8,9 +8,9 @@ The unnamed hero goes from the prisoner of the magical Barrier to the participan
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.19 | Barrier, Camps and Sleeping |
-| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.19 | Xardas Eye of Innos and Dragons |
-| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.19 | War of the Gods and Three Outcomes |
+| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.22 | Barrier, Camps and Sleeping |
+| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.22 | Xardas Eye of Innos and Dragons |
+| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.22 | War of the Gods and Three Outcomes |
 
 ## Main part
 
@@ -31,6 +31,10 @@ H[hero] <> M/O[eye_of_innos,runes] -> C(H[hero])
 ACCESS?(H[hero],G.U) = FALSE
 G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V
 H[hero] -> ~M + ~H
+W/O[barrier] -> +Civ[colony]
+Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
+Civ[myrtana]/Basis[biological,technological]
+(Civ[myrtana]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -48,17 +52,29 @@ Innos, Adanos, and Beliar form `G[1..3]` with different descriptions of order, b
 
 `C(E[sleeper])` — influences the Barrier, the Brotherhood and the multitude of speakers through cult and magical powers. `C(H[hero])` In the finale of the war, it is realized through alliances and artifacts, changing the fate of Worldtana civilizations.
 
+## Civilizations
+
+- `Civ[myrtana]`, the society of the valley beneath the Barrier, and orc societies have different institutions and sources of continuity. The Barrier creates a new local network, while wars and cults cause `~Civ`; an individual hero's victory does not guarantee preservation of the previous civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[myrtana]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[myrtana]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Magical objects and institutions link the divine and human contours, preserving action through multiple media.
 
-**→ Key question 2:** Power and common faith do not disclose the understanding of the party. The hero checks the camps and followers of the gods through actions.
+**→ Key question 2:** Power and shared faith do not reveal a party's understanding. The Hero evaluates camps and the gods' followers through their actions. Training, quests, and runes change the Hero's understanding through contact and traces.
 
 **→ Key question 3:** The victory of one side of the war of the gods does not guarantee the preservation of the carriers. The admissibility of an outcome should be judged by freedom and consequences for peoples, not by status. `G`.
 
-**→ Key question 4:** Learning, assignments and runes change the understanding of the hero through contact and footprints.
+**→ Key question 4:** Gods, their followers, and the undead differ in carrier status and identity of `U` after death.
 
-**→ Key question 5:** Gods, their followers and the undead differ in carrier status and `U` identity after death.
+**→ Key question 5:** Creating and destroying the Barrier are not a rollback of time; wars, deaths, and the chosen outcome retain irreversible consequences.
+
+**→ Key question 6:** `Civ[myrtana]`, the colony beneath the Barrier, and orc societies reproduce themselves through different institutions; the Hero's victory changes conditions but does not guarantee preservation of previous networks.
+
+**→ Key question 7:** Living peoples have `Basis[biological,technological]`, while a shared spiritual path remains `UNKNOWN`; magical power is no substitute for sustainable conditions of coexistence.
 
 ## Open questions
 

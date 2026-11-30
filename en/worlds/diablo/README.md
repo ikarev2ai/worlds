@@ -1,6 +1,6 @@
 # Diablo (1–4) — The Eternal Conflict and Independence of Sanctuary
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Angels and demons use the world they created and its people in the eternal conflict. The Stone of the World Creation, the soul stones and the Nephalemic power change the conditions of the bearers, but do not give the parties access to the understanding of others.
 
@@ -8,10 +8,10 @@ Angels and demons use the world they created and its people in the eternal confl
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.19 | Tristram and the soul stone Diablo |
-| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.19 | Three Primordial Evil and the Destruction of the Stone of World Creation |
-| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.19 | Nefalem The Black Stone of the Soul and Maltael |
-| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.19 | Lilith. Inarius and the conflict of Sanctuary's parents |
+| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.22 | Tristram and the soul stone Diablo |
+| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.22 | Three Primordial Evil and the Destruction of the Stone of World Creation |
+| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.22 | Nefalem The Black Stone of the Soul and Maltael |
+| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.22 | Lilith. Inarius and the conflict of Sanctuary's parents |
 
 The description covers four main games; Diablo III includes Reaper of Souls. Diablo IV supplements and books are not used.
 
@@ -37,6 +37,10 @@ M/O[soul_stone] <> E[evil] + H[host] -> ~E[evil] + ~H[host]
 TRANSMIT?(E[evil].U,H[host].U) = FALSE
 C(H[tyrael]) -> !M/O[world_stone]
 H[hero] <> E[lilith] + E[inarius] -> (!M[sanctuary]) = FALSE
+~W/O[worldstone] -> ~Civ[sanctuary]
+Civ[high_heavens] <> Civ[burning_hells]
+Civ[sanctuary]/Basis[biological,technological]
+(Civ[sanctuary]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -57,17 +61,29 @@ Anu and Tatamet can be described as the primary `G` in the origin myth, and the 
 - `C(E[malthael])` — Through the Black Stone of the soul and army carries out the mass destruction of Life.
 - `C(H[nephalem])` — An individual hero is able to stop carriers of planetary and interworld scale.
 
+## Civilizations
+
+- The human kingdoms and orders of Sanctuary form different `Civ[sanctuary]`, while the Heavens and Burning Hells have their own long-lived networks. Wars, corruption, and destruction of the Worldstone cause `~Civ`; restoring a carrier does not roll back the destruction of cities and societies.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[sanctuary]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[sanctuary]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Worlds are connected by created objects, portals and media capable of crossing borders. Destroying the binding artifact changes the entire contour, but does not negate the background.
 
-**→ Key question 2:** Common origin does not guarantee the common good. People should judge the propositions of Lilith, Inarias, and Heaven by consequences, not by the status of parents or gods.
+**→ Key question 2:** Shared origin does not guarantee a shared good. Humans must judge the proposals of Lilith, Inarius, and the Heavens by their consequences, not by the status of parents or gods. Prophecies and religions change understanding through incompatible descriptions and traces.
 
 **→ Key question 3:** Ending the war by destroying the other side does not work as long as Sanctuary remains its resource. Sustainability requires the independence of carriers and the rejection of salvation through submission.
 
-**→ Key question 4:** Prophecies and religions change understanding through incompatible descriptions and footprints.
+**→ Key question 4:** Preserving `An` in a stone does not establish the identity of the demon, vessel, and former `U`.
 
-**→ Key question 5:** Saving `An` in stone does not establish the identity of the demon, vessel and former `U`.
+**→ Key question 5:** Resurrection and the return of evil do not constitute a general rollback of time: destroyed cities, dead carriers, and changed souls retain their consequences.
+
+**→ Key question 6:** Human `Civ[sanctuary]`, the Heavens, and the Hells have distinct long-lived networks; wars and corruption change their composition, but restoring an individual carrier does not restore destroyed societies.
+
+**→ Key question 7:** Sanctuary's `Basis[biological,technological]` is combined with possible spiritual practices whose status is `UNKNOWN`; magical power alone defines neither a sustainable nor a spiritual future.
 
 ## Open questions
 

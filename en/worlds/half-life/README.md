@@ -1,6 +1,6 @@
 # Half-Life (main games) — Interworld Invasion and Media Rate Management
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The Black Mesa incident links Earth to the Xen and paves the way for the Alliance. Resistance of humans and vortigonts is built through joint actions, while G-Man is able to remove carriers from the usual time and change the outcomes already shown.
 
@@ -8,11 +8,11 @@ The Black Mesa incident links Earth to the Xen and paves the way for the Allianc
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.19 | Cascade resonance, Zen and Nihilanth |
-| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.19 | Occupation of the Earth and Rebellion in the City 17 |
-| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.19 | Evacuation and destruction of the Citadel |
-| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.19 | White Grove, Rocket and Eli's death |
-| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.19 | Release of G-Man and change of outcome |
+| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.22 | Cascade resonance, Zen and Nihilanth |
+| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.22 | Occupation of the Earth and Rebellion in the City 17 |
+| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.22 | Evacuation and destruction of the Citadel |
+| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.22 | White Grove, Rocket and Eli's death |
+| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.22 | Release of G-Man and change of outcome |
 
 The description is limited to the five major Valve games. Subscriptions and Portal are not used.
 
@@ -41,6 +41,10 @@ C(E[gman]) -> H@t[1] -> H@t[0]
 C(E[gman]) -> !<>
 H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
+Civ[combine] -> ~Civ[earth]
+H[resistance] <> E[vortigaunt] -> ~Civ[combine]
+Civ[earth]/Basis[biological,technological]
+Civ[combine]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -61,17 +65,29 @@ G-Man and its employers may be the limit of human description due to an unknown 
 - `C(E[nihilanth])` — holds the contour of the vortigonts and supports the invasion through Xen.
 - Alix changes his father's future only through the contour provided by G-Man. It is not an independent `C`.
 
+## Civilizations
+
+- `Civ[combine]` is an interworld assimilation network, while after the Seven Hour War `Civ[earth]` exists under occupation and through the Resistance. Transforming humans into synthetic forms changes participants but creates no shared `Civ.U`; the vortigaunts preserve their own contours.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[combine]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Portals and technical objects link Earth, Xen and the Alliance worlds. One disaster continues to operate through the infrastructure after the original event disappears.
 
-**→ Key question 2:** release from the control loop allows people and vortigonts to build a union without direct comparison `U`. Cooperation requires the recognition of individual carriers, not just the use of their abilities.
+**→ Key question 2:** Liberation from the controlling contour allows humans and vortigaunts to build an alliance without directly comparing `U`. Cooperation requires recognizing separate carriers, not merely using their abilities. Messages and the vision of the future change Alyx's understanding through G-Man's traces.
 
 **→ Key question 3:** The Alliance maintains control by destroying the independence of species, and G-Man preserves the carriers at the cost of their withdrawal and dependence. Resilience requires considering not only survival, but also the possibility of independent interaction after rescue.
 
-**→ Key question 4:** Messages and showing the future change Alix's understanding through G-Man tracks.
+**→ Key question 4:** Transforming humans into synthetic forms proves neither preservation nor copying of their `U`; vortigaunts, humans, and the Combine remain distinct carriers and contours.
 
-**→ Key question 6:** The change in Eli's death after the outcome shown checks the boundary of foreboding and the time loop.
+**→ Key question 5:** Changing Eli's death after the outcome has been shown tests the boundary between foreknowledge and a time loop.
+
+**→ Key question 6:** `Civ[combine]` reproduces itself through assimilation, while Earth's `Civ[earth]` does so through occupation and resistance networks; changing participants' forms creates no shared `Civ.U`.
+
+**→ Key question 7:** Humans and the Combine combine `Basis[biological,technological]`; technological assimilation without preserving carriers destroys civilization, while resistance preserves the possibility of a different future.
 
 ## Open questions
 

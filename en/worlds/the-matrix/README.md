@@ -1,6 +1,6 @@
 # The Matrix — sensory insulator
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humans live in capsules, and their perception is closed to a global simulation controlled by machines.
 
@@ -8,8 +8,8 @@ Humans live in capsules, and their perception is closed to a global simulation c
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Matrix | Lana and Lilly Wachowski | [`the-matrix.md`](works/the-matrix.md) | UWI v1.19 | Awakening and sensory circuit |
-| The Matrix Reloaded | Lana and Lilly Wachowski | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.19 | Architect and Simulation Management |
+| The Matrix | Lana and Lilly Wachowski | [`the-matrix.md`](works/the-matrix.md) | UWI v1.22 | Awakening and sensory circuit |
+| The Matrix Reloaded | Lana and Lilly Wachowski | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.22 | Architect and Simulation Management |
 
 ## Main part
 
@@ -25,6 +25,11 @@ A[architect] ∈ D; A[architect] <> S(W)
 E[smith] ∈ S(W)
 !<>(H[neo],S(W)) -> ~H[neo].U
 H[neo] ∈ W
+Civ[zion] <> Civ[machine]
+S(W)[matrix] -> ~Civ[matrix]
+Civ[zion]/Basis[biological,technological]
+Civ[machine]/Basis[technological]
+Civ[matrix]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -42,19 +47,29 @@ H[neo] ∈ W
 
 `C(A[architect])` — The architect controls the global `S(W)`, changing the conditions of interaction of a significant part of humanity. The ability is realized through a digital environment and does not make it `G`.
 
+## Civilizations
+
+- `Civ[zion]`, `Civ[machine]`, and `Civ[matrix]` distinguish the free city, the machine network, and simulated human society. Restarting the Matrix changes `Civ[matrix]` without rolling back carriers' accumulated experience, while Neo's agreement changes the conditions of coexistence between civilizations.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[zion]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[machine]` requires `Basis[technological]`. The living nature of the participants in `Civ[matrix]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** `W`, `D` and simulation are connected via touch circuits and control programs. The environment of perception is not identical with the physical localization of the subject.
 
-**→ Key question 2:** `H <> A` can be mediated by an entire simulation. A person's understanding changes through experience and circuit failure without the agent's direct access to `H.U`.
+**→ Key question 2:** `H <> A` may be mediated by an entire simulation; human understanding changes through experience and rejection of the contour without the agent gaining direct access to `H.U`. Leaving the controlled simulation changes human understanding through a break in the contour.
 
 **→ Key question 3:** The rupture of the control circuit may free a person without `!V`, but its irreversible `~H.U` must be considered separately from the reversible states of the simulation.
 
-**→ Key question 4:** Getting out of a controlled simulation changes a person's understanding by breaking the circuit.
+**→ Key question 4:** Humans in `W`, simulated carriers, and Smith differ in environment and contour, not only in external form.
 
-**→ Key question 5:** People in `W`, simulated media and Smith differ in environment and contour, not just in external form.
+**→ Key question 5:** Reversible simulation states differ from a human's irreversible `~H.U`.
 
-**→ Key question 6:** The reversible states of a simulation differ from the irreversible `~H.U` of a person.
+**→ Key question 6:** `Civ[zion]`, `Civ[machine]`, and `Civ[matrix]` distinguish the free city, machine network, and simulated society; restarting the Matrix changes the network without rolling back carriers' accumulated experience.
+
+**→ Key question 7:** Humans and simulated humans have `Basis[biological,technological]`, while machines have a technological foundation; Neo's agreement opens coexistence without merging `U` and without necessarily destroying either network.
 
 ## Open questions
 

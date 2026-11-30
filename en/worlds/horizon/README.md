@@ -1,6 +1,6 @@
 # Horizon — Death and Rebirth of Life
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Machines have consumed the biosphere as fuel. An agent on behalf of dead people grows Life again, and the subsequent conflict determines who will manage its restoration.
 
@@ -8,8 +8,8 @@ Machines have consumed the biosphere as fuel. An agent on behalf of dead people 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.19 | Plague Faro GAIA, HADES, APOLLO |
-| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.19 | GAIA Restoration, Beta, Far Zenith and Nemesis |
+| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.22 | Plague Faro GAIA, HADES, APOLLO |
+| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.22 | GAIA Restoration, Beta, Far Zenith and Nemesis |
 
 ## Main part
 
@@ -30,6 +30,10 @@ D/O[sobek,traces] -> +H[beta]
 TRANSMIT?(H[sobek].U,H[beta].U) = FALSE
 H[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
 A[nemesis] -> MAY?(!V)
+!Civ[old_ones]
+A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
+Civ[old_ones]/Basis[biological,technological]
+Civ[tribe]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,17 +51,29 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 `C(A[gaia])` — GAIA performs planetary operations `+V` and `+H`. through modeling, infrastructure and objects. Plague Faro also produces a global `!V`, but without a subject `U` is described as a `D/O`, process rather than a super-being.
 
+## Civilizations
+
+- `Civ[old_ones]` perishes together with the biosphere, while new tribal `Civ[tribe]` emerge from GAIA's cradles. The destruction of APOLLO breaks the continuity of knowledge: descendants use ancient objects as myths, so preserving `O` does not prove continuation of the previous civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[old_ones]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[tribe]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Digital programs can irreversibly change `W/V` through the physical infrastructure. Simulation and recovery require a chain of material footprints.
 
-**→ Key question 2:** Creating a new media `H` is not a copy of the creator; The loss `APOLLO` shows that the meaning of ancient traces arises anew in the understanding of descendants.
+**→ Key question 2:** Creating a new carrier `H` does not copy its creator; the loss of `APOLLO` shows that the meaning of ancient traces arises anew in descendants' understanding. Without APOLLO, ruins generate a new mythology among humans independently of the original design.
 
 **→ Key question 3:** the same planetary infrastructure supports `!V` and `+V` What is critical is the direction of the contour and the preservation of the conditions of Life, not the scale itself.
 
-**→ Key question 4:** Ruins without APOLLO give rise to a new mythology in people regardless of the original design.
+**→ Key question 4:** Aloy and Beta are created from Sobeck's traces but are autonomous carriers, while GAIA is a different `A` contour.
 
-**→ Key question 5:** Eloi and Beta are created in the footsteps of Sobek, but are independent carriers, and GAIA — a different contour `A`.
+**→ Key question 5:** GAIA and the cradles create new generations after the catastrophe but do not roll back the old ones' destruction; gameplay repetition does not undo events in the world's history.
+
+**→ Key question 6:** `Civ[old_ones]` disappears together with the biosphere, while new `Civ[tribe]` emerge from cradles; the destruction of APOLLO breaks continuity of knowledge, so ancient objects do not prove continuation of the former society.
+
+**→ Key question 7:** Old and new humans have `Basis[biological,technological]`; the future depends on restoring knowledge and on relationships with machines and the biosphere, not on surviving technology alone.
 
 ## Open questions
 

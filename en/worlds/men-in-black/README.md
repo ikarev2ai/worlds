@@ -1,6 +1,6 @@
 # Men in Black (trilogy) — Hidden Coexistence and a Changed History
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Agents J and K protect Earth and aliens through treaties, cover-ups, and personal sacrifices. Neuraliser changes memory, and a trip to 1969 creates a new sequence without recoiling. `U`.
 
@@ -8,9 +8,9 @@ Agents J and K protect Earth and aliens through treaties, cover-ups, and persona
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Men in Black | Barry Sonnenfeld | [`men-in-black.md`](works/men-in-black.md) | UWI v1.19 | Galaxy in the artifact, Beetle and recruitment J |
-| Men in Black II | Barry Sonnenfeld | [`men-in-black-ii.md`](works/men-in-black-ii.md) | UWI v1.19 | Memory recovery K and Zarta Light |
-| Men in Black 3 | Barry Sonnenfeld | [`men-in-black-3.md`](works/men-in-black-3.md) | UWI v1.19 | Boris, ArkNet, Griffin and the Death of Father J |
+| Men in Black | Barry Sonnenfeld | [`men-in-black.md`](works/men-in-black.md) | UWI v1.22 | Galaxy in the artifact, Beetle and recruitment J |
+| Men in Black II | Barry Sonnenfeld | [`men-in-black-ii.md`](works/men-in-black-ii.md) | UWI v1.22 | Memory recovery K and Zarta Light |
+| Men in Black 3 | Barry Sonnenfeld | [`men-in-black-3.md`](works/men-in-black-3.md) | UWI v1.22 | Boris, ArkNet, Griffin and the Death of Father J |
 
 ## Main part
 
@@ -50,6 +50,10 @@ H[k][young] <> W/O[arcnet] -> W/P[earth][protected]
 E[boris] -> !H[james_sr]
 H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
+Civ[earth] <> Civ[galactic]
+W/O[neuralyzer] -> ~Civ[earth][knowledge]
+Civ[earth]/Basis[biological,technological]
+Civ[galactic]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -69,19 +73,29 @@ REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
 - `C(E[boris])` — Boris moves back on `W@t` and tries to destroy the planet's defenses by killing K.
 - `C(H[j])` and `C(H[k])` — through the ArkNet, agents create a planetary protective circuit, and through the neutralizer they change the traces available to memory without access to `U`.
 
+## Civilizations
+
+- `Civ[earth]` and the intersecting `Civ[galactic]` are connected through concealed alien settlements and the MIB institution. Neuralyzers control access to traces, while changing the past causes `~Civ[earth]`; concealing contact does not undo the societies' actual participation in each other.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The Earth contains many hidden contours `H <> E`; The galaxy in the artifact makes the local object bet the whole world.
 
-**→ Key question 2:** J and K's partnership and trust in Griffin arise through joint action. Hiding the past does not eliminate responsibility for the other party.
+**→ Key question 2:** J and K's partnership and trust in Griffin arise through joint actions; concealing the past does not remove responsibility for the other party. Memory changes behavior and relationships but remains a trace within the carrier's contour; deleting and restoring it do not transfer `U`.
 
 **→ Key question 3:** The organization maintains coexistence through rules and protection, but the neutralizer shows the cost of security for the autonomy of the carrier. Father J and K choose risk for future carriers.
 
-**→ Key question 4:** Memory changes behavior and relationships, but remains a trace in the media circuit. Removal and recovery do not transmit `U`.
+**→ Key question 4:** Boris and J from different visits to 1969 are states of the same carriers, not new copies of understanding; young and old K have one personal sequence in the altered branch.
 
-**→ Key question 5:** Boris and J from different visits to 1969 — state of the same carriers, not new copies of understanding; Young and old K have the same personal sequence in the altered branch.
+**→ Key question 5:** The changed 2012 and J's preserved memory distinguish branching from rollback; Griffin combines foreseeing possible outcomes with actual choices of action.
 
-**→ Key question 6:** 2012 change and memory saving J distinguish branching and rollback; Griffin combines anticipation of possible outcomes with real choice of action.
+**→ Key question 6:** `Civ[earth]` and `Civ[galactic]` intersect through settlements and the MIB; neuralyzers change access to traces, while changing the past changes the network without undoing the societies' actual participation in each other.
+
+**→ Key question 7:** Humans and aliens have `Basis[biological,technological]`; concealing contact does not eliminate shared stakes, while a sustainable future requires responsible management of traces and destruction.
 
 ## Open questions
 

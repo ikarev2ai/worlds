@@ -1,6 +1,6 @@
 # Edge of Tomorrow — Repeating the day at an irreversible rate
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The war of people with facial expressions receives a mechanism of returning to its former tact: William Cage retains the experience of repetition and learns through death, but restoring the environment does not turn what happened to the host into a reversible simulation.
 
@@ -30,6 +30,10 @@ H[cage] <> H[rita]@t[0][i] -> ~H[cage].U
 !H[cage]@t[1][i] -> W@t[0][i+1]
 REVERSIBLE?(~H[cage].U@t[1],H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
+Civ[human] <> Civ[mimic][N → 1]
+REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN
+Civ[human]/Basis[biological,technological]
+Civ[mimic]/Basis[biological]
 ```
 
 ## Ontology applicability check
@@ -48,17 +52,29 @@ H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
 - `C(E[omega])` — controls the invasion and returns the base time to the previous tact through the death of the Alf.
 - `C(H[cage])` and temporarily `C(H[rita])` — are able to repeatedly change the outcome of a mass battle through saved experience. The ability is limited by the biological circuit and can be lost.
 
+## Civilizations
+
+- `Civ[human]` organizes defense through the army, weapons, and shared information, while `Civ[mimic]` may be connected to the Omega's `N → 1` contour. Time resets change the states of civilizations but preserve Cage's experienced `~H.U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[mimic]` has biological participants and therefore necessarily includes `Basis[biological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The interaction of worlds and species may involve changing the very axis of time. The technical possibility of repetition does not eliminate the need to distinguish between the medium, the shape and the shift experienced by the carrier.
 
-**→ Key question 2:** A party without replay memory must re-acquire grounds for trust. Co-learning cannot be reduced to transferring the finished result from `U` Cage.
+**→ Key question 2:** A party with no memory of previous iterations must receive grounds for trust anew. Joint learning cannot be reduced to transferring a ready-made result from Cage's `U`. Repeated battles accumulate Cage's experience and change his understanding without transferring it to Rita.
 
 **→ Key question 3:** The ability to repeat an attack endlessly encourages people to treat deaths as an expense. A sustainable outcome requires ending the destruction circuit, not just winning one iteration.
 
-**→ Key question 4:** Replays of the fight accumulate the experience of Cage and change his understanding without passing it to Rita.
+**→ Key question 4:** Cage retains his own carrier and accumulated experience across resets; contact with mimic blood changes his capabilities without proving that another's `U` has been transferred.
 
-**→ Key question 6:** Resets restore the world, but retain `~H[cage].U` and are not explained by the usual rollback of the simulation.
+**→ Key question 5:** The resets restore the world but preserve `~H[cage].U` and cannot be explained as an ordinary simulation rollback.
+
+**→ Key question 6:** `Civ[human]` and `Civ[mimic]` maintain different contours of reproduction; time resets change their states, but Cage's preserved experience makes neither one shared history nor shared `U` of the two civilizations.
+
+**→ Key question 7:** Humans combine `Basis[biological,technological]`, while mimics rely on a biological foundation; victory requires ending the contour of destruction, not merely technical superiority.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Dune (four books) — Foresight and price of the Golden Way
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Spices bind worlds and strengthen carriers, and religious traces turn the leader into a god. Foresight does not negate irreversible sacrifices and the inability to measure the understanding of others.
 
@@ -8,10 +8,10 @@ Spices bind worlds and strengthen carriers, and religious traces turn the leader
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Dune | Frank Herbert | [`dune.md`](works/dune.md) | UWI v1.19 | Spice, Mouad'Dib and Missionaria Protectiva |
-| Dune Messiah | Frank Herbert | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.19 | Jihad and the independence of the religious trail |
-| Children of Dune | Frank Herbert | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.19 | Alia, ancestral identity and the beginning of the Golden Way |
-| God Emperor of Dune | Frank Herbert | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.19 | Golden Way and Long-Term Force |
+| Dune | Frank Herbert | [`dune.md`](works/dune.md) | UWI v1.22 | Spice, Mouad'Dib and Missionaria Protectiva |
+| Dune Messiah | Frank Herbert | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.22 | Jihad and the independence of the religious trail |
+| Children of Dune | Frank Herbert | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.22 | Alia, ancestral identity and the beginning of the Golden Way |
+| God Emperor of Dune | Frank Herbert | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.22 | Golden Way and Long-Term Force |
 
 ## Main part
 
@@ -31,6 +31,11 @@ H[alia]; 1 → N[ancestors]
 (H[alia] = H[ancestors]) = UNKNOWN
 H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+Civ[imperium] <> Civ[fremen]
+H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
+Civ[imperium]/Basis[biological,technological,spiritual]
+Civ[fremen]/Basis[biological,spiritual]
+Civ[bene_gesserit]/Basis[biological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -50,19 +55,29 @@ Paul and Summer II receive status `G` religious descriptions of the Freemen and 
 - `C(H[leto2])` — accepts the Golden Way and changes its own body and the contour of human development.
 - `C(H[alia])` — through the power and internal traces of ancestors affects the Empire, while the localization of its carriers remains uncertain.
 
+## Civilizations
+
+- `Civ[imperium]`, `Civ[fremen]`, and the Bene Gesserit order are connected by spice, beliefs, and long-term selection of carriers. The Jihad and Leto II's rule cause large-scale `~Civ`; the Scattering creates new societies whose identity with the former Imperium does not follow from shared origin.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[imperium]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of the participants in `Civ[fremen]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of the participants in `Civ[bene_gesserit]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. Among the Fremen and Bene Gesserit, biological nature is complemented by reproducible practices for developing the body, self-observation, and understanding.
+
 ## Answers to key questions
 
 **→ Key question 1:** One resource links planets and civilizations through transport, bodies and political contours. Control of the spice trail changes the entire inter-world order.
 
-**→ Key question 2:** Myths pre-form the possibility of interaction with someone else `U`, but prophecy does not guarantee the coincidence of the understanding of the leader and followers.
+**→ Key question 2:** Myths shape the possibility of interaction with another's `U` in advance, but prophecy does not guarantee identical understanding in leaders and followers. Spice, myths, and prescience change carriers' understanding and capabilities.
 
 **→ Key question 3:** The salvation of humanity through jihad or coercion preserves the problem of price `!V` and the conditions of carriers; Foresight does not provide a moral external meter.
 
-**→ Key question 4:** Spice, myth and foresight change the understanding and capabilities of carriers.
+**→ Key question 4:** Alia's personalities form `1 → N`, while Leto II's transformation does not prove that the former `U` survives.
 
-**→ Key question 5:** Aliyah's personalities form `1 → N`, and the transformation of Summer II does not prove the preservation of the previous `U`.
+**→ Key question 5:** Foreseeing branches differs from a time loop and requires a separate account of causality.
 
-**→ Key question 6:** Branch foresight is different from the time loop and requires a separate description of causality.
+**→ Key question 6:** `Civ[imperium]`, `Civ[fremen]`, and the Bene Gesserit reproduce themselves through spice, selection, and practices; the Scattering creates new societies whose continuity with the Imperium does not follow from origin alone.
+
+**→ Key question 7:** Combining biological, technological, and spiritual foundations demonstrates development without thinking machines; however, selection and spiritual discipline do not guarantee sustainability amid jihad and coercion.
 
 ## Open questions
 

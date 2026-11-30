@@ -1,6 +1,6 @@
 # Story of Your Life — Language and foreknowledge without time back
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Studying the writing of heptapods allows Louise Banks to experience the future of his own life, but does not give access to someone else’s understanding or the ability to cancel the past events.
 
@@ -26,6 +26,10 @@ H[louise] <> H[gary] -> ~H[louise].U + ~H[gary].U
 W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 ~H[louise].U@t[0][W@t[1..n]]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
+Civ[earth] <> Civ[heptapod]
+(H[louise] <> L[heptapod]) -> ~H[louise].U
+Civ[earth]/Basis[biological,technological]
+Civ[heptapod]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -43,15 +47,29 @@ REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 
 — none. Precognition does not in itself produce operations `+`, `~`, `!` on a substantial part of the world, Life, or multiple carriers `U` and is therefore not denoted as `C`.
 
+## Civilizations
+
+- `Civ[earth]` and `Civ[heptapod]` exchange language and technical traces. Louise's changed temporal perception does not open a collective `U`; knowledge of the future affects personal decisions and intercivilizational contact without rolling back events.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[heptapod]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** stable `H <> E` is possible through sequential language learning, validation of values in joint actions and recognition of discrepancies in perceptual modes. The common protocol does not give direct access to someone else's `U`.
+**→ Key question 1:** Earth and the heptapods interact within `W` through language, technical traces, and joint research; a new mode of perception is not a transfer of another's `U`.
+
+**→ Key question 2:** Sustainable `H <> E` is possible through sequential language learning, testing meanings in joint actions, and recognizing mismatched modes of perception. A shared protocol provides no direct access to another's `U`. Heptapod writing changes Louise's perception through language and traces.
 
 **→ Key question 3:** Interaction without annihilation does not require the same understanding of time. The parties may maintain contact and peacefully conclude it if the exchange of traces is not accompanied by coercion to the identity of understanding.
 
-**→ Key question 4:** Heptapod writing changes Louise's perception through language and footprints.
+**→ Key question 4:** Louise retains her own carrier as her temporal perception changes; language changes her `U` but neither makes it the heptapods' understanding nor creates a collective carrier.
 
-**→ Key question 6:** Experiencing the future without moving is different from forecasting, simulation, and time loops.
+**→ Key question 5:** Experiencing the future without moving through time differs from forecasting, simulation, and time loops.
+
+**→ Key question 6:** `Civ[earth]` and `Civ[heptapod]` exchange traces without establishing a shared civilization; language supports continuity of contact but does not open a collective `U`.
+
+**→ Key question 7:** Both sides have `Basis[biological,technological]`; changed perception of the future affects decisions but neither makes development reversible nor requires a spiritual foundation for the entire civilization.
 
 ## Open questions
 

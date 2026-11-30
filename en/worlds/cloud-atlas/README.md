@@ -1,6 +1,6 @@
 # Cloud Atlas — traces of actions through epochs and forms of carriers
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Six stories are joined together by diaries. letters, music, Movies and testimonies: the act of one carrier changes people in another era. (a) the creation of manufacturers and their destruction test the difference of prepared understanding, Life and the social role of things.
 
@@ -8,8 +8,8 @@ Six stories are joined together by diaries. letters, music, Movies and testimoni
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Cloud Atlas (novel) | David Mitchell | [`novel.md`](works/novel.md) | UWI v1.19 | Six nested stories and trace transfer |
-| Cloud Atlas (film) | Lana Wachowski Lilly Wachowski, Tom Tykwer | [`film.md`](works/film.md) | UWI v1.19 | Visual reincarnation and repetitive relationships |
+| Cloud Atlas (novel) | David Mitchell | [`novel.md`](works/novel.md) | UWI v1.22 | Six nested stories and trace transfer |
+| Cloud Atlas (film) | Lana Wachowski Lilly Wachowski, Tom Tykwer | [`film.md`](works/film.md) | UWI v1.22 | Visual reincarnation and repetitive relationships |
 
 The novel and film share a common set of events, but differ in composition and power of the reincarnation claim. The repetition of actors and characters in the film is not interpreted as evidence of the transfer of one `U`; . General analysis is based on observed traces and independent carriers.
 
@@ -35,6 +35,10 @@ H -> +H[sonmi][451]; H[sonmi][451].U
 C(H[corporation]) -> !H[fabricant] + !V
 H[sonmi] -> +W/O[interrogation] -> H[zachry] <> O -> ~H[zachry].U
 H[zachry] <> O -> G[sonmi]
+Civ[corpocracy]@t[0] -> !Civ[corpocracy]@t[1]
+O[diary,music,interrogation] -> +Civ[valley]
+Civ[corpocracy]/Basis[biological,technological]
+Civ[valley]/Basis[biological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -52,17 +56,29 @@ The inhabitants of the valley venerate Sunmi as `G[sonmi]`. This is a religious 
 
 `C(H[corporation])` — Corporate control media through production, laws and infrastructure create and destroy many manufacturers, changing the conditions of life of society. Scale belongs to the contour of action and does not make the corporation a separate collective `U`.
 
+## Civilizations
+
+- `Civ[corpocracy]`, `Civ[valley]`, and other societies are separated by epochs and technical conditions. The Fall causes `!Civ` while some `H` and `V` survive; diaries, music, and the cult of Sonmi connect new civilizations through traces but prove neither their identity nor the transfer of `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[corpocracy]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[valley]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Epoch worlds are connected by objects that outlive the creator. Each transition requires a new reading. The preservation of the trace does not guarantee the preservation of the original meaning.
 
-**→ Key question 2:** recognition of a synthetic person as a carrier does not depend on the origin of the body and legal status. Contact with him is built through speech, actions and the ability to disrupt the assigned role.
+**→ Key question 2:** Recognizing a synthetic human as a carrier does not depend on bodily origin or legal status. Contact is built through speech, actions, and the ability to violate an assigned role. Diaries, music, and testimonies form new understanding in carriers of other epochs.
 
 **→ Key question 3:** The society that produces media as a consumable resource builds `!H` and `!V` into its own reproduction. Sustainability requires stopping mandatory destruction and maintaining the carrier's ability to leave independent traces.
 
-**→ Key question 4:** Diaries, music, and testimonies form new insights from other eras.
+**→ Key question 4:** Recurring actors and signs establish neither reincarnation nor identity of `U`; fabricants are autonomous carriers.
 
-**→ Key question 5:** Repeating actors and characters does not establish reincarnation or identity `U` Manufacturers — independent carriers.
+**→ Key question 5:** Changing epochs and possible connections between souls do not roll back base time; the fall of civilizations, deaths of carriers, and preserved works leave irreversible historical consequences.
+
+**→ Key question 6:** `Civ[corpocracy]` and `Civ[valley]` are separated by infrastructure and epochs; diaries, music, and the cult of Sonmi maintain continuity of traces but prove neither identity of societies nor transfer of `U`.
+
+**→ Key question 7:** A technological corpocracy may destroy the conditions of its own reproduction, while the spiritual practices of `Civ[valley]` preserve society after the Fall; the future depends on a sustainable combination of foundations, not on technological growth alone.
 
 ## Open questions
 

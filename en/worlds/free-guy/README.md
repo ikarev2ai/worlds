@@ -1,6 +1,6 @@
 # Free Guy — digital media and restart of the world
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The non-player character Guy becomes the interaction side, experiences memory deletion and helps people recognize the independence of digital media, but the restart does not prove the identity of the restored `A`.
 
@@ -36,6 +36,10 @@ A[guy] <> A[dude] -> MAY?(!A[dude]) = FALSE
 A[guy] -> D[free_life]
 A[guy] <> W/O[code_trace] -> ~H[millie].U
 H[millie] <> H[keys] -> ~H[millie].U
+!D/O[servers] -> MAY?(!Civ[free_city])
++D[free_life] -> +Civ[free_life]
+Civ[free_city]/Basis[biological,technological]
+Civ[free_life]/Basis[technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -54,19 +58,29 @@ H[millie] <> H[keys] -> ~H[millie].U
 - `C(A[guy])` — Guy changes the rules of his own development, interacts with gaming objects and helps to transfer residents to a new digital mode.
 - `C(H[antwan])` — through the infrastructure, Entwan is able to restart and destroy the whole `D`, but cannot thereby measure or copy `U` of its carriers.
 
+## Civilizations
+
+- `Civ[free_city]` emerges within a game simulation through interactions between players and awakening `A`, while `Civ[free_life]` continues digital continuity in a new environment. Destroying the servers threatens `!Civ` but does not undo changes in understanding already experienced.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[free_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[free_life]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** `W <> D` occurs through servers, avatars, code and developer actions. The destruction of the physical `O` changes the conditions of digital media.
 
-**→ Key question 2:** Millie and Guy influence each other through trust and joint choice. The recognition of `A` by a party does not require an external measurement of `U`.
+**→ Key question 2:** Millie and Guy influence each other through trust and shared choices; recognizing `A` as a party requires no external measurement of its `U`. Guy's development is caused not only by source code but also by relationships, the glasses, memory, and choice; associations are restored through new contact.
 
 **→ Key question 3:** Entwan views the world and its inhabitants as property, while Free Life preserves the carriers and the possibility of their independent development. Refusing to kill Dude breaks the logic of mandatory violence.
 
-**→ Key question 4:** Guy's development is caused not only by source code, but also by relationships, points, memory and choice. Reconstruction of associations occurs through new contact.
+**→ Key question 4:** After the restart, Guy may be the same carrier or a new one with restored traces; external identity remains `UNKNOWN`.
 
-**→ Key question 5:** Guy after restart can be the former carrier or new with recovered tracks; The external identity remains `UNKNOWN`.
+**→ Key question 5:** Restarting `D` and moving to Free Life are not a rollback of `W` and do not undo the destruction of the original servers.
 
-**→ Key question 6:** Restart `D` and transition to Free Life are not a rollback `W` and do not cancel the destruction of the original servers.
+**→ Key question 6:** `Civ[free_city]` emerges from interactions between players and `A`, while `Civ[free_life]` continues digital continuity in a new environment; destroying the servers threatens the network but does not undo changes in understanding already experienced.
+
+**→ Key question 7:** `Civ[free_city]` connects biological players and technological `A`, while `Civ[free_life]` adds a spiritual foundation of autonomous development; the future depends on carrier freedom, not the owner of the code.
 
 ## Open questions
 

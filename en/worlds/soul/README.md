@@ -1,6 +1,6 @@
 # Soul (Pixar) — Soul, body and willingness to live
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Joe Gardner gets a chance at a new life after an accident, and the soul 22 first communicates with Earth. The movement of souls between bodies does not negate the differences in local understandings and the irreversibility of the experience.
 
@@ -29,6 +29,10 @@ W/P[earth]/V[joe]/An[22]@t[2]; E[22].U
 W/P[earth]/V[cat]/An[joe]@t[2]; E[joe].U
 M/E[22]/An[22] -> W/P[earth]/H[new]/An[22] (+H[new].U)
 An[joe] <> W/P[earth]/V[joe] -> H[joe]/An[joe]@t[3] -> ~H[joe].U
+Civ[earth] -> +O[culture,education]
+(Civ[great_before]) = UNKNOWN
+Civ[earth]/Basis[biological,technological]
+(Civ[great_before]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -46,17 +50,29 @@ Jerry and Terry control the Great Before processes, but their abilities do not a
 
 — none. The control of individual souls and the return of Joe do not describe operations `+`, `~`, `!` on a substantial portion of the world, Life, or multiple carriers on a `C`. scale.
 
+## Civilizations
+
+- `Civ[earth]` remains the background to Joe and 22's personal story through families, schools, and cultural traces. The status of `Civ[great_before]` is not established: mentors and the preparation of souls form an organized contour, but the description does not show a self-reproducing society.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[great_before]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** the transition between `W` and `M` is described by `An`, . Bodies and traces of experience. The soul connects the worlds without the direct copying of understanding and without the reversibility of base time.
 
-**→ Key question 2:** mentoring `E[joe] <> E[22]` alters both parties through messages and collaborative actions. The inconsistency of Joe's former goal and 22's reluctance to be born are locally detected and reported in new interactions.
+**→ Key question 2:** Mentorship in `E[joe] <> E[22]` changes both parties through messages and joint actions. The mismatch between Joe's former goal and 22's unwillingness to be born is discovered locally and communicated in new interactions. Mentorship and earthly experience change 22 and Joe through interaction and traces.
 
 **→ Key question 3:** A stable attitude to Life is not about preserving the body or achieving a purpose. Recognition of the value of everyday experience reduces the willingness of the bearer to destroy his own life and the lives of others for a single purpose.
 
-**→ Key question 4:** Mentoring and earthly experience change 22 and Joe through interaction and footprints.
+**→ Key question 4:** Connecting one `An` to different bodies proves neither carrier identity nor preservation of the former `U`.
 
-**→ Key question 5:** The connection of one `An` with different bodies does not prove the identity of the carrier or the preservation of the previous `U`.
+**→ Key question 5:** Preparing souls and moving between states are not a rollback of a life already lived; Joe and 22's changes in understanding persist.
+
+**→ Key question 6:** `Civ[earth]` is sustained by families, schools, and culture, while the status of `Civ[great_before]` is not established: organized mentorship does not yet prove a self-reproducing society.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`, while the spiritual foundation of the mentor contour remains `UNKNOWN`; personal transformation does not automatically define a civilization's path.
 
 ## Open questions
 

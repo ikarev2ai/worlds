@@ -1,6 +1,6 @@
 # The Thirteenth Floor — nested simulations
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Simulation inside the simulation: the inhabitant of the nested world reaches the limit of his reality.
 
@@ -18,6 +18,9 @@ Humans in the natural world are building a computational simulation of the 1990s
 
 ```
 W/P[earth][H[real]] -> +S(W)[1][1990s,E[1]] -> +S(S(W)[1])[2][1937,E[2]]
+!S(W)[simulated] -> !Civ[simulated]
+(Civ[simulated][restored]) = UNKNOWN
+Civ[simulated]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -35,17 +38,29 @@ W/P[earth][H[real]] -> +S(W)[1][1990s,E[1]] -> +S(S(W)[1])[2][1937,E[2]]
 
 — none. Creating a local simulation by itself does not describe operations of the `C`. scale.
 
+## Civilizations
+
+- `Civ[simulated]` — nested simulated societies preserve institutions and traces within `S(W)`. Stopping the simulation destroys their conditions of existence (`!Civ[simulated]`) but does not roll back the `~H.U` experienced by participants in the external world.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** worlds can be embedded via `S(...)` The interaction with them takes place through boundaries, traces and contours available to the subjects, and not through the mixing of levels of reality.
 
+**→ Key question 2:** An inhabitant of the simulation independently recognizes a mismatch in their reality.
+
 **→ Key question 3:** Reversibility of simulations allows you to investigate errors and consequences without breaking `W/V`, while the circuit remains isolated.
 
-**→ Key question 4:** The inhabitant of the simulation is aware of the discrepancy of his reality.
+**→ Key question 4:** Simulated carriers have their own `U` and are not copies of their creators.
 
-**→ Key question 5:** Modeled media have their own `U` and are not copies of the creators.
+**→ Key question 5:** Nested `S(...)` permit rollback of their states without changing the creators' `W`.
 
-**→ Key question 6:** Enclosed `S(...)` allow the rollback of their states without changing `W` creators.
+**→ Key question 6:** Nested `Civ[simulated]` preserve institutions and traces within `S(W)`; stopping the simulation destroys their conditions of existence but does not roll back the `~H.U` experienced by participants in the external world.
+
+**→ Key question 7:** Simulated humans have `Basis[biological,technological]` within a computational environment; the possibility of restarting neither makes their development the external world's irreversible experience nor cancels the cost of destruction.
 
 ## Open questions
 

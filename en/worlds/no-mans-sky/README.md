@@ -1,6 +1,6 @@
 # No Man's Sky — Universe as Simulation of Atlas
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The agent simulates the universe many times to understand his own demise. Travelers are aware of themselves inside the simulation, and players leave footprints on each other.
 
@@ -12,20 +12,23 @@ The agent simulates the universe many times to understand his own demise. Travel
 
 **Natural language.**
 
-Universe of ~18 quintillion procedurally generated planets — A simulation created and maintained by Atlas, a digital agent. Atlas dies and runs the simulation cycle by cycle (16, 16, 16...), trying to simulate its own end. travelers — subjects created by the Atlas within the simulation (`E ∈ S(M)`), gradually realizing its nature from the inside, without going out. On the final interface, the Atlas offers the traveler a choice: reset the simulation or abandon the Atlas.
+The universe of approximately 18 quintillion procedurally generated planets is the simulation `S(M/Uni[atlas])`, created and maintained by the Atlas, a digital agent. Its many planets exist within one `Uni`, so a planet and the simulated universe occupy different levels of description. The Atlas is dying and runs the simulation cycle after cycle (16, 16, 16…), attempting to model its own end; Travelers are subjects created by the Atlas within the simulation (`E ∈ S(M)`), gradually realizing its nature from within without escaping it. On the final interface, the Atlas offers the Traveler a choice: reset the simulation or abandon the Atlas.
 
 Players share one simulation and exchange footprints without direct contact: the name of the planet. assigned by the discoverer, The built base stays in the common world and can cause a shift in the understanding of the following visitors. Permadef mode (players and bases — a separate pool) prohibits rollback by the rule: save is removed, character death is not rolled back. The limit of reversibility does not shift: only the time invested by the player and the loss experienced are irreversible, the simulation itself remains reversible.
 
 **UWI contour.**
 
 ```
-A[atlas] ∈ D -> +S(M)[universe]
-REVERSIBLE?(S(M)@t[n],S(M)@t[0])
-E[traveller] ∈ S(M); MATCH?(E[traveller]) = FALSE -> E[traveller] <> A[atlas]
-H <> S(M)
+A[atlas] ∈ D -> +S(M/Uni[atlas])
+REVERSIBLE?(S(M/Uni[atlas])@t[n],S(M/Uni[atlas])@t[0])
+E[traveller] ∈ S(M/Uni[atlas]); MATCH?(E[traveller]) = FALSE -> E[traveller] <> A[atlas]
+H <> S(M/Uni[atlas])
 H[1] -> +D/O[planet,name,base] -> H[2] <> O -> ~H[2].U
-!S(M)/O[avatar]
-MAY?(H[player] -> (S(M)@t[1] -> S(M)@t[0])) = FALSE
+!S(M/Uni[atlas])/O[avatar]
+MAY?(H[player] -> (S(M/Uni[atlas])@t[1] -> S(M/Uni[atlas])@t[0])) = FALSE
+!S(M/Uni[atlas]) -> !Civ[simulated]
+(Civ[simulated][restored]) = UNKNOWN
+Civ[simulated]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -44,19 +47,29 @@ The Atlas can receive the status of `G` in the understanding of travelers as the
 
 `C(A[atlas])` — The Atlas creates, maintains and restarts a simulated universe with multiple worlds and carriers `E.U`. The `C` scale explains the possible role of `G` in the description, but does not prove it.
 
+## Civilizations
+
+- The game's races form `Civ[simulated]` within the Atlas's world, while their trade and languages maintain continuity of traces. Restarting the simulation may mean `!Civ[simulated]`, but neither makes its carriers copies of a single `U` nor erases the player's already experienced history.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** the agent from `D` is able to create a nested world `S(M)` and change its clocks many times; Inhabitants and external players take different positions regarding the simulation boundary.
 
-**→ Key question 2:** interaction through common tracks is possible without a direct meeting. Names and bases change `H.U`, and the rejection message allows the traveler to clearly indicate a discrepancy in the outline with the Atlas.
+**→ Key question 2:** Interaction through shared traces is possible without a direct meeting; names and bases change `H.U`, while the message of refusal allows the Traveler to explicitly communicate mismatch within the contour with the Atlas. Naming and recognizing the simulation change carriers through traces and independently communicated mismatch.
 
 **→ Key question 3:** Technical reversibility does not determine the cost of stopping the world for its conscious carriers; The `!E` criteria require separate accounting along with `!V`.
 
-**→ Key question 4:** The naming and awareness of a simulation alters the media through traces and self-contradiction.
+**→ Key question 4:** Travelers are distinct from the Atlas and the avatars; a simulated form does not define the boundaries of `U`.
 
-**→ Key question 5:** Travelers are different from Atlas and Avatars The modeled form does not define the boundaries `U`.
+**→ Key question 5:** Cycles and permadeath distinguish technical rollback, a mode rule, and irreversible loss of a carrier.
 
-**→ Key question 6:** Cycles and permadef distinguish between technical rollback, mode rule and irreversible loss of the carrier.
+**→ Key question 6:** `Civ[simulated]` reproduces itself through languages, trade, and traces within the Atlas; a restart may destroy the network's conditions, but neither makes carriers copies of one `U` nor erases the external player's experience.
+
+**→ Key question 7:** Simulated living races have `Basis[biological,technological]` within a technological environment; development depends on preserving their contours, not on the Atlas's ability to restart the simulation indefinitely.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # The Quantum Thief — Gogols, memory and independence of copies
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Posthumans create multiple digital versions of themselves and manage memory through technical protocols. The same origin does not make gogols one carrier, and the removal of Jean le Flambert from prison does not return the original person.
 
@@ -31,6 +31,10 @@ H[oubliette] <> D/O[privacy,memory] -> ~H.U[permitted,traces]
 A[sobornost][network,<>]
 (N → 1) = UNKNOWN
 C(A[sobornost])
+A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
+Civ[oubliette] <> D/O[privacy,memory]
+Civ[oubliette]/Basis[biological,technological,spiritual]
+Civ[sobornost]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -49,17 +53,29 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 - `C(A[sobornost])` — Through gogols, the Dilemma Prison and interplanetary contours creates, trains and destroys many carriers.
 - `C(H[mieli])` — through the ship, body and access to the prison changes the outline of the individual Jean, but does not get a common understanding with him.
 
+## Civilizations
+
+- `Civ[oubliette]` reproduces itself through protocols of memory and privacy, while `Civ[sobornost]` does so through a network of gogols and computational institutions. Multiple `A` do not prove `N → 1`; restarting the Prison changes the bearers' training without undoing the stakes outside the simulation.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[oubliette]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`. The digital or machine nature of the participants in `Civ[sobornost]` requires `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The natural and digital worlds are connected by loading media into bodies, simulated environments and memory protocols. Form and data transfer does not equal `U`. transfer.
 
-**→ Key question 2:** Interaction with a copy requires recognition of its individual bet. Privacy is a condition of contact, as the availability of data should not become a right to the full understanding of the carrier.
+**→ Key question 2:** interaction with a copy requires recognizing its separate stake. Privacy is a condition of contact because access to data must not become a right to all of a bearer's understanding. The Dilemma Prison and memory exchange change gogols through simulation and interactions.
 
 **→ Key question 3:** Mass reproduction of media enhances the possibility of their operation. Resilience requires consent to create and access memory, as well as a prohibition to consider instances interchangeable because of a common source.
 
-**→ Key question 4:** Dilemma prison and memory exchange change gogols through simulation and interaction.
+**→ Key question 4:** gogols derived from the same traces become independent bearers rather than one divided `U`.
 
-**→ Key question 5:** Gogols become independent carriers in one track, rather than one separated `U`.
+**→ Key question 5:** restarting the Prison changes the bearers' training but does not undo the stakes outside the simulation; copying digital forms does not prove that `W@t` is reversible.
+
+**→ Key question 6:** `Civ[oubliette]` reproduces itself through memory protocols, while `Civ[sobornost]` does so through gogols; multiple `A` do not prove `N → 1` or shared understanding, and the networks have different continuity.
+
+**→ Key question 7:** the Oubliette combines `Basis[biological,technological,spiritual]`, while Sobornost relies on a technological basis; the future depends on preserving privacy and autonomy, not merely on the number of copies.
 
 ## Open questions
 

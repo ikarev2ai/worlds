@@ -1,6 +1,6 @@
 # The Hunger Games (original trilogy) — Real death as a controlled spectacle
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The Capitol turns the extermination of children into a broadcast ritual of power, and the rebellion uses Katniss as the opposite symbol. Neither the regime nor the revolution has the right to sacrifice the bearers for the sake of a controlled picture of the world.
 
@@ -8,9 +8,9 @@ The Capitol turns the extermination of children into a broadcast ritual of power
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Hunger Games | Susan Collins | [`the-hunger-games.md`](works/the-hunger-games.md) | UWI v1.19 | Voluntary replacement Prim and double victory |
-| Catching Fire | Susan Collins | [`catching-fire.md`](works/catching-fire.md) | UWI v1.19 | Quarter-century games and arena destruction |
-| Mockingjay | Susan Collins | [`mockingjay.md`](works/mockingjay.md) | UWI v1.19 | War, Propaganda and rejection of new games |
+| The Hunger Games | Susan Collins | [`the-hunger-games.md`](works/the-hunger-games.md) | UWI v1.22 | Voluntary replacement Prim and double victory |
+| Catching Fire | Susan Collins | [`catching-fire.md`](works/catching-fire.md) | UWI v1.22 | Quarter-century games and arena destruction |
+| Mockingjay | Susan Collins | [`mockingjay.md`](works/mockingjay.md) | UWI v1.22 | War, Propaganda and rejection of new games |
 
 The description is limited to the original book trilogy. Prequels and movies are not used.
 
@@ -36,6 +36,9 @@ H[katniss] -> ~W/O[force_field] -> H[katniss]@arena -> H[katniss]@W
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 C(H[coin]) -> +D/O[propaganda] -> !V
 H[katniss] -> !H[coin] -> MAY?(H -> +S(M)[new,games]) = FALSE
+W/O[hunger_games] -> ~Civ[panem]
+Civ[district_13] <> Civ[panem] -> ~Civ[panem]
+Civ[panem]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -55,15 +58,29 @@ H[katniss] -> !H[coin] -> MAY?(H -> +S(M)[new,games]) = FALSE
 - `C(H[coin])` — Through District 13, Katniss's army and image direct the revolution and is ready to preserve the sacrificial logic.
 - `C(H[katniss])` — through its own actions and media symbol changes the understanding of the population of Panem, without controlling it `U`.
 
+## Civilizations
+
+- `Civ[panem]` unites the Capitol and districts through coercion, while District 13 maintains a separate network. The Hunger Games reproduce the order annually through spectacle and traces; the uprising causes `~Civ[panem]`, while a change of ruler alone does not guarantee sustainable coexistence.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[panem]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** technical objects and broadcasts link physical annihilation with a massive change in understanding. Recording an event does not equal an event and does not cancel its consequences.
 
-**→ Key question 2:** trust between participants arises from a joint defense, not a public script. The observation of millions does not give them the right to decide the meaning of life of the host.
+**→ Key question 2:** Trust among participants arises from mutual protection, not from the public script. Observation by millions gives them no right to decide the meaning of a carrier's life. Her relationship with Peeta and her own decisions change Katniss, while symbols and spectacle change the viewers.
 
 **→ Key question 3:** A change of tyrant is not sufficient if the ritual of sacrifice is maintained. Resilience requires stopping play, protecting children, and the right to reject a designated revolutionary or state image.
 
-**→ Key question 4:** Relationship with Pete and own decisions change Katnis, and viewers — through symbols and spectacle.
+**→ Key question 4:** Public images and coercion do not open `H.U`; participants retain local understandings, while identical roles or training create no shared carrier.
+
+**→ Key question 5:** The annual repetition of the Games is not a time loop: participant deaths, the uprising, and the destruction of District 12 retain irreversible consequences.
+
+**→ Key question 6:** `Civ[panem]` unites the Capitol and districts through coercion, while District 13 maintains a separate network; the uprising changes continuity, but a change of ruler alone does not create a sustainable society.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`; repeated spectacle sustains power, but the future requires ending the destruction of carriers, not managing the Games more efficiently.
 
 ## Open questions
 

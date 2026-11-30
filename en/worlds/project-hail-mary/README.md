@@ -1,6 +1,6 @@
 # Project Hail Mary — Collaboration to save someone else's life
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Ryland Grace and Eridian Rocky do not share a common biology, sensuality and language, but through joint science, they save their civilizations and take risks for each other.
 
@@ -28,6 +28,11 @@ H[grace] <> E[rocky] <> W/V[taumoeba] -> +W/O[stellar_cleaning]
 (!W/P[erid]/V) = FALSE
 H[grace] -> (!E[rocky]) = FALSE
 MAY?(!H[grace])
+H[grace] <> E[rocky]
+(!Civ[earth]) = FALSE
+(!Civ[erid]) = FALSE
+Civ[earth]/Basis[biological,technological]
+Civ[erid]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -45,15 +50,29 @@ MAY?(!H[grace])
 
 `C(H[grace])` and `C(E[rocky])` — the combined ability to change `V` on the scale of star systems and preserve planetary civilizations through ships, experiments and taumeba. This `C` refers to the outline of their actions and does not imply a special status `U` or divinity.
 
+## Civilizations
+
+- `Civ[earth]` and `Civ[erid]` depend on different languages, bodies, and scientific institutions but face a shared threat to `V`. Grace and Rocky's joint work creates new traces and saves both civilizations without direct access to either side's understanding.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[erid]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** stable `H <> E` is built without a common biology and a ready-made language. Repeatable traces, joint testing of models and actions by which the parties confirm intentions without direct access to someone else’s `U`. are required.
+**→ Key question 1:** `W` connects Earth and Erid through spacecraft, scientific traces, and joint work; different forms of Life interact without direct access to or transfer of `U`.
+
+**→ Key question 2:** Sustainable `H <> E` is built without shared biology or a ready-made language. It requires repeatable traces, joint testing of models, and actions through which the parties confirm intentions without direct access to another's `U`. Language, diagrams, and shared science shape Grace and Rocky's understanding through interaction.
 
 **→ Key question 3:** Long-term co-existence is enhanced when the parties view the preservation of an alien civilization as a common result, rather than as a payment for their own salvation. Preparedness for personal risk maintains trust, but does not eliminate conflict with forms of `V`, that threaten both parties.
 
-**→ Key question 4:** Language, schemas and collaborative science form an understanding of Grace and Rocky through interaction.
+**→ Key question 4:** Astrophage and Taumoeba are forms of `V` without established `U`; the threat does not require attributing subjectivity to them.
 
-**→ Key question 5:** Astrophage and taumeb — form `V` without set `U`; The threat does not require the attribution of subjectivity.
+**→ Key question 5:** The world introduces no time loops: the threat to stars, crew deaths, and rescue of civilizations unfold irreversibly.
+
+**→ Key question 6:** `Civ[earth]` and `Civ[erid]` persist through different languages and institutions; joint work creates shared traces and preserves the conditions of both networks without merging understandings.
+
+**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; the future arises from scientific cooperation between different biological forms, not from replacing one with the other.
 
 ## Open questions
 

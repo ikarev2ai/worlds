@@ -1,6 +1,6 @@
 # The War of the Worlds — withholding contact
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Aliens destroy the local Life instead of the interaction — and die from the microflora of the planet.
 
@@ -19,6 +19,9 @@ Martians are transported to Earth and are exterminating people and the Earth’s
 ```
 E[mars] ∈ W/P[mars] -> E[mars] ∈ W/P[earth] -> !H + !W/P[earth]/V
 E[mars] <> W/P[earth]/V[bacteria] -> !E[mars]
+Civ[martian] <> Civ[earth] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[martian]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -35,17 +38,29 @@ E[mars] <> W/P[earth]/V[bacteria] -> !E[mars]
 
 `C(E[mars])` — Martians through machines and weapons `O` perform mass operations `!H` and `!V` on the scale of the Earth. Their `C` does not provide an understanding of the environment and does not protect against its biological processes.
 
+## Civilizations
+
+- `Civ[earth]` and `Civ[martian]` collide as technologically asymmetric networks. The invasion aims at `~Civ[earth]`, but the death of the Martian expedition from Earth microbes does not prove `!Civ[martian]` on its home planet.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[martian]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The movement of subjects between `W/P[x]` creates a contour of worlds through physical traces. The new environment acts on the alien regardless of his initial understanding.
 
-**→ Key question 2:** the absence of a loop `H <> E` leaves the parties without the means to detect and report the discrepancy; Technology is not a substitute for understanding.
+**→ Key question 2:** the absence of an `H <> E` circuit leaves the parties without means to detect and communicate mismatch; technological impact does not replace interaction between understandings. The invasion and biological contact change human understanding through events and traces.
 
 **→ Key question 3:** Destruction of local `V` does not create a sustainable presence. Survival requires taking into account the connections of the environment that cannot be replaced by a single superpower.
 
-**→ Key question 4:** Invasion and biological contact change people's understanding through events and footprints.
+**→ Key question 4:** Martians and bacteria differ in bearer and form of `V`; a biological threat does not require `U`.
 
-**→ Key question 5:** Martians and bacteria differ in carrier and form `V`; The biological threat does not require `U`.
+**→ Key question 5:** the invasion and the Martians' deaths from microbes are irreversible; technical superiority does not create a rollback of destroyed cities or dead bearers.
+
+**→ Key question 6:** `Civ[earth]` and `Civ[martian]` collide as different networks; the expedition's death does not prove `!Civ[martian]` on the home planet, while Earth's survival preserves its previous continuity.
+
+**→ Key question 7:** both civilizations have `Basis[biological,technological]`; biological vulnerability changes the outcome of contact but establishes neither sustainable interaction nor a spiritual path.
 
 ## Open questions
 

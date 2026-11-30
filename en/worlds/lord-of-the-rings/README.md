@@ -1,6 +1,6 @@
 # The Lord of the Rings — trace subjecting carriers
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The artifact preserves the will of the creator and changes the carriers. The destruction of the trace becomes a condition for the liberation of the world without the destruction of its life.
 
@@ -22,6 +22,11 @@ The Brotherhood of the Ring unites beings with conflicting understandings to des
 E[sauron] -> +M/O[one_ring] -> H/E <> O -> ~H.U + ~E.U
 H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
 E[valar] <> M[carriers,traces]
+Civ[gondor] <> Civ[rohan]
+!E[sauron] -> ~Civ[middle_earth]
+Civ[gondor]/Basis[biological,technological]
+Civ[rohan]/Basis[biological,technological]
+Civ[elf]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -41,17 +46,29 @@ The Iluvatar era is described as the one Creator and ultimate foundation of the 
 - `C(E[gandalf])` — affects the fate of Middle-earth through media, artifacts and direct action.
 - `C(E[valar])` — participates in the formation and change of the world through contours not fully accessible to its inhabitants.
 
+## Civilizations
+
+- `Civ[gondor]`, `Civ[rohan]`, and elven, dwarven, and hobbit societies differ in territory, memory, and institutions. The War of the Ring causes `~Civ`, while the elves' departure ends their previous contour in Middle-earth without asserting the destruction of every carrier and trace.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[gondor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[rohan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[elf]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** the creator's trace is able to connect media and worlds through an artifact. The destruction of such an object changes the entire circuit of dependence.
 
-**→ Key question 2:** The cooperation of different beings is possible without coincidence `U`: a common goal is supported by language, promises and joint actions.
+**→ Key question 2:** Cooperation among different beings is possible without identical `U`: a shared goal is sustained through language, promises, and joint actions. Stories and the shared journey change the Fellowship, while the Ring acts through a material trace.
 
 **→ Key question 3:** The liberation of the world is achieved by the destruction of the means of submission, not by the destruction of all media. The preservation of the ability to renounce power becomes a condition for sustainable interaction.
 
-**→ Key question 4:** Stories and the common path change the Brotherhood, and the Ring influences through the material footprint.
+**→ Key question 4:** Gandalf's return and the Valar's actions reveal neither carrier identity nor the nature of their `U`.
 
-**→ Key question 5:** The return of Gandalf and the actions of the Valar do not reveal the identity of the carrier or the nature of his `U`.
+**→ Key question 5:** The War of the Ring and the elves' departure are not rolled back; ancient prophecies and preserved artifacts make neither deaths nor the destruction of societies reversible.
+
+**→ Key question 6:** `Civ[gondor]`, `Civ[rohan]`, and elven societies differ in memory and institutions; the elves' departure ends their previous contour in Middle-earth without necessarily destroying every carrier and trace.
+
+**→ Key question 7:** Biological peoples retain `Basis[biological,technological]`, while elves add spiritual practices; the change of epoch demonstrates continuity through memory without shared `U`.
 
 ## Open questions
 

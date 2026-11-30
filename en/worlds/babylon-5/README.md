@@ -1,6 +1,6 @@
 # Babylon 5 — Station as an open node
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The neutral station as a contour of peaceful interaction of civilizations against the background of the war of ancient races with understandings inaccessible to direct comparison.
 
@@ -23,6 +23,11 @@ A separate circuit — Babylon-4: the station is moved from the future to the pa
 E[vorlon] <> E[shadows][younger,races] -> !V
 !<>(E[vorlon] + E[shadows],H + E[minbari]) -> ~H.U + ~E.U
 W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
+Civ[earth] <> Civ[minbari]
+Civ[narn] <> Civ[centauri]
+W/O[babylon_5] -> Civ[1] <> Civ[2]
+Civ[younger_races]/Basis[biological,technological]
+Civ[vorlon]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -40,19 +45,29 @@ W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 
 `C(E[vorlon])` and `C(E[shadows])` — Vorlons and Shadows are capable of centuries-old operations `~` and `!` affecting the life and development of many civilizations. The source and the `C` mechanism are not specified in this description. Superpower does not make them `G`.
 
+## Civilizations
+
+- `Civ[earth]`, `Civ[minbari]`, `Civ[narn]`, `Civ[centauri]`, and the ancient races interact through Babylon 5. Diplomacy maintains shared traces and rules, while intervention by the Vorlons and Shadows directs the younger civilizations without access to their understandings.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[younger_races]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[vorlon]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** a stable object `W/O` can become a node of interaction between subjects and civilizations; The track is able to connect different bars `W@t`.
 
-**→ Key question 2:** common track and open loop `<>` allow `H` and `E` to interact without direct access to someone else's `U`; Questions of ancient races cause a shift in understanding across the trail.
+**→ Key question 2:** A shared trace and an open `<>` contour allow `H` and `E` to interact without direct access to another's `U`; the ancient races' questions cause a shift in understanding through traces. Diplomacy and the ancient races' questions change the younger civilizations through contact and traces.
 
 **→ Key question 3:** Long-term interaction requires both an environment for open dialogue and the ability to break the contour in which one party uses the other to destroy Life.
 
-**→ Key question 4:** Diplomacy and questions of ancient races change the younger civilizations through contact and footprints.
+**→ Key question 4:** The Vorlons and Shadows remain `E` with `C`, not `G`; the scale of influence does not define a carrier's boundaries.
 
-**→ Key question 5:** The Vorlons and Shadows remain `E` with `C`, not `G`; The scale of influence does not define the boundaries of the carrier.
+**→ Key question 5:** Valen's trace precedes its source and tests the causality of the `W@t` loop.
 
-**→ Key question 6:** Valenum trace precedes its source and checks the causality of the loop `W@t`.
+**→ Key question 6:** Humans, Minbari, Narn, and Centauri maintain distinct `Civ` through institutions and shared traces; diplomacy creates intersecting networks, while ancient races change trajectories without merging `U`.
+
+**→ Key question 7:** The younger races develop through `Basis[biological,technological]`, while the Vorlons add spiritual practices; an imposed direction of development cannot replace a civilization's own understanding and may destroy coexistence.
 
 ## Open questions
 

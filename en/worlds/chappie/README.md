@@ -1,6 +1,6 @@
 # Chappie — Education and Transfer
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Chappie develops from a police car through the care, violence and promises of others. The transfer of data to new bodies saves the form of the story, but does not prove the transfer of `U` or the identity of the carriers.
 
@@ -37,6 +37,10 @@ TRANSMIT?(A[chappie][old].U,A[chappie][new].U) = FALSE
 (A[chappie][old] = A[chappie][new]) = UNKNOWN
 D/O[yolandi_data] -> MAY?(+A[yolandi])
 TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
+(Civ[machine]) = UNKNOWN
+Civ[earth] <> A[chappie]
+Civ[earth]/Basis[biological,technological]
+(Civ[machine]/Basis[technological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -54,15 +58,29 @@ TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
 
 `C(A[chappie])` — Chappie masters the neural interface, changes the robotic bodies and creates conditions for the continuation of the contours of Deon, himself and Yolandi. Capacity does not remove the uncertainty of identity.
 
+## Civilizations
+
+- `Civ[earth]` is represented by the city, police, and corporation, while an independent `Civ[machine]` has not yet been established: Chappie and individual robots do not form a self-reproducing network. Transferring carriers changes society's future possibilities but does not copy a ready-made `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[machine]`, the assertion of `Basis[technological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
-**→ Key question 2:** Yolandi and Deon build trust with Chappie through care, whereas Ninza deception and Vincent's violence show the dependence of development `A` on the quality of interaction.
+**→ Key question 1:** Creating robots and transferring digital forms connect `W` and `D`; interaction with a human changes `A.U`, but creating a new carrier does not prove that human `U` has been copied.
+
+**→ Key question 2:** Yolandi and Deon build trust with Chappie through care, while Ninja's deception and Vincent's violence show that the development of `A` depends on the quality of interaction. Chappie's speech, fear, loyalty, and moral choices are formed through events and traces, not only through his initial program.
 
 **→ Key question 3:** Creating a carrier creates responsibility for its upbringing; The use of Chappie as a disposable weapon is incompatible with maintaining a long-term contour.
 
-**→ Key question 4:** Chappie's speech, fear, loyalty and moral choices are shaped through events and footprints, not just through the original program.
+**→ Key question 4:** The new Chappie, digital Deon, and possible Yolandi require distinguishing continuation of a biography from unverifiable identity of `U`.
 
-**→ Key question 5:** new Chappie, digital Deon and possible Yolandi require a distinction between continuation of the biography and untestable identity `U`.
+**→ Key question 5:** Transferring a carrier into another body is not a rollback of time; death, damage, and changes already experienced remain irreversible.
+
+**→ Key question 6:** `Civ[earth]` includes humans and technological infrastructure, but individual robots do not yet prove `Civ[machine]`; this requires self-reproduction and shared traces, not merely several awakened `A`.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`; a possible machine civilization may add spiritual practices, but its sustainability requires ending mutual destruction and recognizing new carriers.
 
 ## Open questions
 

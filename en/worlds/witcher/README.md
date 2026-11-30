@@ -1,6 +1,6 @@
 # The Witcher (books) — Spheres conjugation and independence of carriers
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humans, older races, witches and monsters share a world shaped by the convergence of different spheres. The Elder Blood of Ciri opens the way between the worlds, but purpose, magic and alien origin do not reveal understanding and do not justify mutual destruction.
 
@@ -8,15 +8,15 @@ Humans, older races, witches and monsters share a world shaped by the convergenc
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.19 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
-| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.19 | Ciri, Broquilon and Purpose |
-| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.19 | Teaching and hunting Ciri |
-| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.19 | Transverse on Tanedda and separation of media |
-| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.19 | Geralt and Ciri's squad among the Rats |
-| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.19 | Bonart, Highness and Swallow Tower |
-| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.19 | World Aen Elle, War and Rivia |
-| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.19 | Young Geralt and Magical Experiments |
-| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.19 | The Formation of Geralt and Preston Holt |
+| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.22 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
+| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.22 | Ciri, Broquilon and Purpose |
+| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.22 | Teaching and hunting Ciri |
+| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.22 | Transverse on Tanedda and separation of media |
+| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.22 | Geralt and Ciri's squad among the Rats |
+| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.22 | Bonart, Highness and Swallow Tower |
+| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.22 | World Aen Elle, War and Rivia |
+| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.22 | Young Geralt and Magical Experiments |
+| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.22 | The Formation of Geralt and Preston Holt |
 
 It covers nine books of major literary history, including both standalone prequels. Games, series and adaptations are not used as sources.
 
@@ -44,6 +44,12 @@ C(H[ciri]) -> W <> M[1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
 H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
+Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
+Civ[northern_kingdoms] <> E[elder][1..n]
+Civ[northern_kingdoms]/Basis[biological,technological]
+Civ[nilfgaard]/Basis[biological,technological]
+Civ[elder_races]/Basis[biological]
+(Civ[elder_races]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -63,17 +69,29 @@ The cults of Melitele, Eternal Fire, the Great Sun and other religions offer dif
 - `C(H[vilgefortz])` — Through magic, covert operations and war, he tries to subordinate the media and the political order to his own purposes.
 - `C(H[lodge])` — Members of the Lodge, through combined magic and power, change the course of war and the fate of states. The network does not prove a collective `U`.
 
+## Civilizations
+
+- `Civ[northern_kingdoms]`, `Civ[nilfgaard]`, and the societies of elves and dwarves are connected by war, trade, magic, and written traces. Conquests and persecution cause `~Civ` and `!Civ`, but a bearer's origin or craft does not automatically determine civilization membership.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[northern_kingdoms]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[nilfgaard]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. `Civ[elder_races]` has biological participants and therefore necessarily contains `Basis[biological]`. For `Civ[elder_races]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The conjugation of the spheres and the Elder Blood connect the worlds through irreversible consequences and carriers. Access to the transition does not equal understanding the worlds or the ability to cancel contact.
 
-**→ Key question 2:** The distinction between man, the Other and the monster is not a sufficient criterion of understanding. Contact requires verification of actions and refusal to assign a single intention to the entire group.
+**→ Key question 2:** the difference between a human, an Other, and a monster is not a sufficient criterion of understanding. Contact requires examining actions and refusing to attribute one intention to an entire group. Training and joint actions change Geralt, Ciri, and their allies through interaction.
 
 **→ Key question 3:** Owning a carrier of rare ability reproduces war. Sustainability requires recognition of Ciri’s autonomy, joint actions of different kinds, and the prohibition of justifying destruction by destiny or descent.
 
-**→ Key question 4:** Training and joint action change Geralt, Ciri and their allies through interaction.
+**→ Key question 4:** the form of a monster or a human does not determine the presence of `U`; the Conjunction of the Spheres does not create a shared bearer.
 
-**→ Key question 5:** The shape of a monster or a person does not determine the presence of `U` The conjugation of spheres does not create a common carrier.
+**→ Key question 5:** the Conjunction of the Spheres and destiny do not make history reversible; wars, persecution, and the deaths of bearers retain irreversible consequences.
+
+**→ Key question 6:** `Civ[northern_kingdoms]`, `Civ[nilfgaard]`, and the societies of the Elder Races persist through war, trade, and written traces; a bearer's origin or craft does not automatically determine membership.
+
+**→ Key question 7:** the biological peoples have `Basis[biological,technological]`, while the Elder Races' spiritual path remains `UNKNOWN`; magic and mutations do not determine a single future for their civilizations.
 
 ## Open questions
 

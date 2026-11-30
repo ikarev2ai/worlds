@@ -1,6 +1,6 @@
 # Marvel Cinematic Universe (MCU) — Interaction of Worlds and Super Beings
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 A single network of interconnected films: Earth, other planets, cosmic civilizations, divine descriptions and alternate realities influence each other through subjects, artifacts and time travel.
 
@@ -8,22 +8,22 @@ A single network of interconnected films: Earth, other planets, cosmic civilizat
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Avengers | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.19 | Tesseract and Worldwide Portal |
-| Avengers: Age of Ultron | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.19 | Ultron and Vision |
-| Doctor Strange | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.19 | Time Stone and Dormammu |
-| Guardians of the Galaxy Vol. 2 | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.19 | Ego and planetary `C` |
-| Avengers: Infinity War | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.19 | Destroying half of Life |
-| Avengers: Endgame | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.19 | Time and branch travel |
-| Eternals | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.19 | Celestials and the cost of creating Life |
-| WandaVision | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.19 | Local reality and loss |
-| Doctor Strange in the Multiverse of Madness | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.19 | Alternative media and worlds |
-| Thor: Love and Thunder | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.19 | Pantheon and Cultural Status `G` |
+| The Avengers | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.22 | Tesseract and Worldwide Portal |
+| Avengers: Age of Ultron | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.22 | Ultron and Vision |
+| Doctor Strange | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.22 | Time Stone and Dormammu |
+| Guardians of the Galaxy Vol. 2 | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.22 | Ego and planetary `C` |
+| Avengers: Infinity War | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.22 | Destroying half of Life |
+| Avengers: Endgame | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.22 | Time and branch travel |
+| Eternals | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.22 | Celestials and the cost of creating Life |
+| WandaVision | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.22 | Local reality and loss |
+| Doctor Strange in the Multiverse of Madness | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.22 | Alternative media and worlds |
+| Thor: Love and Thunder | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.22 | Pantheon and Cultural Status `G` |
 
 ## Main part
 
 **Natural language.**
 
-Humans, digital agents and other entities operate in the MCU: Jarvis, Ultron and Vision have their own contours `A.U`; . Asgardians, Titans, Celestials and other worlds interact with humans as `E`. Earth, Asgard, other planets, and the quantum world are connected by space technologies, portals, and artifacts. Alternate realities form a set of `M[1..n]`, between which contact and trace transfer are possible.
+In the MCU, humans, digital agents, and other entities operate: Jarvis, Ultron, and Vision have their own `A.U`; Asgardians, Titans, Celestials, and inhabitants of other worlds interact with humans as `E`. Earth, Asgard, other planets, and the Quantum Realm are connected by space technologies, portals, and artifacts. The fictional world `M` contains multiple universes `M/Uni[1..n]`. Planets are localized within a specific universe, while contact and the transfer of traces between alternate realities connect different `Uni`.
 
 The Infinity Stones, the Glove, the Tesseract, and the Eye of Agamotto allow subjects to change their environment, move between worlds, and influence life and time. The culmination of the conflict with Thanos — The destruction of half of Life as an attempt to “balance” the universe. Thanos' mistake — Relation to the living world as a reversible simulation: resource equilibrium cannot be restored at the price of a `!V`.
 
@@ -32,18 +32,23 @@ Time travel and the reversal of the Time Stone create a different type of load: 
 **UWI contour.**
 
 ```
-M[1..n]: [M/P[earth],M/P[asgard],M/P[x]]
+M/Uni[1..n]: [M/Uni[i]/P[earth],M/Uni[i]/P[asgard],M/Uni[i]/P[x]]
 H <> [A[jarvis],A[ultron],A[vision]]
 H <> [E[asgardian],E[thanos],E[celestial]]
 H/E <> M/O[infinity_stones,portals] -> [~W,~M,~V]
-E[thanos] <> M/O[gauntlet] -> !0.5 V
+E[thanos] <> M/O[gauntlet] -> !M/Uni[i]/V[half]
 M/O[time_stone] -> W@t[1] -> W@t[0]
-H/E <> M[i] -> +O[trace_in_M[j]]
+H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
+Civ[earth] <> Civ[asgard] + Civ[kree]
+!W/V[half] -> ~Civ[1..n]
+Civ[earth]/Basis[biological,technological]
+Civ[asgard]/Basis[biological,technological]
+Civ[kree]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
 
-- **Sufficiency** — `H/A/E` `M[1..n]`, `O`, `C` and `G` are sufficient to describe civilizations. artifacts, Divine statuses and large-scale influences. Base time travel and alternative outcomes require clarification `T`.
+- **Sufficiency** — `H/A/E` `M/Uni[1..n]`, `O`, `C` and `G` are sufficient to describe civilizations. artifacts, Divine statuses and large-scale influences. Base time travel and alternative outcomes require clarification `T`.
 - **Axiom 1** — is executed: the interactions of people, agents and other entities do not give the parties a direct comparison `U`; Even a common goal does not guarantee coincidence of understanding.
 - **Axiom 2** — is loaded: `V` and the experience `~H.U` is irreversible. But the Time Stone, Traveling into the past and branching realities go beyond the simple rollback model `S(...)@t[0]`.
 - **Axiom 3** — executed: artifacts and footprints change worlds and understanding through `<>` They do not copy `U` between media.
@@ -60,19 +65,29 @@ Asgardians and the inhabitants of the universal pantheon can receive the status 
 - `C(H[wanda])` — A person with the superpower to change reality and influence multiple media `U`.
 - `C(H[doctor_strange])` — is realized through magical practices and `M/O[eye_of_agamotto]`, including exposure to time.
 
+## Civilizations
+
+- `Civ[earth]`, `Civ[asgard]`, `Civ[kree]`, and other cosmic societies are connected by artifacts, migration, and wars. Thanos's snap causes mass `!V` and `~Civ`, but not a single `!Civ` for all worlds; the destruction of Asgard does not automatically destroy all its carriers and traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[asgard]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[kree]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Worlds interact through portals, artifacts, subject journeys and transportable tracks. The interconnectedness of realities does not eliminate their difference and irreversibility of consequences.
 
-**→ Key question 2:** Joint actions `H` `A` and `E` are possible without direct access to someone else's `U`: trust and conflict arise through language. actions and common tracks.
+**→ Key question 2:** Joint actions by `H`, `A`, and `E` are possible without direct access to another's `U`: trust and conflict arise through language, actions, and shared traces. Artifacts and interworld contacts change carriers through traces and joint actions.
 
 **→ Key question 3:** the `C` scale does not justify the destruction of `U` or `V`; media; Sustainable interaction requires alignment of goals and joint protection of the conditions of existence of worlds.
 
-**→ Key question 4:** Artifacts and inter-world contacts change media through footprints and joint actions.
+**→ Key question 4:** Jarvis, Ultron, and Vision are distinct digital carriers, and alternate people do not share a single `U`.
 
-**→ Key question 5:** Jarvis, Ultron and Vision — are different digital media, and alternative people do not share one `U`.
+**→ Key question 5:** The Time Stone, time travel, and the branching of realities distinguish the reversal of an event from a new history.
 
-**→ Key question 6:** Time, travel, and branching realities distinguish between event reversal and new history.
+**→ Key question 6:** `Civ[earth]`, `Civ[asgard]`, `Civ[kree]`, and other societies maintain distinct networks through artifacts and institutions; the snap causes mass `!V` and `~Civ`, but not a single destruction of all civilizations.
+
+**→ Key question 7:** Biological peoples retain `Basis[biological,technological]`, while individual societies add spiritual practices; the scale of power does not guarantee a sustainable future without aligned goals and protection of the conditions of existence.
 
 ## Open questions
 

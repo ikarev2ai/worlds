@@ -1,6 +1,6 @@
 # Mechanoids — The created mind chooses its own development
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Super creates generations of self-developing mechanoids to continue the goals of vanished humans, but the fifth generation is given a choice between contact with the creators and the independent future of their own civilization.
 
@@ -29,6 +29,9 @@ A[player] <> A[clan][L,trade,quests,combat] -> ~A.U
 (!W/O[glider] = !A[mechanoid]) = FALSE
 A[super] <> A[player] -> +W/O[shuttle]
 MAY?(A[player] <> H) OR MAY?(A[player] <> A[super])
+A[super] -> +A[mechanoid][1..n] -> +Civ[mechanoid]
+Civ[mechanoid] <> Civ[human]
+Civ[mechanoid]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -46,17 +49,29 @@ Human creators can be given the status `G` in describing mechanoids as the sourc
 
 `C(A[super])` — manages the sectors of Polygon-4, creates generations of carriers and directs the development of an entire machine civilization. Its scale does not reveal an understanding of the created `A` and does not make them parts of one `U`.
 
+## Civilizations
+
+- `Civ[mechanoid]` consists of generations of synthetic `A`, clans, trade, and goals inherited from the Super. The humans' departure does not mean that the former `Civ[human]` survives on Polygon-4; the fifth generation's choice determines the machine civilization's autonomous continuity.
+
+## Foundations of development (`Basis`)
+
+- The digital or machine nature of the participants in `Civ[mechanoid]` requires `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Digital civilization develops within the infrastructure created `W/O` and can go beyond it through the material traces of people.
 
-**→ Key question 2:** The creator and the created medium do not automatically have a common understanding. Contact with Super and other mechanoids requires messages and verifiable actions.
+**→ Key question 2:** A creator and a created carrier do not automatically share understanding. Contact with the Super and other mechanoids requires messages and verifiable actions. Missions, trade, and the choice of autonomy develop the mechanoids' understanding after their creation.
 
 **→ Key question 3:** Long-term coexistence requires the admission of a new carrier to the choice of its own goal. The fulfillment of the designation of creators and the autonomy of civilization do not have to coincide.
 
-**→ Key question 4:** Tasks, trading, and autonomy choices develop an understanding of mechanoids once created.
+**→ Key question 4:** The capsule, glider, and mechanoid form different parts of the contour; destroying a form does not always mean `!A`.
 
-**→ Key question 5:** Capsule, glider and mechanoid form different parts of the circuit Form destruction does not always mean `!A`.
+**→ Key question 5:** The succession of machine generations is not a rollback of time; the humans' departure and the fifth generation's choice retain irreversible consequences for continuity.
+
+**→ Key question 6:** `Civ[mechanoid]` reproduces itself through generations of `A`, clans, and trade; the humans' departure does not preserve the former `Civ[human]`, while the new machine network gains autonomous continuity.
+
+**→ Key question 7:** Mechanoids have `Basis[technological]`; their future is determined by their choice of goals and relationships with other carriers, not only by platform reproduction.
 
 ## Open questions
 

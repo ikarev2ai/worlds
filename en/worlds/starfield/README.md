@@ -1,6 +1,6 @@
 # Starfield — Unity and Repeatability of Worlds
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Researchers collect artifacts and discover the transition between universes. Repetitive search enhances media, but does not make their understanding identical to alternative versions.
 
@@ -12,7 +12,7 @@ Researchers collect artifacts and discover the transition between universes. Rep
 
 **Natural language.**
 
-The Constellation group investigates inhabited systems and finds unknown artifacts. Their connection and contact with the temples opens the capacity and path to Unity. — The transition to another universe. A carrier who has passed Unity becomes a Star and can repeat the search in another version of the world.
+Constellation explores the Settled Systems and finds unknown artifacts. Combining them and contacting the temples grants abilities and opens a path to the Unity—a contour for crossing into another universe. A carrier who passes through the Unity becomes Starborn and may repeat the search in another version of the world. The shared fictional world `M` contains multiple universes `M/Uni[1..n]`; passage through the Unity connects precisely these universes.
 
 The Hunter and the Emissary show two ways to use repetitiveness: to accumulate power through successive cycles, or to limit its appropriation. Alternative versions of the same person have different biographies and relationships, so body-memory matching does not provide external evidence of identity. `U`.
 
@@ -20,14 +20,19 @@ The Hunter and the Emissary show two ways to use repetitiveness: to accumulate p
 
 ```
 H[constellation] <> M/O[artifacts,temples] -> ~H.U + C(H)
-H[player] <> M/O[unity] -> H[starborn]@M[i] -> H[starborn]@M[j]
+H[player] <> M/O[unity] -> H[starborn]@M/Uni[i] -> H[starborn]@M/Uni[j]
 H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
-O@M[i] -> O@M[j]
+O@M/Uni[i] -> O@M/Uni[j]
+Civ[united_colonies] <> Civ[freestar]
+(Civ[1] = Civ[2]) = UNKNOWN
+Civ[united_colonies]/Basis[biological,technological]
+Civ[freestar]/Basis[biological,technological]
+(Civ[starborn]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
 
-- **Sufficiency** — `C`, `M[1..n]`, `O` and traces describe artifacts and Stars. Alternative people are described by separate topologies `1 → 1`, and their identity is not established by an external dimension. The difference between the transition from the rollback of time remains open.
+- **Sufficiency** — `C`, `M/Uni[1..n]`, `O` and traces describe artifacts and Stars. Alternative people are described by separate topologies `1 → 1`, and their identity is not established by an external dimension. The difference between the transition from the rollback of time remains open.
 - **Axiom 1** — is performed: alternative versions of a person do not receive direct comparison `U`; Knowledge of another version of the world is transmitted through messages and actions.
 - **Axiom 2** — is loaded: the transition through Unity is not a rollback `S(M)@t[0]`; Death and consequences within each universe are not negated by the beginning of the next cycle.
 - **Axiom 3** — executed: artifacts and temples change media through contact Knowledge and abilities are not automatically copied between alternative people.
@@ -42,19 +47,29 @@ Unity can be given the status `G` as the limit of understanding the origin of wo
 - `C(H[hunter])` — uses multiple cycles to amplify and influence versions of worlds.
 - `C(H[emissary])` — has a comparable contour and attempts to control other media access to `C`.
 
+## Civilizations
+
+- `Civ[united_colonies]`, `Civ[freestar]`, and other settlements reproduce political differences through spacecraft, cities, and archives. Artifacts and the Unity connect universes, but a carrier's transition does not prove that civilizations in different branches are identical.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[united_colonies]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[freestar]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[starborn]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** worlds are connected by the transfer of the carrier through Unity and traces of artifacts; A repeatable circuit does not erase the differences of the universes.
 
-**→ Key question 2:** meeting with an alternate version of oneself requires a new interaction, not an assumption of a common `U`; Trust depends on the biography and actions of a particular carrier.
+**→ Key question 2:** Meeting an alternative version of oneself requires new interaction rather than an assumption of shared `U`; trust depends on the particular carrier's biography and actions. Successive cycles accumulate the Starborn's experience and change their understanding.
 
 **→ Key question 3:** Repetitiveness increases the temptation to accumulate `C`; Sustainability requires limiting the appropriation of power and maintaining independent carriers in each world.
 
-**→ Key question 4:** Sequential cycles accumulate the experience of the Star and change its understanding.
+**→ Key question 4:** Alternative versions of a person are not identical to each other by virtue of body or memory.
 
-**→ Key question 5:** Alternative versions of humans are not identical in body or memory.
+**→ Key question 5:** The Unity moves a carrier into another universe and differs from returning along `W@t`.
 
-**→ Key question 6:** Unity transfers the carrier to another universe and differs from return by `W@t`.
+**→ Key question 6:** `Civ[united_colonies]`, `Civ[freestar]`, and other settlements reproduce differences through spacecraft and archives; passage through the Unity does not prove that civilizations in different universes are identical.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`, while the possible foundation of the Starborn remains `UNKNOWN`; repeating the search in another universe does not undo the previous one's consequences.
 
 ## Open questions
 

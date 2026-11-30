@@ -1,6 +1,6 @@
 # Star Trek (2009–2016 trilogy) — alternative history and restored media
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Nero creates a branch of history with the destruction of Vulcan, and the crew of the Enterprise goes through the death and restoration of Kirk, the transformation of Edison into Krall and the choice between revenge and the preservation of carriers.
 
@@ -8,9 +8,9 @@ Nero creates a branch of history with the destruction of Vulcan, and the crew of
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Star Trek | J. Abram | [`star-trek.md`](works/star-trek.md) | UWI v1.19 | Nero, red matter and the destruction of Vulcan |
-| Star Trek Into Darkness | J. Abram | [`into-darkness.md`](works/into-darkness.md) | UWI v1.19 | Khan, The militarization of the Federation and the restoration of Kirk |
-| Star Trek Beyond | Justin Lin | [`beyond.md`](works/beyond.md) | UWI v1.19 | Roy Kralla, Edison transformation and Yorktown defense |
+| Star Trek | J. Abram | [`star-trek.md`](works/star-trek.md) | UWI v1.22 | Nero, red matter and the destruction of Vulcan |
+| Star Trek Into Darkness | J. Abram | [`into-darkness.md`](works/into-darkness.md) | UWI v1.22 | Khan, The militarization of the Federation and the restoration of Kirk |
+| Star Trek Beyond | Justin Lin | [`beyond.md`](works/beyond.md) | UWI v1.22 | Roy Kralla, Edison transformation and Yorktown defense |
 
 ## Main part
 
@@ -47,6 +47,12 @@ E[krall] -> !W/O[enterprise] + !H[1..n]
 E[krall] <> W/O[abronath] -> MAY?(!H[1..n] + !V)
 H[kirk] -> !E[krall]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!W/P[vulcan] -> ~Civ[vulcan]
+Civ[federation]@t[1][kelvin] <> Civ[romulan]
+Civ[federation]/Basis[biological,technological]
+Civ[klingon]/Basis[biological,technological]
+Civ[romulan]/Basis[biological,technological]
+Civ[vulcan]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -66,19 +72,29 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 - `C(H[khan])` — Khan's improved body and knowledge change the military balance, and his blood restores the deceased body without transmitting `U`.
 - `C(E[krall])` — The swarm and Abronat allow the Krall to destroy ships and threaten the population of the entire station.
 
+## Civilizations
+
+- `Civ[federation]`, `Civ[klingon]`, and `Civ[romulan]` are connected by diplomacy, war, and technology. The alternative timeline produces `~Civ[federation]`, while Vulcan's destruction eliminates its planetary center without asserting complete `!Civ[vulcan]` for every survivor and their traces.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[federation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[klingon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[romulan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[vulcan]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The transfer of media and artifacts from the future links the two stories. The war of one branch changes the development of the planets and the Federation of the other.
 
-**→ Key question 2:** The crew of the Enterprise retains confidence in different biographies and species. Collaboration with Jayla arises through mutual protection, not access to `U`.
+**→ Key question 2:** The Enterprise crew maintains trust across different biographies and species; cooperation with Jaylah arises through mutual protection, not access to `U`. The destruction of Vulcan, Pike, and the Enterprise changes the heroes' understanding through experience and traces; restoring a body does not undo these changes.
 
 **→ Key question 3:** Nero, Marcus and Krall justify destruction by revenge or security. Kirk gradually chooses to protect the crew and alien carriers instead of implementing the logic of mutual extermination.
 
-**→ Key question 4:** The death of Vulcan, Pike and the Enterprise changes the understanding of the characters through experience and traces. Restoration of the body does not cancel these changes.
+**→ Key question 4:** The two Spocks are different carriers from different branches; the restored Kirk and transformed Edison require distinguishing continuity of history from unverifiable identity of `U`.
 
-**→ Key question 5:** two Spocks — different carriers of branches; The reconstructed Kirk and the transformed Edison require a distinction between continuity of history and untestable identity `U`.
+**→ Key question 5:** The appearance of `M[kelvin]` is not a rollback of `M[prime]`, and Kirk's return after death does not prove reversibility of `W@t`.
 
-**→ Key question 6:** the appearance `M[kelvin]` is not a rollback `M[prime]`, Kirk's return after death does not prove reversibility. `W@t`.
+**→ Key question 6:** `Civ[federation]`, `Civ[klingon]`, `Civ[romulan]`, and the Vulcans maintain distinct networks; the alternative timeline changes their trajectories, while Vulcan's destruction does not prove the disappearance of every survivor and trace.
+
+**→ Key question 7:** Biological races have `Basis[biological,technological]`, while Vulcans add spiritual disciplines; the alternative future preserves the participants' nature but not identity with the previous history.
 
 ## Open questions
 

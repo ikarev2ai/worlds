@@ -10,9 +10,12 @@
 > - each work follows `template-work.md`; include the author when known;
 > - the root `README.md` synthesizes the sources into one stress test and remains self-contained; work-specific events and contours belong in `works/`;
 > - the root description version is recorded in the shared index, and work description versions in the “Works” section;
-> - the main part is divided into “Natural language” and “UWI contour”; use “UWI contours” for multiple contours;
+> - the main part is divided into 'Natural language' and one shared fenced 'UWI circuit' block; formulas for all cases, including civilizations, are added to this block; a world page must contain exactly one UWI circuit;
 > - formulas use only Latin letters, digits, and UWI special characters (`ontology/manifest.md`); `[]` denotes qualifiers and lists, `{}` sets; `_` is allowed only inside `[]` in place of a space; write actions and constraints with `+`, `~`, `!`, `<>`, `->`, `@t`, `TRUE/FALSE/UNKNOWN`, and predicates;
 > - use `TRANSMIT?`, `ACCESS?`, `REVERSIBLE?`, and `UNKNOWN` instead of the phrases “without copying/transferring U”, “without access to/comparing U”, “without rollback”, and “identity not established”;
+> - the 'Civilizations' section is mandatory: identify specific `Civ`, their role in the plot, the operations `+Civ`, `~Civ`, `!Civ`, and effects on boundaries or continuity; explicitly record negative and undetermined cases; include `Civ` formulas in the main part's single circuit and do not create a separate circuit in this section;
+> - the 'Bases of development (`Basis`)' section is mandatory: first state the mandatory minimum determined by participants' nature — `biological` for humans and other biological forms, `technological` for `A`, machine and synthetic technological forms, and `spiritual` for spiritual or immaterial entities; then add reproducible paths of development. Mixed composition requires all corresponding bases; an undetermined nature or path is marked `UNKNOWN`; include `Basis` formulas in the main part's single circuit and do not create a separate circuit or language division in this section;
+> - answers to key questions appear in ascending order and include all seven questions exactly once; if a world provides no new criterion or answer, state this explicitly without skipping a number;
 > - key-question connections and open questions belong only in their respective sections;
 > - if a section is empty, use “— none”, except for “Works” in a world without `works/`;
 > - add each new world to `worlds/README.md`;
@@ -22,7 +25,7 @@
 
 # <World name> — <one-sentence summary>
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 ## Works
 
@@ -30,7 +33,7 @@
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| <Title> | <Author or “— unknown”> | [`work-slug.md`](works/work-slug.md) | UWI v1.19 | <What the work adds> |
+| <Title> | <Author or “— unknown”> | [`work-slug.md`](works/work-slug.md) | UWI v1.22 | <What the work adds> |
 
 ## Main part
 
@@ -44,6 +47,9 @@
 X,Y ∈ {H,A,E}; X ≠ Y
 (X <> Y)@t[0] => MAY?(~X.U@t[1])
 TRANSMIT?(Y.U,X.U) = FALSE
+Civ[1] <> Civ[2]
+(Civ[1] <> O[trace])@t[0] => MAY?(~Civ[1]@t[1])
+Civ[1]/Basis[technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -63,11 +69,29 @@ or: — none
 
 or: — none
 
+## Civilizations
+
+<Specific `Civ`: participants or forms, accumulated traces, infrastructure, and means of reproduction. How civilizations influence events and how events cause `+Civ`, `~Civ`, or `!Civ`. If no civilization is established, explain the negative case or `UNKNOWN`. Add formulas for these events to the main part's single circuit.>
+
+## Foundations of development (`Basis`)
+
+<For specific `Civ`, first state the mandatory bases determined by participants' nature: humans and other biological forms — `Basis[biological]`; `A`, machines, and synthetic technological forms — `Basis[technological]`; spiritual or immaterial entities — `Basis[spiritual]`. Then identify additional reproducible paths of development. A mixed civilization contains all bases of its participants' nature. If the nature or path is undetermined, use `UNKNOWN` without excluding already known bases. Add the formulas to the main part's single circuit.>
+
 ## Answers to key questions
 
-**→ Key question N:** <the answer, refinement, or criterion provided by this world>.
+**→ Key question 1:** <interaction of `W`, `D`, and `M` through circuits, traces, objects, simulations, and time>.
 
-or: — none
+**→ Key question 2:** <change in local `U` through interaction and traces without `ACCESS?` and `TRANSMIT?`>.
+
+**→ Key question 3:** <criteria for sustainable coexistence without destroying bearers, Life, civilizations, and worlds>.
+
+**→ Key question 4:** <boundaries and identity of the bearer `U` when its form and circuit are created, changed, transferred, or destroyed>.
+
+**→ Key question 5:** <distinction between reversible and irreversible in simulations, time loops, foreknowledge, and alternative worlds>.
+
+**→ Key question 6:** <emergence, boundaries, identity, and continuity of `Civ` without `Civ.U`>.
+
+**→ Key question 7:** <development trajectories of humans and machines, combinations of `Basis`, and sustainable coexistence>.
 
 ## Open questions
 

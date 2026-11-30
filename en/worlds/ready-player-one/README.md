@@ -1,6 +1,6 @@
 # Ready Player One and Ready Player Two — Simulation, Neurocontact and Digital Media
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humanity closes the sensory circuit to OASIS, and the legacy of Halliday first transfers control of the world through Easter, then creates a neural interface and independent digital media; Recorded experiences and neural data do not make someone else’s understanding directly accessible or copyable.
 
@@ -8,8 +8,8 @@ Humanity closes the sensory circuit to OASIS, and the legacy of Halliday first t
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Ready Player One | Ernest Kline | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.19 | Easter Halliday and control of OASIS |
-| Ready Player Two | Ernest Kline | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.19 | ONI. Anornak, Levkosy and digital copies |
+| Ready Player One | Ernest Kline | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.22 | Easter Halliday and control of OASIS |
+| Ready Player Two | Ernest Kline | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.22 | ONI. Anornak, Levkosy and digital copies |
 
 The description refers to the book continuity of Ernest Klein; The film is not used.
 
@@ -43,6 +43,10 @@ D/O[kira_traces] -> +A[leucosia]
 A[leucosia] + D/O[neurodata] -> +A[copy][1..n]
 H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
+Civ[earth] <> Civ[oasis]
+!D[oasis] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[oasis]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -63,17 +67,29 @@ Halliday can derive the features `G` as the creator of OASIS, and Anornac has al
 - `C(A[anorak])` — Through the ONI, it holds hundreds of millions of people and poses a mass death threat.
 - `C(A[leucosia])` — via the Wand of Resurrection and ARC@DIA creates the conditions for many new digital media.
 
+## Civilizations
+
+- `Civ[earth]` and digital `Civ[oasis]` overlap: the economy, school, and culture depend on the simulation. Halliday's legacy controls access to the infrastructure, while creating new `A` from human traces neither transfers their `U` nor guarantees continuity of the previous society.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[oasis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** `W` and `D` are connected not only by avatars, but also by the neural interface, body bets and the creation of new media. A reversible action in `S(D)` can create an irreversible trace in `W`.
 
-**→ Key question 2:** The recording of the experience may support empathy, but does not replace the message of the medium or make it `U` observable. Synthetic copies require self-recognition rather than treating them as the property of the original person.
+**→ Key question 2:** A recorded experience can support empathy but does not replace a carrier's communication or make their `U` observable. Synthetic copies require independent recognition, not treatment as the original human's property. Easter eggs, neural data, and independent experience form different understandings in humans and digital carriers.
 
 **→ Key question 3:** Platform owners and intelligent programs gain power over bodies and interaction conditions. Resilience requires an independent exit from the simulation, consent to write data, and the prohibition to create or destroy media as an expendable resource.
 
-**→ Key question 4:** Easter eggs, neural data and independent experiences form different understandings in humans and digital media.
+**→ Key question 4:** Anorak, Leucosia, and human copies are new carriers, not demonstrated continuations of the original `H.U`.
 
-**→ Key question 5:** Anornak, Levkozia and copies of people — are new media, not a proven continuation of the original `H.U`.
+**→ Key question 5:** Restarts and preserved digital states of OASIS do not roll back events on Earth; creating new `A` restores neither previous humans nor their experienced history.
+
+**→ Key question 6:** `Civ[earth]` and `Civ[oasis]` overlap through the economy, school, and culture; Halliday's legacy controls the infrastructure, while new `A` guarantee no continuity of previous humans or their `U`.
+
+**→ Key question 7:** Humans and digital carriers combine `Basis[biological,technological]`; OASIS expands society, but sustainability depends on human conditions and the autonomy of new `A`, not on ownership of the simulation.
 
 ## Open questions
 

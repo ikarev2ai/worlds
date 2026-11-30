@@ -1,6 +1,6 @@
 # Ender's Game and sequels — contact after xenocide
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The commander destroys an alien civilization, mistaking reality for a simulation. The following books look for ways to understand and preserve other forms of life, digital media, and the very possibility of contact.
 
@@ -8,10 +8,10 @@ The commander destroys an alien civilization, mistaking reality for a simulation
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Ender's Game | Orson Scott Card | [`enders-game.md`](works/enders-game.md) | UWI v1.19 | Hidden Simulation Rate and Xenocide |
-| Speaker for the Dead | Orson Scott Card | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.19 | Stories, Pekeninos and Jane |
-| Xenocide | Orson Scott Card | [`xenocide.md`](works/xenocide.md) | UWI v1.19 | Descolate and the conflict of life forms |
-| Children of the Mind | Orson Scott Card | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.19 | `aiua`, Outside and media forms |
+| Ender's Game | Orson Scott Card | [`enders-game.md`](works/enders-game.md) | UWI v1.22 | Hidden Simulation Rate and Xenocide |
+| Speaker for the Dead | Orson Scott Card | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.22 | Stories, Pekeninos and Jane |
+| Xenocide | Orson Scott Card | [`xenocide.md`](works/xenocide.md) | UWI v1.22 | Descolate and the conflict of life forms |
+| Children of the Mind | Orson Scott Card | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.22 | `aiua`, Outside and media forms |
 
 ## Main part
 
@@ -31,6 +31,11 @@ H[ender] <> E[formic] + E[pequenino][L,stories,philotic_traces] -> ~H.U + ~E.U
 A[jane] ∈ D[ansible] -> C(A[jane])
 V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
+!W/P[formic] -> ~Civ[formic]
+E[hivequeen] -> +Civ[formic][restored]
+Civ[human]/Basis[biological,technological]
+Civ[formic]/Basis[biological,technological]
+Civ[pequenino]/Basis[biological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -50,17 +55,29 @@ aiua -> X; X.U; (aiua = X.U) = FALSE
 - `C(A[jane])` — acts through ensembles and computing networks of the galaxy, changing the conditions of communication and the existence of many carriers.
 - `C(E[hivequeen])` — Form queens guide collective carriers and entire civilizations through phylotic contours.
 
+## Civilizations
+
+- `Civ[human]`, `Civ[formic]`, and `Civ[pequenino]` have different forms of carriers and continuity. Xenocide almost completely produces `!Civ[formic]`, but the preserved queen and Ender's accounts maintain traces of the species; Jane remains a separate `A`, not a civilization in herself.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[formic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[pequenino]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The simulation interface is able to hide the real world and the rate of action. Phylotic connections connect worlds without delay, but require a separate description of the physical basis.
 
-**→ Key question 2:** `H <> E` and `H <> A` are possible after destruction through recognition of inconsistencies, stories and new traces; Understanding is not automatically restored from knowledge of facts.
+**→ Key question 2:** `H <> E` and `H <> A` are possible after destruction through recognizing mismatch, storytelling, and new traces; understanding is not automatically restored by knowing facts. Stories and contact with other species change Ender after xenocide.
 
 **→ Key question 3:** xenocide prevention requires checking the rate before action and preserving other forms `V` and `U`; The power of the weapon does not compensate for the lack of contact.
 
-**→ Key question 4:** Stories and contact with other species change Ender after xenocide.
+**→ Key question 4:** `aiua`, the pequeninos' change of form, and the formics' collective `U` test the boundaries of a carrier.
 
-**→ Key question 5:** `aiua`, Pekenino shape change and collective `U` Formics check the boundaries of the carrier.
+**→ Key question 5:** Instantaneous philotic connections are not a time loop; xenocide, changes of form, and carriers' decisions retain irreversible consequences.
+
+**→ Key question 6:** `Civ[human]`, `Civ[formic]`, and `Civ[pequenino]` have different means of continuity; the preserved queen and Ender's accounts make it possible to restore conditions for the formics without bringing back destroyed `U`.
+
+**→ Key question 7:** Species' biological and technological development may be complemented by the pequeninos' spiritual practices; a sustainable future is built through contact and storytelling, not xenocide.
 
 ## Open questions
 

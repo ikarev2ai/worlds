@@ -1,6 +1,6 @@
 # Oblivion (2013 film) — Created copies and independence of understanding
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 An alien machine uses clones of humans and a false history of war to extract Earth's resources. Shared bodies and prepared memories do not make Jack-49 and Jack-52 a single carrier, and contact with survivors allows the clone to change his own understanding.
 
@@ -35,6 +35,11 @@ H[beech] + H[julia] <> H[jack][49] -> ~H[jack][49].U
 C(A[tet]) -> W/O[drones,stations] -> ~W/P[earth] + !V
 H[jack][49] + H[beech] -> !A[tet]
 H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
+A[tet] -> ~Civ[human]
+!A[tet] -> ~Civ[human]
+(Civ[alien]) = UNKNOWN
+Civ[human]/Basis[biological,technological]
+(Civ[alien]/Basis[biological,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -52,17 +57,29 @@ H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
 
 `C(A[tet])` — Through drones, hydropower stations, clones and information control alters the planetary environment and destroys many carriers. Creating people does not give it the right to determine the value of their understanding.
 
+## Civilizations
+
+- The underground survivors preserve `Civ[human]`, while the Jack and Vika clones live within a false contour controlled by the Tet. The Tet's creators form only a hypothetical `Civ[alien]`; destroying the Tet changes the infrastructure but neither rolls back carrier deaths nor restores the original Earth.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]`, the assertion of `Basis[biological,technological]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** A technical loop can link digital control, biological forms and planetary resources while remaining based on false tracks. Changing infrastructure is not the same as changing understanding.
 
-**→ Key question 2:** contact with the created media requires recognition of its local `U`, rather than treating it as a copy of the tool. Trust arises from actions and the ability to communicate nonconformity.
+**→ Key question 2:** Contact with a created carrier requires recognizing its local `U`, not treating it as a copy of a tool. Trust arises from actions and the ability to communicate mismatch. Jack-49 and Jack-52 form different understandings through their own experiences despite identical initial traces.
 
 **→ Key question 3:** Mass creation of controlled media enhances the possibility of mutual destruction. Sustainability requires ending the coercive role, accessing independent evidence, and distinguishing between machine, shape, and vehicle destruction.
 
-**→ Key question 4:** Jack-49 and Jack-52 form different understandings through their own experiences with the same initial traces.
+**→ Key question 4:** Identical bodies and memories make the clones neither one carrier nor a continuation of the original Jack.
 
-**→ Key question 5:** The same bodies and memories do not make the clones a single carrier or an extension of the original Jack.
+**→ Key question 5:** Cloning and the controlled false environment do not roll back the invasion; carrier deaths and Earth's destruction retain irreversible consequences.
+
+**→ Key question 6:** The survivors preserve `Civ[human]`, while the clones live within the Tet's controlled contour; destroying the Tet changes the infrastructure but restores neither the original society nor the dead carriers.
+
+**→ Key question 7:** Humans have `Basis[biological,technological]`, while the nature of the Tet's creators remains `UNKNOWN`; the future depends on restoring autonomy and conditions for Life, not on mass-producing identical forms.
 
 ## Open questions
 

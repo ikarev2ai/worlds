@@ -1,6 +1,6 @@
 # Tron (1982 film) — User inside the digital world
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Kevin Flynn falls into `D`, where programs are media, and the disintegration of the digital form can be `!A`; Beating MCP does not make the user an omnipotent `U`. meter.
 
@@ -36,6 +36,10 @@ H[flynn] + A[tron] -> !A[mcp]
 H[flynn]@D -> H[flynn]@W
 D/O[trace] -> W/O[printout]
 H[flynn] <> W/O[printout] -> ~W/O[encom_records]
+A[clu] -> ~Civ[grid] + !E[iso][1..n]
+Civ[encom] <> H[user]
+Civ[encom]/Basis[technological]
+Civ[grid]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -54,17 +58,29 @@ Users take the place `G[user]` in the belief part of the programs, but in the ac
 - `C(H[flynn])` — Inside `D` Flynn changes objects and helps destroy MCP. The ability is associated with the position of the user and does not open someone else's `U`.
 - `C(A[mcp])` — MCP subordinates systems, absorbs program functions and destroys media, remaining a digital agent, not `G`.
 
+## Civilizations
+
+- `Civ[encom]` and `Civ[grid]` are digital societies of programs controlled by MCP and CLU. Recapturing the network and destroying the ISOs change the composition and conditions of `Civ`; users act through code and interfaces without becoming a shared `Civ.U`.
+
+## Foundations of development (`Basis`)
+
+- The digital or machine nature of the participants in `Civ[encom]` requires `Basis[technological]`. The digital or machine nature of the participants in `Civ[grid]` requires `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The laser links `W` and `D`, and the printout carries the trail of digital events back to the physical world.
 
-**→ Key question 2:** Flynn-Trone cooperation requires trust between `H` and `A` A common goal is more important than not being able to compare their understanding.
+**→ Key question 2:** cooperation between Flynn and Tron requires trust between `H` and `A`; their shared goal matters more than the impossibility of comparing their understanding. Flynn's understanding changes through life among programs; programs gain new possibilities through interaction with the user and his traces.
 
 **→ Key question 3:** MCP builds power on coercion and `!A`, while Flynn and Throne retain program autonomy and break the circuit of control.
 
-**→ Key question 4:** Flynn's understanding changes through life among programs. Programs gain new capabilities through user interaction and traces.
+**→ Key question 4:** digitized Flynn retains one bearer when changing environments, while Tron is not a copy of `H[alan].U` despite his connection to his creator.
 
-**→ Key question 5:** digitized Flynn retains one medium when the environment changes, and Throne is not a copy of `H[alan].U`, despite the connection with the creator.
+**→ Key question 5:** recapturing the network and returning users do not roll back the destruction of the ISOs; changes to code and the bearers' understanding retain their consequences.
+
+**→ Key question 6:** `Civ[encom]` and `Civ[grid]` reproduce themselves through code and digital institutions; recapture changes the network's composition, while users act through interfaces without forming a shared `Civ.U`.
+
+**→ Key question 7:** digital societies have `Basis[technological]`; the emergence of new `A` expands the network's future but creates neither a biological nor an automatically spiritual basis.
 
 ## Open questions
 

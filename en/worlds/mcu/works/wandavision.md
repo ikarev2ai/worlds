@@ -6,7 +6,7 @@
 
 **Type:** Season of the series
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 ## Events used
 

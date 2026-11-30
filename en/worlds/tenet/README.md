@@ -1,6 +1,6 @@
 # Tenet — inversion and meeting the carrier with himself
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Inversion allows carriers and objects to move toward base time, creates multiple simultaneous personal states of one subject, and connects the salvation of the world with the demise of the Nile.
 
@@ -43,6 +43,10 @@ H[neil][inverted] -> !H[neil]
 H[protagonist] <> H[neil] -> ~H[protagonist].U
 H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
+Civ[future] <> Civ[present]
+W/O[algorithm] -> MAY?(!Civ[present])
+Civ[present]/Basis[biological,technological]
+Civ[future]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -61,19 +65,29 @@ H[protagonist]@t[future] -> +W/O[tenet]
 - `C(H[sator])` — through communication with the future, the turnstiles infrastructure and the Sator Algorithm is able to run a global `!W/V`; The ability to access someone else's `U`.
 - `C(H[protagonist])` — Through "Argument", turnstiles and temporary ticks, the protagonist changes the conditions of the existence of the world and organizes events of his own past; That doesn't make history reversible.
 
+## Civilizations
+
+- `Civ[present]` and `Civ[future]` are connected through inverted objects, instructions, and covert operations. The Algorithm threatens `!Civ[present]`, while the actions of future parties prove neither shared understanding nor identity between civilizations at different points along `W@t`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[present]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The future affects the past through inverted objects, media and organization. The direction of the party's personal time may differ from the direction `W@t`.
 
-**→ Key question 2:** cooperation is possible with asymmetric knowledge of the sides: the future protagonist knows Neil longer than Neil knows him at the beginning of the film, but trust is formed through actions.
+**→ Key question 2:** Cooperation is possible despite asymmetric knowledge: the future Protagonist has known Neil longer than Neil knows him at the film's beginning, but trust is formed through actions. Information from the temporal pincer movement and joint actions change participants' understanding through traces and interaction, not through the transfer of ready-made `U`.
 
 **→ Key question 3:** The algorithm bets on the destruction of all past Life. Preventing launch and rescuing Cat require distinguishing between global `!W/V`, local `!H[sator]`, and Neal's voluntary sacrifice.
 
-**→ Key question 4:** Time tick data and collaborative actions change participants' understanding through tracks and interactions rather than through the transmission of the finished `U`.
+**→ Key question 4:** The forward and inverted Protagonist are one carrier in different personal states; Neil retains his identity on the path toward a death that others have already observed.
 
-**→ Key question 5:** ordinary and inverted protagonist — one carrier in different personal states; The Nile retains an identity on the path to doom that others have already witnessed.
+**→ Key question 5:** Inversion, annihilation upon direct self-contact, the loop founding Tenet, and the unresolved grandfather paradox cannot be reduced to a reversible rollback of the world.
 
-**→ Key question 6:** inversion, annihilation with direct self-contact, the base loop of the Argument and the indefinite paradox of the grandfather are not reduced to a reversible rollback of the world.
+**→ Key question 6:** `Civ[present]` and `Civ[future]` are connected through inverted objects and covert operations; shared causality proves neither identity between civilizations at different points along `W@t` nor their shared understanding.
+
+**→ Key question 7:** Humans in both temporal directions retain `Basis[biological,technological]`; inversion expands technical capabilities, but the Algorithm makes the future destructive without a prohibition on mass `!Civ`.
 
 ## Open questions
 

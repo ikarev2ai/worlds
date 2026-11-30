@@ -1,6 +1,6 @@
 # Star Wars — Power and Price of Dominance
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Galactic civilizations are connected by technology and force. Power allows you to save or destroy worlds, but does not provide an objective measure of good and other people's understanding.
 
@@ -8,9 +8,9 @@ Galactic civilizations are connected by technology and force. Power allows you t
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Star Wars: Episode IV — A New Hope | George Lucas | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.19 | Alderaan, droids and the beginning of Luke's learning |
-| Star Wars: Episode V — The Empire Strikes Back | George Lucas | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.19 | Yoda, Vader and changing Luke's understanding |
-| Star Wars: Episode VI — Return of the Jedi | George Lucas | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.19 | The Change of Anakin and the Irreversibility of the Victim |
+| Star Wars: Episode IV — A New Hope | George Lucas | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.22 | Alderaan, droids and the beginning of Luke's learning |
+| Star Wars: Episode V — The Empire Strikes Back | George Lucas | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.22 | Yoda, Vader and changing Luke's understanding |
+| Star Wars: Episode VI — Return of the Jedi | George Lucas | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.22 | The Change of Anakin and the Irreversibility of the Victim |
 
 ## Main part
 
@@ -28,6 +28,11 @@ H[jedi] <> W[force] -> ~W + ~H.U
 H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V
 H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
+Civ[republic]@t[0] -> Civ[empire]@t[1]
+!W/P[alderaan] -> ~Civ[1..n]
+Civ[republic]/Basis[biological,technological]
+Civ[empire]/Basis[biological,technological]
+Civ[jedi]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -48,17 +53,29 @@ Force can be understood as an impersonal ultimate foundation binding Life, — `
 - `C(H[luke])` — alters galactic conflict through Force and interactions with other hosts.
 - `C(H[tarkin])` — is realized through `W/O[death_star]`, not just through personal abilities.
 
+## Civilizations
+
+- `Civ[republic]` is transformed into `Civ[empire]`, while the rebel network maintains alternative continuity. The Death Star connects `!W/P` with `~Civ` across the galaxy; a change of political order implies neither shared `Civ.U` nor the death of every local society.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[republic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[jedi]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Planets and civilizations are connected by technology, armies, droids and the Force. The artifact can concentrate the impact on the whole world in one loop.
 
-**→ Key question 2:** cooperation `H` `E` and `A` are built through language and joint actions. Even the proximity of the Force does not negate the impossibility of direct comparison `U`.
+**→ Key question 2:** Cooperation among `H`, `E`, and `A` is built through language and joint actions; even closeness through the Force does not remove the impossibility of directly comparing `U`. Training and Luke's attitude toward Anakin change understanding through actions and interaction.
 
 **→ Key question 3:** domination via `!V` itself generates resistance. A sustainable outcome requires the preservation of carriers and the ability to change the side of the conflict through interaction.
 
-**→ Key question 4:** Luke’s learning and attitude toward Anakin change understanding through action and interaction.
+**→ Key question 4:** A carrier's posthumous manifestation proves neither preservation of the former `U` nor a return to Life.
 
-**→ Key question 5:** The postmortem manifestation of the carrier does not prove the preservation of the previous `U` or the return of Life.
+**→ Key question 5:** Prophecies and the Force do not cancel the war's irreversibility; destroyed planets, carrier deaths, and the Republic's transformation into the Empire are not a rollback.
+
+**→ Key question 6:** `Civ[republic]` is transformed into `Civ[empire]`, while the rebels maintain alternative continuity; the change of order transforms the network without shared `Civ.U` and without necessarily killing every local society.
+
+**→ Key question 7:** Biological peoples and droids combine `Basis[biological,technological]`, while Jedi add spiritual practices; the Force does not guarantee sustainability amid political destruction.
 
 ## Open questions
 

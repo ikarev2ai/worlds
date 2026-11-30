@@ -1,6 +1,6 @@
 # 1984 — Track management and self-contact elimination
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The party rewrites records, controls language, and observes people's bodies, but does not gain direct access to their understanding. That's why she uses violence to force Winston to replace his own inconsistency with an imposed description of the world.
 
@@ -28,6 +28,9 @@ H[party] -> ~L[newspeak] -> MAY?(H[1] <> H[2][mismatch_report]) = FALSE
 H[winston] <> H[julia] -> ~H.U
 C(H[party]) -> D/W/O[surveillance] <> H -> ~H.U + MAY?(!H)
 H[party] -> +W/O[big_brother] -> G[big_brother]
+Civ[oceania] -> +O[rewritten_history] + L[newspeak]
+O[rewritten_history] -> ~Civ[oceania]
+Civ[oceania]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -45,15 +48,29 @@ Big Brother can be described as omniscient and omnipresent `G[big_brother]`. Thi
 
 `C(H[party])` and `C(H[obrien])` are implemented through the state apparatus, archives, war, surveillance and violence. They change the conditions of understanding the whole society, but do not gain objective possession. `U` citizens.
 
+## Civilizations
+
+- `Civ[oceania]` reproduces itself through the Party, Newspeak, perpetual war, and the rewriting of historical traces. Changing the archives causes `~Civ` without changing past `W@t`; local `H.U` remains inaccessible to the Party even under coercion.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[oceania]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The interaction of generations depends on the preservation of traces. Managing archives and language changes the worlds of description available without changing the past itself.
 
-**→ Key question 2:** The lack of freedom of contact creates hidden inconsistencies, not the perfect unity of understanding. The personal outline of Winston and Julia shows the independence of the hosts before its violent destruction.
+**→ Key question 2:** Unfree contact produces concealed mismatches rather than perfect unity of understanding. Winston and Julia's personal contour demonstrates carrier autonomy until it is forcibly destroyed. Independent contact with Julia changes Winston, while the Party shapes understanding through archives and violence.
 
 **→ Key question 3:** Long-term interaction is impossible with a monopoly on the past and a prohibition on reporting discrepancies. Resilience requires independent records, secure language, and the right to contact without coercion.
 
-**→ Key question 4:** Independent contact with Julia changes Winston, while the Party shapes understanding through archives and violence.
+**→ Key question 4:** The Party can coerce the body and rewrite traces but gains no direct access to `H.U`; carrier identity cannot be reduced to publicly acknowledged thoughts.
+
+**→ Key question 5:** Rewriting archives changes available descriptions of the past, but not past `W@t` itself; this distinction separates control of memory from reversibility of events.
+
+**→ Key question 6:** `Civ[oceania]` reproduces itself through the Party, Newspeak, war, and the rewriting of traces; changing archives maintains continuity of power without changing the base past.
+
+**→ Key question 7:** Oceania combines `Basis[biological,technological,spiritual]`, where spiritual practices forcibly narrow self-observation; development of these foundations implies neither moral progress nor sustainable coexistence.
 
 ## Open questions
 

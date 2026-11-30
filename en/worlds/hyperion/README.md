@@ -1,17 +1,18 @@
 # Hyperion — Resurrection, time and liberation from the Technokernel
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
-Four books by Dan Simmons link the pilgrimage to the Tombs of Time. The downfall of the World Wide Web and Aenea's later struggle with Pax: Body restoration doesn't prove the preservation of the host. a impact through the trail is not a transfer of understanding.
+Dan Simmons's four novels and the novella Orphans of the Helix connect the pilgrimage to the Time Tombs, the Fall of the WorldWeb, Aenea's struggle against the Pax, and humanity's later development: restoring a body does not prove carrier preservation, and acting through a trace is not a transfer of understanding.
 
 ## Works
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Hyperion | Dan Simmons | [`hyperion.md`](works/hyperion.md) | UWI v1.19 | Pilgrims, cruciate parasite, Rachel and Keats sybrid |
-| The Fall of Hyperion | Dan Simmons | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.19 | Second Keats persona, Coin and Destruction of the World Wide Web |
-| Endymion | Dan Simmons | [`endymion.md`](works/endymion.md) | UWI v1.19 | Pax, The path of Aeneas and the serial resurrections of de Soya |
-| The Rise of Endymion | Dan Simmons | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.19 | Communion of Aeneas, Its death and rebellion against the Technokernel |
+| Hyperion | Dan Simmons | [`hyperion.md`](works/hyperion.md) | UWI v1.22 | Pilgrims, the cruciform, Rachel, and the Keats cybrid |
+| The Fall of Hyperion | Dan Simmons | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.22 | The second Keats persona, Moneta, and destruction of the WorldWeb |
+| Endymion | Dan Simmons | [`endymion.md`](works/endymion.md) | UWI v1.22 | The Pax, Aenea's path, and de Soya's repeated resurrections |
+| The Rise of Endymion | Dan Simmons | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.22 | Aenea's communion, her death, and the revolt against the TechnoCore |
+| Orphans of the Helix | Dan Simmons | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.22 | Spacefaring Ousters, the harvester, and Aenea's voluntary legacy |
 
 ## Main part
 
@@ -24,6 +25,10 @@ In the second book, Keats' second person, Severn, perceives the pilgrims' events
 After 274 years, the church and Pax offer functional immortality through a cruciform parasite. Raoul Endymion, Aeneas and android A. Bettic flees through recovered long-range battles, and their father, Captain de Soya, pursues them at the cost of repeated deaths and resurrections. Technokernel agent Nemes kills the hosts, and de Soya, through interaction with Aeneas, revises his task and helps the fugitives.
 
 In the final book, Aeneas becomes a teacher. Her communion allows people to perceive the Binding Void and liberates them from the cruciform parasite, but does not copy its understanding. Pax begins the extermination of the Austers, and de Soya rebels after the deaths of the children. Aeneas dies after being tortured. Her final message through the Void becomes a trail for many carriers and causes a revolt against Pax and Technokernel. The temporal contour links this death to the two years of Aeneas and Raoul's life in another section of their personal sequences.
+
+In Orphans of the Helix, more than 481 years later, the Pax has already been defeated. The ship Helix, carrying colonists of the Amoiete Spectrum Helix and governed by five digital agents, receives a distress signal. The crew meets Ousters whose inherited changes, electromagnetic wings, and use of stellar energy allow them to live in open space without ordinary shipboard life support. An ancient harvester destroys their orbital settlements, mistaking the people for an infection in the resource forest.
+
+The crew could destroy the harvester but refrains until it has investigated the stake of its creators. Ces Ambre helps establish contact with billions of inhabitants of a planet inside a red giant through a gravitational language. They learn about the harm caused and reprogram the ship, while the humans reject their offer of collective self-destruction. Ces passes Aenea's legacy to the inhabitants of the orbital forest as a voluntary choice, not a forced transformation.
 
 **UWI contour.**
 
@@ -52,15 +57,33 @@ TRANSMIT?(H[aenea].U,H[1..n].U) = FALSE
 (E[shrike].U) = UNKNOWN
 W/O[tree_of_pain] -> ~V
 (!V) = FALSE
+!D[farcasters] -> !Civ[hegemony]
+Civ[technocore] = {A[1..n],τ[1..m]}
+!H[aenea] -> +O[trace] -> ~Civ[human]
+A[ai][1..5] <> H[helix_crew]
+H[ouster] -> ~V[space_adaptation,electromagnetic_wings,stellar_energy]
+W/O[harvester] -> !H[ouster] + ~W/O[orbital_forest]
+H[helix_crew] -> MAY?(!W/O[harvester]) = FALSE
+H[ces_ambre] <> E[cinder][1..n][L[gravity]] -> ~E[cinder][1..n].U
+TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
+E[cinder][1..n] -> ~W/O[harvester]
+H[ces_ambre] -> +W/O[aenean_blood]
+MAY?(H[tree_ring] <> W/O[aenean_blood])
+Civ[hegemony]/Basis[biological,technological]
+Civ[technocore]/Basis[technological]
+Civ[ouster]/Basis[biological,technological]
+Civ[amoiete]/Basis[biological,technological,spiritual]
+Civ[aenean]/Basis[biological,spiritual]
+Civ[cinder]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
 
-- **Sufficiency** — `C` and `G` distinguish between the scale of abilities and cultural status of Shreik and Aeneas. `D`, `O` and the contours of carriers distinguish between long-range combat networks, human bodies and digital personas. The time loops, the price `!A` relative to `!V` and the preservation of `V` with the destruction of `U` conditions remain open.
-- **Axiom 1** — is performed: pilgrims draw closer through stories, and followers of Aeneas — through communion and traces. No circuit opens direct access to someone else's `U`; The identity of the reduced carrier and the presence of `U` in Shreik outside are not measured.
+- **Sufficiency** — `C` and `G` distinguish the scale of the Shrike's and Aenea's abilities from their cultural status; `D`, `O`, and carrier contours distinguish the farcaster network, human bodies, and digital personas. In Orphans of the Helix, `~V`, `A`, `Civ`, and `L[gravity]` describe biological adaptation, joint ship governance, and contact through another language. Time loops, the cost of `!A` relative to `!V`, and preserving `V` while destroying the conditions of `U` remain open.
+- **Axiom 1** — holds: the pilgrims grow closer through stories, while Aenea's followers do so through communion and traces. Ces's empathic contact with the planet's inhabitants communicates information about consequences and changes their decisions through `L[gravity]`, but neither opens nor copies integral `U`. No contour provides direct access to another's `U`; the identity of a restored carrier and the presence of `U` in the Shrike cannot be measured externally.
 - **Axiom 2 (load)** — Rachel, Coin, Tombs and the final sequence of Aeneas link different directions `W@t`. This is not a rollback of a reversible simulation. Changes in understanding persist.
 - **Axiom 2 (load)** — The real coin from the future is inside the combat `S(W)`: the simulation ceases to be isolated, and its reversibility to the real carrier does not apply.
-- **Axiom 3** — performed: Johnny and Severn are created on the same literary tracks as different media; Aeneas is born with its own `U`; . The cruciate parasite stores shape and memory, but does not copy. `U`; Communion and final message change other carriers through interaction and traces.
+- **Axiom 3** — holds: Johnny and Severn are created from the same literary traces as distinct carriers; Aenea is born with her own `U`; the cruciform preserves form and memory but does not copy `U`; communion and the final message change other carriers through interaction and traces. The Ousters change the conditions of their own `V`, while Ces offers a nanotechnological trace as an opportunity for choice; neither biological adaptation nor Aenea's legacy is a transfer of ready-made understanding.
 
 ## Gods
 
@@ -72,19 +95,30 @@ Shrike receives the status `G` in the legends of pilgrims as the fulfiller of wi
 - `C(A[core])` — Technokernel through long-range combat, cruciform parasites, sybrids and Pax affects hundreds of planets and many carriers.
 - `C(H[aenea])` — Aenea uses the Binding Void to move without long-range combat and transmits the trail simultaneously to multiple carriers; It does not open `U` or copy its own.
 
+## Civilizations
+
+- `Civ[hegemony]` depends on farcasters, `Civ[technocore]` consists of digital agents, and the Pax later restores a different human network. Destroying the farcasters causes the Hegemony to disintegrate without universal `!H`; Aenea's posthumous trace creates new continuity without `Civ.U`.
+- After the Pax, `Civ[amoiete]` preserves culture through colonization and interactions between humans and `A`, `Civ[ouster]` relies on inherited adaptation to space, and ancient `Civ[cinder]` sustains itself through the harvester and gravitational language. Their contact shows that biological, technological, and semantic development can be combined, while preserving a civilization does not require destroying an unfamiliar automatic contour.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[hegemony]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[technocore]` requires `Basis[technological]`. The living nature of the participants in `Civ[ouster]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[amoiete]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of the participants in `Civ[aenean]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of the participants in `Civ[cinder]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The Ousters' biological nature includes inherited adaptation to space; Aenea's legacy combines biological changes with voluntary spiritual practices.
+
 ## Answers to key questions
 
 **→ Key question 1:** Digital civilization connects the planets through a network of long-range fighters, and the destruction of this network changes the conditions of all connected worlds; The late Aeneas bypasses the same infrastructure through the Binding Void.
 
-**→ Key question 2:** Pilgrim stories, Lamia's contact with digital personalities and de Soya's interaction with Aeneas change understanding without direct access to someone else's `U`.
+**→ Key question 2:** The pilgrims' stories, Lamia's contact with digital personas, and de Soya's interactions with Aenea change understanding without direct access to another's `U`. Stories, Aenea's communion, the shared journey, and the final message change understanding through interaction and traces, not through the transfer of ready-made `U`.
 
 **→ Key question 3:** The immortality of the bikur, the resurrection of Pax and the Tree of Pain preserve Life at the cost of suffering or the collapse of conditions of understanding. Pax's crusade shows the destruction of carriers for the sake of power infrastructure.
 
-**→ Key question 4:** Stories, Aeneas communion, joint path and final message change understanding through interaction and traces, rather than transferring the finished `U`.
+**→ Key question 4:** The Johnny and Severn cybrids, carriers restored by the cruciform, and Aenea's birth distinguish form, a new carrier, and the unestablishable identity of the former `U`.
 
-**→ Key question 5:** The sybrids of Johnny and Severn, the carriers restored by the cruciform parasite, and the birth of Aeneas distinguish the shape, new carrier, and unsettled identity of the former `U`.
+**→ Key question 5:** Rachel and Moneta, the Tombs, and Aenea's final sequence place demands on base-time causality and distinguish a carrier's personal sequence from a reversible rollback of the world.
 
-**→ Key question 6:** Rachel and Coin, the Tombs and the final sequence of Aeneas load the causality of base time and distinguish the personal sequence of the carrier from the reversible rollback of the world.
+**→ Key question 6:** Later civilizations maintain continuity in different ways: the Amoiete Spectrum preserves cultural traces, the Ousters transmit biological adaptations, and Aenea's legacy offers voluntary practices without `Civ.U`. Shared origin does not make these societies a single `Civ`.
+
+**→ Key question 7:** Humanity's future cannot be reduced to replacing biology with machines. The Ousters develop bodily capabilities, the Helix combines humans and `A`, and Aenea's followers spread the possibility of changing understanding through voluntary contact. Sustainable development also requires a new language and investigation of another's stake before applying `!`.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Judge Dredd (1995 film) — clones and rule of law
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Dredd and Rico come from the same genetic program, but have separate `U`; . The system of judges connects court and execution, and the robot and genetic data do not solve the question of understanding the host.
 
@@ -38,6 +38,9 @@ H[dredd] <> H[hershey] -> ~H[dredd].U
 H[dredd] -> !H[rico]
 H[dredd] -> !A[abc]
 REVERSIBLE?(~H[dredd].U@t[1],H[dredd].U@t[0]) = FALSE
+H[rico] -> ~Civ[mega_city_one]
+W/O[justice_system] -> ~Civ[mega_city_one]
+Civ[mega_city_one]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -55,13 +58,29 @@ REVERSIBLE?(~H[dredd].U@t[1],H[dredd].U@t[0]) = FALSE
 
 `C(H[rico])` — Through Project Janus, ABC and clones Rico is trying to replace the population and rebuild the city. The ability depends on the technical circuit and does not give control over `U` new media.
 
+## Civilizations
+
+- `Civ[mega_city_one]` is a city-state with its own justice system, production, and transmission of norms. Project Janus and Rico's uprising aim at `~Civ` through substitution of carriers and control of the law; the ABC robot remains `O` or a possible `A`, but not a civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[mega_city_one]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
+
+**→ Key question 1:** The world primarily describes interaction within `W` and with the digital infrastructure `D`; there is no separate interworld transfer, while technology affects humans through production and law.
+
+**→ Key question 2:** Rico's betrayal, the conversation with Fargo, and cooperation with Hershey change Dredd's understanding through interaction, not through changes to his genetic code.
 
 **→ Key question 3:** combining the prosecution, trial and execution without independent verification allows you to turn the trail into justification `!H`. The long-term order requires the carrier to be protected from arbitrary destruction.
 
-**→ Key question 4:** Rico's betrayal, conversation with Fargo, and collaboration with Hershey change Dredd's understanding through interaction rather than altering the genetic code.
+**→ Key question 4:** Dredd and Rico are distinct carriers despite their shared biological source; new clones likewise would not receive a copy of `H[rico].U`.
 
-**→ Key question 5:** Dredd and Rico — different carriers at a common biological source; The new clones would also not receive a copy of `H[rico].U`.
+**→ Key question 5:** Cloning and restoring order do not roll back crimes or deaths; events unfold irreversibly within the city.
+
+**→ Key question 6:** `Civ[mega_city_one]` reproduces itself through justice and production; Project Janus aims to replace carriers and control continuity, not merely to change the ruler.
+
+**→ Key question 7:** The city combines `Basis[biological,technological]`; cloning and automation do not guarantee sustainability if law is reproduced by destroying carrier autonomy.
 
 ## Open questions
 

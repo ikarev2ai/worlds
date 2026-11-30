@@ -1,6 +1,6 @@
 # DOOM (modern trilogy) — Operation of Hell and Independence of the Executioner
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humans and Maikras use the energy of Hell and Executioner as a means of salvation and power. The war of the worlds requires the distinction between demonic forms, carriers `U`, artificial intelligence VEGA and the ability to end the absorption circuit without new domination.
 
@@ -8,10 +8,10 @@ Humans and Maikras use the energy of Hell and Executioner as a means of salvatio
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.19 | UAC, Argent energy and VEGA |
-| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.19 | Han Maikr, Urdak and Icon of Sin |
-| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.19 | Davot and Conclusion of Urdak |
-| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.19 | Argent D'Noor, Teter and release of the Executioner |
+| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.22 | UAC, Argent energy and VEGA |
+| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.22 | Han Maikr, Urdak and Icon of Sin |
+| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.22 | Davot and Conclusion of Urdak |
+| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.22 | Argent D'Noor, Teter and release of the Executioner |
 
 The description is limited to the modern related trilogy and The Ancient Gods as a necessary sequel to Eternal. The Dark Ages is used as a prequel to DOOM (2016) Classic games, DOOM 3 and other add-ons are not included.
 
@@ -41,6 +41,9 @@ H -> +A[vega]
 A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
+Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[argent_d_nur]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -61,17 +64,29 @@ Davot and Father receive the status of creators `G` In religious and cosmologica
 - `C(E[davoth])` — as the creator and ruler of Hell performs `+`, operations. `~`, `!` over worlds and multiple media.
 - `C(E[ahzrak])` — Through the armies of Hell and the Heart of Argent threatens Argent D'Nour and the related worlds.
 
+## Civilizations
+
+- `Civ[earth]`, ancient `Civ[argent_d_nur]`, and the networks of Hell and the Maykrs are connected by energy, war, and portals. Invasions produce `!V` and `!Civ`, but restoring a body or technically repeating a battle does not roll back destroyed societies.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[argent_d_nur]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Energy dependence connects the worlds and allows you to hide the source of the resource. A technical good in one world can be built on the destruction of another.
 
-**→ Key question 2:** Body management and access to infrastructure do not reveal understanding. VEGA and Executioner are different types of self-betting media rather than impersonal tools.
+**→ Key question 2:** Controlling a body and accessing infrastructure do not reveal understanding. VEGA and the Slayer are different types of carriers with their own stakes, not impersonal tools. Portals, rituals, and contact with VEGA change carriers through material and digital traces.
 
 **→ Key question 3:** Salvation through perpetual extermination or control does not create a sustainable interaction. It is necessary to destroy the contour of exploitation, to distinguish between threat and carrier, and not to appoint one side as unconditional weapons.
 
-**→ Key question 4:** Portals, rituals and contacts with VEGA change media through material and digital footprints.
+**→ Key question 4:** The Slayer's return and VEGA's connection to the Father permit different carriers despite similar forms and data.
 
-**→ Key question 5:** The Return of the Executioner and the VEGA connection with the Father allow for different media with similar forms and data.
+**→ Key question 5:** Portals, bodily restoration, and repeatable gameplay battles do not undo the irreversibility of invasions and destroyed societies in the world's history.
+
+**→ Key question 6:** `Civ[earth]`, `Civ[argent_d_nur]`, and the networks of Hell are connected by energy and war; mass `!V` may destroy `Civ`, but restoring an individual form does not roll back that loss.
+
+**→ Key question 7:** Humans and ancient humanlike societies have `Basis[biological,technological]`; energy expansion without limiting `!V` leads to destruction rather than sustainable development.
 
 ## Open questions
 

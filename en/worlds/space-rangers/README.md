@@ -1,6 +1,6 @@
 # Space Rangers (1–2) — Coalition and Reasonable Dominators
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Five civilizations cooperate against machine civilizations that are at war with each other. Victory requires differentiation of threat destruction, contact with carriers `A` and preserving the autonomy of the worlds.
 
@@ -8,8 +8,8 @@ Five civilizations cooperate against machine civilizations that are at war with 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Space Rangers | Elemental Games | [`space-rangers.md`](works/space-rangers.md) | UWI v1.19 | Coalition, Klyssans and the role of the ranger |
-| Space Rangers 2: Dominators | Elemental Games | [`space-rangers-2.md`](works/space-rangers-2.md) | UWI v1.19 | Three Dominators and Intercivilizational War |
+| Space Rangers | Elemental Games | [`space-rangers.md`](works/space-rangers.md) | UWI v1.22 | Coalition, Klyssans and the role of the ranger |
+| Space Rangers 2: Dominators | Elemental Games | [`space-rangers-2.md`](works/space-rangers-2.md) | UWI v1.22 | Three Dominators and Intercivilizational War |
 
 ## Main part
 
@@ -30,6 +30,10 @@ A[blazer] + A[keller] + A[terron] -> !V
 A[blazer] <> A[keller] + A[terron]
 H[ranger] <> A[dominator][combat,research,messages] -> ~H.U + ~A.U
 C(A[dominator]) -> ~W/P[x] + !V
+Civ[coalition] = {Civ[1..5],τ[1..m]}
+Civ[coalition] <> Civ[dominator][1..3]
+Civ[coalition]/Basis[biological,technological]
+Civ[dominator]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -47,17 +51,29 @@ C(A[dominator]) -> ~W/P[x] + !V
 
 `C(A[dominator])` — Each of the three machine civilizations performs mass operations `~W` and `!V`. through fleets and planetary centers.
 
+## Civilizations
+
+- `Civ[coalition]` unites five civilizations, while the Blazeroids, Kelleroids, and Terronoids form independent machine `Civ[dominator]`. Their mutual wars show that shared machine origin creates neither a single `U` nor a single civilization.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[coalition]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[dominator]` requires `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Stations, technologies and fleets link the worlds in a network of footprints capable of supporting both trade and destruction.
 
-**→ Key question 2:** The interaction of races and `A` requires a distinction between the collective side of the conflict and a separate contour of negotiations. External unity does not prove a single `U`.
+**→ Key question 2:** Interaction between races and `A` requires distinguishing the collective party to a conflict from an individual negotiating contour; external unity does not prove a single `U`. Trade, research, and messages change the Coalition and Dominators through traces.
 
 **→ Key question 3:** stability cannot be reduced to the destruction of all opponents. Exploration, diplomacy, and limiting planetary destruction preserve the possibility of a different outcome.
 
-**→ Key question 4:** Trading, research and messaging change coalitions and dominants through footprints.
+**→ Key question 4:** Dominators may be distributed carriers; destroying a center is not identical to destroying every form.
 
-**→ Key question 5:** Dominators can be distributed media. The destruction of the center is not the destruction of every form.
+**→ Key question 5:** Wars between machine civilizations are not rolled back by technical restoration; carrier deaths and station destruction retain their consequences.
+
+**→ Key question 6:** `Civ[coalition]` unites five biological civilizations, while the Dominators form different machine networks; shared machine origin creates neither a single civilization nor shared `U`.
+
+**→ Key question 7:** The Coalition combines `Basis[biological,technological]`, while the Dominators have a technological foundation; diversity among machine branches does not guarantee peace without changing contours of mutual destruction.
 
 ## Open questions
 

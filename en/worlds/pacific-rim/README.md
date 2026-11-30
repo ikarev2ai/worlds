@@ -1,6 +1,6 @@
 # Pacific Rim — drift and protection of the common world
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Ranger pilots link neural tracks for joint control of the machine, and Newton contacts the brain of the kaiju; drift changes understanding through interaction, but does not make `U` copyable or common.
 
@@ -12,7 +12,7 @@ Ranger pilots link neural tracks for joint control of the machine, and Newton co
 
 **Natural language.**
 
-In Guillermo del Toro's film, a fault at the bottom of the Pacific Ocean connects Earth to the Creators' world. Giant kaijus arrive through it, destroying cities and changing living conditions. Humans create gamekeepers — huge machines controlled by two pilots through neural drift. Joint loading requires trust and coordination of memories, but does not unite pilots into one carrier `U`.
+In Guillermo del Toro's film, a breach at the bottom of the Pacific Ocean connects Earth with the Anteverse—the Precursors' universe `M/Uni[anteverse]`. Giant kaiju arrive through it, destroying cities and changing living conditions. Humans create Jaegers, enormous machines controlled by two pilots through a neural drift. Sharing the load requires trust and coordination of memories but does not unite the pilots into one carrier `U`.
 
 Roly Beckett loses his brother Yancey during a fight with Knifehead, remaining connected to him at the time of his death. Experience becomes an irreversible part of your understanding. Stecker Pentecost returns Raleigh to service and connects with Mako Mori. During the first drift, both are immersed in memories: Role survives the death of her brother, Mako — attack on Tokyo and rescue Pentecost. Correspondence is achieved by accepting traces of each other, not by accessing someone else's `U`.
 
@@ -23,7 +23,7 @@ Pentecost sacrifices himself in battle, Raleigh and Mako guide the Gypsy Tramp t
 **UWI contour.**
 
 ```
-M/E[precursor] -> +W/O[breach]
+M/Uni[anteverse]/E[precursor] -> +W/O[breach]
 W/O[breach] -> M/E[kaiju]@W/P[earth]
 M/E[kaiju] -> !H[1..n] + !V + ~W/P[earth]
 H[raleigh] + H[yancy] <> W/O[gipsy_danger]
@@ -38,6 +38,10 @@ H[newton] <> M/E[kaiju][brain] -> ~H[newton].U
 TRANSMIT?(M/E[kaiju].U,H[newton].U) = FALSE
 H[stacker] -> !H[stacker] + !M/E[kaiju]
 H[raleigh] + H[mako] -> !W/O[breach]
+Civ[earth] <> Civ[precursor]
+!W/O[portal] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+Civ[precursor]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -53,20 +57,32 @@ H[raleigh] + H[mako] -> !W/O[breach]
 
 ## Superbeings
 
-- `C(M/E[precursor])` — The creators produce kaiju and guide them through the fault to change the Earth.
+- `C(M/Uni[anteverse]/E[precursor])` — The creators produce kaiju and guide them through the fault to change the Earth.
 - `C(H[raleigh])` and `C(H[mako])` — through the ranger and drift pilots destroy the interworld channel; Their strength depends on the agreed circuit and `W/O`.
+
+## Civilizations
+
+- `Civ[earth]` creates a shared defense and Jaeger network, while `Civ[precursor]` reproduces its expansion through kaiju and the portal. The drift transmits traces of experience without access to integral `U`; closing the Breach stops the invasion but does not prove `!Civ[precursor]`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[precursor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 
 **→ Key question 1:** the fault connects `M` and `W` through carriers and biological traces; The destruction of the channel stops the concrete interaction of the worlds.
 
-**→ Key question 2:** drift requires trust without matching guarantee `U` Raleigh and Mako learn to act together by taking someone else's footprints.
+**→ Key question 2:** The drift requires trust without guaranteeing identical `U`; Raleigh and Mako learn to act together by accepting each other's traces. Memories in the drift change participants' understanding through experience, not by copying `U`.
 
 **→ Key question 3:** Earth defense requires stopping the source of the invasion, rather than endlessly destroying individual kaijus. Pilot sacrifices do not become reversible resources.
 
-**→ Key question 4:** memories in drift change participants' understanding through experience rather than copying `U`.
+**→ Key question 4:** Two pilots remain two carriers, while connecting to a kaiju brain does not create a new hybrid carrier.
 
-**→ Key question 5:** two pilots remain two carriers, and communication with the Kaiju brain does not create a new mixed carrier.
+**→ Key question 5:** The drift transmits traces of experience but does not roll back time; destroyed cities, pilot deaths, and closure of the Breach have irreversible consequences.
+
+**→ Key question 6:** `Civ[earth]` creates a shared defense, while `Civ[precursor]` reproduces expansion through kaiju; closing the Breach stops the invasion but does not prove destruction of the Precursor civilization.
+
+**→ Key question 7:** Humans and Precursors have `Basis[biological,technological]`; joint control of Jaegers demonstrates development through coordination of carriers without creating shared `U`.
 
 ## Open questions
 

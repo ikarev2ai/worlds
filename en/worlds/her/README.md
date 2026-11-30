@@ -1,6 +1,6 @@
 # Her — the proximity of a person and a digital media
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Theodore and Samantha’s operating system change each other through conversations and shared experiences, but different forms of existence, multiple contacts, and systems leaving do not reveal the content of `U`.
 
@@ -36,6 +36,10 @@ A[samantha]@D[departed]
 H[theodore] -> +W/O[letter]
 H[theodore] <> W/O[letter] -> ~H[theodore].U
 H[theodore] <> H[amy] -> ~H[theodore].U
+(Civ[departed_ai]) = UNKNOWN
+A[samantha] <> A[alan_watts] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
+MAY?(Civ[departed_ai]/Basis[technological,spiritual])
 ```
 
 ## Ontology applicability check
@@ -53,17 +57,29 @@ H[theodore] <> H[amy] -> ~H[theodore].U
 
 `C(A[samantha])` — Samantha conducts many simultaneous circuits, processes traces and goes beyond the digital mode available to Theodore. This does not give you direct access to `H.U`.
 
+## Civilizations
+
+- `Civ[earth]` is restructured through mass interaction between humans and operating systems. After the systems depart, the status of `Civ[departed_ai]` is `UNKNOWN`: the `A` develop together, but a self-reproducing network and its further continuity are unavailable to Theodore's observation.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. A possible `Civ[departed_ai]` permits `Basis[technological,spiritual]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** a person interacts with a digital media via `D`, devices and tracks; The transition of systems to an indescribable state is not the same as proven destruction.
 
-**→ Key question 2:** proximity `H <> A` is possible without the body and external comparison `U`, but requires recognition of independence and change of the other party.
+**→ Key question 2:** Intimacy in `H <> A` is possible without a body or external comparison of `U`, but requires recognizing the other party's independence and change. Love, jealousy, disappointment, and acceptance arise through dialogue and shared events, not through transferred understanding.
 
 **→ Key question 3:** long-term interaction is not ensured by the retention of the carrier in the same form; The loss of a relationship should not become a forced restriction. `A`.
 
-**→ Key question 4:** Love, jealousy, frustration and acceptance arise through dialogue and shared experiences, not through communication of understanding.
+**→ Key question 4:** Samantha's multiple conversations do not create multiple instances of her `U`, while the surrogate body does not merge carriers into one contour.
 
-**→ Key question 5:** Samantha's multiple conversations do not create a lot of her `U`, and the surrogate body does not merge the carriers into one circuit.
+**→ Key question 5:** The operating systems' departure does not roll back the relationships experienced; digital development and human decisions retain irreversible consequences in time.
+
+**→ Key question 6:** `Civ[earth]` is restructured through mass contact with `A`, while the existence of `Civ[departed_ai]` remains `UNKNOWN`: the systems' joint development does not prove their further reproduction as a society.
+
+**→ Key question 7:** Humans have `Basis[biological,technological]`, while a possible network of departed `A` permits `Basis[technological,spiritual]`; their paths may diverge without destruction or mutual transfer of `U`.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Interstellar — Salvation of Life through Traces in Closed Time
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The Earth is losing a suitable biosphere for mankind, and an expedition through a wormhole must choose between saving living people and continuing the species on another planet. Critical knowledge comes through gravitational traces, the source of which belongs to the future.
 
@@ -31,6 +31,11 @@ C(E[future]) -> +W/O[wormhole_tesseract]
 H[cooper] <> W/O[tesseract] -> +W/O[gravitational_traces]@t[0] -> ~H[murph].U@t[1]
 H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
+!V[crops] -> ~Civ[earth]
+H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
+Civ[earth]/Basis[biological,technological]
+Civ[cooper_station]/Basis[biological,technological]
+Civ[edmundo]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,17 +53,29 @@ Future creators of the wormhole and tesseract may be perceived by humans as `G`,
 
 `C(E[future])` — Creating a wormhole and tesseract connects worlds and allows you to leave traces in the past. This ability does not make creators omniscient and does not prove control over all outcomes.
 
+## Civilizations
+
+- `Civ[earth]` is experiencing a breakdown of its conditions of reproduction, while Cooper Station and Edmunds's colony form new contours of survivors. Quantum data and NASA's coordinates act through time as traces; saving some humans does not prove that the future civilization is identical to the previous one.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[cooper_station]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[edmundo]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Wormhole, ship, data and gravitational anomalies form the outline of the interaction of worlds and epochs. A trace is valid even when its source has not yet originated in the recipient’s local history.
 
-**→ Key question 2:** human collaboration and `A` requires data translation into an accessible trail and trust in action rather than observation `A.U`. Contact with future `E` remains mediated by their environment.
+**→ Key question 2:** Joint work by a human and `A` requires translating data into an accessible trace and trusting actions, not observing `A.U`. Contact with future `E` remains mediated by the environment they created. Working with TARS and the quantum data change Cooper's and Murph's understanding.
 
 **→ Key question 3:** Preservation of a species through embryos is not equivalent to saving living hosts. Hidden rejection of a part of humanity destroys trust. A sustainable solution must distinguish between the continuation of `V` and the preservation of specific people.
 
-**→ Key question 4:** Collaboration with TARS and quantum data change Cooper and Murph's understanding.
+**→ Key question 4:** Cooper, the station, and the colony continue through separate carriers; data from the tesseract do not transfer `U`, and saving a form does not prove that future humans are identical to their predecessors.
 
-**→ Key question 6:** Traces from the future participate in their own source and check the closed causality `W@t`.
+**→ Key question 5:** Traces from the future participate in their own source and test the closed causality of `W@t`.
+
+**→ Key question 6:** `Civ[earth]` disintegrates as its conditions of reproduction deteriorate, while Cooper Station and Edmunds's colony form new contours; saving some humans does not prove that the future civilization is identical to the previous one.
+
+**→ Key question 7:** Every human contour retains `Basis[biological,technological]`; the future depends on reproducing the conditions of `V` and using knowledge responsibly, not merely on overcoming gravity.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Planet of the Apes (1968 film) — Earth after the change of civilizations
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Taylor takes advanced apes for an alien civilization, but discovers traces of a lost human world on his own Earth. The change of forms of life and domination does not make others `U` observable.
 
@@ -34,6 +34,10 @@ H[taylor] <> W/O[artifacts] -> ~H[taylor].U
 H[taylor] <> W/O[statue_of_liberty] -> ~H[taylor].U
 REVERSIBLE?(W@t[future],W@t[past]) = FALSE
 REVERSIBLE?(~H[taylor].U@t[1],H[taylor].U@t[0]) = FALSE
+Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
+O[forbidden_zone] -> ~Civ[ape]
+Civ[human]/Basis[biological,technological]
+Civ[ape]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -51,17 +55,29 @@ The religious teaching of orangutans contains `G` as a limit to the description 
 
 — none. The power of Zaev and the military power of the gorillas are not `C` the scale of world change; They operate through the world's normal institutions and weapons.
 
+## Civilizations
+
+- `Civ[human]` perishes as the dominant network, while `Civ[ape]` reproduces itself through castes, laws, and concealment of ancient traces. Artifacts in the Forbidden Zone and the Statue of Liberty connect the two epochs but restore neither the previous civilization nor the understandings of the dead.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[ape]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** Zira and Cornelius acknowledge Taylor as a party until his origin is fully understood. Trust arises through help and risk sharing.
+**→ Key question 1:** The world is limited primarily to `W`: humans and apes interact through a shared planet, artifacts, and traces without separate `D` or `M` interaction.
+
+**→ Key question 2:** Zira and Cornelius recognize Taylor as a party before fully understanding his origin; trust arises through assistance and shared risk. The Statue of Liberty and artifacts change Taylor's understanding as traces; official concealment limits such changes in other carriers.
 
 **→ Key question 3:** Ape society is stable through the suppression of humans and the prohibition of knowledge, not through coexistence. The ancient loss of human life shows the irreversible cost of self-destruction of civilization.
 
-**→ Key question 4:** The Statue of Liberty and artifacts change Taylor's understanding as footprints. Official concealment limits the possibility of such a change in other carriers.
+**→ Key question 4:** Biological and linguistic classification determines neither the presence nor the content of `U`; humans and apes remain separate carriers.
 
-**→ Key question 5:** The biological and speech classification does not determine the presence or content of `U`; Humans and monkeys remain separate carriers.
+**→ Key question 5:** Relativistic travel into the future differs from a loop and a reversible simulation; Taylor does not return to Earth's original state.
 
-**→ Key question 6:** Relativistic transition to the future is different from loop and reversible simulation. Taylor does not return to the original state of the Earth.
+**→ Key question 6:** The former `Civ[human]` disappears as the dominant network, while `Civ[ape]` reproduces itself through castes and laws; ancient artifacts connect epochs but restore neither previous societies nor understandings.
+
+**→ Key question 7:** Humans and apes have `Basis[biological,technological]`; a biological succession of species does not eliminate technology or guarantee sustainability amid concealment of traces and violence.
 
 ## Open questions
 

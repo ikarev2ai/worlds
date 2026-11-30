@@ -1,6 +1,6 @@
 # Pathfinder (Owlcat) — The vehicle between power, myth and gods
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The ruler of the Stolen Lands and the Commander of the Crusade are empowered to change entire nations, but their decisions remain local choices of the bearers, not direct fulfillment of the available will of the gods.
 
@@ -8,8 +8,8 @@ The ruler of the Stolen Lands and the Commander of the Crusade are empowered to 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.19 | Baronship Nirissa and the Lantern King |
-| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.19 | World Ulcer, Mythical Paths and Areel |
+| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.22 | Baronship Nirissa and the Lantern King |
+| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.22 | World Ulcer, Mythical Paths and Areel |
 
 ## Main part
 
@@ -32,6 +32,10 @@ ACCESS?(H/E,G.U) = FALSE
 H[player] <> S(M)
 REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
+Civ[stolen_lands] <> Civ[neighbour]
+Civ[stolen_lands]/Basis[biological,technological]
+(Civ[stolen_lands]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -49,17 +53,29 @@ Desna, Jomedea, Farasma and other gods form `G[1..n]`; The lantern king may act 
 
 `C(H[ruler])` and `C(H[commander])` — through the state, army, mythical forces and artifacts change the conditions of existence of peoples and entire regions. The scale depends on the contour and does not give a special status of their `U`.
 
+## Civilizations
+
+- The player's barony demonstrates `+Civ[stolen_lands]` emerging from settlements, the ruler's decisions, alliances, and shared laws. Neighboring states may include it in their contours, and the ruler's disappearance does not necessarily mean `!Civ` if institutions and traces continue to reproduce.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[stolen_lands]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[stolen_lands]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Laws, magical objects, and religious institutions transmit influences between worlds and generations of hosts.
 
-**→ Key question 2:** Satellites and gods do not become transparent to the ruler. Trust requires dialogue and the possibility of disagreement, not shared strength or faith.
+**→ Key question 2:** Companions and gods do not become transparent to the ruler. Trust requires dialogue and the possibility of disagreement, not shared power or faith. Decisions, training, and companions change the ruler's understanding through interaction and consequences.
 
 **→ Key question 3:** The salvation of the people at the cost of forced change of other media preserves the problem of price. Sustainable solutions must consider autonomy and consequences for all parties, not just winning a war.
 
-**→ Key question 4:** Decisions, training and satellites change the understanding of the ruler through interaction and consequences.
+**→ Key question 4:** The ruler and companions remain distinct carriers regardless of origins and decisions; a change of form, prophecy, or resurrection does not prove transfer of `U`.
 
-**→ Key question 6:** Download returns the `S(M)`, state, but not experienced by the player `~H.U`.
+**→ Key question 5:** Reloading restores the state of `S(M)` but not the player's experienced `~H.U`.
+
+**→ Key question 6:** `Civ[stolen_lands]` emerges from settlements, laws, and alliances; the ruler's disappearance does not necessarily destroy the network if institutions and traces continue to reproduce.
+
+**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while the spiritual path depends on the historical variant and remains `UNKNOWN`; the barony's sustainability is determined by reproducible institutions, not only by the ruler's power.
 
 ## Open questions
 

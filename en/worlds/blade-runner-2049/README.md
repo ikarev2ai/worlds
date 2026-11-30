@@ -1,6 +1,6 @@
 # Blade Runner 2049 — artificial memory and carrier identity
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Replicant K and digital Joy form their own relationships and actions through implanted memories, products, and footprints, but neither body origin nor copy of the program measure `U`.
 
@@ -40,6 +40,10 @@ H[k] <> H[deckard] -> ~H[k].U
 H[k] -> !H[luv]
 H[deckard] <> H[ana]
 MAY?(!H[k])
+H[replicant][1..n] <> O[underground] -> MAY?(+Civ[replicant])
+Civ[earth] -> +H[replicant][1..n]
+Civ[earth]/Basis[biological,technological]
+Civ[replicant]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -57,15 +61,29 @@ MAY?(!H[k])
 
 `C(H[wallace])` — through Wallace Corporation creates synthetic forms and seeks to control their reproduction. Its capabilities do not include the creation or observation of the finished `U`.
 
+## Civilizations
+
+- `Civ[earth]` is sustained by corporations and replicant production, while an underground network may form an independent `Civ[replicant]`. Shared implanted memories do not create a shared `U`; mass production of bodies proves neither continuity of individual carriers nor automatic equality of civilizations.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[replicant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** K and Joy build the relationship between `H` and `A` through conversations, gifts and risk. Proximity does not require proof of the same device of understanding.
+**→ Key question 1:** `W` and `D` are connected through replicant production, implanted memories, and digital carriers; data create conditions for interaction but do not transfer an integral `U`.
+
+**→ Key question 2:** K and Joi build a relationship between `H` and `A` through conversations, gifts, and risk; intimacy does not require proof that understanding has the same structure. The implanted memory, meeting Ana, and the relationship with Joi change K through the interpretation of traces and interaction.
 
 **→ Key question 3:** The order to destroy replicants and the use of Joy as an expendable product show the cost of denying carriers party status. K breaks orders to save Deckard and Ana.
 
-**→ Key question 4:** An implanted memory, an encounter with Ana, and a relationship with Joy change K through interpretation and interaction.
+**→ Key question 4:** Ana's birth does not make K a special carrier by origin; shared memory is not identical to shared `U`, and a new product instance does not prove continuation of the previous Joi.
 
-**→ Key question 5:** The birth of Ana does not make K a special carrier in origin. The total memory is not the same as the total `U`, and a new product instance does not prove a continuation of the previous Joy.
+**→ Key question 5:** There are no base-time loops; implanted memories and mass-produced forms do not make events reversible or undo deaths and experienced changes to carriers.
+
+**→ Key question 6:** `Civ[earth]` reproduces itself through replicant production, while their underground network may become `Civ[replicant]`; shared memories prove neither shared `U` nor the identity of two civilizations.
+
+**→ Key question 7:** Both networks combine `Basis[biological,technological]`; the future depends on recognizing replicant autonomy and ending their use as replaceable forms, not merely on increasing production.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Man of Steel (2013) — The legacy of Krypton and the choice of Earth
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Kal-El preserves the biological and digital traces of the deceased Krypton, but chooses to protect terrestrial carriers. Jor-El's interactive model does not prove the transfer of it `U`.
 
@@ -38,6 +38,10 @@ E[zod] <> W/O[world_engine] -> ~W/P[earth] + MAY?(!W/V)
 E[clark] + H[lois] + H[1..n] -> !W/O[world_engine]
 E[clark] -> !E[zod]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!W/P[krypton] -> !Civ[krypton]
+E[zod] -> MAY?(!Civ[earth])
+Civ[krypton]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -56,17 +60,29 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 - `C(E[clark])` — The solar environment gives Clark strength, flight and protection of the planet. The ability does not reveal someone else's `U`.
 - `C(E[zod])` — through the military circuit and the World Engine Zod is able to destroy Earth Life and rebuild the planet.
 
+## Civilizations
+
+- `Civ[krypton]` perishes with the planet, leaving behind the Codex, the ark, and Jor-El's digital traces. Zod's plan requires `!Civ[earth]` to create a new `Civ[krypton]`; restoring carriers and conditions does not restore already destroyed `U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[krypton]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Ships, Codex and World Engine link the fate of Krypton and Earth. The legacy of one planet could be a threat. `V` The other.
 
-**→ Key question 2:** Clark and Lois build trust by uncovering tracks and protecting each other. Humanity accepts it through action, not access. `E.U`.
+**→ Key question 2:** Clark and Lois build trust by revealing traces and protecting each other; humanity accepts him through his actions, not through access to `E.U`. His Earth family and his father's traces change Clark's understanding through interaction; Jor-El's program transmits knowledge, but not `U`.
 
 **→ Key question 3:** Zod's plan preserves the form of Kryptonian civilization at a price `!W/V`. Clark chooses to protect existing media, and Zod's murder remains an extreme local `!E`, that does not cancel the conflict.
 
-**→ Key question 4:** The earth family and the footprints of the father change Clark's understanding through interaction. The Jor-El program conveys knowledge, but not `U`.
+**→ Key question 4:** Digital Jor-El does not prove continuation of his father, while the genetic codex is not a collection of preserved understandings.
 
-**→ Key question 5:** The digital Jor-El does not prove the continuation of the father, and the genetic code is not a set of stored understandings.
+**→ Key question 5:** Krypton's destruction and the restoration of digital traces do not roll back time; restoring carriers or conditions does not bring back already destroyed `U`.
+
+**→ Key question 6:** `Civ[krypton]` disappears with the planet, leaving the Codex and traces, while Zod's plan requires destroying `Civ[earth]` for a new network; this is new continuity, not restoration of former carriers.
+
+**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; controlled origin and terraforming do not justify destroying an existing world.
 
 ## Open questions
 

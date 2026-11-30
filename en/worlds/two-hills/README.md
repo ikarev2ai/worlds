@@ -1,6 +1,6 @@
 # Two Hills — utopia and mutual recognition of people
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 After a biological catastrophe, isolated cities build security through matriarchy, human breeding, and AI control, while men outside the system are declared “primates.” The contact of Rada and Hera reveals the inconsistency of the order requiring the depreciation of the other group.
 
@@ -31,6 +31,10 @@ H[gera] + H[allies] -> !A[larisa] -> ~W/O[infrastructure]
 H[baron] <> A[ludmila] -> ~H[baron].U + ~A[ludmila].U
 H[gera] <> S(D)[mental_prison] -> ~H[gera].U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
+!A[larisa] -> ~Civ[city]
+H[city] <> H[external] -> MAY?(+Civ[joint])
+Civ[city]/Basis[biological,technological]
+(Civ[city]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -50,17 +54,29 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 - `C(H[bosses])` — Through the island, technical systems and violence alter the living conditions of multiple hosts.
 - `C(A[ludmila])` — potentially impacts large infrastructure, but scale depends on access and external management.
 
+## Civilizations
+
+- The eco-cities form `Civ[city]`, while outside groups and the billionaires' island are other societies with their own rules. Shutting down Larisa and destroying the infrastructure cause `~Civ[city]`; wintering together creates the possibility of a new network without erasing previous differences in `H.U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[city]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. For `Civ[city]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Digital governance supports material utopia through protective fields, production and distribution. Disabling the `A` media changes the entire associated environment, but does not roll back its past effects.
 
-**→ Key question 2:** A steady contact begins where a person ceases to be a "guardian," "primate," or a function of the system. Personal interaction allows you to communicate the discrepancy of the group image to your own understanding.
+**→ Key question 2:** sustainable contact begins where a person ceases to be a 'keeper,' a 'primate,' or a system function. Personal interaction makes it possible to communicate a mismatch between the group image and one's own understanding. Propaganda, relationships, and the mental prison change bearers through different circuits of experience.
 
 **→ Key question 3:** Security based on exclusion and selection of carriers retains the threat `!H`. Sustainability requires voluntary participation, the ability to challenge a decision, and joint restoration of the environment after a control loop is abandoned.
 
-**→ Key question 4:** Propaganda, relationships and mental prison change media through different contours of experience.
+**→ Key question 4:** Larisa and Lyudmila are independent `A`; stopping a bearer is not identical to changing the infrastructure.
 
-**→ Key question 5:** Larisa and Lyudmila — independent `A`; Stopping the carrier is not the same as changing the infrastructure.
+**→ Key question 5:** shutting down Larisa and destroying the infrastructure are irreversible; wintering together does not erase differences and losses already experienced.
+
+**→ Key question 6:** `Civ[city]` depends on urban infrastructure, while wintering together may create a new network; cooperation changes continuity without erasing differences in `H.U`.
+
+**→ Key question 7:** humans and control systems combine `Basis[biological,technological]`, while a sustainable spiritual path for the new network remains `UNKNOWN`; temporary solidarity does not yet determine a civilization's future.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Avatar (all released films) — link to Pandora's live network
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humans and Na'vi interact through avatar bodies, biological traces, and Eiva. Consciousness transfer technology and contact with a living network do not provide external proof of identity or content `U`.
 
@@ -8,9 +8,9 @@ Humans and Na'vi interact through avatar bodies, biological traces, and Eiva. Co
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Avatar | James Cameron | [`avatar.md`](works/avatar.md) | UWI v1.19 | Jake's Avatar and the Destruction of the House Tree |
-| Avatar: The Way of Water | James Cameron | [`the-way-of-water.md`](works/the-way-of-water.md) | UWI v1.19 | Recombinants, Tulcunes and Amrite |
-| Avatar: Fire and Ash | James Cameron | [`fire-and-ash.md`](works/fire-and-ash.md) | UWI v1.19 | Kiri, Spider and Ava's reply |
+| Avatar | James Cameron | [`avatar.md`](works/avatar.md) | UWI v1.22 | Jake's Avatar and the Destruction of the House Tree |
+| Avatar: The Way of Water | James Cameron | [`the-way-of-water.md`](works/the-way-of-water.md) | UWI v1.22 | Recombinants, Tulcunes and Amrite |
+| Avatar: Fire and Ash | James Cameron | [`fire-and-ash.md`](works/fire-and-ash.md) | UWI v1.22 | Kiri, Spider and Ava's reply |
 
 ## Main part
 
@@ -28,6 +28,10 @@ H/E <> W/P[pandora]/V[neural_link] -> ~H.U + ~E.U
 H[quaritch] <> D/O[recombinant] -> C(H[quaritch])
 E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V
 H[spider] <> E[navi][spirit_trees] -> ~H[spider].U
+Civ[navi] <> Civ[rda]
+!W/O[home_tree] -> ~Civ[navi]
+Civ[navi]/Basis[biological,spiritual]
+Civ[rda]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,17 +51,29 @@ Eiwa appears `G` in the religious understanding of the Na'vi as the ultimate fou
 - `C(H[quaritch])` — Through RDA, recombinants and weapons affects peoples and the life of the planet.
 - `C(H[jake])` — Through avatars, Toruka, and clan amalgamation, changes the resistance circuit of the entire planet.
 
+## Civilizations
+
+- `Civ[navi]` unites clans through language, learning, spirit trees, and a living network, while `Civ[rda]` reproduces Earth's corporate expansion. Destruction of the Hometree causes `~Civ[navi]`, while the alliance of clans changes the contour of resistance without turning Eywa into `Civ.U`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[navi]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of the participants in `Civ[rda]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Among the Na'vi, a biological connection with Pandora is combined with spiritual practices; within the RDA, humanity's living nature persists alongside machine expansion.
+
 ## Answers to key questions
 
 **→ Key question 1:** `D` allows a person to act through another body in `W`, and a live network connects media without a digital environment; Both circuits change understanding through material traces.
 
-**→ Key question 2:** training and acceptance allow `H` and `E` to converge without proof of identity `U`; Spider shows interactions through altered body conditions and shared spiritual footprints.
+**→ Key question 2:** Learning and acceptance into the people allow `H` and `E` to grow closer without proving identical `U`; Spider demonstrates interaction through altered bodily conditions and shared spiritual traces. New bodily experience and learning change Jake's understanding after the transfer of his mind.
 
 **→ Key question 3:** Sustainable presence requires the preservation of the ecosystem and its carriers, not just the cessation of an individual war; The use of life as a resource reproduces destruction.
 
-**→ Key question 4:** New bodily experiences and learning change Jake's understanding after mind transfer.
+**→ Key question 4:** The identity of Jake, the recombinants, and the dead within the network does not follow from identical bodies or memories.
 
-**→ Key question 5:** The identity of Jake, the recombinants and the dead in the network does not follow from body or memory coincidence.
+**→ Key question 5:** Transferring consciousness and changing bodies are not movement backward in time; death, the destruction of settlements, and experienced changes in `U` retain irreversible consequences.
+
+**→ Key question 6:** `Civ[navi]` reproduces itself through clans, language, and a living network, while `Civ[rda]` does so through corporate infrastructure; destroying the Hometree changes the former without merging understandings or automatically causing `!Civ` for every clan.
+
+**→ Key question 7:** The Na'vi have `Basis[biological,spiritual]`, while the RDA has `Basis[biological,technological]`; contact shows that paths can be combined, while sustainability depends on recognizing another's Life and abandoning resource-driven destruction.
 
 ## Open questions
 

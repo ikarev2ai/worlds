@@ -1,6 +1,6 @@
 # Hancock — closeness
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Hancock and Mary retain superpowers only away from each other, so care requires separation. Loss of memory and change of power do not reveal them `U` They don't cancel the relationship.
 
@@ -37,6 +37,9 @@ E[hancock]@W/P[earth][far] -> C(E[hancock])
 E[hancock]@W/P[earth][far] -> E[mary][healed]
 E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(~E[hancock].U@t[1],E[hancock].U@t[0]) = FALSE
+(Civ[superhuman]) = FALSE
+H[hancock] <> H[1..n] -> ~Civ[earth]
+Civ[earth]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -54,15 +57,29 @@ Hancock and Mary were formerly called gods and angels, but in the actual outline
 
 `C(E[hancock])` and `C(E[mary])` — Flight, strength and invulnerability allow many people to be saved. The convergence of the pair temporarily removes abilities and makes carriers vulnerable to `!E`.
 
+## Civilizations
+
+- `Civ[earth]` remains the only established civilization; Hancock and Mary are individual carriers, not a society. Public stories, helping people, and relationships change their place within `Civ[earth]` without forming a separate `Civ[superhuman]`.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
-**→ Key question 2:** Hancock and Ray's trust develops through honest feedback and joint action, not through the same nature of the parties.
+**→ Key question 1:** The world is limited primarily to `W`: superpowers change people's material conditions and interactions without a separate `D` or `M` contour, so no new interworld rule appears.
+
+**→ Key question 2:** Hancock and Ray develop trust through honest feedback and joint actions, not through sharing the same nature. Hancock's responsibility emerges through interaction and the consequences of his actions; memory loss does not deprive him of the capacity for new `~U`.
 
 **→ Key question 3:** Mary's retention requires her to end her intimacy, although the emotional bond continues. Long-term interaction involves choosing a safe distance.
 
-**→ Key question 4:** Hancock's responsibility arises through the interaction and consequences of actions. The loss of memory does not deprive him of the ability to new `~U`.
+**→ Key question 4:** Superpowers, mortality, and amnesia change a carrier's conditions but do not measure the identity or content of its `U`.
 
-**→ Key question 5:** Superpower, mortality and amnesia change the conditions of the carrier, but do not measure the identity and content of its `U`.
+**→ Key question 5:** Weakening and regaining abilities are not movement through time; past decisions, relationships, and consequences of destruction persist.
+
+**→ Key question 6:** `Civ[earth]` remains the only established civilization, while Hancock and Mary do not form `Civ[superhuman]`; individual carriers and their stories do not create a self-reproducing network.
+
+**→ Key question 7:** Humans retain `Basis[biological,technological]`; the abilities of individual beings define no new path for humanity, while sustainability depends on their responsible inclusion in society.
 
 ## Open questions
 

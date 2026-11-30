@@ -1,6 +1,6 @@
 # John Carter — double-planet
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 The medallion creates for John Carter an active outline on Barsoum, while his earthly body remains in the cave. Travel between planets does not prove copying or transferring `U`.
 
@@ -37,6 +37,11 @@ E[matai_shang] <> W/O[medallion] -> H[carter][earth]@W/P[earth]
 H[carter] -> +W/O[funeral_trace]
 W/O[funeral_trace] -> E[thern] <> H[carter]
 H[carter] <> W/O[medallion] -> H[carter][barsoom]@W/P[barsoom]
+E[thern] -> ~Civ[barsoom][1..n]
+Civ[helium] <> Civ[zodanga]
+Civ[barsoom]/Basis[biological,technological]
+Civ[thern]/Basis[biological]
+(Civ[thern]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -55,17 +60,29 @@ Issi — `G[issa]` as a religious limit in the understanding of the inhabitants 
 - `C(H[carter])` — Carter's body on Barsoum has exceptional strength and mobility, and the medallion connects him with two planets.
 - `C(E[matai_shang])` — through the ninth ray, the change of appearance and medallions of thorns control wars and the movement of carriers between worlds without access to `U`.
 
+## Civilizations
+
+- Green and Red Martians, Helium, Zodanga, and the Therns form different `Civ[barsoom]`. For centuries, the Therns cause `~Civ` through concealed technologies and conflicts; Carter's alliance changes the boundaries of societies without merging their understandings.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[barsoom]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[thern]` has biological participants and therefore necessarily includes `Basis[biological]`. For `Civ[thern]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** The medallion connects the Earth and Barsum through the carrier and tracks; The influence of thorns spreads between civilizations through hidden contours.
 
-**→ Key question 2:** Carter's collaboration with Tarsus and Dejay overcomes species differences through cooperative action rather than proof of identity of understanding.
+**→ Key question 2:** Carter's cooperation with Tars and Dejah overcomes species differences through joint actions, not proof of identical understanding. His desire to return home gives way to responsibility through relationships and events, not through the implantation of ready-made `U`.
 
 **→ Key question 3:** The thorns support perpetual war as a controlled process. Carter breaks the local contour of violence to save the people of Barsoum.
 
-**→ Key question 4:** The desire to return home is replaced by responsibility through relationships and events, not through the implementation of ready-made `U`.
+**→ Key question 4:** Carter's two bodies and preserved memory do not settle the external question of identity; the medallion does not copy `U`.
 
-**→ Key question 5:** Carter's two bodies and memory retention do not resolve the external question of identity. The medallion does not copy `U`.
+**→ Key question 5:** Travel between Earth and Barsoom is not a rollback of time; wars, death, and changed relationships among carriers retain their consequences.
+
+**→ Key question 6:** Helium, Zodanga, the Green Martians, and the Therns form different societies within `Civ[barsoom]`; Carter's alliance changes network boundaries without merging understandings or automatically eliminating previous institutions.
+
+**→ Key question 7:** Barsoom's biological peoples have `Basis[biological,technological]`, while the Therns' spiritual path remains `UNKNOWN`; covert religious manipulation is not demonstrated spiritual development.
 
 ## Open questions
 

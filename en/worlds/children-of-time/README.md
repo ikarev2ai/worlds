@@ -1,6 +1,6 @@
 # Children of Time — synthesis instead of destruction
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Another Intelligent Life avoids war with humans through direct contact. — The interconnection of the two branches of life.
 
@@ -20,6 +20,11 @@ On a terraformed planet, another intelligent life evolves under the supervision 
 A[kern] ∈ D; A[kern] <> E[portia][L[spider]]
 E[portia] <> H[biological,trace] -> ~H.U
 (!V) = FALSE
+Civ[human] <> Civ[portia]
+(Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
+Civ[portia]/Basis[biological,technological]
+Civ[human]/Basis[biological,technological]
+Civ[joint]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -37,17 +42,29 @@ Kern can receive the status `G` in the description of spiders as the creator and
 - `C(A[kern])` — The agent guides the terraforming and evolution of the entire planet through the created environment and footprints.
 - `C(E[portia])` — Spiders change the understanding of human civilization through a biological footprint, preventing the mutual destruction of two branches `V`.
 
+## Civilizations
+
+- `Civ[portia]` develops through inherited memory, language, and spider technology, while `Civ[human]` survives through the remnants of Earth's population and archives. Biological contact changes both trajectories and creates the possibility of a shared civilization without transmitting `E.U` to humans.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[portia]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[joint]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** A digital agent influences the natural world through the created environment and evolutionary traces. The creator status in `G` is not the same as its actual localization in `D`.
 
-**→ Key question 2:** `H <> E` perhaps without a common language: the biological footprint causes the local `~H.U`, It does not transmit `E.U` directly.
+**→ Key question 2:** `H <> E` is possible without a shared language: a biological trace causes local `~H.U` without directly transmitting `E.U`. The spiders' biological trace changes human understanding and opens contact instead of destruction.
 
 **→ Key question 3:** The conjugation of the branches of Life by changing the contact conditions avoids `!V`; Peaceful interaction is created by material action, not just by contract.
 
-**→ Key question 4:** The biological footprint of spiders changes people's understanding and makes contact instead of destruction.
+**→ Key question 4:** Portia's development requires distinguishing biological form, species identity, and the presence of her own `E.U`.
 
-**→ Key question 5:** Portion development requires distinguishing between biological form, other species and the presence of one's own `E.U`.
+**→ Key question 5:** Inherited memory and generational change are not a rollback of time; biological changes, the destruction of worlds, and experienced contacts remain irreversible.
+
+**→ Key question 6:** `Civ[portia]` reproduces itself through inherited memory and technology, while `Civ[human]` does so through archives and survivors; their contact may create `Civ[joint]` with new continuity rather than a simple merging of previous understandings.
+
+**→ Key question 7:** Combining `Basis[biological,technological]` in humans and spiders permits shared development through symbiosis and science; sustainability arises from recognizing another form of Life, not from destroying or assimilating it.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Path of Exile (1–2) — spoilage, gods and worlds of the Atlas
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Reclass and Oriath use ancient artifacts, gods and spoilage as a source of power. Exiles gain strength through the stones and traces of previous civilizations, but playful repetition does not make the death of worlds reversible.
 
@@ -8,8 +8,8 @@ Reclass and Oriath use ancient artifacts, gods and spoilage as a source of power
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Path of Exile | Grinding Gear Games | [`path-of-exile.md`](works/path-of-exile.md) | UWI v1.19 | Reclass Kitawa and Atlas |
-| Path of Exile 2 | Grinding Gear Games | [`path-of-exile-2.md`](works/path-of-exile-2.md) | UWI v1.19 | Consequences of the death of Kitawa and the restoration of society |
+| Path of Exile | Grinding Gear Games | [`path-of-exile.md`](works/path-of-exile.md) | UWI v1.22 | Reclass Kitawa and Atlas |
+| Path of Exile 2 | Grinding Gear Games | [`path-of-exile-2.md`](works/path-of-exile-2.md) | UWI v1.22 | Consequences of the death of Kitawa and the restoration of society |
 
 The description of the first game takes into account the campaign and the main outline of the Atlas. The second is limited to published early access content. Announced but not yet issued acts are not used.
 
@@ -35,6 +35,10 @@ REVERSIBLE?(W/V@t[1],W/V@t[0]) = FALSE
 H[exile] <> M/O[atlas] -> M[1..n]
 C(E[elder]) + C(E[maven]) -> ~M + ~H/E
 H[exile][2] <> M/O[traces]@t[1] -> ~H.U
+!Civ[vaal] -> +O[gems,temples]
+O[gems,temples] -> ~Civ[oriath]
+Civ[oriath]/Basis[biological,technological]
+(Civ[oriath]/Basis[biological,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -54,17 +58,29 @@ The Gods of Reclass and Oriata receive the status `G` in cults, but act as `E` w
 - `C(E[elder])` and `C(E[maven])` — through the Atlas and related spaces subordinate worlds and carriers.
 - `C(H[exile])` — Through stones, artifacts and the Atlas destroys large-scale carriers and changes the balance of worlds.
 
+## Civilizations
+
+- `Civ[oriath]` and Wraeclast's ancient societies leave behind stones, temples, prophecies, and ruins. Catastrophes produce `!Civ`, while exiles use accumulated traces under new conditions; gameplay resurrection does not undo civilizational losses in the world's history.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[oriath]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[oriath]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Maps and ancient devices link spaces, and the remains of the gods continue to influence after their death. Access to these tracks creates new worlds of action without revealing their goals.
 
-**→ Key question 2:** Divine status does not guarantee common understanding or good. Contact through the cult and artifact requires checking the consequences and preserving the independence of the host.
+**→ Key question 2:** Divine status guarantees neither shared understanding nor goodness. Contact through a cult or artifact requires testing consequences and preserving carrier autonomy. Stones, prophecies, and maps change carriers through artifacts and interactions.
 
 **→ Key question 3:** The destruction of the current enemy does not automatically restore society. Sustainability requires removing the infrastructure of corruption and preserving the ability to live without a new divine domination.
 
-**→ Key question 4:** Stones, prophecies and maps change media through artifacts and interactions.
+**→ Key question 4:** The undead permit a former, new, or absent `U`; a risen form alone does not settle identity.
 
-**→ Key question 5:** Undead allows the former, new or missing `U`; The rebellious form does not resolve identity by itself.
+**→ Key question 5:** Gameplay resurrection of exiles does not undo ancient catastrophes; destroyed civilizations and lost carriers remain in the world's history.
+
+**→ Key question 6:** `Civ[oriath]` and ancient societies persist through stones, temples, and ruins; new exiles use traces under different conditions without automatically restoring previous networks.
+
+**→ Key question 7:** The people of Wraeclast have `Basis[biological,technological]`, while their spiritual path remains `UNKNOWN`; the power of artifacts does not guarantee development without repeated civilizational catastrophes.
 
 ## Open questions
 

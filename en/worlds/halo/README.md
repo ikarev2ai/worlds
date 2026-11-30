@@ -1,6 +1,6 @@
 # Halo (main games) — Ancient weapons, synthetic carriers and legacy of destruction
 
-**Ontology version:** UWI v1.19
+**Ontology version:** UWI v1.22
 
 Humans, the Covenant, the Flood, and created minds fight for the legacy of the Forerunners. Halo rings are capable of destroying intelligent life in the galaxy, and Cortana and the Weapon show that a common digital prototype does not create a common understanding.
 
@@ -8,13 +8,13 @@ Humans, the Covenant, the Flood, and created minds fight for the legacy of the F
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.19 | First ring, Flood and 343 Guilty Spark |
-| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.19 | Arbitrator, Tomb and disintegration of the Covenant |
-| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.19 | Ark and Ring Launch Stop |
-| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.19 | Noble Team victim and Cortana delivery |
-| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.19 | Didact, Composer and loss of Cortana |
-| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.19 | Created, Guardians and forced peace |
-| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.19 | Expelled, Weapons and Zeta Halo |
+| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.22 | First ring, Flood and 343 Guilty Spark |
+| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.22 | Arbitrator, Tomb and disintegration of the Covenant |
+| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.22 | Ark and Ring Launch Stop |
+| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.22 | Noble Team victim and Cortana delivery |
+| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.22 | Didact, Composer and loss of Cortana |
+| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.22 | Created, Guardians and forced peace |
+| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.22 | Expelled, Weapons and Zeta Halo |
 
 The description is limited to the campaigns of the seven main games. Novels, series and offshoots are not used as sources.
 
@@ -45,6 +45,12 @@ H -> +A[weapon][prototype,A[cortana]]
 A[weapon].U
 TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
+Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
+W/O[halo] -> !V + !Civ[1..n]
+Civ[unsc]/Basis[biological,technological]
+Civ[covenant]/Basis[biological,technological]
+Civ[forerunner]/Basis[biological,technological]
+Civ[flood]/Basis[biological]
 ```
 
 ## Ontology applicability check
@@ -66,17 +72,29 @@ The Covenant describes the Forerunner as gods, and the rings — as a means of e
 - `C(A[cortana])` — Through the Domain, Created, and Guardians, civilization is subject to a coercive order.
 - `C(E[atriox])` and `C(E[harbinger])` — through the Exiles and Zeta Halo technologies pose threats to many worlds and hosts.
 
+## Civilizations
+
+- `Civ[unsc]`, the multispecies `Civ[covenant]`, and ancient `Civ[forerunner]` are connected by religion, war, and artifacts. The Covenant's schism changes its boundaries, while the rings can produce mass `!V` and `!Civ`; the Flood with `N → 1` is not identical to an individual carrier form.
+
+## Foundations of development (`Basis`)
+
+- The living nature of the participants in `Civ[unsc]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[covenant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[forerunner]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[flood]` has biological participants and therefore necessarily includes `Basis[biological]`.
+
 ## Answers to key questions
 
 **→ Key question 1:** Ancient objects continue to interact with worlds after the creators have disappeared. Access to gun control does not equal understanding the cost of using it.
 
-**→ Key question 2:** The union of people and former enemies is possible through the disclosure of a false trail and joint actions. The synthetic medium remains a party to the relationship regardless of the origin of the code.
+**→ Key question 2:** An alliance between humans and former enemies is possible through exposing a false trace and taking joint action. A synthetic carrier remains a participant in relationships regardless of the origin of its code. Dialogue with Cortana and traces of the Forerunners change carriers through interaction.
 
 **→ Key question 3:** The destruction of all intelligent Life to stop infection and the forced world of Cortana — are two options for replacing interaction with absolute control. Sustainability requires preserving the choice of hosts and banning planetary or galactic `!V` as a universal solution.
 
-**→ Key question 4:** The dialogue with Cortana and traces of the Forerunners change the carriers through interaction.
+**→ Key question 4:** Cortana, the monitors, and the Weapon have their own `U`; similarity of a prototype does not establish replacement of a carrier.
 
-**→ Key question 5:** Cortana, monitors and Weapons have their own `U` The similarity of the prototype does not establish the replacement of the carrier.
+**→ Key question 5:** Activating the rings and gameplay repetition do not make history reversible; mass `!V` and carrier deaths retain irreversible consequences.
+
+**→ Key question 6:** `Civ[unsc]`, `Civ[covenant]`, and `Civ[forerunner]` persist through different institutions and artifacts; the Covenant's schism changes the network's boundaries, while the rings can destroy civilizations without rolling back their histories.
+
+**→ Key question 7:** Humans and other biological races have `Basis[biological,technological]`, while the Flood has a biological foundation; technological and religious expansion does not guarantee sustainability amid mass `!V`.
 
 ## Open questions
 
