@@ -482,7 +482,9 @@ def render_documents(
         question_lead, question_start, rendered_question = question_patterns(ui)
         markdown = MarkdownIt("commonmark", {"html": False, "linkify": False}).enable("table")
         tokens = tokens_by_source[document.source.resolve()]
-        if document.kind == "questions":
+        if document.kind == "theories_index":
+            tokens = []
+        elif document.kind == "questions":
             tokens = question_list_tokens(tokens, question_lead)
         elif document.kind == "home":
             tokens = home_tokens(tokens, ui)
@@ -554,6 +556,11 @@ def navigation(
             {"title": world.title, "url": route_url(document.route, world.route)}
             for world in documents_by_route.values()
             if world.kind == "world" and world.language == document.language
+        ],
+        "theory_list": [
+            {"title": theory.title, "url": route_url(document.route, theory.route)}
+            for theory in documents_by_route.values()
+            if theory.kind == "theory" and theory.language == document.language
         ],
         "languages": [
             {

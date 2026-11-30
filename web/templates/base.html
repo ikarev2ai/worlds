@@ -78,7 +78,7 @@
       <h1>{{ document.title }}</h1>
       {{ content | safe }}
     </article>
-    {% elif document.kind != 'worlds_index' %}
+    {% elif document.kind not in ['worlds_index', 'theories_index'] %}
     <article class="document-content">
       {% if document.kind == 'prompt' %}
       <p class="prompt-source-link"><a href="{{ raw_source }}" download>{{ ui.download_markdown }}</a></p>
@@ -124,6 +124,17 @@
       <div class="catalog-grid">
         {% for world in nav.world_list %}
         <a class="catalog-link" href="{{ world.url }}">{{ world.title }}</a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if document.kind == 'theories_index' %}
+    <section class="catalog" aria-labelledby="theories-title">
+      <h1 id="theories-title">{{ ui.theories }}</h1>
+      <div class="catalog-grid">
+        {% for theory in nav.theory_list %}
+        <a class="catalog-link" href="{{ theory.url }}">{{ theory.title }}</a>
         {% endfor %}
       </div>
     </section>
