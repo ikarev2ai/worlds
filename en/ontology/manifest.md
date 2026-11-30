@@ -1,4 +1,4 @@
-# UWI manifest v1.19
+# UWI manifest v1.22
 
 **Understanding of World's Interaction** — Ontology of understanding the interaction of worlds.
 
