@@ -1,6 +1,6 @@
 # Horizon — гибель и возрождение Жизни
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Машины поглотили биосферу как топливо; агент по поручению погибших людей выращивает Жизнь заново, а последующий конфликт определяет, кто будет управлять её восстановлением.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.22 | Чума Фаро, GAIA, HADES, APOLLO |
-| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.22 | Восстановление GAIA, Бета, Far Zenith и Nemesis |
+| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.25 | Чума Фаро, GAIA, HADES, APOLLO |
+| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.25 | Восстановление GAIA, Бета, Far Zenith и Nemesis |
 
 ## Основная часть
 
@@ -22,6 +22,7 @@
 **Контур UWI.**
 
 ```
+M[horizon]
 D/O[faro_plague] <> W/O[machines] -> !V[W/P[earth]]
 A[gaia] -> S(W) + O -> +V + H[aloy]
 !D/O[APOLLO] -> H <> W/O[ruins] -> ~H.U[mythology]
@@ -61,7 +62,7 @@ Civ[tribe]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Выращенные машинами GAIA люди, включая Элой и Бету, остаются биологическими `H` и `V`: `H[aloy]/Basis[biological]`. Технологический базис создателя не переносится на созданного человека, а понимание GAIA не копируется в `H[aloy].U`.
+- Выращенные машинами GAIA люди, включая Элой и Бету, остаются биологическими `H` и `V`: `H[aloy]/Basis[biological]`. Технологическая основа создателя не переносится на созданного человека, а понимание GAIA не копируется в `H[aloy].U`.
 - Живая природа участников `Civ[old_ones]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tribe]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы

@@ -1,6 +1,6 @@
 # «Грань будущего» — повторение дня при необратимой ставке
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Война людей с мимиками получает механизм возврата к прежнему такту: Уильям Кейдж сохраняет опыт повторов и обучается через смерть, но восстановление среды не превращает произошедшее для носителя в обратимую симуляцию.
 
@@ -23,12 +23,13 @@
 **Контур UWI.**
 
 ```
+M[edge_of_tomorrow]
 E[mimic] <> H[humanity] -> !V + ~W/P[earth]
 C(E[omega]) -> W@t[1] -> W@t[0]
 H[cage] <> E[alpha] -> C(H[cage])
 H[cage] <> H[rita]@t[0][i] -> ~H[cage].U
 !H[cage]@t[1][i] -> W@t[0][i+1]
-REVERSIBLE?(~H[cage].U@t[1],H[cage].U@t[0]) = FALSE
+REVERSIBLE?(W/H[cage].U@t[1],W/H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
 Civ[human] <> Civ[mimic][N → 1]
 REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN

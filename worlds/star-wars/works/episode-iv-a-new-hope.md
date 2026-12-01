@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V`; `H[luke] <> A[droid] + H[obiwan] -> ~H[luke].U`
+`M[star_wars]`; `H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V`; `H[luke] <> A[droid] + H[obiwan] -> ~H[luke].U`
 
 ## Вклад в общий стресс-тест
 

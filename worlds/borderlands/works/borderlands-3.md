@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(H[calypso]) -> ~H[siren] + !V`; `H[vault_hunter] <> H[lilith] -> ~H.U`; `C(H[lilith]) -> (!W/P[pandora]) = FALSE`
+`M[borderlands]`; `C(H[calypso]) -> ~H[siren] + !V`; `H[vault_hunter] <> H[lilith] -> ~H.U`; `C(H[lilith]) -> (!W/P[pandora]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[luo] <> E[tri][coordinate_reveal_threat] -> (!W/P[x]) = FALSE`; `(H <> E[tri]) = FALSE -> MAY?(!V)`; `W/O[coordinate_signal] -> MAY?(!W/P[x])`
+`M[three_body_problem]`; `H[luo] <> E[tri][coordinate_reveal_threat] -> (!W/P[x]) = FALSE`; `(H <> E[tri]) = FALSE -> MAY?(!V)`; `W/O[coordinate_signal] -> MAY?(!W/P[x])`
 
 ## Вклад в общий стресс-тест
 

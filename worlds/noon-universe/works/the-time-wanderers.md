@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[wanderers] -> +O[traces] -> H <> O -> ~H.U`; `H <> E[luden]`; `ACCESS?(H,E[luden].U) = FALSE`
+`M[noon_universe]`; `E[wanderers] -> +O[traces] -> H <> O -> ~H.U`; `H <> E[luden]`; `ACCESS?(H,E[luden].U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

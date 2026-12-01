@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[vivec] <> S(M); E[vivec].U`; `H[player] <> S(M)`; `REVERSIBLE?(S(M)@t[1],S(M)@t[0])`; `REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE`; `E <> M/O[heart] -> C(E) + ~E.U`
+`M[the_elder_scrolls]`; `E[vivec] <> S(M); E[vivec].U`; `H[player] <> S(M)`; `REVERSIBLE?(S(M)@t[1],S(M)@t[0])`; `REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE`; `E <> M/O[heart] -> C(E) + ~E.U`
 
 ## Вклад в общий стресс-тест
 

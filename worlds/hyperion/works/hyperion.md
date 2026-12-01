@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -19,6 +19,7 @@
 ## Контур UWI
 
 ```
+M[hyperion]
 H[1..7] <> L[stories] -> ~H[1..7].U
 W/O[cruciform] -> !H[dure] -> +H[dure][restored]
 (H[dure] = H[dure][restored]) = UNKNOWN

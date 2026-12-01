@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@ K живёт обычной жизнью без памяти об организ
 ## Контур UWI
 
 ```
+M[men_in_black]
 H[j] <> W/O[deneuralyzer] -> ~H[k][memory_restored]
 TRANSMIT?(H[j].U,H[k].U) = FALSE
 E[serleena] -> !E[1..n] + MAY?(!W/V)
@@ -24,7 +25,7 @@ H[j] <> E[laura] -> ~H[j].U
 H[j] <> E[laura] -> ~E[laura].U
 H[j] + H[k] -> !E[serleena]
 E[laura]@W/P[earth] -> E[laura]@M[zartha]
-REVERSIBLE?(~H[j].U@t[1],H[j].U@t[0]) = FALSE
+REVERSIBLE?(W/H[j].U@t[1],W/H[j].U@t[0]) = FALSE
 ```
 
 ## Вклад в общий стресс-тест

@@ -6,7 +6,7 @@
 
 **Тип:** Сборник рассказов
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[geralt] <> V/E -> ((!V) = FALSE OR !V)`; `(E.U) = UNKNOWN`; `H[geralt] <> H[yennefer] -> ~H.U`; `H <> H[witcher][prejudices] -> ~H.U + MATCH?(H) = FALSE`
+`M[witcher]`; `H[geralt] <> V/E -> ((!V) = FALSE OR !V)`; `(E.U) = UNKNOWN`; `H[geralt] <> H[yennefer] -> ~H.U`; `H <> H[witcher][prejudices] -> ~H.U + MATCH?(H) = FALSE`
 
 ## Вклад в общий стресс-тест
 

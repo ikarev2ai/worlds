@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(E[khan_maykr]) + E[hell_priest] -> !V[W/P[earth]]`; `H[slayer] -> !E[priest] + !E[khan_maykr]`; `E[khan_maykr] -> +E[icon_of_sin]`; `H[slayer] -> !E[icon_of_sin]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[doom]`; `C(E[khan_maykr]) + E[hell_priest] -> !V[W/P[earth]]`; `H[slayer] -> !E[priest] + !E[khan_maykr]`; `E[khan_maykr] -> +E[icon_of_sin]`; `H[slayer] -> !E[icon_of_sin]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

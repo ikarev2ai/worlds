@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[alyx] <> E[combine] -> (!H[eli]) = FALSE`; `H[alyx] <> E[combine] -> (!E[gman]) = FALSE`; `E[gman] -> +S(W)[future,!H[eli]] -> ~H[alyx].U`; `C(E[gman]) -> ~W@t[H[eli]]`; `E[gman] -> ~H[alyx]`
+`M[half_life]`; `H[alyx] <> E[combine] -> (!H[eli]) = FALSE`; `H[alyx] <> E[combine] -> (!E[gman]) = FALSE`; `E[gman] -> +S(W)[future,!H[eli]] -> ~H[alyx].U`; `C(E[gman]) -> ~W@t[H[eli]]`; `E[gman] -> ~H[alyx]`
 
 ## Вклад в общий стресс-тест
 

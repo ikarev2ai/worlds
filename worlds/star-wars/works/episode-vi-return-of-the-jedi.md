@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[luke] <> H[anakin][dialogue,actions] -> ~H[anakin].U`; `H[anakin] -> !H[palpatine] + !H[anakin]`; `REVERSIBLE?(W/V@t[1],W/V@t[0]) = FALSE`
+`M[star_wars]`; `H[luke] <> H[anakin][dialogue,actions] -> ~H[anakin].U`; `H[anakin] -> !H[palpatine] + !H[anakin]`; `REVERSIBLE?(W/V@t[1],W/V@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

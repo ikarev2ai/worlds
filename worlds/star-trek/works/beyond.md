@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@
 ## Контур UWI
 
 ```
+M[star_trek]
 H[edison] -> E[krall]
 (H[edison] = E[krall]) = UNKNOWN
 E[krall] -> !W/O[enterprise] + !H[1..n]

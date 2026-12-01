@@ -1,6 +1,6 @@
 # «Начало» (Inception, фильм 2010) — вложенные сны и изменение понимания
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Кобб и его команда создают вложенные сны, чтобы через переживаемые события изменить решение Фишера; проекции людей и проверка реальности не дают доступа к чужому `U`.
 
@@ -23,6 +23,7 @@
 **Контур UWI.**
 
 ```
+M[inception]
 [H[cobb],H[ariadne],H[arthur],H[eam],H[fischer]] <> S(W)[dream][1]
 S(W)[dream][1] -> S(W)[dream][2] -> S(W)[dream][3] -> S(W)[limbo]
 S(W)/O[mal_projection]
@@ -32,7 +33,7 @@ S(W)/O[mal_projection]
 TRANSMIT?(H[cobb].U,H[fischer].U) = FALSE
 ACCESS?(H[cobb],H[fischer].U) = FALSE
 H[mal] <> S(W)[limbo] -> ~H[mal].U
-REVERSIBLE?(~H[mal].U@t[1],H[mal].U@t[0]) = FALSE
+REVERSIBLE?(W/H[mal].U@t[1],W/H[mal].U@t[0]) = FALSE
 H[mal] -> !H[mal]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN

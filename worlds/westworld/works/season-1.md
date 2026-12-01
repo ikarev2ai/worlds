@@ -6,7 +6,7 @@
 
 **Тип:** Сезон сериала
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[guest] <> A[host] -> ~H.U + ~A.U`; `H[ford] -> ~D/O[plots,updates] -> ~A[host].U`; `~D/O[memory_erasure] REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[westworld]`; `H[guest] <> A[host] -> ~H.U + ~A.U`; `H[ford] -> ~D/O[plots,updates] -> ~A[host].U`; `~D/O[memory_erasure] REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[second_foundation] <> H[hidden_traces] -> ~H.U + ~W`; `H[second_foundation] <> W/O[plan] -> ~W[trajectory]`
+`M[foundation]`; `H[second_foundation] <> H[hidden_traces] -> ~H.U + ~W`; `H[second_foundation] <> W/O[plan] -> ~W[trajectory]`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(H[mule]) -> ~H.U[mass_influence] -> ~W`; `S(W)[seldon_plan] -> +D/O[forecast]`; `MATCH?(H[seldon]) = FALSE`
+`M[foundation]`; `C(H[mule]) -> ~H.U[mass_influence] -> ~W`; `S(W)[seldon_plan] -> +D/O[forecast]`; `MATCH?(H[seldon]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[zeus] + E[pantheon] -> G[status_in_H/E_description]`; `E[thor] <> E[zeus][L,actions]`; `(C(E) = G.U) = FALSE`
+`M[mcu]`; `E[zeus] + E[pantheon] -> G[status_in_H/E_description]`; `E[thor] <> E[zeus][L,actions]`; `(C(E) = G.U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

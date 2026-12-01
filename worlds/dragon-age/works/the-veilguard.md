@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[rook] <> E[solas][ritual] -> +E[evanuris]`; `C(E[elgarnan]) + C(E[ghilannain]) -> ~M + !V`; `H[rook] + H[veilguard][N → N]`; `H[rook] <> E[solas] -> (!M[thedas]) = FALSE + ~M/O[veil]`
+`M[dragon_age]`; `H[rook] <> E[solas][ritual] -> +E[evanuris]`; `C(E[elgarnan]) + C(E[ghilannain]) -> ~M + !V`; `H[rook] + H[veilguard][N → N]`; `H[rook] <> E[solas] -> (!M[thedas]) = FALSE + ~M/O[veil]`
 
 ## Вклад в общий стресс-тест
 

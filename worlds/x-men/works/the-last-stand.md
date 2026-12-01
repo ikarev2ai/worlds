@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`W/O[cure] -> ~H[mutant]`; `C(H[phoenix]) -> !H[xavier] + !V`; `H[wolverine] -> !H[jean] -> !<>(H[phoenix],W)`
+`M[x_men]`; `W/O[cure] -> ~H[mutant]`; `C(H[phoenix]) -> !H[xavier] + !V`; `H[wolverine] -> !H[jean] -> !<>(H[phoenix],W)`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]`; `M/O[dwemer_ruins] -> H/E <> O -> ~H.U + ~E.U`
+`M[the_elder_scrolls]`; `M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]`; `M/O[dwemer_ruins] -> H/E <> O -> ~H.U + ~E.U`
 
 ## Вклад в общий стресс-тест
 

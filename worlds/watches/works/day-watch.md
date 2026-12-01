@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[alisa] <> H[igor] -> ~H.U + +D/O[role_concealment] -> !H`; `M[twilight] -> +H[rogoza][mirror]`; `H[rogoza].U`; `TRANSMIT?(H[1].U,H[rogoza].U) = FALSE`; `H[alisa] <> W/O[chalk_of_fate] -> ~W`; `REVERSIBLE?(~H.U@t[1],H.U@t[0]) = FALSE`
+`M[watches]`; `H[alisa] <> H[igor] -> ~H.U + +D/O[role_concealment] -> !H`; `M[twilight] -> +H[rogoza][mirror]`; `H[rogoza].U`; `TRANSMIT?(H[1].U,H[rogoza].U) = FALSE`; `H[alisa] <> W/O[chalk_of_fate] -> ~W`; `REVERSIBLE?(W/H.U@t[1],W/H.U@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

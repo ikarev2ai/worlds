@@ -1,6 +1,6 @@
 # «Район № 9» (District 9, фильм 2009) — превращение человека в пришельца
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Викус меняет биологическую форму и положение в обществе через контакт с технологией пришельцев, а Кристофер Джонсон пытается сохранить свой народ; тождество Викуса после превращения остаётся допущением описания.
 
@@ -23,6 +23,7 @@
 **Контур UWI.**
 
 ```
+M[district_9]
 E[christopher]@W/P[earth]
 H[1..n][mnu] -> ~W/P[earth]/E[prawn][camp]
 H[1..n][mnu] -> !E[prawn][1..n]
@@ -35,7 +36,7 @@ ACCESS?(H[1..n][mnu],E[christopher].U) = FALSE
 H[wikus] + E[christopher] -> W/O[command_module]
 E[christopher]@W/P[earth] -> E[christopher]@W/P[home]
 W/O[metal_rose] -> ~H[wikus].U
-REVERSIBLE?(~H[wikus].U@t[1],H[wikus].U@t[0]) = FALSE
+REVERSIBLE?(W/H[wikus].U@t[1],W/H[wikus].U@t[0]) = FALSE
 Civ[earth] <> Civ[prawn]
 E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
 Civ[earth]/Basis[biological,technological]

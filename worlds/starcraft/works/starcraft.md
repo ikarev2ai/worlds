@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[overmind] -> E[zerg][N → 1]`; `H[kerrigan] -> E[kerrigan][infestation,~V]`; `H[terran] <> E[protoss] + E[zerg]`
+`M[starcraft]`; `E[overmind] -> E[zerg][N → 1]`; `H[kerrigan] -> E[kerrigan][infestation,~V]`; `H[terran] <> E[protoss] + E[zerg]`
 
 ## Вклад в общий стресс-тест
 

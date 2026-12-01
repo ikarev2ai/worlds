@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[seldon] -> +W/O[plan,records] -> H[crisis] <> O -> ~H.U + ~W`; `S(W)[psychohistory] -> +D/O[forecast]`; `ACCESS?(H[seldon],H[crisis].U) = FALSE`
+`M[foundation]`; `H[seldon] -> +W/O[plan,records] -> H[crisis] <> O -> ~H.U + ~W`; `S(W)[psychohistory] -> +D/O[forecast]`; `ACCESS?(H[seldon],H[crisis].U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

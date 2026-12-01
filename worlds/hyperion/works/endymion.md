@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -19,6 +19,7 @@
 ## Контур UWI
 
 ```
+M[hyperion]
 H[raul] <> H[aenea] -> ~H[raul].U
 [H[raul],H[aenea],A[bettik]] <> D[farcasters]
 [H[raul],H[aenea],A[bettik]] <> W/P[1..n]

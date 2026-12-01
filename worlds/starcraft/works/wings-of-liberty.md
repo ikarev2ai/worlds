@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`+M/O[kel_morian_artifact] -> ~E[kerrigan] + ~E[swarm]`; `H[raider] <> E[kerrigan] -> ~E[kerrigan]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[starcraft]`; `+M/O[kel_morian_artifact] -> ~E[kerrigan] + ~E[swarm]`; `H[raider] <> E[kerrigan] -> ~E[kerrigan]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

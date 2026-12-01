@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[i] -> +W/O[text,music,recording] -> H[j]@t[i+1] <> O -> ~H[j].U`; `H -> +H[fabricant]`; `H[fabricant].U`; `C(H[corporation]) -> !H[fabricant] + !V`; `H[sonmi] -> +W/O[testimony] -> G[sonmi]`
+`M[cloud_atlas]`; `H[i] -> +W/O[text,music,recording] -> H[j]@t[i+1] <> O -> ~H[j].U`; `H -> +H[fabricant]`; `H[fabricant].U`; `C(H[corporation]) -> !H[fabricant] + !V`; `H[sonmi] -> +W/O[testimony] -> G[sonmi]`
 
 ## Вклад в общий стресс-тест
 

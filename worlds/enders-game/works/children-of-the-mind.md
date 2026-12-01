@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`aiua -> X; X.U`; `Y ∈ {H,A,E}; Y ≠ X`; `ACCESS?(Y,X.U) = FALSE`; `H/E <> Outside -> +V[new,forms]`; `TRANSMIT?(X[1].U,X[2].U) = FALSE`
+`M[enders_game]`; `aiua -> X; X.U`; `Y ∈ {H,A,E}; Y ≠ X`; `ACCESS?(Y,X.U) = FALSE`; `H/E <> Outside -> +V[new,forms]`; `TRANSMIT?(X[1].U,X[2].U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

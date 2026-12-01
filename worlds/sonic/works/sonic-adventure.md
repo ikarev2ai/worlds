@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[eggman] + M/O[emeralds] -> C(E[chaos])`; `A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U`; `!A[gamma] -> (!V[bird]) = FALSE`; `C(E[sonic]) -> (!V) = FALSE`
+`M[sonic]`; `H[eggman] + M/O[emeralds] -> C(E[chaos])`; `A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U`; `!A[gamma] -> (!V[bird]) = FALSE`; `C(E[sonic]) -> (!V) = FALSE`
 
 ## Вклад в общий стресс-тест
 

@@ -1,6 +1,6 @@
 # «Судья Дредд» (фильм 1995) — клоны и власть над законом
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Дредд и Рико происходят из одной генетической программы, но имеют самостоятельные `U`; система судей соединяет суд и казнь, а робот и генетические данные не решают вопрос понимания носителя.
 
@@ -23,6 +23,7 @@
 **Контур UWI.**
 
 ```
+M[judge_dredd]
 H[fargo] -> +H[dredd] + +H[rico]
 TRANSMIT?(H[fargo].U,H[dredd].U) = FALSE
 TRANSMIT?(H[fargo].U,H[rico].U) = FALSE
@@ -37,7 +38,7 @@ TRANSMIT?(H[rico].U,H[clone][1..n].U) = FALSE
 H[dredd] <> H[hershey] -> ~H[dredd].U
 H[dredd] -> !H[rico]
 H[dredd] -> !A[abc]
-REVERSIBLE?(~H[dredd].U@t[1],H[dredd].U@t[0]) = FALSE
+REVERSIBLE?(W/H[dredd].U@t[1],W/H[dredd].U@t[0]) = FALSE
 H[rico] -> ~Civ[mega_city_one]
 W/O[justice_system] -> ~Civ[mega_city_one]
 Civ[mega_city_one]/Basis[biological,technological]

@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]`; `(N → 1) = UNKNOWN`; `E[valerie] <> H[bruks]`; `W/V[portia] -> ~W/O[icarus] + ~H[bruks] -> ~H[bruks].U`
+`M[blindsight]`; `H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]`; `(N → 1) = UNKNOWN`; `E[valerie] <> H[bruks]`; `W/V[portia] -> ~W/O[icarus] + ~H[bruks] -> ~H[bruks].U`
 
 ## Вклад в общий стресс-тест
 

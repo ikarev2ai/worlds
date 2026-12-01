@@ -1,6 +1,6 @@
 # The Elder Scrolls — сон Спящего и обратимые ошибки
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Мир, который является сном (симуляцией): его обитатели могут осознать это изнутри, игрок снаружи совершает обратимые ошибки ради необратимого понимания, а Нумидиум ветвит само время.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.22 | Нумидиум и Разрыв Дракона |
-| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.22 | CHIM, Сердце Лорхана и откаты игрока |
+| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.25 | Нумидиум и Разрыв Дракона |
+| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.25 | CHIM, Сердце Лорхана и откаты игрока |
 
 ## Основная часть
 
@@ -24,10 +24,11 @@
 **Контур UWI.**
 
 ```
+M[the_elder_scrolls]
 E[vivec] <> S(M); E[vivec].U
 H[player] <> S(M); !S(M)[error] -> S(M)@t[0]
 REVERSIBLE?(S(M)@t[1],S(M)@t[0])
-REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 E <> M/O[heart] -> C(E) + ~E.U
 M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
 Civ[empire]@t[0] -> Civ[empire]@t[1][a]

@@ -6,7 +6,7 @@
 
 **Тип:** Дополнение к игре
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[sargeras] -> E[legion] -> !V[azeroth_and_other_worlds]`; `H[player] <> S(M/P[azeroth])[legion_events] -> ~H.U`; `C(E[sargeras]) -> ~M/P`
+`M[world_of_warcraft]`; `E[sargeras] -> E[legion] -> !V[azeroth_and_other_worlds]`; `H[player] <> S(M/P[azeroth])[legion_events] -> ~H.U`; `C(E[sargeras]) -> ~M/P`
 
 ## Вклад в общий стресс-тест
 

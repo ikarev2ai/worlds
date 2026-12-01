@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V`; `W/V[mycelium] -> ~H[spider] -> ~H[spider].U`; `H[spider] <> M/O[dead_traces] -> ~H.U`
+`M[avatar]`; `E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V`; `W/V[mycelium] -> ~H[spider] -> ~H[spider].U`; `H[spider] <> M/O[dead_traces] -> ~H.U`
 
 ## Вклад в общий стресс-тест
 

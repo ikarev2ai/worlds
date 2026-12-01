@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`1 → N: W/V[alia] -> H[alia].U + H[ancestors].U`; `(H[alia] = H[ancestors]) = UNKNOWN`; `H[leto2] -> C(H[leto2])[golden_path]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[dune]`; `1 → N: W/V[alia] -> H[alia].U + H[ancestors].U`; `(H[alia] = H[ancestors]) = UNKNOWN`; `H[leto2] -> C(H[leto2])[golden_path]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

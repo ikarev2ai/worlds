@@ -1,6 +1,6 @@
 # Gothic — выбор носителя в войне богов и людей
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Безымянный герой проходит от заключённого магического Барьера до участника войны Инноса, Аданоса и Белиара; божественные цели доступны ему только через последователей, артефакты и последствия выбора.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.22 | Барьер, лагеря и Спящий |
-| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.22 | Ксардас, Око Инноса и драконы |
-| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.22 | Война богов и три исхода |
+| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.25 | Барьер, лагеря и Спящий |
+| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.25 | Ксардас, Око Инноса и драконы |
+| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.25 | Война богов и три исхода |
 
 ## Основная часть
 
@@ -25,6 +25,7 @@
 **Контур UWI.**
 
 ```
+M[gothic]
 H[hero] <> H[camps][L,quests,exchange] -> ~H.U
 E[sleeper] <> H[brotherhood] -> G[sleeper]
 H[hero] <> M/O[eye_of_innos,runes] -> C(H[hero])

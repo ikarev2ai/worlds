@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`W/O[relays,citadel] -> ~H.U + ~E.U + ~D/A`; `H[shepard] <> A[geth] + A[sovereign] -> ~H.U`; `A[geth][N → 1]`
+`M[mass_effect]`; `W/O[relays,citadel] -> ~H.U + ~E.U + ~D/A`; `H[shepard] <> A[geth] + A[sovereign] -> ~H.U`; `A[geth][N → 1]`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[mages] <> H[mages][thanedd] -> !H + !<>(H[mages],H[mages])`; `H[ciri] <> W/O[portal] -> H[ciri]@W[1] -> H[ciri]@W[2]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `C(H[vilgefortz]) -> ~H[ciri]`; `H[ciri] <> H[rats] -> ~H[ciri].U`
+`M[witcher]`; `H[mages] <> H[mages][thanedd] -> !H + !<>(H[mages],H[mages])`; `H[ciri] <> W/O[portal] -> H[ciri]@W[1] -> H[ciri]@W[2]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `C(H[vilgefortz]) -> ~H[ciri]`; `H[ciri] <> H[rats] -> ~H[ciri].U`
 
 ## Вклад в общий стресс-тест
 

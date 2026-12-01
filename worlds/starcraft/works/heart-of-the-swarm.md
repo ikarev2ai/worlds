@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[kerrigan] <> E[zerg][swarm] -> C(E[kerrigan])`; `E[kerrigan] <> H[raynor] -> ~E[kerrigan].U + ~H[raynor].U`
+`M[starcraft]`; `E[kerrigan] <> E[zerg][swarm] -> C(E[kerrigan])`; `E[kerrigan] <> H[raynor] -> ~E[kerrigan].U + ~H[raynor].U`
 
 ## Вклад в общий стресс-тест
 

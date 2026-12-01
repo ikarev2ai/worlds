@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[ender] <> S(W)[training,interface] -> !W/P[formic] + !V`; `H[command] <> H[ender][hidden_stake] -> ~H[ender].U`
+`M[enders_game]`; `H[ender] <> S(W)[training,interface] -> !W/P[formic] + !V`; `H[command] <> H[ender][hidden_stake] -> ~H[ender].U`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[covenant] -> ~W/P[reach] + !V`; `H[noble_team] <> A[cortana] -> +D/O`; `A[cortana]@W/P[1] -> A[cortana]@W/P[2]`; `!H[noble_six] -> (!W/O[ship]) = FALSE`; `A[cortana].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[halo]`; `E[covenant] -> ~W/P[reach] + !V`; `H[noble_team] <> A[cortana] -> +D/O`; `A[cortana]@W/P[1] -> A[cortana]@W/P[2]`; `!H[noble_six] -> (!W/O[ship]) = FALSE`; `A[cortana].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

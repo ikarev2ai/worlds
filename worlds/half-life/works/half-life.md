@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[black_mesa] <> W/O[crystal] -> W/P[earth] <> M[xen]`; `H[hecu] -> !H + !E`; `H[gordon] -> !E[nihilanth]`; `E[gman] <> H[gordon] -> +O[offer] -> ~H[gordon]`
+`M[half_life]`; `H[black_mesa] <> W/O[crystal] -> W/P[earth] <> M[xen]`; `H[hecu] -> !H + !E`; `H[gordon] -> !E[nihilanth]`; `E[gman] <> H[gordon] -> +O[offer] -> ~H[gordon]`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[sonic] <> E[tails] -> ~E.U`; `H[robotnik] + M/O[emeralds] -> +W/O[death_wing]`; `E[sonic] -> !W/O[station]`
+`M[sonic]`; `E[sonic] <> E[tails] -> ~E.U`; `H[robotnik] + M/O[emeralds] -> +W/O[death_wing]`; `E[sonic] -> !W/O[station]`
 
 ## Вклад в общий стресс-тест
 

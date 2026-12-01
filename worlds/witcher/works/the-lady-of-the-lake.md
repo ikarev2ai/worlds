@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[auberon] + E[eredin] -> ~H[ciri]`; `C(H[ciri]) -> M[aen_elle] <> W`; `(!H[ciri]) = FALSE`; `H[geralt] + H[yennefer] + H[ciri][N → N]`; `H[pogrom] -> !H/E + !V`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[witcher]`; `E[auberon] + E[eredin] -> ~H[ciri]`; `C(H[ciri]) -> M[aen_elle] <> W`; `(!H[ciri]) = FALSE`; `H[geralt] + H[yennefer] + H[ciri][N → N]`; `H[pogrom] -> !H/E + !V`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

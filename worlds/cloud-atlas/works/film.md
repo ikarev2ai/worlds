@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[i] <> H[j] -> +O[action_trace] -> H[k]@t[1] <> O -> ~H[k].U`; `(H[i] = H[k]) = UNKNOWN`; `H[sonmi] -> +W/O[declaration] -> G[sonmi]`
+`M[cloud_atlas]`; `H[i] <> H[j] -> +O[action_trace] -> H[k]@t[1] <> O -> ~H[k].U`; `(H[i] = H[k]) = UNKNOWN`; `H[sonmi] -> +W/O[declaration] -> G[sonmi]`
 
 ## Вклад в общий стресс-тест
 

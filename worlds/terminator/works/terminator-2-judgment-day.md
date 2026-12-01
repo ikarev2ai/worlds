@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`W/O[future_t800_chip] -> MAY?(+D/A[skynet])`; `H[sarah] + H[john] -> !W/O[chip,research] -> MAY?(+D/A[skynet]) = UNKNOWN`
+`M[terminator]`; `W/O[future_t800_chip] -> MAY?(+D/A[skynet])`; `H[sarah] + H[john] -> !W/O[chip,research] -> MAY?(+D/A[skynet]) = UNKNOWN`
 
 ## Вклад в общий стресс-тест
 

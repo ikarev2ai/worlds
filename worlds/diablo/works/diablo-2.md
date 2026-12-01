@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[heroes] <> E[prime_evil] -> !E[prime_evil] + !H/E`; `E[baal] <> M/O[world_stone] -> ~M[sanctuary]`; `C(H[tyrael]) -> !M/O[stone] -> ~M[sanctuary]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[diablo]`; `H[heroes] <> E[prime_evil] -> !E[prime_evil] + !H/E`; `E[baal] <> M/O[world_stone] -> ~M[sanctuary]`; `C(H[tyrael]) -> !M/O[stone] -> ~M[sanctuary]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

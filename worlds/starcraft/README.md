@@ -1,6 +1,6 @@
 # StarCraft и StarCraft II — коллективная Жизнь и свобода носителей
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Терраны, протоссы и зерги взаимодействуют через войну, телепатию и артефакты; коллективное управление зергами ставит вопрос о локализации понимания и освобождении носителей.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.22 | Сверхразум и заражение Керриган |
-| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.22 | Кел-Морианский артефакт |
-| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.22 | Керриган и управление роем |
-| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.22 | Амон, зел'нага и союз видов |
+| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.25 | Сверхразум и заражение Керриган |
+| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.25 | Кел-Морианский артефакт |
+| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.25 | Керриган и управление роем |
+| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.25 | Амон, зел'нага и союз видов |
 
 ## Основная часть
 
@@ -26,6 +26,7 @@
 **Контур UWI.**
 
 ```
+M[starcraft]
 H[terran] <> E[protoss] + E[zerg][L,telepathic_traces,technical_traces]
 E[overmind] -> E[zerg][N → 1]
 H[kerrigan] -> E[kerrigan][infestation] + ~V -> C(E[kerrigan])

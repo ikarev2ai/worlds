@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)`; `+W/O[myths] -> H/E <> O -> ~H.U + ~E.U`; `H[paul] -> C(H[paul]) + G[in_description]`
+`M[dune]`; `W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)`; `+W/O[myths] -> H/E <> O -> ~H.U + ~E.U`; `H[paul] -> C(H[paul]) + G[in_description]`
 
 ## Вклад в общий стресс-тест
 

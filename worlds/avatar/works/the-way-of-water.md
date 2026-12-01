@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`D/O[quaritch_traces] + W/O[body] -> +E[quaritch][recombinant][new_carrier]`; `H[hunter] -> !V[tulkun] -> +M/O[amrita]`; `H[sully] <> E[metkayina] -> ~H.U + ~E.U`
+`M[avatar]`; `D/O[quaritch_traces] + W/O[body] -> +E[quaritch][recombinant][new_carrier]`; `H[hunter] -> !V[tulkun] -> +M/O[amrita]`; `H[sully] <> E[metkayina] -> ~H.U + ~E.U`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(E[celestial]) -> ~M/P + !V -> +E[celestial]`; `E[eternal] <> H -> (!W/P[earth]/V) = FALSE`
+`M[mcu]`; `C(E[celestial]) -> ~M/P + !V -> +E[celestial]`; `E[eternal] <> H -> (!W/P[earth]/V) = FALSE`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@
 ## Контур UWI
 
 ```
+M[transformers]
 H[1..n] <> W/O[ark] -> +E[sentinel][restored]
 E[sentinel] -> !E[ironhide]
 E[sentinel] + E[megatron] <> W/O[space_bridge]

@@ -1,6 +1,6 @@
 # Half-Life — межмировое вторжение и управление ставкой носителей
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Инцидент в Чёрной Мезе связывает Землю с Зеном и открывает путь Альянсу; сопротивление людей и вортигонтов строится через совместные действия, тогда как G-Man способен изымать носителей из привычного времени и изменять уже показанные исходы.
 
@@ -8,11 +8,11 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.22 | Каскадный резонанс, Зен и Нихилант |
-| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.22 | Оккупация Земли и восстание в Сити 17 |
-| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.22 | Эвакуация и разрушение Цитадели |
-| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.22 | Белая Роща, ракета и гибель Илая |
-| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.22 | Освобождение G-Man и изменение исхода |
+| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.25 | Каскадный резонанс, Зен и Нихилант |
+| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.25 | Оккупация Земли и восстание в Сити 17 |
+| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.25 | Эвакуация и разрушение Цитадели |
+| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.25 | Белая Роща, ракета и гибель Илая |
+| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.25 | Освобождение G-Man и изменение исхода |
 
 Описание ограничено пятью основными играми Valve; самостоятельные дополнения и Portal не используются.
 
@@ -33,6 +33,7 @@ Episode Two завершается гибелью Илая после запус
 **Контур UWI.**
 
 ```
+M[half_life]
 H[black_mesa] <> W/O[crystal] -> ~W + W/P[earth] <> M[xen]
 H[gordon] <> E[nihilanth] -> !E[nihilanth]
 C(E[combine]) -> ~W/P[earth] + ~V + !H/E

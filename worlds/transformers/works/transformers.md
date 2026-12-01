@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@
 ## Контур UWI
 
 ```
+M[transformers]
 H[sam] <> E[bumblebee] -> ~H[sam].U
 H[sam] <> E[optimus] -> ~E[optimus].U
 W/O[glasses] -> ~H[sam].U

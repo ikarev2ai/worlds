@@ -6,7 +6,7 @@
 
 **Тип:** Новелла
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -23,6 +23,7 @@ Harvester легко уничтожить, но экипаж «Геликса» 
 ## Контур UWI
 
 ```
+M[hyperion]
 A[ai][1..5] <> H[helix_crew]
 H[ouster] -> ~V[space_adaptation,electromagnetic_wings,stellar_energy]
 W/O[harvester] -> !H[ouster] + ~W/O[orbital_forest]

@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@
 ## Контур UWI
 
 ```
+M[transformers]
 W/O[allspark_shard] -> ~H[sam].U
 E[decepticon][1..n] -> +E[megatron][restored]
 E[megatron] -> !E[optimus]

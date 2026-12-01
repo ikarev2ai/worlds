@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[halliday] -> +D/O[easter_egg] -> H <> O -> ~H.U`; `H[ioi] <> H[surveillance,debts,violence] -> ~H.U + !H`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `H[wade] + H[allies] <> S(D) -> C(H[wade])`; `H[wade] -> ~S(D)[closure_days]`
+`M[ready_player_one]`; `H[halliday] -> +D/O[easter_egg] -> H <> O -> ~H.U`; `H[ioi] <> H[surveillance,debts,violence] -> ~H.U + !H`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `H[wade] + H[allies] <> S(D) -> C(H[wade])`; `H[wade] -> ~S(D)[closure_days]`
 
 ## Вклад в общий стресс-тест
 

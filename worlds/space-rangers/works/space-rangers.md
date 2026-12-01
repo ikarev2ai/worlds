@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MATCH?(E[klissan]) = FALSE`; `H/E <> H/E -> ~H.U + ~E.U`
+`M[space_rangers]`; `H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MATCH?(E[klissan]) = FALSE`; `H/E <> H/E -> ~H.U + ~E.U`
 
 ## Вклад в общий стресс-тест
 

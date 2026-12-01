@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(E[shao_kahn]) + E[shang_tsung] -> M[outworld] <> W/P[earth] + !H/E`; `E[mileena] <> E[kitana] -> MATCH?(E[mileena]) = FALSE`; `TRANSMIT?(E[kitana].U,E[mileena].U) = FALSE`; `H[liu_kang] -> !<>(E[shao_kahn],W/P[earth])`; `E[shang_tsung] <> E[quan_chi] -> +E[sindel]`
+`M[mortal_kombat]`; `C(E[shao_kahn]) + E[shang_tsung] -> M[outworld] <> W/P[earth] + !H/E`; `E[mileena] <> E[kitana] -> MATCH?(E[mileena]) = FALSE`; `TRANSMIT?(E[kitana].U,E[mileena].U) = FALSE`; `H[liu_kang] -> !<>(E[shao_kahn],W/P[earth])`; `E[shang_tsung] <> E[quan_chi] -> +E[sindel]`
 
 ## Вклад в общий стресс-тест
 

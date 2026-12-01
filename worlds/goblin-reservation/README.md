@@ -1,6 +1,6 @@
 # «Заповедник гоблинов» (К. Саймак) — открытый узел
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Планета становится открытым узлом мирного взаимодействия людей и иных сущностей.
 
@@ -17,6 +17,7 @@
 **Контур UWI.**
 
 ```
+M[goblin_reservation]
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]

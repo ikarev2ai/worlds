@@ -1,6 +1,6 @@
 # «Хэнкок» (Hancock, фильм 2008) — близость как условие уязвимости
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Хэнкок и Мэри сохраняют сверхспособности только вдали друг от друга, поэтому забота требует разделения; потеря памяти и смена силы не открывают их `U` и не отменяют пережитые отношения.
 
@@ -23,6 +23,7 @@
 **Контур UWI.**
 
 ```
+M[hancock]
 E[hancock] <> H[ray] -> ~E[hancock].U
 E[hancock] <> H[ray] -> ~H[ray].U
 E[hancock] <> E[mary] -> ~E[hancock][mortal]
@@ -36,7 +37,7 @@ E[hancock]@W/P[earth][near] -> ~E[hancock][weak]
 E[hancock]@W/P[earth][far] -> C(E[hancock])
 E[hancock]@W/P[earth][far] -> E[mary][healed]
 E[hancock] <> H[ray] -> ~E[hancock].U
-REVERSIBLE?(~E[hancock].U@t[1],E[hancock].U@t[0]) = FALSE
+REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
 Civ[earth]/Basis[biological,technological]

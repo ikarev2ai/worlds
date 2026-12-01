@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[yoda] <> H[luke][force_training] -> ~H[luke].U`; `H[vader] <> H[luke][message] -> ~H[luke].U`; `ACCESS?(H[vader],H[luke].U) = FALSE`
+`M[star_wars]`; `H[yoda] <> H[luke][force_training] -> ~H[luke].U`; `H[vader] <> H[luke][message] -> ~H[luke].U`; `ACCESS?(H[vader],H[luke].U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

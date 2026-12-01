@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[lazarus] -> +E[diablo] + ~H[albrecht]`; `H[hero] -> !E[diablo]`; `H[hero] <> M/O[soul_stone] -> ~H[hero]`; `TRANSMIT?(E[diablo].U,H[hero].U) = FALSE`
+`M[diablo]`; `E[lazarus] -> +E[diablo] + ~H[albrecht]`; `H[hero] -> !E[diablo]`; `H[hero] <> M/O[soul_stone] -> ~H[hero]`; `TRANSMIT?(E[diablo].U,H[hero].U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@ G-Man возвращает Гордона на Землю спустя годы 
 
 ## Контур UWI
 
-`C(E[combine]) -> ~W/P[earth] + ~V + !H`; `H[breen] <> E[combine] -> L + O <> H -> ~H`; `H[gordon] + H[alyx] <> E[vortigaunt] -> MATCH?(E[combine]) = FALSE`; `H[resistance] -> ~W/O[citadel]`; `C(E[gman]) -> ~H[gordon]`
+`M[half_life]`; `C(E[combine]) -> ~W/P[earth] + ~V + !H`; `H[breen] <> E[combine] -> L + O <> H -> ~H`; `H[gordon] + H[alyx] <> E[vortigaunt] -> MATCH?(E[combine]) = FALSE`; `H[resistance] -> ~W/O[citadel]`; `C(E[gman]) -> ~H[gordon]`
 
 ## Вклад в общий стресс-тест
 

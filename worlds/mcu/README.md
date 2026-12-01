@@ -1,6 +1,6 @@
 # Кинематографическая вселенная Marvel (MCU) — взаимодействие миров и суперсуществ
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Единая сеть связанных между собой фильмов: Земля, иные планеты, космические цивилизации, божественные описания и альтернативные реальности влияют друг на друга через субъектов, артефакты и путешествия во времени.
 
@@ -8,16 +8,16 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Мстители» | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.22 | Тессеракт и межмировой портал |
-| «Эра Альтрона» | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.22 | Ультрон и Вижн |
-| «Доктор Стрэндж» | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.22 | Камень времени и Дормамму |
-| «Стражи Галактики. Часть 2» | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.22 | Эго и планетарная `C` |
-| «Война бесконечности» | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.22 | Уничтожение половины Жизни |
-| «Финал» | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.22 | Путешествия во времени и ветви |
-| «Вечные» | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.22 | Целестиалы и цена создания Жизни |
-| «ВандаВижн» | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.22 | Локальная реальность и утрата |
-| «В мультивселенной безумия» | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.22 | Альтернативные носители и миры |
-| «Тор: Любовь и гром» | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.22 | Пантеон и культурный статус `G` |
+| «Мстители» | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.25 | Тессеракт и межмировой портал |
+| «Эра Альтрона» | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.25 | Ультрон и Вижн |
+| «Доктор Стрэндж» | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.25 | Камень времени и Дормамму |
+| «Стражи Галактики. Часть 2» | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.25 | Эго и планетарная `C` |
+| «Война бесконечности» | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.25 | Уничтожение половины Жизни |
+| «Финал» | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.25 | Путешествия во времени и ветви |
+| «Вечные» | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.25 | Целестиалы и цена создания Жизни |
+| «ВандаВижн» | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.25 | Локальная реальность и утрата |
+| «В мультивселенной безумия» | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.25 | Альтернативные носители и миры |
+| «Тор: Любовь и гром» | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.25 | Пантеон и культурный статус `G` |
 
 ## Основная часть
 
@@ -32,6 +32,7 @@
 **Контур UWI.**
 
 ```
+M[mcu]
 M/Uni[1..n]: [M/Uni[i]/P[earth],M/Uni[i]/P[asgard],M/Uni[i]/P[x]]
 H <> [A[jarvis],A[ultron],A[vision]]
 H <> [E[asgardian],E[thanos],E[celestial]]

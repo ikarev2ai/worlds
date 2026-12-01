@@ -1,6 +1,6 @@
 # «Тихоокеанский рубеж» (Pacific Rim, фильм 2013) — дрейф и защита общего мира
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Пилоты егерей связывают нейронные следы для совместного управления машиной, а Ньютон контактирует с мозгом кайдзю; дрейф меняет понимание через взаимодействие, но не делает `U` копируемым или общим.
 
@@ -23,13 +23,14 @@
 **Контур UWI.**
 
 ```
+M[pacific_rim]
 M/Uni[anteverse]/E[precursor] -> +W/O[breach]
 W/O[breach] -> M/E[kaiju]@W/P[earth]
 M/E[kaiju] -> !H[1..n] + !V + ~W/P[earth]
 H[raleigh] + H[yancy] <> W/O[gipsy_danger]
 (H[raleigh] <> H[yancy])[drift] -> ~H[raleigh].U
 M/E[kaiju] -> !H[yancy]
-REVERSIBLE?(~H[raleigh].U@t[1],H[raleigh].U@t[0]) = FALSE
+REVERSIBLE?(W/H[raleigh].U@t[1],W/H[raleigh].U@t[0]) = FALSE
 H[raleigh] + H[mako] <> W/O[gipsy_danger]
 (H[raleigh] <> H[mako])[drift] -> ~H[raleigh].U
 (H[raleigh] <> H[mako])[drift] -> ~H[mako].U

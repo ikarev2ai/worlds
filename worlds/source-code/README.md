@@ -1,6 +1,6 @@
 # «Исходный код» (Source Code, фильм 2011) — повторяемая симуляция и новая ветвь
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Колтер Стивенс многократно входит в восстановленные восемь минут жизни пассажира поезда, но обнаруживает внутри повторяемого контура самостоятельную ветвь мира, а не только запись прошлого.
 
@@ -21,10 +21,11 @@
 **Контур UWI.**
 
 ```
+M[source_code]
 H[stevens] <> D/O[source_code] -> H[stevens][fentress]
 S(W)[train]@t[0] -> S(W)[train]@t[1]
 H[stevens][fentress] <> S(W)[train] -> ~H[stevens].U
-REVERSIBLE?(~H[stevens].U@t[1],H[stevens].U@t[0]) = FALSE
+REVERSIBLE?(W/H[stevens].U@t[1],W/H[stevens].U@t[0]) = FALSE
 !H[stevens][fentress] -> H[stevens]
 ACCESS?(H[goodwin],H[stevens].U) = FALSE
 TRANSMIT?(H[fentress].U,H[stevens][fentress].U) = FALSE

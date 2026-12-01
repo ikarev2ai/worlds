@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`D/O[program,T,800] <> W/O[body] -> MAY?(!H[sarah])`; `W@t[future] -> W@t[past]`; `H[reese] <> H[sarah] -> +H[john]`
+`M[terminator]`; `D/O[program,T,800] <> W/O[body] -> MAY?(!H[sarah])`; `W@t[future] -> W@t[past]`; `H[reese] <> H[sarah] -> +H[john]`
 
 ## Вклад в общий стресс-тест
 

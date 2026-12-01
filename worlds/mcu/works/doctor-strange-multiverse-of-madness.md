@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(H[wanda]) -> ~M[i] + !V`; `H/E <> M[i] -> +O@M[j]`; `H[wanda] <> H[children](M[j]) -> ~H[wanda].U`; `(H[children](M[i]) = H[children](M[j])) = UNKNOWN`
+`M[mcu]`; `C(H[wanda]) -> ~M[i] + !V`; `H/E <> M[i] -> +O@M[j]`; `H[wanda] <> H[children](M[j]) -> ~H[wanda].U`; `(H[children](M[i]) = H[children](M[j])) = UNKNOWN`
 
 ## Вклад в общий стресс-тест
 

@@ -1,6 +1,6 @@
 # Borderlands — следы Эридиан и борьба за Хранилища
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Корпорации, сирены, искатели Хранилищ и машины сражаются за древние следы Пандоры; доступ к чужой силе не открывает её назначения и не оправдывает подчинение носителей.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.22 | Первое Хранилище, Ангел и Разрушитель |
-| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.22 | Красавчик Джек, Ангел и Воитель |
-| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.22 | Близнецы Калипсо и Великое Хранилище |
+| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.25 | Первое Хранилище, Ангел и Разрушитель |
+| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.25 | Красавчик Джек, Ангел и Воитель |
+| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.25 | Близнецы Калипсо и Великое Хранилище |
 
 ## Основная часть
 
@@ -25,6 +25,7 @@
 **Контур UWI.**
 
 ```
+M[borderlands]
 E[eridian] -> +W/O[vaults,records] -> H <> O -> ~H.U
 C(H[jack]) -> W/O[Hyperion] <> H[angel] -> ~H[angel] + !V
 C(H[calypso]) -> H/E[followers] <> V -> ~V + !V

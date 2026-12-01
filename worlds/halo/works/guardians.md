@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`A[cortana] <> D/O[domain] -> ~A[cortana].U`; `A[cortana] <> A[created][N → N]`; `C(A[cortana]) -> W/O[guardians] -> ~W/P[1..n] + ~H/E`; `H[chief] <> A[cortana] -> MATCH?(H[chief]) = FALSE`
+`M[halo]`; `A[cortana] <> D/O[domain] -> ~A[cortana].U`; `A[cortana] <> A[created][N → N]`; `C(A[cortana]) -> W/O[guardians] -> ~W/P[1..n] + ~H/E`; `H[chief] <> A[cortana] -> MATCH?(H[chief]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

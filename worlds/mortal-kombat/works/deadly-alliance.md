@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[quan_chi] + E[shang_tsung] -> !H[liu_kang]`; `(!E[shao_kahn]) = UNKNOWN`; `E[shang_tsung] <> V/O[souls] -> +O[onaga_army]`; `C(E[raiden]) <> E[alliance] -> !H/E`
+`M[mortal_kombat]`; `E[quan_chi] + E[shang_tsung] -> !H[liu_kang]`; `(!E[shao_kahn]) = UNKNOWN`; `E[shang_tsung] <> V/O[souls] -> +O[onaga_army]`; `C(E[raiden]) <> E[alliance] -> !H/E`
 
 ## Вклад в общий стресс-тест
 

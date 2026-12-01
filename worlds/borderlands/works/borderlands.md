@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[vault_hunter] <> H[angel][messages] -> ~H.U`; `W/O[vault_key] -> +E[destroyer]`; `H[vault_hunter] -> !E[destroyer]`
+`M[borderlands]`; `H[vault_hunter] <> H[angel][messages] -> ~H.U`; `W/O[vault_key] -> +E[destroyer]`; `H[vault_hunter] -> !E[destroyer]`
 
 ## Вклад в общий стресс-тест
 

@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[bonhart] -> ~H[ciri] + !H[rats]`; `H[vysogota] <> H[ciri] -> (!H[ciri]) = FALSE + ~H.U`; `H[ciri] <> W/O[tower] -> C(H[ciri]) -> W <> M`; `[H[geralt],companions]@P[1] -> [H[geralt],companions]@P[2][ciri_search]`
+`M[witcher]`; `H[bonhart] -> ~H[ciri] + !H[rats]`; `H[vysogota] <> H[ciri] -> (!H[ciri]) = FALSE + ~H.U`; `H[ciri] <> W/O[tower] -> C(H[ciri]) -> W <> M`; `[H[geralt],companions]@P[1] -> [H[geralt],companions]@P[2][ciri_search]`
 
 ## Вклад в общий стресс-тест
 

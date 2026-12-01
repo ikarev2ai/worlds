@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[xardas] <> H[hero] -> ~H[hero].U`; `H[hero] <> M/O[eye_of_innos] -> C(H[hero])`; `H[hero] -> !E[undead_dragon]`
+`M[gothic]`; `H[xardas] <> H[hero] -> ~H[hero].U`; `H[hero] <> M/O[eye_of_innos] -> C(H[hero])`; `H[hero] -> !E[undead_dragon]`
 
 ## Вклад в общий стресс-тест
 

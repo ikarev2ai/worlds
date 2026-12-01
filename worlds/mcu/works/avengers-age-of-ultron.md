@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H -> +D/O + W/O -> +A[ultron] + A[vision]`; `A[ultron] -> !V[protection_through_destruction]`; `H <> A[vision] -> ~H.U + ~A[vision].U`
+`M[mcu]`; `H -> +D/O + W/O -> +A[ultron] + A[vision]`; `A[ultron] -> !V[protection_through_destruction]`; `H <> A[vision] -> ~H.U + ~A[vision].U`
 
 ## Вклад в общий стресс-тест
 

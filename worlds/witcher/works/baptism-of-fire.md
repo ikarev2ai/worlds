@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[geralt] + H[dandelion] + H[milva] + E[regis] + H[cahir] + E[zoltan][N → N]`; `H[ciri] <> H[rats] -> ~H[ciri].U + !H`; `H[states] <> H[states] -> !V`
+`M[witcher]`; `H[geralt] + H[dandelion] + H[milva] + E[regis] + H[cahir] + E[zoltan][N → N]`; `H[ciri] <> H[rats] -> ~H[ciri].U + !H`; `H[states] <> H[states] -> !V`
 
 ## Вклад в общий стресс-тест
 

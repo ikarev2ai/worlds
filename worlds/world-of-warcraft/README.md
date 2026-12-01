@@ -1,6 +1,6 @@
 # World of Warcraft — симуляция мира и следы за её пределами
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Миллионы людей живут аватарами внутри симуляции Другого мира; события симуляции оставляют необратимые следы в естественном мире.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.22 | Аватары, Corrupted Blood и социальные следы |
-| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.22 | Саргерас и угроза уничтожения Жизни |
+| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.25 | Аватары, Corrupted Blood и социальные следы |
+| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.25 | Саргерас и угроза уничтожения Жизни |
 
 ## Основная часть
 
@@ -24,6 +24,7 @@ NPC Азерота — программные фигуры без собстве
 **Контур UWI.**
 
 ```
+M[world_of_warcraft]
 H <> S(M/Uni[great_dark]/P[azeroth])
 REVERSIBLE?(S(M/Uni[great_dark]/P[azeroth])@t[1],S(M/Uni[great_dark]/P[azeroth])@t[0])
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE

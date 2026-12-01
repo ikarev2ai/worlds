@@ -1,6 +1,6 @@
 # «Искусственный разум» (A.I. Artificial Intelligence, фильм 2001) — запрограммированная любовь и невосстановимый человек
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Дэвид получает форму и неизменяемый контур привязанности от людей, но его последующие выборы принадлежат ему, а возвращённая на один день Моника является созданным следом, а не доказанным восстановлением её `U`.
 
@@ -21,10 +21,11 @@
 **Контур UWI.**
 
 ```
+M[ai_artificial_intelligence]
 H[hobby] -> +A[david]
 H[hobby] -> +A[teddy]
 H[monica] <> A[david] -> ~A[david].U
-REVERSIBLE?(~A[david].U@t[1],A[david].U@t[0]) = FALSE
+REVERSIBLE?(W/A[david].U@t[1],W/A[david].U@t[0]) = FALSE
 ACCESS?(H[monica],A[david].U) = FALSE
 H[monica] -> A[david][abandoned]
 H[1..n] -> !A[1..n]

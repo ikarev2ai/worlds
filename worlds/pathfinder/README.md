@@ -1,6 +1,6 @@
 # Pathfinder (Owlcat) — носитель между властью, мифом и богами
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Правитель Украденных земель и Командир крестового похода получают возможность изменять целые народы, но их решения остаются локальными выборами носителей, а не прямым исполнением доступной воли богов.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.22 | Баронство, Нирисса и Фонарный король |
-| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.22 | Мировая Язва, мифические пути и Ареелу |
+| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.25 | Баронство, Нирисса и Фонарный король |
+| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.25 | Мировая Язва, мифические пути и Ареелу |
 
 ## Основная часть
 
@@ -24,6 +24,7 @@
 **Контур UWI.**
 
 ```
+M[pathfinder]
 H/E[ruler] <> H/E[companion][L,laws,quests] -> ~H[ruler].U + ~E[ruler].U + ~M
 G[lantern_king] <> E[nyrissa][curse] -> ~H/E + !V
 H[commander] <> M/O[mythic,power] -> C(H[commander]) + ~H
@@ -31,7 +32,7 @@ G[1..n] <> H/E[visions,messengers,O]
 ACCESS?(H/E,G.U) = FALSE
 H[player] <> S(M)
 REVERSIBLE?(S(M)@t[1],S(M)@t[0])
-REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
 Civ[stolen_lands]/Basis[biological,technological]

@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[hero] <> H[camps] -> ~H[hero].U`; `E[sleeper] <> H[brotherhood] -> G[in_description]`; `H[hero] -> !E[sleeper] + ~M/O[barrier]`
+`M[gothic]`; `H[hero] <> H[camps] -> ~H[hero].U`; `E[sleeper] <> H[brotherhood] -> G[in_description]`; `H[hero] -> !E[sleeper] + ~M/O[barrier]`
 
 ## Вклад в общий стресс-тест
 

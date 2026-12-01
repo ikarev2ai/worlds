@@ -1,6 +1,6 @@
 # «Планета обезьян» (фильм 1968) — Земля после смены цивилизаций
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Тейлор принимает развитых обезьян за чужую цивилизацию, но обнаруживает следы погибшего человеческого мира на собственной Земле; смена форм Жизни и господства не делает чужое `U` наблюдаемым.
 
@@ -21,6 +21,7 @@
 **Контур UWI.**
 
 ```
+M[planet_of_the_apes]
 H[taylor]@t[0] -> H[taylor]@t[future]
 W/P[earth]@t[0] -> W/P[earth]@t[future]
 W/P[earth]/E[ape]@t[future]
@@ -33,7 +34,7 @@ W/O[artifacts]@t[past] -> W/O[artifacts]@t[future]
 H[taylor] <> W/O[artifacts] -> ~H[taylor].U
 H[taylor] <> W/O[statue_of_liberty] -> ~H[taylor].U
 REVERSIBLE?(W@t[future],W@t[past]) = FALSE
-REVERSIBLE?(~H[taylor].U@t[1],H[taylor].U@t[0]) = FALSE
+REVERSIBLE?(W/H[taylor].U@t[1],W/H[taylor].U@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
 O[forbidden_zone] -> ~Civ[ape]
 Civ[human]/Basis[biological,technological]

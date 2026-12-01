@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`D/O[faro_plague] <> W/O[machines] -> !V`; `A[gaia] -> S(W) + O -> +V + H[aloy]`; `!D/O[apollo] -> H <> W/O[ruins] -> ~H.U`; `D/O[hades] -> !V`
+`M[horizon]`; `D/O[faro_plague] <> W/O[machines] -> !V`; `A[gaia] -> S(W) + O -> +V + H[aloy]`; `!D/O[apollo] -> H <> W/O[ruins] -> ~H.U`; `D/O[hades] -> !V`
 
 ## Вклад в общий стресс-тест
 

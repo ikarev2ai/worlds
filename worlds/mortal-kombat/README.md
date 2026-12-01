@@ -1,6 +1,6 @@
 # Mortal Kombat (исходная непрерывность) — турнир миров и Армагеддон
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Турнир должен ограничивать захват одних миров другими, но Шан Цзун, Шао Кан, Шиннок, Онага и другие носители используют его правила, души и артефакты для подчинения; нарастание силы приводит к Армагеддону и следу Рейдена в прошлое.
 
@@ -8,13 +8,13 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.22 | Десятый турнир и победа Лю Канга |
-| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.22 | Турнир Внешнего Мира и Шао Кан |
-| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.22 | Синдел, слияние миров и вторжение |
-| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.22 | Шиннок, Куан Чи и Эдения |
-| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.22 | Гибель Лю Канга и армия Онаги |
-| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.22 | Шуджинко, Камидогу и возвращение Онаги |
-| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.22 | Блейз, Тэйвен и сообщение Рейдена |
+| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.25 | Десятый турнир и победа Лю Канга |
+| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.25 | Турнир Внешнего Мира и Шао Кан |
+| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.25 | Синдел, слияние миров и вторжение |
+| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.25 | Шиннок, Куан Чи и Эдения |
+| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.25 | Гибель Лю Канга и армия Онаги |
+| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.25 | Шуджинко, Камидогу и возвращение Онаги |
+| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.25 | Блейз, Тэйвен и сообщение Рейдена |
 
 Описание охватывает исходную игровую непрерывность от первого турнира до Armageddon. Последующие перезапуски, фильмы и самостоятельные ответвления не включаются; возникающая после сообщения Рейдена история является другой непрерывностью.
 
@@ -37,6 +37,7 @@
 **Контур UWI.**
 
 ```
+M[mortal_kombat]
 W/P[earth] <> M[outworld] + M[netherrealm] + M[edenia][portals,tournament]
 C(E[shao_kahn]) -> ~M + !V
 H[liu_kang] <> E[shang_tsung] + E[shao_kahn] + E[shinnok] -> (!W/P[earth]) = FALSE

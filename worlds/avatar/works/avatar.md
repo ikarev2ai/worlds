@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@
 ## Контур UWI
 
 ```
+M[avatar]
 H[jake] ∈ W; X ∈ {H,A,E}; X ≠ H[jake]
 H[jake] <> D/O[avatar] <> W/O[body_navi] -> ~H[jake].U
 H[rda] -> !W/P[pandora]/V

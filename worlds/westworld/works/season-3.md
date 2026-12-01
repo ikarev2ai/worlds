@@ -6,7 +6,7 @@
 
 **Тип:** Сезон сериала
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`D/O[dolores] + W/O[1..n] -> +A[1..n]`; `A[1].U`; `A[n].U`; `A[dolores] <> H + A -> ~W[global_infrastructure]`; `N → N`
+`M[westworld]`; `D/O[dolores] + W/O[1..n] -> +A[1..n]`; `A[1].U`; `A[n].U`; `A[dolores] <> H + A -> ~W[global_infrastructure]`; `N → N`
 
 ## Вклад в общий стресс-тест
 

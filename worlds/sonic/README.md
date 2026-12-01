@@ -1,6 +1,6 @@
 # Sonic — сила изумрудов и пробуждение машины
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Соник и его союзники защищают миры от робототехники Эггмана и силы Хаоса, а E-102 Гамма изменяет собственную цель через контакт и жертвует формой ради освобождения Жизни.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.22 | Эггман, роботизация и Изумруды Хаоса |
-| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.22 | Тейлз и Крыло Смерти |
-| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.22 | Наклз, Мастер Изумруд и доверие |
-| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.22 | Хаос и самопожертвование Гаммы |
+| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.25 | Эггман, роботизация и Изумруды Хаоса |
+| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.25 | Тейлз и Крыло Смерти |
+| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.25 | Наклз, Мастер Изумруд и доверие |
+| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.25 | Хаос и самопожертвование Гаммы |
 
 ## Основная часть
 
@@ -26,6 +26,7 @@
 **Контур UWI.**
 
 ```
+M[sonic]
 H[eggman] -> +D/O + W/O[robots] -> ~V + ~M
 E[sonic] + E[tails] + E[knuckles] <> M/O[emeralds] -> C(E) -> (!V) = FALSE
 E[chaos] + M/O[emeralds] -> C(E[chaos]) + !V

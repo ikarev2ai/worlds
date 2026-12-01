@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[rumata] <> E[arkanar][observation,isolated_actions] -> +O[traces] -> ~E.U + ~W/P[arkanar]`
+`M[noon_universe]`; `H[rumata] <> E[arkanar][observation,isolated_actions] -> +O[traces] -> ~E.U + ~W/P[arkanar]`
 
 ## Вклад в общий стресс-тест
 

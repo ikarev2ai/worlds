@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(H[snow]) -> +S(M)[arena] -> H[victors]`; `H[katniss] + H[allies][N → N]`; `ACCESS?(H[katniss],H[allies].U) = FALSE`; `H[katniss] -> !W/O[force_field]`; `H[capitol] -> !V[district_12]`; `H[peeta]@W[1] -> H[peeta]@W[2]`
+`M[the_hunger_games]`; `C(H[snow]) -> +S(M)[arena] -> H[victors]`; `H[katniss] + H[allies][N → N]`; `ACCESS?(H[katniss],H[allies].U) = FALSE`; `H[katniss] -> !W/O[force_field]`; `H[capitol] -> !V[district_12]`; `H[peeta]@W[1] -> H[peeta]@W[2]`
 
 ## Вклад в общий стресс-тест
 

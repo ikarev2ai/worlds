@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -17,6 +17,7 @@
 ## Контур UWI
 
 ```
+M[star_trek]
 E[nero]@M[prime]@t[future] -> E[nero]@M[kelvin]@t[past]
 E[spock_prime]@M[prime]@t[future] -> E[spock_prime]@M[kelvin]@t[past]
 E[nero] <> W/O[narada,red_matter] -> !W/P[vulcan] + !E[1..n]

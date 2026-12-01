@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`A[architect] ∈ D -> ~S(W)`; `A[architect] <> H[neo] -> +D/O[contour_description] -> ~H[neo].U`
+`M[the_matrix]`; `A[architect] ∈ D -> ~S(W)`; `A[architect] <> H[neo] -> +D/O[contour_description] -> ~H[neo].U`
 
 ## Вклад в общий стресс-тест
 

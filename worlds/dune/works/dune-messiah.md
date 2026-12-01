@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[paul] -> +W/O[muad_dib_religion] -> !V[jihad]`; `H[conspiracy] <> H[paul] -> ~H[paul].U + !H + !V`
+`M[dune]`; `H[paul] -> +W/O[muad_dib_religion] -> !V[jihad]`; `H[conspiracy] <> H[paul] -> ~H[paul].U + !H + !V`
 
 ## Вклад в общий стресс-тест
 

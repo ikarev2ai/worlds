@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`V[descolada] -> ~V + MAY?(!H)`; `H <> E[pequenino] + E[formic] -> (!V[pequenino]) = FALSE`; `(!V[formic]) = FALSE`; `M/O[philotic_links] -> H <> E`; `ACCESS?(H,E.U) = FALSE`
+`M[enders_game]`; `V[descolada] -> ~V + MAY?(!H)`; `H <> E[pequenino] + E[formic] -> (!V[pequenino]) = FALSE`; `(!V[formic]) = FALSE`; `M/O[philotic_links] -> H <> E`; `ACCESS?(H,E.U) = FALSE`
 
 ## Вклад в общий стресс-тест
 

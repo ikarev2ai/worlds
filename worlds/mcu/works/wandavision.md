@@ -6,7 +6,7 @@
 
 **Тип:** Сезон сериала
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`C(H[wanda]) -> ~M + ~H/E[westview]`; `H[wanda] <> H[vision] -> ~H[wanda].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[mcu]`; `C(H[wanda]) -> ~M + ~H/E[westview]`; `H[wanda] <> H[vision] -> ~H[wanda].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

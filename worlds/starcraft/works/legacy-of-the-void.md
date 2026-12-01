@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[amon] -> !V[hybrids,swarms]`; `H[terran] <> E[protoss] + E[zerg] -> !<>(E[amon],H/E)`; `M/O[prophecies] -> ~H.U + ~E.U`
+`M[starcraft]`; `E[amon] -> !V[hybrids,swarms]`; `H[terran] <> E[protoss] + E[zerg] -> !<>(E[amon],H/E)`; `M/O[prophecies] -> ~H.U + ~E.U`
 
 ## Вклад в общий стресс-тест
 

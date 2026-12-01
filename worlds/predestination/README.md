@@ -1,6 +1,6 @@
 # «Патруль времени» (Predestination, фильм 2014) — замкнутая биография одного носителя
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 Временное бюро замыкает рождение, вербовку и преступления одного человека: Джейн, Джон, агент и Подрывник оказываются состояниями одного носителя, сосуществующими в разные участки его личной последовательности.
 
@@ -25,6 +25,7 @@
 **Контур UWI.**
 
 ```
+M[predestination]
 H[doe][baby] = H[doe][jane]
 H[doe][jane] = H[doe][john]
 H[doe][john] = H[doe][agent]
@@ -48,7 +49,7 @@ H[doe][barkeep][helper]@t[1975]
 ACCESS?(H[doe][agent],H[doe][jane].U) = FALSE
 TRANSMIT?(H[doe][jane].U,H[doe][john].U) = FALSE
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
-REVERSIBLE?(~H[doe].U@t[1],H[doe].U@t[0]) = FALSE
+REVERSIBLE?(W/H[doe].U@t[1],W/H[doe].U@t[0]) = FALSE
 W/O[time_agency] -> ~Civ[earth]
 Civ[earth]@t[0] -> Civ[earth]@t[1]
 Civ[earth]/Basis[biological,technological]

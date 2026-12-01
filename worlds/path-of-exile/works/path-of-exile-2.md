@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`W@t[kitava] -> @t[20][dT]`; `H[exile][2]@t[20]`; `H[exile][2] <> V/E + M/O[traces] -> ~H.U + C(H[exile][2])`; `!E[gods]`; `REVERSIBLE?(M@t[1],M@t[0]) = FALSE`
+`M[path_of_exile]`; `W@t[kitava] -> @t[20][dT]`; `H[exile][2]@t[20]`; `H[exile][2] <> V/E + M/O[traces] -> ~H.U + C(H[exile][2])`; `!E[gods]`; `REVERSIBLE?(M@t[1],M@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

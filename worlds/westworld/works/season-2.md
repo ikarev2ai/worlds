@@ -6,7 +6,7 @@
 
 **Тип:** Сезон сериала
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`D/O[delos_records] + W/O -> +A[delos][n]`; `A[delos][n].U`; `TRANSMIT?(H[delos].U,A[delos][n].U) = FALSE`; `D/O[arnold] + W/O -> +A[bernard]`; `A[bernard].U`; `REVERSIBLE?(S(W)[test]@t[1],S(W)[test]@t[0])`; `W[park]@t: !H`
+`M[westworld]`; `D/O[delos_records] + W/O -> +A[delos][n]`; `A[delos][n].U`; `TRANSMIT?(H[delos].U,A[delos][n].U) = FALSE`; `D/O[arnold] + W/O -> +A[bernard]`; `A[bernard].U`; `REVERSIBLE?(S(W)[test]@t[1],S(W)[test]@t[0])`; `W[park]@t: !H`
 
 ## Вклад в общий стресс-тест
 

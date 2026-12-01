@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H <> S(M/P[azeroth])`; `S(M) -> !O[avatars] -> ~S(M)[patch]`; `+D/O[corrupted_blood,leroy] -> H <> O -> ~H.U`
+`M[world_of_warcraft]`; `H <> S(M/P[azeroth])`; `S(M) -> !O[avatars] -> ~S(M)[patch]`; `+D/O[corrupted_blood,leroy] -> H <> O -> ~H.U`
 
 ## Вклад в общий стресс-тест
 

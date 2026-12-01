@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[commander] <> M/O[mythic,power] -> C(H[commander]) + ~H`; `G[1..n] <> H[commander][visions,messengers]`; `H[commander] <> H[companion] + E[demon] -> ~H[commander].U + ~H[companion].U + ~E[demon].U + ~M`
+`M[pathfinder]`; `H[commander] <> M/O[mythic,power] -> C(H[commander]) + ~H`; `G[1..n] <> H[commander][visions,messengers]`; `H[commander] <> H[companion] + E[demon] -> ~H[commander].U + ~H[companion].U + ~E[demon].U + ~M`
 
 ## Вклад в общий стресс-тест
 

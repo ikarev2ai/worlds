@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[ye] <> E[tri][radio_signal] -> ~H.U + ~E.U`; `E[tri] <> E[tri][open,traces]`; `W/O[sophons] -> ~W`; `MAY?(H -> +D/O[science]) = FALSE`
+`M[three_body_problem]`; `H[ye] <> E[tri][radio_signal] -> ~H.U + ~E.U`; `E[tri] <> E[tri][open,traces]`; `W/O[sophons] -> ~W`; `MAY?(H -> +D/O[science]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

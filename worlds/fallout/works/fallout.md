@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[vault_dweller] <> W/O[water_chip] -> (!H[vault13]) = FALSE`; `C(H[master])[FEV] -> ~H + !V`; `H[vault_dweller] <> H[master] -> !H[master]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[fallout]`; `H[vault_dweller] <> W/O[water_chip] -> (!H[vault13]) = FALSE`; `C(H[master])[FEV] -> ~H + !V`; `H[vault_dweller] <> H[master] -> !H[master]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

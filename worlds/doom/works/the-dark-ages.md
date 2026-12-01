@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[maykr] <> H[slayer][tether] -> ~H[slayer]`; `ACCESS?(E[maykr],H[slayer].U) = FALSE`; `C(E[ahzrak]) -> M[argent_dnur] <> W + !V`; `H[slayer] -> !V[slayer_form] -> H[slayer]@M[hell]`; `E[valen] -> H[slayer]@M[hell] -> H[slayer]@W`; `H[slayer] -> !E[kreed] + !E[ahzrak]`; `(!E[thira]) = FALSE`
+`M[doom]`; `E[maykr] <> H[slayer][tether] -> ~H[slayer]`; `ACCESS?(E[maykr],H[slayer].U) = FALSE`; `C(E[ahzrak]) -> M[argent_dnur] <> W + !V`; `H[slayer] -> !V[slayer_form] -> H[slayer]@M[hell]`; `E[valen] -> H[slayer]@M[hell] -> H[slayer]@W`; `H[slayer] -> !E[kreed] + !E[ahzrak]`; `(!E[thira]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

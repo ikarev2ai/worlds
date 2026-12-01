@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[crew] <> W/O[rorschach][L[nat]] -> ~H[crew].U`; `W/V[scrambler] -> ~W + !H`; `1 → 4: W/V[james] -> H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U`; `H[crew] -> !W/O[rorschach] + !V[scrambler]`
+`M[blindsight]`; `H[crew] <> W/O[rorschach][L[nat]] -> ~H[crew].U`; `W/V[scrambler] -> ~W + !H`; `1 → 4: W/V[james] -> H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U`; `H[crew] -> !W/O[rorschach] + !V[scrambler]`
 
 ## Вклад в общий стресс-тест
 

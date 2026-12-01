@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H/E: W@t[now] -> W@t[past] -> +O[trace_in_M[i]]`; `M[i][original_history] <> M[j][alternative]`; `REVERSIBLE?(~H.U@t[1],H.U@t[0]) = FALSE`
+`M[mcu]`; `H/E: W@t[now] -> W@t[past] -> +O[trace_in_M[i]]`; `M[i][original_history] <> M[j][alternative]`; `REVERSIBLE?(W/H.U@t[1],W/H.U@t[0]) = FALSE`
 
 ## Вклад в общий стресс-тест
 

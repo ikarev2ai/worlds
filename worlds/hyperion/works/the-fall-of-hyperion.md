@@ -6,7 +6,7 @@
 
 **Тип:** Книга
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -19,6 +19,7 @@
 ## Контур UWI
 
 ```
+M[hyperion]
 +W/O[keats,poems] -> +D/A[severn]
 TRANSMIT?(A[johnny].U,A[severn].U) = FALSE
 A[core] <> D[farcasters] -> ~W/P[1..n]

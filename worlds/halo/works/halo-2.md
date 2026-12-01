@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`E[prophet] -> ~E[covenant] + !E`; `E[gravemind] <> H[chief] + E[arbiter] -> +O[messages]`; `E[gravemind] <> H[chief] + E[arbiter]`; `E[arbiter] <> A[spark] + H[johnson] -> ~E[arbiter].U`; `E[covenant_civil_war] -> !E`; `!<>(E[covenant],E[gravemind])`
+`M[halo]`; `E[prophet] -> ~E[covenant] + !E`; `E[gravemind] <> H[chief] + E[arbiter] -> +O[messages]`; `E[gravemind] <> H[chief] + E[arbiter]`; `E[arbiter] <> A[spark] + H[johnson] -> ~E[arbiter].U`; `E[covenant_civil_war] -> !E`; `!<>(E[covenant],E[gravemind])`
 
 ## Вклад в общий стресс-тест
 

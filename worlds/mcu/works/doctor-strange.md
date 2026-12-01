@@ -6,7 +6,7 @@
 
 **Тип:** Фильм
 
-**Версия онтологии:** UWI v1.22
+**Версия онтологии:** UWI v1.25
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`H[strange] <> M/O[eye_of_agamotto] -> W@t[1] -> W@t[0]`; `H[strange] <> E[dormammu][repeating_cycle] -> ~H.U`; `E[dormammu] -> ~M`
+`M[mcu]`; `H[strange] <> M/O[eye_of_agamotto] -> W@t[1] -> W@t[0]`; `H[strange] <> E[dormammu][repeating_cycle] -> ~H.U`; `E[dormammu] -> ~M`
 
 ## Вклад в общий стресс-тест
 
