@@ -14,7 +14,7 @@
 > - formulas use only Latin letters, digits, and UWI special characters (`ontology/manifest.md`); `[]` denotes qualifiers and lists, `{}` sets; `_` is allowed only inside `[]` in place of a space; write actions and constraints with `+`, `~`, `!`, `<>`, `->`, `@t`, `TRUE/FALSE/UNKNOWN`, and predicates;
 > - use `TRANSMIT?`, `ACCESS?`, `REVERSIBLE?`, and `UNKNOWN` instead of the phrases “without copying/transferring U”, “without access to/comparing U”, “without rollback”, and “identity not established”;
 > - the 'Civilizations' section is mandatory: identify specific `Civ`, their role in the plot, the operations `+Civ`, `~Civ`, `!Civ`, and effects on boundaries or continuity; explicitly record negative and undetermined cases; include `Civ` formulas in the main part's single circuit and do not create a separate circuit in this section;
-> - the 'Bases of development (`Basis`)' section is mandatory: first state the mandatory minimum determined by participants' nature — `biological` for humans and other biological forms, `technological` for `A`, machine and synthetic technological forms, and `spiritual` for spiritual or immaterial entities; then add reproducible paths of development. Mixed composition requires all corresponding bases; an undetermined nature or path is marked `UNKNOWN`; include `Basis` formulas in the main part's single circuit and do not create a separate circuit or language division in this section;
+> - the 'Bases of development (`Basis`)' section is mandatory: first state the mandatory minimum determined by participants' nature — `biological` for humans and other biological forms, `technological` for `A`, machine and synthetic technological forms, and `spiritual` for spiritual or immaterial entities; then add reproducible paths of development — `cosmic` for exploration of cosmic environments and `planet` for exploration or transformation of planetary-scale processes. Environmental bases are not transferred to `Civ` automatically; mixed composition requires all corresponding bases; an undetermined nature or path is marked `UNKNOWN`; include `Basis` formulas in the main part's single circuit and do not create a separate circuit or language division in this section;
 > - answers to key questions appear in ascending order and include all seven questions exactly once; if a world provides no new criterion or answer, state this explicitly without skipping a number;
 > - key-question connections and open questions belong only in their respective sections;
 > - if a section is empty, use “— none”, except for “Works” in a world without `works/`;
@@ -25,7 +25,7 @@
 
 # <World name> — <one-sentence summary>
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.24
 
 ## Works
 
@@ -33,7 +33,7 @@
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| <Title> | <Author or “— unknown”> | [`work-slug.md`](works/work-slug.md) | UWI v1.22 | <What the work adds> |
+| <Title> | <Author or “— unknown”> | [`work-slug.md`](works/work-slug.md) | UWI v1.24 | <What the work adds> |
 
 ## Main part
 
@@ -71,11 +71,11 @@ or: — none
 
 ## Civilizations
 
-<Specific `Civ`: participants or forms, accumulated traces, infrastructure, and means of reproduction. How civilizations influence events and how events cause `+Civ`, `~Civ`, or `!Civ`. If no civilization is established, explain the negative case or `UNKNOWN`. Add formulas for these events to the main part's single circuit.>
+<Specific `Civ`: participants, `V/O`, accumulated traces, infrastructure, and means of reproduction. How civilizations influence events and how events cause `+Civ`, `~Civ`, or `!Civ`. If no civilization is established, explain the negative case or `UNKNOWN`. Add formulas for these events to the main part's single circuit.>
 
 ## Foundations of development (`Basis`)
 
-<For specific `Civ`, first state the mandatory bases determined by participants' nature: humans and other biological forms — `Basis[biological]`; `A`, machines, and synthetic technological forms — `Basis[technological]`; spiritual or immaterial entities — `Basis[spiritual]`. Then identify additional reproducible paths of development. A mixed civilization contains all bases of its participants' nature. If the nature or path is undetermined, use `UNKNOWN` without excluding already known bases. Add the formulas to the main part's single circuit.>
+<For subjects, state mandatory `H/Basis[biological]` and `A/Basis[technological]`; do not infer the connection of `A` with `V` from `A.U`, and use `UNKNOWN` when data are insufficient. For specific `Civ`, first state the mandatory bases determined by participants' nature: humans and other biological forms — `Basis[biological]`; `A`, machines, and synthetic technological forms — `Basis[technological]`; spiritual or immaterial entities — `Basis[spiritual]`. Then identify additional reproducible paths of development: exploration of cosmic environments — `Basis[cosmic]`; exploration or transformation of planetary-scale processes — `Basis[planet]`. Do not attribute world or planetary bases to `Civ` solely by localization, and do not create a basis through a single impact of the corresponding scale. A mixed civilization contains all bases of its participants' nature. If the nature or path is undetermined, use `UNKNOWN` without excluding already known bases. Add the formulas to the main part's single circuit.>
 
 ## Answers to key questions
 
@@ -85,7 +85,7 @@ or: — none
 
 **→ Key question 3:** <criteria for sustainable coexistence without destroying bearers, Life, civilizations, and worlds>.
 
-**→ Key question 4:** <boundaries and identity of the bearer `U` when its form and circuit are created, changed, transferred, or destroyed>.
+**→ Key question 4:** <boundaries and identity of the bearer `U` when its `V/O` and circuit are created, changed, transferred, or destroyed>.
 
 **→ Key question 5:** <distinction between reversible and irreversible in simulations, time loops, foreknowledge, and alternative worlds>.
 

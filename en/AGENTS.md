@@ -1,6 +1,6 @@
 # AGENTS.md
 
-The project **Understanding of World's Interaction** — formalism of interworld interactions, evolution of understanding and conjugation with another Life. The core of the project — language **UWI (Understanding of World's Interaction)**, The current version is **UWI v1.22**.
+The project **Understanding of World's Interaction** — formalism of interworld interactions, evolution of understanding and conjugation with another Life. The core of the project — language **UWI (Understanding of World's Interaction)**, The current version is **UWI v1.24**.
 
 ## Sources of truth
 
@@ -14,7 +14,7 @@ The project **Understanding of World's Interaction** — formalism of interworld
 
 ## Mandatory protocol of interaction
 
-At the beginning of any work session, the agent **must apply the system prompt from `ontology/system-prompt.md`** (SYSTEM PROTOCOL: UWI v1.22, Interworld Compressed Mode). This includes:
+At the beginning of any work session, the agent **must apply the system prompt from `ontology/system-prompt.md`** (SYSTEM PROTOCOL: UWI v1.24, Interworld Compressed Mode). This includes:
 
 - **Clarification of the user role at the start** (`USER_ROLE: H | H_author | A?`, ), by default, H — is simply a person by preset from `ontology/manifest.md` (Section 4); The role describes the side of the dialogue and does not limit the right to make changes;
 - role model: user — preset from section 4 of the manifesto, agent — interaction participant (`A ∈ D`, `<>`);
@@ -67,7 +67,7 @@ Website development is managed through OpenSpec in `openspec/`; the implementati
 
 - The canonical language of the project and documentation — Russian; English translations are in `en/` and do not create an independent ontology. UWI formulas are written in Latin on the notation of the manifesto and in all translations remain unchanged.
 - The description is conducted in two agreed sections: in natural language and in terms of UWI; Metaphorical words should not replace the concepts of ontology. UWI contour uses only the Latin alphabet, numbers and special symbols of ontology. `[]` specifies and lists, `{}` — sets; `_` is allowed only inside `[]` instead of space.
-- New concepts are introduced only by expanding the alphabet in `ontology/manifest.md` with a version number (next is v1.23).
+- New concepts are introduced only by expanding the alphabet in `ontology/manifest.md` with a version number (next is v1.25).
 - **Adding worlds, works, theory descriptions, and edits outside the manifest does not require the author role.** Participants of any role work through the shared contribution and review process in `CONTRIBUTING.md`.
 - **Any change `ontology/manifest.md` requires a new version of the manifesto and a re-check of all worlds.** Such a change is made only at the express direction of the author (`USER_ROLE: H_author`, section 4 of the manifesto). Without this indication, the manifesto and version should not be changed; Participants in other roles can prepare proposals.
 - Every new example from a fictional world is documented as a stress test in a separate `worlds/<slug>/README.md` directory using `worlds/template.md`: the description is self-contained (without references to other worlds), the main part contains natural language + a circuit in UWI notation + an ontology check, the 'Civilizations' section explains specific `Civ` and their influence, the 'Bases of development (`Basis`)' section justifies their bases of development, the answers section contains all seven key questions in order, and open questions are separated. The new world is added to the `worlds/README.md` index.

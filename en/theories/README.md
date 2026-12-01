@@ -10,7 +10,7 @@ Each theory is placed in a separate `theories/<slug>/README.md` directory using 
 
 | Theory | Directory | Description version | Scope | Main result |
 |--------|------------|-----------------|---------|--------------------|
-| [UWI](uwi/README.md) | `uwi/` | UWI v1.22 | Understanding, interaction of worlds and civilizations | Seven key questions; Hypothesis 1 on changing `U` through interaction between different `Basis` |
+| [UWI](uwi/README.md) | `uwi/` | UWI v1.24 | Understanding, interaction of worlds and civilizations | Seven key questions; Hypothesis 1 on changing `U` through interaction between different `Basis` |
 
 ## Description rules
 

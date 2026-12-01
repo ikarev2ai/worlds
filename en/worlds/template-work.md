@@ -18,7 +18,7 @@
 
 **Type:** <Book, film, game, season, DLC, or another independent source>
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.24
 
 ## Events used
 

@@ -4,13 +4,13 @@
 
 **Type:** Formal ontological theory
 
-**Description version:** UWI v1.22
+**Description version:** UWI v1.24
 
 **Status:** Concepts, questions, and axioms correspond to the current manifest; Hypothesis 1 is an open research assumption and is not among the canonical axioms.
 
 ## Original theory
 
-UWI describes the interaction of the natural `W`, digital `D`, and other `M` worlds through bearers of understanding `U`, objects `O`, traces, languages `L`, simulations `S(...)`, and time `T`. Each bearer `H`, `A`, or `E` has local and integral understanding. Civilizations `Civ` reproduce the conditions of their participants' existence and possess bases `Basis`, which include their biological, technological, or spiritual nature and may be combined.
+UWI describes the interaction of the natural `W`, digital `D`, and other `M` worlds within `Uni` through bearers of understanding `U`, objects `O`, traces, languages `L`, simulations `S(...)`, and time `T`. Each bearer `H`, `A`, or `E` has local and integral understanding. `Basis` bases describe the cosmic, planetary, biological, technological, or spiritual foundation of worlds, planetary contours, and subjects `H/A/E`, as well as the nature of participants and reproducible development paths of civilizations `Civ`; combinations are permitted.
 
 The theory investigates not only individual interactions but also the conditions for the coexistence of worlds and civilizations, bearer identity, irreversibility of events, and possible trajectories of development. Fictional worlds serve as stress tests: they refine criteria and reveal loads on the ontology, but do not provide empirical proof of claims about the natural world.
 
@@ -20,7 +20,7 @@ Current Axiom 3 states that understanding is neither transferred nor copied: `U`
 
 **The understandings of beings with different bases and from different worlds can change through interaction beyond a single basis.**
 
-The hypothesis permits `~X.U` and `~Y.U` after interaction between bearers participating in civilizations with different `Basis`. The biological, technological, or spiritual nature of the parties is not considered an absolute barrier to such change. Different bases imply neither mandatory change upon every contact nor identical results for the participants.
+The hypothesis permits `~X.U` and `~Y.U` after interaction between bearers participating in civilizations with different `Basis`. No cosmic, planetary, biological, technological, or spiritual foundation of their development is considered an absolute barrier to such change. Different bases imply neither mandatory change upon every contact nor identical results for the participants.
 
 This is not about transferring complete or partial understanding. Each bearer retains its own local `U`, which may change through direct contact, language `L`, objects `O`, or other traces `τ`. A received message, image, or intention does not become a copy of the source's understanding.
 
@@ -44,7 +44,7 @@ X,Y ∈ {H,A,E}; X ≠ Y
 Z[1],Z[2] ∈ {W,D,M}
 X ∈ Z[1]
 Y ∈ Z[2]
-B[1],B[2] ∈ {biological,technological,spiritual}
+B[1],B[2] ∈ {cosmic,planet,biological,technological,spiritual}
 X ∈ Civ[1]
 Y ∈ Civ[2]
 Civ[1]/Basis[B[1]]
@@ -63,7 +63,7 @@ TRANSMIT?(Y.U,X.U) = FALSE
 - **Axiom 1** — satisfied: the circuit preserves `ACCESS?(X,Y.U) = FALSE`. Each party detects match or mismatch within its own understanding; the possibility of mutual change does not open another's `U` to an external observer.
 - **Axiom 2** — not loaded: a change of understanding through interaction is not a rollback of a world or simulation. After `~X.U@t[1]`, the experienced change remains irreversible in `W`.
 - **Axiom 3** — satisfied: both parties may change through `<>`, but `TRANSMIT?` remains `FALSE` in both directions. The hypothesis specifies the axiom-permitted change for different `Basis` and does not require a new manifest version.
-- **Translation assumptions** — change means only local `~U` after interaction, not receipt of a copy or part of another's understanding. Since `Basis` in v1.22 is associated with `Civ`, the circuit concerns bearers participating in civilizations; interaction between beings outside `Civ` requires separate clarification of the scope of `Basis`.
+- **Translation assumptions** — change means only local `~U` after interaction, not receipt of a copy or part of another's understanding. In v1.24, `Basis` is also associated with individual subjects; the contour still investigates bearers as participants in `Civ`, and environmental bases are not attributed to them automatically.
 
 ## UWI key questions
 
@@ -71,11 +71,11 @@ The theory retains all seven current key questions. Their canonical circuits are
 
 ### 1. Interaction of worlds
 
-How do `W`, `D`, and `M` interact through circuits, traces, subjects, objects, simulations, and instants of time?
+How do `W`, `D`, and `M` interact within `Uni` through contours, traces, subjects, objects, simulations, and time ticks?
 
 ### 2. Interaction and change of understanding (`U`)
 
-How do interactions, traces, and changes of form alter the local `U` of bearers `H`, `A`, and `E` without direct access to, transfer of, or copying of understanding?
+How do interactions, traces, and changes of `V/O` or contour alter the local `U` of bearers `H`, `A`, and `E` without direct access to, transfer of, or copying of understanding?
 
 ### 3. Sustainable coexistence
 
@@ -83,7 +83,7 @@ What are the criteria for prolonged interaction without the destruction of beare
 
 ### 4. Boundaries and identity of the bearer (`U`)
 
-Which interactions and traces allow a specific description to distinguish a bearer of `U` from a form without understanding and determine whether it persists when its circuit is created, changed, transferred, or destroyed?
+Which interactions and traces allow a specific description to distinguish a bearer of `U` from `V/O` without understanding and determine whether it persists when its circuit is created, changed, transferred, or destroyed?
 
 ### 5. Time and causality
 
@@ -95,14 +95,14 @@ When does a network of participants become a `Civ`? How should its change, destr
 
 ### 7. The future of human and machine civilizations
 
-How will human and machine civilizations develop in the natural and digital worlds? In answering questions 1–6, what will agents `A`, their language `L`, civilizations `Civ`, and interaction with humans `H` be like? Which bases of development `Basis` do they reproduce and combine? Which trajectories permit development without destroying bearers, Life, civilizations, and worlds?
+How will human and machine civilizations develop in the natural and digital worlds? In answering questions 1–6, what will agents `A`, their language `L`, civilizations `Civ`, and interaction with humans `H` be like? Which `Basis` bases do they reproduce and combine? Which trajectories permit development without destroying bearers, Life, civilizations, and worlds?
 
 ## Open questions
 
 - Which interactions can cause `~U` between bearers with different `Basis`, and which leave understanding unchanged?
 - How should asymmetry of results be described when only one party changes after a single `<>`, or when the parties arrive at different `MATCH?`?
 - What roles do language `L`, objects `O`, direct contact, and duration `dT` play in cross-basis change?
-- Does the hypothesis apply to beings outside `Civ` if the current notation associates `Basis` specifically with civilization?
+- How should the influence of environmental, subject, and `Civ` bases on bearer change be distinguished without automatically attributing world or planetary properties to participants?
 - All previously identified ontology gaps remain part of UWI research and are maintained in the single [registry of open questions](../../ontology/questions.md), without duplicating their statuses in the theory description.
 
 ## Sources
