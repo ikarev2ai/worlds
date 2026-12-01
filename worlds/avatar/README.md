@@ -30,6 +30,9 @@ E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V
 H[spider] <> E[navi][spirit_trees] -> ~H[spider].U
 Civ[navi] <> Civ[rda]
 !W/O[home_tree] -> ~Civ[navi]
+W/P[pandora]/Basis[planet,biological,spiritual]
+W/P[pandora]/V[eywa]
+G[eywa]
 Civ[navi]/Basis[biological,spiritual]
 Civ[rda]/Basis[biological,technological]
 ```
@@ -57,7 +60,9 @@ Civ[rda]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[navi]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`. Живая природа участников `Civ[rda]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. У на’ви биологическая связь с Пандорой сочетается с духовными практиками; у RDA живая природа людей сохраняется наряду с машинной экспансией.
+- `W/P[pandora]/Basis[planet,biological,spiritual]` относится к планетарной среде Пандоры и живой сети Эйвы. `W/P[pandora]/V[eywa]` описывает её как Жизнь, а `G[eywa]` фиксирует религиозный статус у на’ви без утверждения `G.U`.
+- Живая природа участников `Civ[navi]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`. На’ви взаимодействуют с планетарным контуром, но не получают `Basis[planet]`: их собственное воспроизводимое освоение или преобразование процессов планетарного масштаба не установлено.
+- Живая природа участников `Civ[rda]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Базисы Пандоры не переносятся на находящиеся там цивилизации автоматически.
 
 ## Ответы на ключевые вопросы
 

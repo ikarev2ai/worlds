@@ -32,6 +32,10 @@ H[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
 A[nemesis] -> MAY?(!V)
 !Civ[old_ones]
 A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
+A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
+H[aloy]/Basis[biological]
+H[aloy].U
+TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
 Civ[old_ones]/Basis[biological,technological]
 Civ[tribe]/Basis[biological,technological]
 ```
@@ -57,6 +61,7 @@ Civ[tribe]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
+- Выращенные машинами GAIA люди, включая Элой и Бету, остаются биологическими `H` и `V`: `H[aloy]/Basis[biological]`. Технологический базис создателя не переносится на созданного человека, а понимание GAIA не копируется в `H[aloy].U`.
 - Живая природа участников `Civ[old_ones]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tribe]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
 
 ## Ответы на ключевые вопросы
