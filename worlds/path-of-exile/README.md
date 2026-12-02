@@ -39,7 +39,7 @@ H[exile][2] <> M/O[traces]@t[1] -> ~H.U
 !Civ[vaal] -> +O[gems,temples]
 O[gems,temples] -> ~Civ[oriath]
 Civ[oriath]/Basis[biological,technological]
-(Civ[oriath]/Basis[biological,spiritual]) = UNKNOWN
+Civ[oriath]/Basis[biological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -65,7 +65,7 @@ Civ[oriath]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[oriath]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[oriath]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[oriath]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Культы, храмы и пророчества воспроизводят духовные учения и практики, добавляя `Basis[spiritual]` без доказательства общей веры или `G.U`.
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +81,7 @@ Civ[oriath]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[oriath]` и древние общества сохраняются через камни, храмы и руины; новые изгнанники используют следы в иных условиях без автоматического восстановления прежних сетей.
 
-**→ Ключевой вопрос 7:** Люди Рекласса имеют `Basis[biological,technological]`, а духовный путь остаётся `UNKNOWN`; сила артефактов не гарантирует развития без повторения цивилизационных катастроф.
+**→ Ключевой вопрос 7:** Люди Рекласса имеют `Basis[biological,technological]`, а культы, храмы и пророчества добавляют `Basis[spiritual]`; сила артефактов не гарантирует развития без повторения цивилизационных катастроф.
 
 ## Открытые вопросы
 

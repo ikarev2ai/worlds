@@ -44,7 +44,7 @@ Civ[ferelden] <> Civ[orlais]
 Civ[ferelden]/Basis[biological,technological]
 Civ[orlais]/Basis[biological,technological]
 Civ[tevinter]/Basis[biological,technological]
-(Civ[ferelden]/Basis[biological,spiritual]) = UNKNOWN
+Civ[ferelden]/Basis[biological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -71,7 +71,7 @@ Civ[tevinter]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[ferelden]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[orlais]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tevinter]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[ferelden]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[ferelden]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[orlais]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tevinter]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Религиозные учения, институты и контакт с духами добавляют `Civ[ferelden]/Basis[spiritual]`, но не создают общей веры или доступа к `G.U`.
 
 ## Ответы на ключевые вопросы
 
@@ -87,7 +87,7 @@ Civ[tevinter]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]` и другие общества сохраняются через разные институты и следы; войны меняют границы, но общий пантеон или происхождение не создают единой `Civ`.
 
-**→ Ключевой вопрос 7:** Биологические народы используют `Basis[biological,technological]`, а духовный путь целых обществ остаётся `UNKNOWN`; магическое развитие устойчиво только при сохранении носителей и их автономии.
+**→ Ключевой вопрос 7:** Биологические народы используют `Basis[biological,technological]`, а религиозные учения и контакт с духами добавляют `Basis[spiritual]`; магическое развитие устойчиво только при сохранении носителей и их автономии.
 
 ## Открытые вопросы
 

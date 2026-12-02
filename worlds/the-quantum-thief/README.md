@@ -34,7 +34,7 @@ A[sobornost][network,<>]
 C(A[sobornost])
 A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
 Civ[oubliette] <> D/O[privacy,memory]
-Civ[oubliette]/Basis[biological,technological,spiritual]
+Civ[oubliette]/Basis[biological,technological]
 Civ[sobornost]/Basis[technological]
 ```
 
@@ -60,7 +60,7 @@ Civ[sobornost]/Basis[technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[oubliette]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. Цифровая или машинная природа участников `Civ[sobornost]` задаёт обязательный `Basis[technological]`.
+- Живая природа участников `Civ[oubliette]` задаёт обязательный `Basis[biological]`, а технологические формы и инфраструктура — `Basis[technological]`. Цифровая или машинная природа участников `Civ[sobornost]` задаёт обязательный `Basis[technological]`. Цифровая память, гоголы и управление копиями не создают `Basis[spiritual]` и не требуют `An`.
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +76,7 @@ Civ[sobornost]/Basis[technological]
 
 **→ Ключевой вопрос 6:** `Civ[oubliette]` воспроизводится через протоколы памяти, а `Civ[sobornost]` — через гоголов; множественные `A` не доказывают `N → 1` или общего понимания, а сети имеют разную преемственность.
 
-**→ Ключевой вопрос 7:** Ублиетта сочетает `Basis[biological,technological,spiritual]`, Соборность опирается на технологическое основание; будущее зависит от сохранения приватности и автономии, а не только числа копий.
+**→ Ключевой вопрос 7:** Ублиетта сочетает `Basis[biological,technological]`, Соборность опирается на технологическое основание; будущее зависит от сохранения приватности и автономии, а не только числа копий. Цифровые данные и память сами по себе не создают духовной основы.
 
 ## Открытые вопросы
 

@@ -43,8 +43,7 @@ MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
 Civ[human]/Basis[biological,technological]
-Civ[hellenic]/Basis[biological]
-(Civ[hellenic]/Basis[spiritual]) = UNKNOWN
+Civ[hellenic]/Basis[biological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -70,7 +69,7 @@ Civ[hellenic]/Basis[biological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. `Civ[hellenic]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`. Для `Civ[hellenic]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. `Civ[hellenic]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`. Воспроизводимые культы, мифы и обряды добавляют `Basis[spiritual]`, но не требуют единой веры и не доказывают существование души или доступ к `G.U`.
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +85,7 @@ Civ[hellenic]/Basis[biological]
 
 **→ Ключевой вопрос 6:** Города-государства и культы образуют пересекающиеся `Civ[hellenic]`; мифы передают нормы между поколениями, а участие богов не создаёт единой цивилизации с людьми.
 
-**→ Ключевой вопрос 7:** Люди сохраняют `Basis[biological,technological]`, а духовное основание эллинских практик остаётся `UNKNOWN`; развитие через мифы и обряды не требует доступа к `G.U`.
+**→ Ключевой вопрос 7:** Люди сохраняют `Basis[biological,technological]`, а воспроизводимые мифы, культы и обряды добавляют `Basis[spiritual]`; это развитие не требует единой веры или доступа к `G.U`.
 
 ## Открытые вопросы
 

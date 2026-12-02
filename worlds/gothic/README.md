@@ -35,7 +35,7 @@ H[hero] -> ~M + ~H
 W/O[barrier] -> +Civ[colony]
 Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
 Civ[myrtana]/Basis[biological,technological]
-(Civ[myrtana]/Basis[biological,spiritual]) = UNKNOWN
+Civ[myrtana]/Basis[biological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -59,7 +59,7 @@ Civ[myrtana]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[myrtana]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[myrtana]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[myrtana]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Культы Инноса, Белиара, Аданоса и Спящего воспроизводят учения и практики, добавляя `Basis[spiritual]` без доказательства единой веры или божественного понимания.
 
 ## Ответы на ключевые вопросы
 
@@ -75,7 +75,7 @@ Civ[myrtana]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[myrtana]`, колония под Барьером и оркские общества воспроизводятся через разные институты; победа героя меняет условия, но не гарантирует сохранения прежних сетей.
 
-**→ Ключевой вопрос 7:** Живые народы имеют `Basis[biological,technological]`, а общий духовный путь остаётся `UNKNOWN`; магическая мощь не заменяет устойчивых условий сосуществования.
+**→ Ключевой вопрос 7:** Живые народы имеют `Basis[biological,technological]`, а воспроизводимые культы добавляют `Basis[spiritual]`; общая вера и магическая мощь не заменяют устойчивых условий сосуществования.
 
 ## Открытые вопросы
 

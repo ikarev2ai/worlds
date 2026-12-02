@@ -34,7 +34,7 @@ M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
 Civ[empire]@t[0] -> Civ[empire]@t[1][a]
 Civ[empire]@t[0] -> Civ[empire]@t[1][b]
 Civ[empire]/Basis[biological,technological]
-(Civ[empire]/Basis[biological,spiritual]) = UNKNOWN
+Civ[empire]/Basis[biological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -61,7 +61,7 @@ Civ[empire]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[empire]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[empire]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[empire]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Воспроизводимые религиозные учения и практики добавляют `Basis[spiritual]`; магия сама по себе не создаёт эту основу и не требует общей веры.
 
 ## Ответы на ключевые вопросы
 
@@ -77,7 +77,7 @@ Civ[empire]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[empire]` и провинциальные общества сохраняются через религию, магию и письменные следы; Разрыв Дракона допускает несовместимые истории без автоматического тождества прежних и последующих состояний.
 
-**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`, а единый духовный путь остаётся `UNKNOWN`; магическая сложность не задаёт устойчивого будущего без сохранения носителей.
+**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`, а воспроизводимые религиозные учения и практики добавляют `Basis[spiritual]`; магическая сложность не задаёт устойчивого будущего без сохранения носителей.
 
 ## Открытые вопросы
 

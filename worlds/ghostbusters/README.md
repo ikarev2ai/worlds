@@ -28,6 +28,7 @@
 M[ghostbusters]
 H[egon] + H[ray] + H[peter] + H[winston] <> W/O[sensors] -> ~H.U
 M/E[ghost] <> W -> ~W
+M/E[ghost]/Basis[spiritual]
 H[team] <> M/E[ghost][proton_packs] -> +W/O[containment]
 (!E[ghost]) = UNKNOWN
 E[zuul] <> H[dana] -> ~H[dana]
@@ -65,7 +66,7 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[ghost]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Самостоятельные духи `E[ghost]` имеют `Basis[spiritual]`, но это не доказывает наличие `An` или продолжение прежнего `H.U`. Для `Civ[ghost]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`, поскольку сама цивилизация не установлена.
 
 ## Ответы на ключевые вопросы
 

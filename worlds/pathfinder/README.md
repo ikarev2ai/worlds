@@ -36,7 +36,7 @@ REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
 Civ[stolen_lands]/Basis[biological,technological]
-(Civ[stolen_lands]/Basis[biological,spiritual]) = UNKNOWN
+Civ[stolen_lands]/Basis[biological,spiritual]
 ```
 
 ## Проверка применимости онтологии
@@ -60,7 +60,7 @@ Civ[stolen_lands]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[stolen_lands]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[stolen_lands]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+- Живая природа участников `Civ[stolen_lands]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Религиозные институты, учения и практики добавляют `Basis[spiritual]`, но не создают общей веры и не определяют нравственный исход правления.
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +76,7 @@ Civ[stolen_lands]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[stolen_lands]` возникает из поселений, законов и союзов; исчезновение правителя не обязательно разрушает сеть, если институты и следы продолжают воспроизводиться.
 
-**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`, а духовный путь зависит от варианта истории и остаётся `UNKNOWN`; устойчивость баронства определяется воспроизводимыми институтами, а не только силой правителя.
+**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`, а религиозные институты и практики добавляют `Basis[spiritual]`; устойчивость баронства определяется воспроизводимыми институтами, а не только силой правителя или общей верой.
 
 ## Открытые вопросы
 
