@@ -56,6 +56,6 @@ python3 -m http.server 8765 --directory dist/html
 
 ## GitHub Pages
 
-Workflow `.github/workflows/html-pages.yml` запускается при изменении русских или английских источников в `main` и вручную через **Actions → Build and deploy HTML → Run workflow**. Он повторяет полную локальную сборку и публикует `dist/html/`.
+Workflow `.github/workflows/html-pages.yml` запускается при изменении русских или английских источников в `main` и вручную через **Actions → Build and deploy HTML → Run workflow**. Временно он выполняет `python web/build.py --languages ru` и публикует только русскую версию из `dist/html/`; каталог `/en/` в новый артефакт не входит. После синхронизации переводов нужно вернуть команду `python web/build.py` для полной двуязычной публикации.
 
-Перед первым запуском в настройках репозитория выберите **Settings → Pages → Build and deployment → Source → GitHub Actions**. После успешного deploy project site будет доступен по адресу `https://<owner>.github.io/<repository>/`, английская версия — в подкаталоге `/en/`. Относительные ссылки рассчитаны на размещение в подкаталоге репозитория.
+Перед первым запуском в настройках репозитория выберите **Settings → Pages → Build and deployment → Source → GitHub Actions**. После успешного deploy project site будет доступен по адресу `https://<owner>.github.io/<repository>/`; при полной двуязычной сборке английская версия — в подкаталоге `/en/`. Относительные ссылки рассчитаны на размещение в подкаталоге репозитория.
