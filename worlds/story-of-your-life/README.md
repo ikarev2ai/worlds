@@ -29,8 +29,8 @@ W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 Civ[earth] <> Civ[heptapod]
 (H[louise] <> L[heptapod]) -> ~H[louise].U
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[heptapod]/Basis[planet,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 ```
 
 ## Проверка применимости онтологии
@@ -56,13 +56,13 @@ Civ[heptapod]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатории, связь и технические сеансы контакта — `technological`.
-- **`Civ[heptapod]`.** Гептаподы имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а корабли и средства обмена — `technological`; прибытие из другого мира и восприятие времени не создают `cosmic` или `field`.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а лаборатории, связь и технические сеансы контакта — `technological_earth`.
+- **`Civ[heptapod]`.** Гептаподы имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological_heptapod`, а корабли и средства обмена — `technological_heptapod`; прибытие из другого мира и восприятие времени не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[heptapod]/Basis[planet,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`
 
 ## Ответы на ключевые вопросы
 
@@ -78,7 +78,7 @@ Civ[heptapod]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[heptapod]` обмениваются следами без установления общей цивилизации; язык поддерживает преемственность контакта, но не открывает коллективного `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[heptapod]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

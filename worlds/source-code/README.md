@@ -35,8 +35,8 @@ H[stevens][fentress]@W[alternate]
 W/O[message]@W[alternate] -> ~H[goodwin][alternate].U
 REVERSIBLE?(W[alternate]@t[1],W@t[0]) = FALSE
 S(W)[source_code]@t[0] -> +W[source_branch]@t[1] -> +Civ[source_branch]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[source_branch]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[source_branch]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,13 +62,13 @@ Civ[source_branch]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и лаборатории, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатория Ратледжа, жизнеобеспечение Стивенса и программа реконструкции памяти — `technological`.
-- **`Civ[source_branch]`.** Альтернативная ветвь воспроизводит земную среду и имеет `planet_earth`. Биологические пассажиры обосновывают `biological`, а технические средства поезда и связи — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и лаборатории, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а лаборатория Ратледжа, жизнеобеспечение Стивенса и программа реконструкции памяти — `technological`.
+- **`Civ[source_branch]`.** Альтернативная ветвь воспроизводит земную среду и имеет `planet_earth`. Биологические пассажиры обосновывают `biological_earth`, а технические средства поезда и связи — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[source_branch]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[source_branch]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[source_branch]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` использует программу для предотвращения теракта, а устойчивая альтернативная ветвь может развивать `Civ[source_branch]`; повторяемые реконструкции поезда сами по себе не являются цивилизацией.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[source_branch]/Basis[planet_earth,biological,technological]`; техническое повторение сценария расширяет возможности спасения, но не отменяет необратимости исходного мира и пережитого опыта Стивенса.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[source_branch]/Basis[planet_earth,biological_earth,technological]`; техническое повторение сценария расширяет возможности спасения, но не отменяет необратимости исходного мира и пережитого опыта Стивенса.
 
 ## Открытые вопросы
 

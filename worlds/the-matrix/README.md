@@ -28,9 +28,9 @@ E[smith] ∈ S(W)
 H[neo] ∈ W
 Civ[zion] <> Civ[machine]
 S(W)[matrix] -> ~Civ[matrix]
-Civ[zion]/Basis[planet_earth,biological,technological]
+Civ[zion]/Basis[planet_earth,biological_earth,technological]
 Civ[machine]/Basis[planet_earth,technological]
-Civ[matrix]/Basis[planet_earth,biological,technological]
+Civ[matrix]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -56,15 +56,15 @@ Civ[matrix]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[zion]`.** Зион и свободные люди происходят с Земли и имеют `planet_earth`. Люди обосновывают `biological`, а корабли, капсулы, оружие и цифровые подключения — `technological`.
-- **`Civ[machine]`.** Машинная сеть возникла на Земле и имеет `planet_earth`. Цифровые агенты и инфраструктура капсул и Матрицы обосновывают `technological`; использование человеческих тел не добавляет `biological`.
-- **`Civ[matrix]`.** Моделируемое общество воспроизводит земную среду и поддерживается земной инфраструктурой, поэтому имеет `planet_earth`. Биологические люди обосновывают `biological`, а цифровые носители и объекты — `technological`; пророчество об Избранном не создаёт `field`.
+- **`Civ[zion]`.** Зион и свободные люди происходят с Земли и имеют `planet_earth`. Люди обосновывают `biological_earth`, а корабли, капсулы, оружие и цифровые подключения — `technological`.
+- **`Civ[machine]`.** Машинная сеть возникла на Земле и имеет `planet_earth`. Цифровые агенты и инфраструктура капсул и Матрицы обосновывают `technological`; использование человеческих тел не добавляет `biological_earth`.
+- **`Civ[matrix]`.** Моделируемое общество воспроизводит земную среду и поддерживается земной инфраструктурой, поэтому имеет `planet_earth`. Биологические люди обосновывают `biological_earth`, а цифровые носители и объекты — `technological`; пророчество об Избранном не создаёт `field`.
 
 **Термины онтологии.**
 
-- `Civ[zion]/Basis[planet_earth,biological,technological]`
+- `Civ[zion]/Basis[planet_earth,biological_earth,technological]`
 - `Civ[machine]/Basis[planet_earth,technological]`
-- `Civ[matrix]/Basis[planet_earth,biological,technological]`
+- `Civ[matrix]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +80,7 @@ Civ[matrix]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[zion]`, `Civ[machine]` и `Civ[matrix]` различают свободный город, машинную сеть и моделируемое общество; перезапуск Матрицы меняет сеть без отката накопленного опыта носителей.
 
-**→ Ключевой вопрос 7:** `Civ[zion]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; `Civ[matrix]/Basis[planet_earth,biological,technological]`; договор Нео открывает сосуществование без слияния `U` и без обязательного уничтожения одной сети.
+**→ Ключевой вопрос 7:** `Civ[zion]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; `Civ[matrix]/Basis[planet_earth,biological_earth,technological]`; договор Нео открывает сосуществование без слияния `U` и без обязательного уничтожения одной сети.
 
 ## Открытые вопросы
 

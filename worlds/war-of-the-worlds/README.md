@@ -21,8 +21,8 @@ M[war_of_the_worlds]
 E[mars] ∈ W/P[mars] -> E[mars] ∈ W/P[earth] -> !H + !W/P[earth]/V
 E[mars] <> W/P[earth]/V[bacteria] -> !E[mars]
 Civ[martian] <> Civ[earth] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[martian]/Basis[planet_mars,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]
 ```
 
 ## Проверка применимости онтологии
@@ -47,13 +47,13 @@ Civ[martian]/Basis[planet_mars,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и микроорганизмов, поэтому присваивается `planet_earth`. Биологическая Жизнь обосновывает `biological`, а железные дороги, артиллерия, телеграф и города — `technological`.
-- **`Civ[martian]`.** Марс является исходной планетой марсиан, поэтому присваивается `planet_mars`. Марсиане обосновывают `biological`, а треножники, тепловой луч и снаряды — `technological`; вторжение и распространение красного растения не создают `cosmic` или дополнительной планетарной основы.
+- **`Civ[earth]`.** Земля является исходной средой людей и микроорганизмов, поэтому присваивается `planet_earth`. Биологическая Жизнь обосновывает `biological_earth`, а железные дороги, артиллерия, телеграф и города — `technological_earth`.
+- **`Civ[martian]`.** Марс является исходной планетой марсиан, поэтому присваивается `planet_mars`. Марсиане обосновывают `biological_martian`, а треножники, тепловой луч и снаряды — `technological_martian`; вторжение и распространение красного растения не создают `cosmic` или дополнительной планетарной основы.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[martian]/Basis[planet_mars,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]`
 
 ## Ответы на ключевые вопросы
 
@@ -69,7 +69,7 @@ Civ[martian]/Basis[planet_mars,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[martian]` сталкиваются как разные сети; гибель экспедиции не доказывает `!Civ[martian]` на родной планете, а выживание Земли сохраняет прежнюю преемственность.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[martian]/Basis[planet_mars,biological,technological]`; биологическая уязвимость меняет исход вторжения, но не создаёт устойчивого контакта.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]`; биологическая уязвимость меняет исход вторжения, но не создаёт устойчивого контакта.
 
 ## Открытые вопросы
 

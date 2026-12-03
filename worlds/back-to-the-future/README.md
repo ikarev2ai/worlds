@@ -52,7 +52,7 @@ H[marty]@t[1885] -> H[marty]@t[1985]
 H[marty] <> H[needles] -> ~H[marty].U
 ~W/O[fax]
 W/O[almanac]@t[1] -> W/O[almanac]@t[0] -> ~Civ[hill_valley]
-Civ[hill_valley]/Basis[planet_earth,biological,technological]
+Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -78,11 +78,11 @@ Civ[hill_valley]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[hill_valley]`.** Хилл-Вэлли изначально существует на Земле, поэтому имеет `planet_earth`. Семьи города обосновывают `biological`, а электричество, автомобили, железная дорога и изобретения Дока — `technological`. Путешествия во времени не создают иной естественной среды.
+- **`Civ[hill_valley]`.** Хилл-Вэлли изначально существует на Земле, поэтому имеет `planet_earth`. Семьи города обосновывают `biological_earth`, а электричество, автомобили, железная дорога и изобретения Дока — `technological`. Путешествия во времени не создают иной естественной среды.
 
 **Термины онтологии.**
 
-- `Civ[hill_valley]/Basis[planet_earth,biological,technological]`
+- `Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -98,7 +98,7 @@ Civ[hill_valley]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Альтернативные состояния `Civ[hill_valley]` возникают из изменённых следов и решений; восстановление знакомой ветви не откатывает общество к тождественному состоянию и не стирает пережитый опыт носителей.
 
-**→ Ключевой вопрос 7:** `Civ[hill_valley]/Basis[planet_earth,biological,technological]`; машина времени меняет условия развития, но не заменяет биологическую природу людей и не гарантирует устойчивого будущего без ответственности за последствия.
+**→ Ключевой вопрос 7:** `Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]`; машина времени меняет условия развития, но не заменяет биологическую природу людей и не гарантирует устойчивого будущего без ответственности за последствия.
 
 ## Открытые вопросы
 

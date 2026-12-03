@@ -35,8 +35,8 @@ C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
 Civ[earth] <> Civ[mondoshawan]
 O[elements] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[mondoshawan]/Basis[planet,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 ```
 
 ## Проверка применимости онтологии
@@ -62,13 +62,13 @@ Civ[mondoshawan]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатория воссоздания Лилу, транспорт и космический курорт — `technological`; курорт не создаёт `cosmic`, а орден Вито Корнелиуса не доказывает `field` всей сети.
-- **`Civ[mondoshawan]`.** Мондошаваны имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а корабли, саркофаги и камни — `technological`; экспедиции и храмовые обряды не создают `cosmic` или `field`.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а лаборатория воссоздания Лилу, транспорт и космический курорт — `technological_earth`; курорт не создаёт `cosmic`, а орден Вито Корнелиуса не доказывает `field` всей сети.
+- **`Civ[mondoshawan]`.** Мондошаваны имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological_mondoshawan`, а корабли, саркофаги и камни — `technological_mondoshawan`; экспедиции и храмовые обряды не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[mondoshawan]/Basis[planet,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[mondoshawan]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[mondoshawan]` сохраняют защиту через смену поколений, язык и артефакты; восстановление Лилу не восстанавливает прежние цивилизации или чужое `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mondoshawan]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

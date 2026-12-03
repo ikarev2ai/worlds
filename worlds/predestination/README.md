@@ -52,7 +52,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 REVERSIBLE?(W/H[doe].U@t[1],W/H[doe].U@t[0]) = FALSE
 W/O[time_agency] -> ~Civ[earth]
 Civ[earth]@t[0] -> Civ[earth]@t[1]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -79,11 +79,11 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и временного бюро, поэтому присваивается `planet_earth`. Люди, включая единый носитель Джейн–Джона–агента, обосновывают `biological`, а полевые комплекты, больницы и городская инфраструктура — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и временного бюро, поэтому присваивается `planet_earth`. Люди, включая единый носитель Джейн–Джона–агента, обосновывают `biological_earth`, а полевые комплекты, больницы и городская инфраструктура — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -99,7 +99,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` воспроизводится через институты и временное агентство, которое поддерживает собственную историю вмешательствами; замкнутый цикл одного носителя не образует отдельной цивилизации.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; управление временем способно воспроизводить институты ценой автономии носителя, поэтому устойчивость нельзя отождествлять с сохранением контура любой ценой.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; управление временем способно воспроизводить институты ценой автономии носителя, поэтому устойчивость нельзя отождествлять с сохранением контура любой ценой.
 
 ## Открытые вопросы
 

@@ -50,10 +50,10 @@ H[kirk] -> !E[krall]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[vulcan] -> ~Civ[vulcan]
 Civ[federation]@t[1][kelvin] <> Civ[romulan]
-Civ[federation]/Basis[planet,biological,technological]
-Civ[klingon]/Basis[planet_qos,biological,technological]
-Civ[romulan]/Basis[planet_romulus,biological,technological]
-Civ[vulcan]/Basis[planet_vulcan,biological,technological]
+Civ[federation]/Basis[planet,biological_federation,technological_federation]
+Civ[klingon]/Basis[planet_qos,biological_klingon,technological_klingon]
+Civ[romulan]/Basis[planet_romulus,biological_romulan,technological_romulan]
+Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]
 ```
 
 ## Проверка применимости онтологии
@@ -81,17 +81,17 @@ Civ[vulcan]/Basis[planet_vulcan,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[federation]`.** Федерация объединяет народы с разных исходных планет, поэтому используется `planet`. Биологические народы обосновывают `biological`, а корабли, станции и медицина — `technological`; интеграция миров не создаёт `cosmic`.
-- **`Civ[klingon]`.** Клингоны происходят с Кроноса и имеют `planet_qos`. Их биология обосновывает `biological`, а флот и военная техника — `technological`; обряды чести и представления о Сто-Во-Коре не создают `field`.
-- **`Civ[romulan]`.** Ромуланская сеть сформировалась на Ромулусе и имеет `planet_romulus`. Ромулане обосновывают `biological`, а корабли и техническая инфраструктура — `technological`.
-- **`Civ[vulcan]`.** Вулкан является исходной планетой вулканцев, поэтому присваивается `planet_vulcan`. Их биология обосновывает `biological`, а корабли и техника — `technological`; медитация, телепатия и катра не доказывают необходимой `field` всей сети.
+- **`Civ[federation]`.** Федерация объединяет народы с разных исходных планет, поэтому используется `planet`. Биологические народы обосновывают `biological_federation`, а корабли, станции и медицина — `technological_federation`; интеграция миров не создаёт `cosmic`.
+- **`Civ[klingon]`.** Клингоны происходят с Кроноса и имеют `planet_qos`. Их биология обосновывает `biological_klingon`, а флот и военная техника — `technological_klingon`; обряды чести и представления о Сто-Во-Коре не создают `field`.
+- **`Civ[romulan]`.** Ромуланская сеть сформировалась на Ромулусе и имеет `planet_romulus`. Ромулане обосновывают `biological_romulan`, а корабли и техническая инфраструктура — `technological_romulan`.
+- **`Civ[vulcan]`.** Вулкан является исходной планетой вулканцев, поэтому присваивается `planet_vulcan`. Их биология обосновывает `biological_vulcan`, а корабли и техника — `technological_vulcan`; медитация, телепатия и катра не доказывают необходимой `field` всей сети.
 
 **Термины онтологии.**
 
-- `Civ[federation]/Basis[planet,biological,technological]`
-- `Civ[klingon]/Basis[planet_qos,biological,technological]`
-- `Civ[romulan]/Basis[planet_romulus,biological,technological]`
-- `Civ[vulcan]/Basis[planet_vulcan,biological,technological]`
+- `Civ[federation]/Basis[planet,biological_federation,technological_federation]`
+- `Civ[klingon]/Basis[planet_qos,biological_klingon,technological_klingon]`
+- `Civ[romulan]/Basis[planet_romulus,biological_romulan,technological_romulan]`
+- `Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]`
 
 ## Ответы на ключевые вопросы
 
@@ -107,7 +107,7 @@ Civ[vulcan]/Basis[planet_vulcan,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[federation]`, `Civ[klingon]`, `Civ[romulan]` и вулканцы сохраняют разные сети; альтернативная линия меняет их траектории, а уничтожение Вулкана не доказывает исчезновения всех выживших и следов.
 
-**→ Ключевой вопрос 7:** `Civ[federation]/Basis[planet,biological,technological]`; `Civ[klingon]/Basis[planet_qos,biological,technological]`; `Civ[romulan]/Basis[planet_romulus,biological,technological]`; `Civ[vulcan]/Basis[planet_vulcan,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[federation]/Basis[planet,biological_federation,technological_federation]`; `Civ[klingon]/Basis[planet_qos,biological_klingon,technological_klingon]`; `Civ[romulan]/Basis[planet_romulus,biological_romulan,technological_romulan]`; `Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

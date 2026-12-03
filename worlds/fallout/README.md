@@ -41,8 +41,8 @@ H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
 !W/V -> !Civ[prewar]
 H[survivor] + O[prewar_traces] -> +Civ[1..n]
-Civ[postwar]/Basis[planet_earth,biological,technological]
-Civ[institute]/Basis[planet_earth,biological,technological]
+Civ[postwar]/Basis[planet_earth,biological_earth,technological]
+Civ[institute]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -71,13 +71,13 @@ Civ[institute]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[postwar]`.** Послевоенные общества существуют на Земле и имеют `planet_earth`. Люди, гули и супермутанты обосновывают `biological`, а убежища, водные системы, роботы и оружие — `technological`; религиозные общины не создают обязательной нематериальной связи.
-- **`Civ[institute]`.** Институт возник и действует на Земле, поэтому имеет `planet_earth`. Его учёные обосновывают `biological`, а производство синтов, телепортация и подземная инфраструктура — `technological`.
+- **`Civ[postwar]`.** Послевоенные общества существуют на Земле и имеют `planet_earth`. Люди, гули и супермутанты обосновывают `biological_earth`, а убежища, водные системы, роботы и оружие — `technological`; религиозные общины не создают обязательной нематериальной связи.
+- **`Civ[institute]`.** Институт возник и действует на Земле, поэтому имеет `planet_earth`. Его учёные обосновывают `biological_earth`, а производство синтов, телепортация и подземная инфраструктура — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[postwar]/Basis[planet_earth,biological,technological]`
-- `Civ[institute]/Basis[planet_earth,biological,technological]`
+- `Civ[postwar]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[institute]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -93,7 +93,7 @@ Civ[institute]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Великая война производит `!Civ[prewar]`, после чего фракции создают новые пересекающиеся сети; сохранение людей и технологий не восстанавливает прежнее общество автоматически.
 
-**→ Ключевой вопрос 7:** `Civ[postwar]/Basis[planet_earth,biological,technological]`; `Civ[institute]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[postwar]/Basis[planet_earth,biological_earth,technological]`; `Civ[institute]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

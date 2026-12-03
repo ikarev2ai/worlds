@@ -23,9 +23,9 @@ E[portia] <> H[biological,trace] -> ~H.U
 (!V) = FALSE
 Civ[human] <> Civ[portia]
 (Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
-Civ[portia]/Basis[planet_portia,biological,technological]
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]
+Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]
+Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]
 ```
 
 ## Проверка применимости онтологии
@@ -51,15 +51,15 @@ Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[portia]`.** Портия является исходной планетой пауков, поэтому присваивается `planet_portia`. Их биология и наследственная память обосновывают `biological`, а вибрационные инструменты и постройки — `technological`; выход на орбиту не добавляет `cosmic`.
-- **`Civ[human]`.** Выжившие люди происходят с Земли и сохраняют `planet_earth` несмотря на переселение. Их природа обосновывает `biological`, а архивы и корабельная инфраструктура — `technological`.
-- **`Civ[joint]`.** Общая сеть соединяет исходные среды людей и пауков, поэтому имеет `planet_earth` и `planet_portia`. Биологические участники обеих сторон обосновывают `biological`, а их общие технические знания — `technological`.
+- **`Civ[portia]`.** Портия является исходной планетой пауков, поэтому присваивается `planet_portia`. Их биология и наследственная память обосновывают `biological_portia`, а вибрационные инструменты и постройки — `technological_portia`; выход на орбиту не добавляет `cosmic`.
+- **`Civ[human]`.** Выжившие люди происходят с Земли и сохраняют `planet_earth` несмотря на переселение. Их природа обосновывает `biological_earth`, а архивы и корабельная инфраструктура — `technological_earth`.
+- **`Civ[joint]`.** Общая сеть соединяет исходные среды людей и пауков, поэтому имеет `planet_earth` и `planet_portia`. Биологические участники обеих сторон обосновывают `biological_earth`, `biological_portia`, а их общие технические знания — `technological_earth`, `technological_portia`.
 
 **Термины онтологии.**
 
-- `Civ[portia]/Basis[planet_portia,biological,technological]`
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]`
+- `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]`
 
 ## Ответы на ключевые вопросы
 
@@ -75,7 +75,7 @@ Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[portia]` воспроизводится через наследственную память и технику, `Civ[human]` — через архивы и выживших; их контакт может создать `Civ[joint]` с новой преемственностью, а не простым слиянием прежних пониманий.
 
-**→ Ключевой вопрос 7:** `Civ[portia]/Basis[planet_portia,biological,technological]`; `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]`; устойчивость возникает из признания иной Жизни, а не из ассимиляции или уничтожения.
+**→ Ключевой вопрос 7:** `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`; `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]`; устойчивость возникает из признания иной Жизни, а не из ассимиляции или уничтожения.
 
 ## Открытые вопросы
 

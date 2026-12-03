@@ -40,7 +40,7 @@ C(H[tyrael]) -> !M/O[world_stone]
 H[hero] <> E[lilith] + E[inarius] -> (!M[sanctuary]) = FALSE
 ~W/O[worldstone] -> ~Civ[sanctuary]
 Civ[high_heavens] <> Civ[burning_hells]
-Civ[sanctuary]/Basis[biological,technological]
+Civ[sanctuary]/Basis[biological_sanctuary,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -69,11 +69,11 @@ Civ[sanctuary]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[sanctuary]`.** Санктуарий описан как отдельный мир, но не как планета с установленным именем, поэтому планетарная основа не добавляется. Люди и нефалемы обосновывают `biological`, а кузни, города, оружие и артефакты — `technological`; культы, ангелы, демоны и магия сами по себе не устанавливают `field`.
+- **`Civ[sanctuary]`.** Санктуарий описан как отдельный мир, но не как планета с установленным именем, поэтому планетарная основа не добавляется. Люди и нефалемы обосновывают `biological_sanctuary`, а кузни, города, оружие и артефакты — `technological`; культы, ангелы, демоны и магия сами по себе не устанавливают `field`.
 
 **Термины онтологии.**
 
-- `Civ[sanctuary]/Basis[biological,technological]`
+- `Civ[sanctuary]/Basis[biological_sanctuary,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -89,7 +89,7 @@ Civ[sanctuary]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** Людские `Civ[sanctuary]`, Небеса и Преисподняя имеют разные долговременные сети; войны и порча меняют их состав, но восстановление отдельного носителя не восстанавливает уничтоженные общества.
 
-**→ Ключевой вопрос 7:** `Civ[sanctuary]/Basis[biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[sanctuary]/Basis[biological_sanctuary,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

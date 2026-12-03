@@ -43,7 +43,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1]
 !Civ[human] -> +O[overlord_records]
 M/E[transformed]/Basis[field]
-Civ[human]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -70,13 +70,13 @@ Civ[human]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а города, наука и инфраструктура эпохи Повелителей — `technological`; рейс Яна не создаёт `cosmic`.
+- **`Civ[human]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а города, наука и инфраструктура эпохи Повелителей — `technological`; рейс Яна не создаёт `cosmic`.
 - **Преобразованные дети.** Их новый способ существования и коллективного развития необходимо зависит от слияния со Сверхразумом как нематериальной средой. Это обосновывает `M/E[transformed]/Basis[field]`, но не доказывает новую `Civ` или сохранение отдельных `U`.
 
 **Термины онтологии.**
 
 - `M/E[transformed]/Basis[field]`
-- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -92,7 +92,7 @@ Civ[human]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` прекращается как самостоятельная сеть при переходе детей, несмотря на сохранённые записи Повелителей; слияние со Сверхразумом не доказывает продолжения человеческой цивилизации или отдельных `U`.
 
-**→ Ключевой вопрос 7:** `M/E[transformed]/Basis[field]`; `Civ[human]/Basis[planet_earth,biological,technological]`; новая `Civ` и сохранение отдельных `U` не утверждаются.
+**→ Ключевой вопрос 7:** `M/E[transformed]/Basis[field]`; `Civ[human]/Basis[planet_earth,biological_earth,technological]`; новая `Civ` и сохранение отдельных `U` не утверждаются.
 
 ## Открытые вопросы
 

@@ -36,12 +36,12 @@ N → 1[E[tyranid],E[hive_mind]]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
 Civ[tyranid][N → 1]
 C(E[1..n]) -> !Civ[1..n]
-Civ[imperium]/Basis[planet_earth,biological,technological]
-Civ[eldar]/Basis[planet,biological,technological,field]
-Civ[ork]/Basis[planet,biological,technological,field]
-Civ[tau]/Basis[planet_tau,biological,technological]
-Civ[necron]/Basis[planet,technological]
-Civ[tyranid]/Basis[biological,cosmic,field]
+Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]
+Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]
+Civ[ork]/Basis[planet,biological_ork,technological_ork,field]
+Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]
+Civ[necron]/Basis[planet,technological_necron]
+Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 ```
 
 ## Проверка применимости онтологии
@@ -71,21 +71,21 @@ Civ[tyranid]/Basis[biological,cosmic,field]
 
 **Естественный язык.**
 
-- **`Civ[imperium]`.** Империум происходит с Земли и сохраняет `planet_earth`. Люди и космодесантники обосновывают `biological`, а флот, сервиторы и Механикум — `technological`; преобразование миров не создаёт `cosmic`, а использование Варпа как навигационной инфраструктуры не создаёт `field`.
-- **`Civ[eldar]`.** Эльдар имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а корабли и миры-кузни — `technological`; варп, камни душ и защита от Слаанеш необходимо поддерживают существование носителей и сети, обосновывая `field`.
-- **`Civ[ork]`.** Орки имеют планетарное происхождение без установленной родной планеты, поэтому используется `planet`. Их биология и споровое размножение обосновывают `biological`, а оружие и корабли — `technological`; коллективное поле Вааагх! необходимо организует иерархию и массовые кампании, обосновывая `field`.
-- **`Civ[tau]`.** Планета Тау является исходной средой сети, поэтому присваивается `planet_tau`. Тау и союзные виды обосновывают `biological`, а батлсьюты, дроны и флот — `technological`; Высшее Благо не создаёт `field`.
-- **`Civ[necron]`.** Некроны имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Технологические тела, династии, гробницы и инфраструктура обосновывают `technological`; биология некронтир не переносится автоматически, а межзвёздная деятельность не создаёт `cosmic`.
-- **`Civ[tyranid]`.** Тираниды существуют как рои в межгалактической космической среде, поэтому имеют `cosmic` без планетарной основы. Биологические формы обосновывают `biological`, а необходимая синаптическая связь с Разумом роя — `field`.
+- **`Civ[imperium]`.** Империум происходит с Земли и сохраняет `planet_earth`. Люди и космодесантники обосновывают `biological_earth`, а флот, сервиторы и Механикум — `technological_imperium`; преобразование миров не создаёт `cosmic`, а использование Варпа как навигационной инфраструктуры не создаёт `field`.
+- **`Civ[eldar]`.** Эльдар имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Их биология обосновывает `biological_eldar`, а корабли и миры-кузни — `technological_eldar`; варп, камни душ и защита от Слаанеш необходимо поддерживают существование носителей и сети, обосновывая `field`.
+- **`Civ[ork]`.** Орки имеют планетарное происхождение без установленной родной планеты, поэтому используется `planet`. Их биология и споровое размножение обосновывают `biological_ork`, а оружие и корабли — `technological_ork`; коллективное поле Вааагх! необходимо организует иерархию и массовые кампании, обосновывая `field`.
+- **`Civ[tau]`.** Планета Тау является исходной средой сети, поэтому присваивается `planet_tau`. Тау и союзные виды обосновывают `biological_tau`, а батлсьюты, дроны и флот — `technological_tau`; Высшее Благо не создаёт `field`.
+- **`Civ[necron]`.** Некроны имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Технологические тела, династии, гробницы и инфраструктура обосновывают `technological_necron`; биология некронтир не переносится автоматически, а межзвёздная деятельность не создаёт `cosmic`.
+- **`Civ[tyranid]`.** Тираниды существуют как рои в межгалактической космической среде, поэтому имеют `cosmic` без планетарной основы. Биологические формы обосновывают `biological_tyranid`, а необходимая синаптическая связь с Разумом роя — `field`.
 
 **Термины онтологии.**
 
-- `Civ[imperium]/Basis[planet_earth,biological,technological]`
-- `Civ[eldar]/Basis[planet,biological,technological,field]`
-- `Civ[ork]/Basis[planet,biological,technological,field]`
-- `Civ[tau]/Basis[planet_tau,biological,technological]`
-- `Civ[necron]/Basis[planet,technological]`
-- `Civ[tyranid]/Basis[biological,cosmic,field]`
+- `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`
+- `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`
+- `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`
+- `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`
+- `Civ[necron]/Basis[planet,technological_necron]`
+- `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -101,7 +101,7 @@ Civ[tyranid]/Basis[biological,cosmic,field]
 
 **→ Ключевой вопрос 6:** Империум, эльдар, орки, тау, некроны и тираниды воспроизводятся разными способами; экстерминатус связывает `!V` с `!Civ`, а Разум роя не отождествляется со всей цивилизационной сетью.
 
-**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological,technological]`; `Civ[eldar]/Basis[planet,biological,technological,field]`; `Civ[ork]/Basis[planet,biological,technological,field]`; `Civ[tau]/Basis[planet_tau,biological,technological]`; `Civ[necron]/Basis[planet,technological]`; `Civ[tyranid]/Basis[biological,cosmic,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`; `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`; `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`; `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`; `Civ[necron]/Basis[planet,technological_necron]`; `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

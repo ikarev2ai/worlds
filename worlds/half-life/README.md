@@ -44,8 +44,8 @@ H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[combine]/Basis[planet,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]
+Civ[combine]/Basis[planet,biological_combine,technological_combine]
 ```
 
 ## Проверка применимости онтологии
@@ -74,13 +74,13 @@ G-Man и его наниматели могут быть пределом чел
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и вортигонты обосновывают `biological`, а лаборатории Чёрной Мезы, оружие и связь Сопротивления — `technological`; запуск ракеты не создаёт `cosmic`.
-- **`Civ[combine]`.** Альянс объединяет виды с разных планет, поэтому используется обобщённый `planet`. Биологические и синтетически изменённые формы обосновывают `biological`, а порталы, армии и машинная инфраструктура — `technological`; подчинение миров и осушение ресурсов не создают `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и вортигонты обосновывают `biological_earth`, `biological_vortigaunt`, а лаборатории Чёрной Мезы, оружие и связь Сопротивления — `technological_earth`; запуск ракеты не создаёт `cosmic`.
+- **`Civ[combine]`.** Альянс объединяет виды с разных планет, поэтому используется обобщённый `planet`. Биологические и синтетически изменённые формы обосновывают `biological_combine`, а порталы, армии и машинная инфраструктура — `technological_combine`; подчинение миров и осушение ресурсов не создают `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[combine]/Basis[planet,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]`
+- `Civ[combine]/Basis[planet,biological_combine,technological_combine]`
 
 ## Ответы на ключевые вопросы
 
@@ -96,7 +96,7 @@ G-Man и его наниматели могут быть пределом чел
 
 **→ Ключевой вопрос 6:** `Civ[combine]` воспроизводится через ассимиляцию, а земная `Civ[earth]` — через оккупационные и сопротивленческие сети; смена форм участников не создаёт общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[combine]/Basis[planet,biological,technological]`; ассимиляция без сохранения носителей разрушает цивилизацию.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; ассимиляция без сохранения носителей разрушает цивилизацию.
 
 ## Открытые вопросы
 

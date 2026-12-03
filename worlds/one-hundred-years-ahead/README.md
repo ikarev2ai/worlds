@@ -45,7 +45,7 @@ H[professor] <> W/O[letter] -> MAY?(!H[professor]@t[2124][saved]) = FALSE
 W/O[tree_drawing]@t[2024] -> W/O[tree_drawing]@t[2124]
 Civ[earth]@t[0] -> Civ[earth]@t[1][changed]
 W/O[signal] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -72,11 +72,11 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а космион, связь, корабли и институты будущего — `technological`; вступление в Космическую федерацию не создаёт `cosmic`, а риторика Глота не доказывает `field`.
+- **`Civ[earth]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а космион, связь, корабли и институты будущего — `technological`; вступление в Космическую федерацию не создаёт `cosmic`, а риторика Глота не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -92,7 +92,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Состояния `Civ[earth]` зависят от владения космионом и чужих сигналов; новая ветвь меняет институты и условия без тождества всех состояний общества и без отката пережитых последствий.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; космион открывает новые траектории, но устойчивость зависит от выбора контакта, а не от самого артефакта.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; космион открывает новые траектории, но устойчивость зависит от выбора контакта, а не от самого артефакта.
 
 ## Открытые вопросы
 

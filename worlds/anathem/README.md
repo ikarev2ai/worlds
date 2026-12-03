@@ -14,7 +14,7 @@
 
 На Арбре авуты живут в матах и концентрах за стенами, отделённые от светского общества. Редкие открытия врат и ограниченные каналы связи сохраняют различие сред, но не прекращают обмен следами: книги, вычисления, инструменты и рассказы передаются между поколениями и сообществами.
 
-Прибытие геометров из других космов показывает, что Арбр — лишь одна из параллельных реальностей. Представители разных миров должны установить контакт через физические следы и формальное знание, не получая прямого доступа к чужому `U`. Путешествие между ветвями реальности и изменение нарративов ставит вопрос о том, как связаны `M[1..n]`, время и тождество носителей.
+Прибытие геометров из других космов показывает, что Арбр — лишь одна из параллельных реальностей. Тела и пища жителей Арбра, Урнуда, Тро, Латерры и Фтоса биологически несовместимы: общий человеческий облик не означает общей биохимии. Представители разных миров должны установить контакт через физические следы и формальное знание, не получая прямого доступа к чужому `U`. Путешествие между ветвями реальности и изменение нарративов ставит вопрос о том, как связаны `M[1..n]`, время и тождество носителей.
 
 **Контур UWI.**
 
@@ -26,8 +26,12 @@ E[geometer]@M[i] -> E[geometer]@M[j]
 O@M[i] -> O@M[j]
 Civ[avout] ∈ Civ[arbre]
 Civ[arbre] <> Civ[geometer] -> ~Civ[arbre]
-Civ[arbre]/Basis[planet_arbre,biological,technological]
-Civ[avout]/Basis[planet_arbre,biological]
+Civ[arbre]/Basis[planet_arbre,biological_arbre,technological_arbre]
+Civ[avout]/Basis[planet_arbre,biological_arbre]
+E[geometer_urnud]/Basis[planet_urnud,biological_urnud,technological_urnud]
+E[geometer_tro]/Basis[planet_tro,biological_tro,technological_tro]
+E[geometer_laterre]/Basis[planet_laterre,biological_laterre,technological_laterre]
+E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]
 ```
 
 ## Проверка применимости онтологии
@@ -53,13 +57,18 @@ Civ[avout]/Basis[planet_arbre,biological]
 
 **Естественный язык.**
 
-- **`Civ[arbre]`.** Арбр является исходной планетой этого общества, поэтому присваивается `planet_arbre`. Биологическое население обосновывает `biological`, а транспорт, вычислительные устройства и инфраструктура — `technological`; экспедиция за пределы планеты не добавляет `cosmic`.
-- **`Civ[avout]`.** Авуты изначально живут на Арбре и имеют `planet_arbre`. Их биологическая природа обосновывает `biological`; маты, конценты, уставы и созерцательные дисциплины передают знания без обязательной нематериальной основы.
+- **`Civ[arbre]`.** Арбр является исходной планетой этого общества, поэтому присваивается `planet_arbre`. Его население разделяет биосферу Арбра и имеет `biological_arbre`, а транспорт, вычислительные устройства и инфраструктура обосновывают `technological_arbre`; экспедиция за пределы планеты не добавляет `cosmic`.
+- **`Civ[avout]`.** Авуты изначально живут на Арбре и имеют `planet_arbre`. Их общая с остальным населением биохимия обосновывает `biological_arbre`; маты, конценты, уставы и созерцательные дисциплины передают знания без обязательной нематериальной основы.
+- **Геометры.** Урнуд, Тро, Латерра и Фтос являются разными исходными планетами, поэтому их представители получают соответствующие `planet_urnud`, `planet_tro`, `planet_laterre` и `planet_fthos`. Биологическая несовместимость тел и пищи различается через `biological_urnud`, `biological_tro`, `biological_laterre` и `biological_fthos`; корабль и технические устройства каждой группы обосновывают `technological_urnud`, `technological_tro`, `technological_laterre`, `technological_fthos`.
 
 **Термины онтологии.**
 
-- `Civ[arbre]/Basis[planet_arbre,biological,technological]`
-- `Civ[avout]/Basis[planet_arbre,biological]`
+- `Civ[arbre]/Basis[planet_arbre,biological_arbre,technological_arbre]`
+- `Civ[avout]/Basis[planet_arbre,biological_arbre]`
+- `E[geometer_urnud]/Basis[planet_urnud,biological_urnud,technological_urnud]`
+- `E[geometer_tro]/Basis[planet_tro,biological_tro,technological_tro]`
+- `E[geometer_laterre]/Basis[planet_laterre,biological_laterre,technological_laterre]`
+- `E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]`
 
 ## Ответы на ключевые вопросы
 
@@ -75,7 +84,7 @@ Civ[avout]/Basis[planet_arbre,biological]
 
 **→ Ключевой вопрос 6:** `Civ[avout]` сохраняет преемственность через обряды и тексты при смене поколений, тогда как светские общества и контакт с геометрами меняют границы `Civ[arbre]` без образования общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[arbre]/Basis[planet_arbre,biological,technological]`; `Civ[avout]/Basis[planet_arbre,biological]`; устойчивое развитие требует сохранения носителей и не сводится к техническому превосходству.
+**→ Ключевой вопрос 7:** `Civ[arbre]/Basis[planet_arbre,biological_arbre,technological_arbre]`; `Civ[avout]/Basis[planet_arbre,biological_arbre]`; `E[geometer_urnud]/Basis[planet_urnud,biological_urnud,technological_urnud]`; `E[geometer_tro]/Basis[planet_tro,biological_tro,technological_tro]`; `E[geometer_laterre]/Basis[planet_laterre,biological_laterre,technological_laterre]`; `E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]`; устойчивое развитие требует сохранения носителей и не сводится к техническому превосходству.
 
 ## Открытые вопросы
 

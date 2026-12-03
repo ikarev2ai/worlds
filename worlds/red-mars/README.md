@@ -32,8 +32,8 @@ C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
 H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
 Civ[earth] <> Civ[mars]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[mars]/Basis[planet_mars,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[mars]/Basis[planet_mars,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,13 +61,13 @@ Civ[mars]/Basis[planet_mars,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земные государства и корпорации имеют исходную среду `planet_earth`. Люди обосновывают `biological`, а техническая инфраструктура — `technological`; регулярная связь с Марсом не создаёт `cosmic`.
-- **`Civ[mars]`.** Марсианская сеть формируется на Марсе и имеет `planet_mars`. Колонисты и новые поколения обосновывают `biological`, а поселения, корабли и технические системы — `technological`; преобразование планеты не создаёт дополнительной основы, а ареофания Хироко не доказывает `field`.
+- **`Civ[earth]`.** Земные государства и корпорации имеют исходную среду `planet_earth`. Люди обосновывают `biological_earth`, а техническая инфраструктура — `technological`; регулярная связь с Марсом не создаёт `cosmic`.
+- **`Civ[mars]`.** Марсианская сеть формируется на Марсе и имеет `planet_mars`. Колонисты и новые поколения обосновывают `biological_earth`, а поселения, корабли и технические системы — `technological`; преобразование планеты не создаёт дополнительной основы, а ареофания Хироко не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[mars]/Basis[planet_mars,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mars]/Basis[planet_mars,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +83,7 @@ Civ[mars]/Basis[planet_mars,biological,technological]
 
 **→ Ключевой вопрос 6:** Постоянные поселения и новые поколения постепенно образуют `Civ[mars]` внутри исходной земной сети; революция меняет границы без заданного численностью момента возникновения.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

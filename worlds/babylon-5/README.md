@@ -27,8 +27,8 @@ W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[planet,biological,technological]
-Civ[vorlon]/Basis[planet,biological,technological]
+Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
+Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 ```
 
 ## Проверка применимости онтологии
@@ -54,13 +54,13 @@ Civ[vorlon]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[younger_races]`.** Эта сеть объединяет народы с разных исходных планет, поэтому используется обобщённый `planet`. Люди, минбарцы, нарны и центавриане обосновывают `biological`, а корабли и станции — `technological`; полёты между мирами не добавляют `cosmic`.
-- **`Civ[vorlon]`.** Ворлоны имеют планетарное происхождение без необходимости уточнять планету, поэтому используется `planet`. Их живая форма обосновывает `biological`, а encounter-костюмы и корабли — `technological`.
+- **`Civ[younger_races]`.** Эта сеть объединяет народы с разных исходных планет, поэтому используется обобщённый `planet`. Люди, минбарцы, нарны и центавриане обосновывают `biological_earth`, `biological_minbari`, `biological_narn`, `biological_centauri`, а корабли и станции — `technological_younger_races`; полёты между мирами не добавляют `cosmic`.
+- **`Civ[vorlon]`.** Ворлоны имеют планетарное происхождение без необходимости уточнять планету, поэтому используется `planet`. Их живая форма обосновывает `biological_vorlon`, а encounter-костюмы и корабли — `technological_vorlon`.
 
 **Термины онтологии.**
 
-- `Civ[younger_races]/Basis[planet,biological,technological]`
-- `Civ[vorlon]/Basis[planet,biological,technological]`
+- `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
+- `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +76,7 @@ Civ[vorlon]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** Земляне, минбарцы, нарны и центавриане сохраняют разные `Civ` через институты и общие следы; дипломатия создаёт пересекающиеся сети, а вмешательство древних рас меняет траектории без объединения `U`.
 
-**→ Ключевой вопрос 7:** `Civ[younger_races]/Basis[planet,biological,technological]`; `Civ[vorlon]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

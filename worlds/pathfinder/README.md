@@ -35,7 +35,7 @@ REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
-Civ[stolen_lands]/Basis[planet_golarion,biological,technological]
+Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,11 +61,11 @@ Civ[stolen_lands]/Basis[planet_golarion,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[stolen_lands]`.** Голарион является исходной планетой баронства, поэтому присваивается `planet_golarion`. Люди и иные существа обосновывают `biological`, а поселения, кузницы, дороги и артефакты — `technological`; храмы и мифический путь правителя не создают `field`.
+- **`Civ[stolen_lands]`.** Голарион является исходной планетой баронства, поэтому присваивается `planet_golarion`. Люди и иные существа обосновывают `biological_golarion`, а поселения, кузницы, дороги и артефакты — `technological`; храмы и мифический путь правителя не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[stolen_lands]/Basis[planet_golarion,biological,technological]`
+- `Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +81,7 @@ Civ[stolen_lands]/Basis[planet_golarion,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[stolen_lands]` возникает из поселений, законов и союзов; исчезновение правителя не обязательно разрушает сеть, если институты и следы продолжают воспроизводиться.
 
-**→ Ключевой вопрос 7:** `Civ[stolen_lands]/Basis[planet_golarion,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

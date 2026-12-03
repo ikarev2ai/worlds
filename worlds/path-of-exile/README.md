@@ -38,7 +38,7 @@ C(E[elder]) + C(E[maven]) -> ~M + ~H/E
 H[exile][2] <> M/O[traces]@t[1] -> ~H.U
 !Civ[vaal] -> +O[gems,temples]
 O[gems,temples] -> ~Civ[oriath]
-Civ[oriath]/Basis[planet,biological,technological]
+Civ[oriath]/Basis[planet,biological_path_of_exile,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -66,11 +66,11 @@ Civ[oriath]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[oriath]`.** Ориат и Рекласс существуют на планете без установленного в описании имени, поэтому используется `planet`. Люди обосновывают `biological`, а оружие, устройства Ваал, камни умений и храмы — `technological`; культы, пророчества и порча не доказывают `field`.
+- **`Civ[oriath]`.** Ориат и Рекласс существуют на планете без установленного в описании имени, поэтому используется `planet`. Люди обосновывают `biological_path_of_exile`, а оружие, устройства Ваал, камни умений и храмы — `technological`; культы, пророчества и порча не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[oriath]/Basis[planet,biological,technological]`
+- `Civ[oriath]/Basis[planet,biological_path_of_exile,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[oriath]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[oriath]` и древние общества сохраняются через камни, храмы и руины; новые изгнанники используют следы в иных условиях без автоматического восстановления прежних сетей.
 
-**→ Ключевой вопрос 7:** `Civ[oriath]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[oriath]/Basis[planet,biological_path_of_exile,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

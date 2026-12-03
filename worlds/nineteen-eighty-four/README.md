@@ -31,7 +31,7 @@ C(H[party]) -> D/W/O[surveillance] <> H -> ~H.U + MAY?(!H)
 H[party] -> +W/O[big_brother] -> G[big_brother]
 Civ[oceania] -> +O[rewritten_history] + L[newspeak]
 O[rewritten_history] -> ~Civ[oceania]
-Civ[oceania]/Basis[planet_earth,biological,technological]
+Civ[oceania]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -57,11 +57,11 @@ Civ[oceania]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[oceania]`.** Океания существует на Земле и имеет `planet_earth`. Население обосновывает `biological`, а телеэкраны, аппарат слежки, министерства и производство — `technological`; политические ритуалы и сакрализация идеологии не создают `field`.
+- **`Civ[oceania]`.** Океания существует на Земле и имеет `planet_earth`. Население обосновывает `biological_earth`, а телеэкраны, аппарат слежки, министерства и производство — `technological`; политические ритуалы и сакрализация идеологии не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[oceania]/Basis[planet_earth,biological,technological]`
+- `Civ[oceania]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -77,7 +77,7 @@ Civ[oceania]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[oceania]` воспроизводится через партию, новояз, войну и перезапись следов; изменение архивов поддерживает преемственность власти без изменения базового прошлого.
 
-**→ Ключевой вопрос 7:** `Civ[oceania]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[oceania]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

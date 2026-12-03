@@ -39,7 +39,7 @@ H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
 A[tet] -> ~Civ[human]
 !A[tet] -> ~Civ[human]
 (Civ[alien]) = UNKNOWN
-Civ[human]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
 (Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN
 ```
 
@@ -66,12 +66,12 @@ Civ[human]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой выживших людей и клонов, поэтому присваивается `planet_earth`. Их биология обосновывает `biological`, а гидростанции, дроны, радиосвязь и укрытия — `technological`; древняя экспедиция к Титану не создаёт `cosmic` у оставшихся людей.
+- **`Civ[human]`.** Земля является исходной средой выживших людей и клонов, поэтому присваивается `planet_earth`. Их биология обосновывает `biological_earth`, а гидростанции, дроны, радиосвязь и укрытия — `technological`; древняя экспедиция к Титану не создаёт `cosmic` у оставшихся людей.
 - **Возможная `Civ[alien]`.** Тет не раскрывает природу создателей, их исходную планету и самовоспроизводящуюся сеть. Поэтому `planet`, `biological` и `technological` возможной цивилизации остаются `UNKNOWN`; возможности одного `A` не переносятся на неё автоматически.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
 - `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -88,7 +88,7 @@ Civ[human]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Выжившие сохраняют `Civ[human]`, тогда как клоны живут внутри управляемого контура Тета; уничтожение Тета меняет инфраструктуру, но не возвращает исходное общество и погибших носителей.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`; будущее зависит от восстановления автономии и условий Жизни, а не массового воспроизводства одинаковых форм.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`; будущее зависит от восстановления автономии и условий Жизни, а не массового воспроизводства одинаковых форм.
 
 ## Открытые вопросы
 

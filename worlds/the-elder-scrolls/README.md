@@ -33,7 +33,8 @@ E <> M/O[heart] -> C(E) + ~E.U
 M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
 Civ[empire]@t[0] -> Civ[empire]@t[1][a]
 Civ[empire]@t[0] -> Civ[empire]@t[1][b]
-Civ[empire]/Basis[planet_nirn,biological,technological]
+Civ[empire]/Basis[planet_nirn,biological_nirn,technological_nirn]
+Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]
 ```
 
 ## Проверка применимости онтологии
@@ -56,17 +57,19 @@ Civ[empire]/Basis[planet_nirn,biological,technological]
 
 ## Цивилизации
 
-- `Civ[empire]`, провинциальные общества и Альдмерский Доминион связаны религией, магией и письменными следами. Разрыв Дракона допускает несовместимые истории `Civ` в одном событии; тождество их прежнего и последующего состояний остаётся предметом описания.
+- `Civ[empire]`, провинциальные общества и Альдмерский Доминион связаны религией, магией и письменными следами. Исчезнувшая `Civ[dwemer]` сохраняется только в руинах, автоматонах и Нумидиуме, без продолжения её носителей. Разрыв Дракона допускает несовместимые истории `Civ` в одном событии; тождество их прежнего и последующего состояний остаётся предметом описания.
 
 ## Основания развития (`Basis`)
 
 **Естественный язык.**
 
-- **`Civ[empire]`.** Нирн является исходной планетой Империи, поэтому присваивается `planet_nirn`. Люди, меры и зверорасы обосновывают `biological`, а города, кузни, двемерские механизмы и Нумидиум — `technological`; храмы, CHIM и осознание симуляции не доказывают `field`.
+- **`Civ[empire]`.** Нирн является исходной планетой Империи, поэтому присваивается `planet_nirn`. Люди, меры и зверорасы обосновывают `biological_nirn`, а города, кузни и обычные механизмы — `technological_nirn`; храмы, CHIM и осознание симуляции не доказывают `field`.
+- **Исчезнувшая `Civ[dwemer]`.** Двемеры разделяли планетарную среду `planet_nirn` и биологическую природу других народов, но их руины, автоматоны, Сердце Лорхана и Нумидиум образуют независимую техническую традицию `technological_dwemer`. Её сохранённые объекты используются другими народами, но это не отменяет различия происхождения.
 
 **Термины онтологии.**
 
-- `Civ[empire]/Basis[planet_nirn,biological,technological]`
+- `Civ[empire]/Basis[planet_nirn,biological_nirn,technological_nirn]`
+- `Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +85,7 @@ Civ[empire]/Basis[planet_nirn,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[empire]` и провинциальные общества сохраняются через религию, магию и письменные следы; Разрыв Дракона допускает несовместимые истории без автоматического тождества прежних и последующих состояний.
 
-**→ Ключевой вопрос 7:** `Civ[empire]/Basis[planet_nirn,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[empire]/Basis[planet_nirn,biological_nirn,technological_nirn]`; `Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

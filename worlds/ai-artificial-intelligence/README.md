@@ -41,7 +41,7 @@ A[david] <> S(W)/O[monica] -> ~A[david].U
 !S(W)/O[monica]
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[machine]@t[2]
 O[memory_traces] -> ~Civ[machine]
-Civ[human]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
 Civ[machine]/Basis[planet_earth,technological]
 ```
 
@@ -68,12 +68,12 @@ Civ[machine]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей, поэтому сеть имеет `planet_earth`. Рождение, болезни и криосон обосновывают `biological`, а производство Дэвида и Джо, город Руж и реконструкция Моники — `technological`.
+- **`Civ[human]`.** Земля является исходной средой людей, поэтому сеть имеет `planet_earth`. Рождение, болезни и криосон обосновывают `biological_earth`, а производство Дэвида и Джо, город Руж и реконструкция Моники — `technological`.
 - **`Civ[machine]`.** Развитые меха происходят из созданной на Земле машинной среды, поэтому имеют `planet_earth`. Их искусственные носители, инфраструктура и восстановление Дэвида обосновывают `technological`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
 - `Civ[machine]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -90,7 +90,7 @@ Civ[machine]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** Исчезновение `Civ[human]` и возникновение `Civ[machine]` не образуют преемственности носителей: новая сеть воспроизводится технологически даже при использовании человеческих следов.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; будущее машин возможно без людей, но реконструкция прошлого не восстанавливает уничтоженные цивилизации или `U`.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; будущее машин возможно без людей, но реконструкция прошлого не восстанавливает уничтоженные цивилизации или `U`.
 
 ## Открытые вопросы
 

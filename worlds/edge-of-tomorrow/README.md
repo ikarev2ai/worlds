@@ -33,8 +33,8 @@ REVERSIBLE?(W/H[cage].U@t[1],W/H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
 Civ[human] <> Civ[mimic][N → 1]
 REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[mimic]/Basis[planet,biological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[mimic]/Basis[planet,biological_mimic]
 ```
 
 ## Проверка применимости онтологии
@@ -61,13 +61,13 @@ Civ[mimic]/Basis[planet,biological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а экзоскелеты, авиация, связь и военная инфраструктура — `technological`; повторы дня не создают новой среды.
-- **`Civ[mimic]`.** Мимики имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Альфы, Омега и подчинённые формы обосновывают `biological`; вторжение из космоса не добавляет `cosmic`, а способность изменять время связана с их организмами.
+- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а экзоскелеты, авиация, связь и военная инфраструктура — `technological`; повторы дня не создают новой среды.
+- **`Civ[mimic]`.** Мимики имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Альфы, Омега и подчинённые формы обосновывают `biological_mimic`; вторжение из космоса не добавляет `cosmic`, а способность изменять время связана с их организмами.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[mimic]/Basis[planet,biological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mimic]/Basis[planet,biological_mimic]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +83,7 @@ Civ[mimic]/Basis[planet,biological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и `Civ[mimic]` поддерживают разные контуры воспроизводства; сбросы времени меняют их состояния, но сохранённый опыт Кейджа не делает обе цивилизации одной историей или общим `U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[mimic]/Basis[planet,biological]`; победа требует прекращения контура уничтожения, а не только технического превосходства.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[mimic]/Basis[planet,biological_mimic]`; победа требует прекращения контура уничтожения, а не только технического превосходства.
 
 ## Открытые вопросы
 

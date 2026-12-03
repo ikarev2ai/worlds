@@ -33,9 +33,9 @@ H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
-Civ[eridian]/Basis[planet,biological,technological]
-Civ[corporate]/Basis[planet_earth,biological,technological]
-Civ[pandora]/Basis[planet_pandora,biological,technological]
+Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]
+Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]
 ```
 
 ## Проверка применимости онтологии
@@ -61,15 +61,15 @@ Civ[pandora]/Basis[planet_pandora,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[eridian]`.** Эридиане имеют планетарное происхождение без установленной в описании родной планеты, поэтому используется `planet`. Их биологическая природа обосновывает `biological`, а технологические Хранилища — `technological`.
-- **`Civ[corporate]`.** Исходной планетой корпораций и их людей является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а робототехника, оружие и логистика Hyperion — `technological`; межпланетные экспедиции не добавляют `cosmic`.
-- **`Civ[pandora]`.** Местная сеть сформировалась на Пандоре и имеет `planet_pandora`. Люди и иная Жизнь обосновывают `biological`, а поселения, оружие, транспорт и связь — `technological`.
+- **`Civ[eridian]`.** Эридиане имеют планетарное происхождение без установленной в описании родной планеты, поэтому используется `planet`. Их биологическая природа обосновывает `biological_eridian`, а технологические Хранилища — `technological_eridian`.
+- **`Civ[corporate]`.** Исходной планетой корпораций и их людей является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а робототехника, оружие и логистика Hyperion — `technological_earth`; межпланетные экспедиции не добавляют `cosmic`.
+- **`Civ[pandora]`.** Местная сеть сформировалась на Пандоре и имеет `planet_pandora`. Люди и иная Жизнь обосновывают `biological_earth`, `biological_pandora`, а поселения, оружие, транспорт и связь — `technological_earth`.
 
 **Термины онтологии.**
 
-- `Civ[eridian]/Basis[planet,biological,technological]`
-- `Civ[corporate]/Basis[planet_earth,biological,technological]`
-- `Civ[pandora]/Basis[planet_pandora,biological,technological]`
+- `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`
+- `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`
 
 ## Ответы на ключевые вопросы
 
@@ -85,7 +85,7 @@ Civ[pandora]/Basis[planet_pandora,biological,technological]
 
 **→ Ключевой вопрос 6:** Древняя `Civ[eridian]` сохраняется только следами, а корпорации и общества Пандоры образуют новые сети; использование чужих артефактов не восстанавливает прежнюю цивилизацию или понимания её создателей.
 
-**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological,technological]`; `Civ[corporate]/Basis[planet_earth,biological,technological]`; `Civ[pandora]/Basis[planet_pandora,biological,technological]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
+**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
 
 ## Открытые вопросы
 

@@ -41,7 +41,7 @@ H[team] -> !W/O[gate]
 Civ[earth] <> E[ghost][1..n]
 (Civ[ghost]) = UNKNOWN
 M/E[ghost]/Basis[field]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -67,13 +67,13 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а датчики, протонные пакеты, ловушки и хранилище — `technological`; контакт с привидениями не переносит их `field` на людей.
+- **`Civ[earth]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а датчики, протонные пакеты, ловушки и хранилище — `technological`; контакт с привидениями не переносит их `field` на людей.
 - **Привидения.** Самостоятельные `E[ghost]` сохраняются и действуют как нематериальные сущности, поэтому их способ существования обосновывает `M/E[ghost]/Basis[field]`. Технические ловушки лишь удерживают проявления; отдельная `Civ[ghost]` не установлена.
 
 **Термины онтологии.**
 
 - `M/E[ghost]/Basis[field]`
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -89,7 +89,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Нью-Йорк остаётся частью `Civ[earth]`, а привидения сами по себе не образуют `Civ[ghost]`; артефакты и культы сохраняют следы без доказанной самовоспроизводящейся сети.
 
-**→ Ключевой вопрос 7:** `M/E[ghost]/Basis[field]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `M/E[ghost]/Basis[field]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

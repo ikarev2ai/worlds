@@ -36,9 +36,9 @@ A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
 H[aloy].U
 TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
-H[aloy]/Basis[planet_earth,biological]
-Civ[old_ones]/Basis[planet_earth,biological,technological]
-Civ[tribe]/Basis[planet_earth,biological,technological]
+H[aloy]/Basis[planet_earth,biological_earth]
+Civ[old_ones]/Basis[planet_earth,biological_earth,technological]
+Civ[tribe]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -64,15 +64,15 @@ Civ[tribe]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **Элой и Бета.** Обе выращены на Земле и имеют `planet_earth`; их человеческие тела обосновывают `biological`. Технологическая основа GAIA не переносится на них автоматически.
-- **`Civ[old_ones]`.** Древние люди и их сеть изначально существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а автономные машины, GAIA и Far Zenith — `technological`; межзвёздная экспансия и управление биосферой не создают `cosmic` или дополнительной планетарной основы.
-- **`Civ[tribe]`.** Новые племена возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а оружие, машины и инфраструктура колыбелей — `technological`; культ Всематери и обряды Нора не создают `field`.
+- **Элой и Бета.** Обе выращены на Земле и имеют `planet_earth`; их человеческие тела обосновывают `biological_earth`. Технологическая основа GAIA не переносится на них автоматически.
+- **`Civ[old_ones]`.** Древние люди и их сеть изначально существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а автономные машины, GAIA и Far Zenith — `technological`; межзвёздная экспансия и управление биосферой не создают `cosmic` или дополнительной планетарной основы.
+- **`Civ[tribe]`.** Новые племена возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а оружие, машины и инфраструктура колыбелей — `technological`; культ Всематери и обряды Нора не создают `field`.
 
 **Термины онтологии.**
 
-- `H[aloy]/Basis[planet_earth,biological]`
-- `Civ[old_ones]/Basis[planet_earth,biological,technological]`
-- `Civ[tribe]/Basis[planet_earth,biological,technological]`
+- `H[aloy]/Basis[planet_earth,biological_earth]`
+- `Civ[old_ones]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[tribe]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[tribe]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[old_ones]` исчезает вместе с биосферой, а новые `Civ[tribe]` возникают из колыбел; уничтожение APOLLO разрывает преемственность знаний, поэтому древние объекты не доказывают продолжения прежнего общества.
 
-**→ Ключевой вопрос 7:** `H[aloy]/Basis[planet_earth,biological]`; `Civ[old_ones]/Basis[planet_earth,biological,technological]`; `Civ[tribe]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `H[aloy]/Basis[planet_earth,biological_earth]`; `Civ[old_ones]/Basis[planet_earth,biological_earth,technological]`; `Civ[tribe]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

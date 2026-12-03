@@ -39,7 +39,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN
 (Civ[dream_team]) = FALSE
 Civ[earth] <> S(D)[shared_dream]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -65,11 +65,11 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и их технической сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а аппаратура совместного сна, седативы Юсуфа, связь и транспорт — `technological`; общий сон не создаёт `field` или общего `U`.
+- **`Civ[earth]`.** Земля является исходной средой людей и их технической сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а аппаратура совместного сна, седативы Юсуфа, связь и транспорт — `technological`; общий сон не создаёт `field` или общего `U`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -85,7 +85,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` включает корпорации и рынок снов, но временная команда не удовлетворяет критериям `Civ[dream_team]`; проекции и краткое сотрудничество не образуют самовоспроизводящегося общества.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

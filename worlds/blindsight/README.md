@@ -34,7 +34,7 @@ H <> S(M)[heaven] -> ~H.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> W/O[rorschach]
 (Civ[scrambler]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 (Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN
 ```
 
@@ -61,12 +61,12 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля остаётся исходной средой людей, вампиров и бикамералов, поэтому присваивается `planet_earth`. Их природа обосновывает `biological`, а «Тесей», «Терновый венец», станция «Икар» и цифровые «Раи» — `technological`; работа за пределами Земли не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля остаётся исходной средой людей, вампиров и бикамералов, поэтому присваивается `planet_earth`. Их природа обосновывает `biological_earth`, а «Тесей», «Терновый венец», станция «Икар» и цифровые «Раи» — `technological`; работа за пределами Земли не создаёт `cosmic`.
 - **Возможная `Civ[scrambler]`.** Скремблеры описаны как Жизнь, а «Роршах» демонстрирует технику, но их самовоспроизводящаяся сеть и исходная планета не установлены. Поэтому `planet`, `biological` и `technological` для возможной цивилизации остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 - `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -83,7 +83,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` включает биологических и цифровых участников, а статус `Civ[scrambler]` остаётся `UNKNOWN`: технические и языковые способности без доказанного воспроизводства общих следов недостаточны.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`; развитие без сохранения условий `U` может уничтожить субъектность.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`; развитие без сохранения условий `U` может уничтожить субъектность.
 
 ## Открытые вопросы
 

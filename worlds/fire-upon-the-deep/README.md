@@ -22,8 +22,8 @@ V[1..n] -> E[tines].U
 !V[1] -> ~E[tines].U
 Civ[human] <> Civ[tines][N → 1]
 C(E[blight]) -> !Civ[1..n]
-Civ[human]/Basis[planet,biological,technological]
-Civ[tines]/Basis[planet_tines_world,biological,technological]
+Civ[human]/Basis[planet,biological_human,technological_human]
+Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]
 ```
 
 ## Проверка применимости онтологии
@@ -49,13 +49,13 @@ Civ[tines]/Basis[planet_tines_world,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Описываемые человеческие общества имеют планетарное происхождение без единой исходной планеты, поэтому используется `planet`. Люди обосновывают `biological`, а корабли, архивы и вычислительные системы — `technological`; распространение по Зонам не создаёт `cosmic`.
-- **`Civ[tines]`.** Когтяне изначально живут на собственной планете, обозначенной `planet_tines_world`. Их биологические организмы и носители `N → 1` обосновывают `biological`, а поселения, орудия и письменные следы — `technological`.
+- **`Civ[human]`.** Описываемые человеческие общества имеют планетарное происхождение без единой исходной планеты, поэтому используется `planet`. Люди обосновывают `biological_human`, а корабли, архивы и вычислительные системы — `technological_human`; распространение по Зонам не создаёт `cosmic`.
+- **`Civ[tines]`.** Когтяне изначально живут на собственной планете, обозначенной `planet_tines_world`. Их биологические организмы и носители `N → 1` обосновывают `biological_tines`, а поселения, орудия и письменные следы — `technological_tines`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet,biological,technological]`
-- `Civ[tines]/Basis[planet_tines_world,biological,technological]`
+- `Civ[human]/Basis[planet,biological_human,technological_human]`
+- `Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]`
 
 ## Ответы на ключевые вопросы
 
@@ -71,7 +71,7 @@ Civ[tines]/Basis[planet_tines_world,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и `Civ[tines]` сохраняют следы через разные формы и топологии; состав стаи может меняться без исчезновения цивилизации, а спасённый архив влияет на будущие сети без переноса прежних `U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet,biological,technological]`; `Civ[tines]/Basis[planet_tines_world,biological,technological]`; развитие зависит от условий Зон и сохранения контуров носителей.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet,biological_human,technological_human]`; `Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]`; развитие зависит от условий Зон и сохранения контуров носителей.
 
 ## Открытые вопросы
 

@@ -42,8 +42,8 @@ H[orpheus] <> G[hades] + G[persephone] -> MAY?(H[eurydice]@M -> H[eurydice]@W)
 MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[hellenic]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -71,13 +71,13 @@ Civ[hellenic]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Биологическое воспроизводство обосновывает `biological`, а полученные от Прометея знания, ремёсла, оружие и строительство — `technological`.
-- **`Civ[hellenic]`.** Города-государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а ремёсла, строительство и письменные следы — `technological`; храмы, мистерии и оракулы не устанавливают необходимую `field`.
+- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Биологическое воспроизводство обосновывает `biological_earth`, а полученные от Прометея знания, ремёсла, оружие и строительство — `technological`.
+- **`Civ[hellenic]`.** Города-государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а ремёсла, строительство и письменные следы — `technological`; храмы, мистерии и оракулы не устанавливают необходимую `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[hellenic]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -93,7 +93,7 @@ Civ[hellenic]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Города-государства и культы образуют пересекающиеся `Civ[hellenic]`; мифы передают нормы между поколениями, а участие богов не создаёт единой цивилизации с людьми.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[hellenic]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

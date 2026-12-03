@@ -30,8 +30,8 @@ H[valerian] + H[laureline] <> E[pearl] -> ~H.U + ~E.U
 Civ[alpha] = {Civ[1..n],O[1..m],τ[1..k]}
 !W/P[mul] -> !Civ[mul]
 E[pearl_survivor] <> O[records,technology] -> MAY?(+Civ[mul][new])
-Civ[alpha]/Basis[planet,biological,technological]
-Civ[mul]/Basis[planet_mul,biological,technological]
+Civ[alpha]/Basis[planet,biological_alpha,technological_alpha]
+Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]
 ```
 
 ## Проверка применимости онтологии
@@ -57,13 +57,13 @@ Civ[mul]/Basis[planet_mul,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[alpha]`.** Альфа объединяет виды с разных исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а роботы, корабли и институты — `technological`; искусственная среда станции не создаёт `cosmic`.
-- **`Civ[mul]`.** Мул является исходной планетой Жемчужин, поэтому присваивается `planet_mul`. Их биология обосновывает `biological`, а записи, энергетические жемчужины и конвертеры — `technological`; восстановление экосистемы и ритуалы памяти не создают дополнительных основ.
+- **`Civ[alpha]`.** Альфа объединяет виды с разных исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological_alpha`, а роботы, корабли и институты — `technological_alpha`; искусственная среда станции не создаёт `cosmic`.
+- **`Civ[mul]`.** Мул является исходной планетой Жемчужин, поэтому присваивается `planet_mul`. Их биология обосновывает `biological_mul`, а записи, энергетические жемчужины и конвертеры — `technological_mul`; восстановление экосистемы и ритуалы памяти не создают дополнительных основ.
 
 **Термины онтологии.**
 
-- `Civ[alpha]/Basis[planet,biological,technological]`
-- `Civ[mul]/Basis[planet_mul,biological,technological]`
+- `Civ[alpha]/Basis[planet,biological_alpha,technological_alpha]`
+- `Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +79,7 @@ Civ[mul]/Basis[planet_mul,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[alpha]` содержит вложенные общества, а выжившие после `!Civ[mul]` создают новую сеть из сохранённых следов; это преемственность без копирования утраченных пониманий.
 
-**→ Ключевой вопрос 7:** `Civ[alpha]/Basis[planet,biological,technological]`; `Civ[mul]/Basis[planet_mul,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[alpha]/Basis[planet,biological_alpha,technological_alpha]`; `Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

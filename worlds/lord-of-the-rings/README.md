@@ -25,9 +25,9 @@ H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
 E[valar] <> M[carriers,traces]
 Civ[gondor] <> Civ[rohan]
 !E[sauron] -> ~Civ[middle_earth]
-Civ[gondor]/Basis[planet_arda,biological,technological]
-Civ[rohan]/Basis[planet_arda,biological,technological]
-Civ[elf]/Basis[planet_arda,biological,technological]
+Civ[gondor]/Basis[planet_arda,biological_arda,technological]
+Civ[rohan]/Basis[planet_arda,biological_arda,technological]
+Civ[elf]/Basis[planet_arda,biological_arda,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -55,15 +55,15 @@ Civ[elf]/Basis[planet_arda,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[gondor]`.** Гондор существует в мире Арда, поэтому имеет `planet_arda`. Люди обосновывают `biological`, а каменное строительство, оружие, письменность и военная инфраструктура — `technological`.
-- **`Civ[rohan]`.** Рохан имеет общую исходную среду `planet_arda`. Рохиррим обосновывают `biological`, а конный транспорт, кузницы и крепости — `technological`; клятвы и погребальные песни не создают `field`.
-- **`Civ[elf]`.** Эльфийская сеть изначально существует в Арде и имеет `planet_arda`. Долгоживущие биологические существа обосновывают `biological`, а ремёсла, корабли и артефакты — `technological`; связь с Валинором не доказывает необходимой `field`.
+- **`Civ[gondor]`.** Гондор существует в мире Арда, поэтому имеет `planet_arda`. Люди обосновывают `biological_arda`, а каменное строительство, оружие, письменность и военная инфраструктура — `technological`.
+- **`Civ[rohan]`.** Рохан имеет общую исходную среду `planet_arda`. Рохиррим обосновывают `biological_arda`, а конный транспорт, кузницы и крепости — `technological`; клятвы и погребальные песни не создают `field`.
+- **`Civ[elf]`.** Эльфийская сеть изначально существует в Арде и имеет `planet_arda`. Долгоживущие биологические существа обосновывают `biological_arda`, а ремёсла, корабли и артефакты — `technological`; связь с Валинором не доказывает необходимой `field`.
 
 **Термины онтологии.**
 
-- `Civ[gondor]/Basis[planet_arda,biological,technological]`
-- `Civ[rohan]/Basis[planet_arda,biological,technological]`
-- `Civ[elf]/Basis[planet_arda,biological,technological]`
+- `Civ[gondor]/Basis[planet_arda,biological_arda,technological]`
+- `Civ[rohan]/Basis[planet_arda,biological_arda,technological]`
+- `Civ[elf]/Basis[planet_arda,biological_arda,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +79,7 @@ Civ[elf]/Basis[planet_arda,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[gondor]`, `Civ[rohan]` и эльфийские общества различаются памятью и институтами; уход эльфов завершает прежний контур в Средиземье без обязательного уничтожения всех носителей и следов.
 
-**→ Ключевой вопрос 7:** `Civ[gondor]/Basis[planet_arda,biological,technological]`; `Civ[rohan]/Basis[planet_arda,biological,technological]`; `Civ[elf]/Basis[planet_arda,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[gondor]/Basis[planet_arda,biological_arda,technological]`; `Civ[rohan]/Basis[planet_arda,biological_arda,technological]`; `Civ[elf]/Basis[planet_arda,biological_arda,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

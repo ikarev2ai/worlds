@@ -34,8 +34,8 @@ A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
 !Civ[echidna] -> +O[emeralds,temples]
 H[robotnik] -> ~Civ[1..n]
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[echidna]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[echidna]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,13 +61,13 @@ Civ[echidna]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Люди и их сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а роботы Эггмана, летающие базы и Крыло Смерти — `technological`; орбитальная база не создаёт `cosmic`.
-- **`Civ[echidna]`.** Древние ехидны также имеют исходную среду `planet_earth`. Их биология обосновывает `biological`, а храмы, механизмы и письменные следы — `technological`; ритуалы вокруг Мастер Изумруда и энергия изумрудов не доказывают `field`.
+- **`Civ[human]`.** Люди и их сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а роботы Эггмана, летающие базы и Крыло Смерти — `technological`; орбитальная база не создаёт `cosmic`.
+- **`Civ[echidna]`.** Древние ехидны также имеют исходную среду `planet_earth`. Их биология обосновывает `biological_earth`, а храмы, механизмы и письменные следы — `technological`; ритуалы вокруг Мастер Изумруда и энергия изумрудов не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[echidna]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[echidna]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +83,7 @@ Civ[echidna]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[echidna]` и локальные общества животных сохраняются через храмы и следы; парк роботов сам по себе не является цивилизацией, а артефакты не восстанавливают прежние сети.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[echidna]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[echidna]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

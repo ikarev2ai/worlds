@@ -34,7 +34,7 @@ H[gera] <> S(D)[mental_prison] -> ~H[gera].U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !A[larisa] -> ~Civ[city]
 H[city] <> H[external] -> MAY?(+Civ[joint])
-Civ[city]/Basis[planet_earth,biological,technological]
+Civ[city]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,11 +62,11 @@ Civ[city]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[city]`.** Города существуют на Земле и имеют `planet_earth`. Женщины, мужчины и выращиваемые дети обосновывают `biological`, а искусственное оплодотворение, защитные поля, Лариса и Людмила — `technological`; социальные ритуалы и солидарность не создают `field`.
+- **`Civ[city]`.** Города существуют на Земле и имеют `planet_earth`. Женщины, мужчины и выращиваемые дети обосновывают `biological_earth`, а искусственное оплодотворение, защитные поля, Лариса и Людмила — `technological`; социальные ритуалы и солидарность не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[city]/Basis[planet_earth,biological,technological]`
+- `Civ[city]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +82,7 @@ Civ[city]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[city]` зависит от городской инфраструктуры, а совместная зимовка может создать новую сеть; сотрудничество меняет преемственность без стирания различий `H.U`.
 
-**→ Ключевой вопрос 7:** `Civ[city]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[city]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

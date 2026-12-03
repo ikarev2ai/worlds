@@ -53,8 +53,8 @@ H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
 Civ[earth] <> Civ[galactic]
 W/O[neuralyzer] -> ~Civ[earth][knowledge]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[galactic]/Basis[planet,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]
+Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
 ```
 
 ## Проверка применимости онтологии
@@ -82,13 +82,13 @@ Civ[galactic]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и земной сети MIB, поэтому присваивается `planet_earth`. Люди и поселённые пришельцы обосновывают `biological`, а нейрализаторы, транспорт, лунная тюрьма и АркНет — `technological`; контакты за пределами Земли не создают `cosmic`.
-- **`Civ[galactic]`.** Галактическая сеть объединяет виды с разных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а корабли, артефакты и поселения — `technological`; межзвёздные перемещения не добавляют `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной сети MIB, поэтому присваивается `planet_earth`. Люди и поселённые пришельцы обосновывают `biological_earth`, `biological_galactic`, а нейрализаторы, транспорт, лунная тюрьма и АркНет — `technological_earth`; контакты за пределами Земли не создают `cosmic`.
+- **`Civ[galactic]`.** Галактическая сеть объединяет виды с разных планет, поэтому используется `planet`. Биологические виды обосновывают `biological_galactic`, а корабли, артефакты и поселения — `technological_galactic`; межзвёздные перемещения не добавляют `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[galactic]/Basis[planet,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]`
+- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
 
 ## Ответы на ключевые вопросы
 
@@ -104,7 +104,7 @@ Civ[galactic]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[galactic]` пересекаются через поселения и MIB; нейрализаторы меняют доступ к следам, а изменение прошлого меняет сеть без отмены фактического участия обществ друг в друге.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[galactic]/Basis[planet,biological,technological]`; устойчивое будущее требует ответственного управления следами и разрушением.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]`; `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; устойчивое будущее требует ответственного управления следами и разрушением.
 
 ## Открытые вопросы
 

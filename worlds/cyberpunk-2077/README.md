@@ -26,7 +26,7 @@ H[alt] -> +D/A[alt]
 +D/O[data,implants] -> ~W + ~H.U
 Civ[night_city] ∈ Civ[earth]
 H[corporation] -> ~Civ[night_city]
-Civ[night_city]/Basis[planet_earth,biological,technological]
+Civ[night_city]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -52,11 +52,11 @@ Civ[night_city]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[night_city]`.** Найт-Сити изначально существует на Земле, поэтому имеет `planet_earth`. Люди и изменённые имплантами тела обосновывают `biological`, а корпоративные сети, Relic, «Соулкиллер», энграммы и цифровая Альт — `technological`.
+- **`Civ[night_city]`.** Найт-Сити изначально существует на Земле, поэтому имеет `planet_earth`. Люди и изменённые имплантами тела обосновывают `biological_earth`, а корпоративные сети, Relic, «Соулкиллер», энграммы и цифровая Альт — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[night_city]/Basis[planet_earth,biological,technological]`
+- `Civ[night_city]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -72,7 +72,7 @@ Civ[night_city]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[night_city]` вложена в `Civ[earth]` и зависит от корпоративной инфраструктуры; энграммы меняют носителей, но разрушение сети не тождественно гибели всех жителей или возникновению `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[night_city]/Basis[planet_earth,biological,technological]`; устойчивое будущее требует различать сохранение данных, Жизнь и носителя `U`, а не приравнивать их.
+**→ Ключевой вопрос 7:** `Civ[night_city]/Basis[planet_earth,biological_earth,technological]`; устойчивое будущее требует различать сохранение данных, Жизнь и носителя `U`, а не приравнивать их.
 
 ## Открытые вопросы
 

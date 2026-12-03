@@ -39,8 +39,8 @@ H[joshua] + A[alphie] -> !W/O[nomad]
 A[alphie] -> A[nirmata][new]
 Civ[western] -> MAY?(!Civ[simulant])
 Civ[new_asia] <> Civ[simulant]
-Civ[western]/Basis[planet_earth,biological,technological]
-Civ[new_asia]/Basis[planet_earth,biological,technological]
+Civ[western]/Basis[planet_earth,biological_earth,technological]
+Civ[new_asia]/Basis[planet_earth,biological_earth,technological]
 Civ[simulant]/Basis[planet_earth,technological]
 ```
 
@@ -67,14 +67,14 @@ Civ[simulant]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[western]`.** Западные государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а робототехника, корабли и орбитальная NOMAD — `technological`; орбитальная система не создаёт `cosmic`.
-- **`Civ[new_asia]`.** Новая Азия имеет исходную среду `planet_earth`. Люди обосновывают `biological`, а симулянты, города и инфраструктура — `technological`; монастыри и почитание Нирматы не создают `field`.
-- **`Civ[simulant]`.** Симулянты возникли в земной технической среде и имеют `planet_earth`. Их носители, поселения и цифровая память обосновывают `technological`; религиозные службы не создают `field` или `biological`.
+- **`Civ[western]`.** Западные государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а робототехника, корабли и орбитальная NOMAD — `technological`; орбитальная система не создаёт `cosmic`.
+- **`Civ[new_asia]`.** Новая Азия имеет исходную среду `planet_earth`. Люди обосновывают `biological_earth`, а симулянты, города и инфраструктура — `technological`; монастыри и почитание Нирматы не создают `field`.
+- **`Civ[simulant]`.** Симулянты возникли в земной технической среде и имеют `planet_earth`. Их носители, поселения и цифровая память обосновывают `technological`; религиозные службы не создают `field` или `biological_earth`.
 
 **Термины онтологии.**
 
-- `Civ[western]/Basis[planet_earth,biological,technological]`
-- `Civ[new_asia]/Basis[planet_earth,biological,technological]`
+- `Civ[western]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`
 - `Civ[simulant]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -91,7 +91,7 @@ Civ[simulant]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[western]`, `Civ[new_asia]` и `Civ[simulant]` различаются отношением к `A` и инфраструктурой; Нирмата и записи Майи поддерживают преемственность без копирования `U`.
 
-**→ Ключевой вопрос 7:** `Civ[western]/Basis[planet_earth,biological,technological]`; `Civ[new_asia]/Basis[planet_earth,biological,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[western]/Basis[planet_earth,biological_earth,technological]`; `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

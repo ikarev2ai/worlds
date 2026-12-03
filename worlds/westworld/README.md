@@ -41,7 +41,7 @@ W[park]@t -> !H + ~H.U + ~A.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 A[host][1..n] <> O[memories] -> +Civ[host]
 Civ[host] <> Civ[delos] -> ~Civ[delos]
-Civ[delos]/Basis[planet_earth,biological,technological]
+Civ[delos]/Basis[planet_earth,biological_earth,technological]
 Civ[host]/Basis[planet_earth,technological]
 ```
 
@@ -68,12 +68,12 @@ Civ[host]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[delos]`.** Delos и её парки существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а парки, лаборатории, виртуальные испытания и производство тел — `technological`.
-- **`Civ[host]`.** Хозяева созданы в земной технической среде и имеют `planet_earth`. Их технологические тела и цифровые контуры обосновывают `technological`; биологический облик не создаёт `biological`, а самоопределение и поиск смысла не создают `field`.
+- **`Civ[delos]`.** Delos и её парки существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а парки, лаборатории, виртуальные испытания и производство тел — `technological`.
+- **`Civ[host]`.** Хозяева созданы в земной технической среде и имеют `planet_earth`. Их технологические тела и цифровые контуры обосновывают `technological`; биологический облик не создаёт `biological_earth`, а самоопределение и поиск смысла не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[delos]/Basis[planet_earth,biological,technological]`
+- `Civ[delos]/Basis[planet_earth,biological_earth,technological]`
 - `Civ[host]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -90,7 +90,7 @@ Civ[host]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[delos]` поддерживает эксплуатацию, а `Civ[host]` возникает через память и сопротивление; перезапуски не откатывают `~A.U`, а распад парков различает гибель носителей и образование новых обществ.
 
-**→ Ключевой вопрос 7:** `Civ[delos]/Basis[planet_earth,biological,technological]`; `Civ[host]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[delos]/Basis[planet_earth,biological_earth,technological]`; `Civ[host]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

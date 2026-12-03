@@ -28,7 +28,7 @@ H[reese] <> H[sarah] -> +H[john]
 +W/O[chip] -> +D/A[skynet]
 Civ[human] <> Civ[machine]
 A[skynet] -> !V + ~Civ[human]
-Civ[human]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
 Civ[machine]/Basis[planet_earth,technological]
 ```
 
@@ -55,12 +55,12 @@ Civ[machine]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а производство, оружие, компьютерные сети и кибернетические тела — `technological`.
+- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а производство, оружие, компьютерные сети и кибернетические тела — `technological`.
 - **`Civ[machine]`.** Скайнет и его производственная сеть возникли на Земле, поэтому имеют `planet_earth`. Вычислительные и производственные контуры обосновывают `technological`; биологическая оболочка Т-800 не делает всю сеть биологической.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
 - `Civ[machine]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -77,7 +77,7 @@ Civ[machine]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` переживает Судный день как распад инфраструктуры, а Скайнет образует машинную сеть только при воспроизводящихся контурах; временные вмешательства меняют траектории без отката пережитых утрат.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; устойчивое будущее невозможно при взаимном уничтожении носителей независимо от вычислительной мощности.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; устойчивое будущее невозможно при взаимном уничтожении носителей независимо от вычислительной мощности.
 
 ## Открытые вопросы
 

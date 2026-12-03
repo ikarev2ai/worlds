@@ -34,9 +34,9 @@ V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[formic]/Basis[planet,biological,technological]
-Civ[pequenino]/Basis[planet_lusitania,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[formic]/Basis[planet,biological_formic,technological_formic]
+Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]
 ```
 
 ## Проверка применимости онтологии
@@ -64,15 +64,15 @@ Civ[pequenino]/Basis[planet_lusitania,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а боевые школы, ансибли, корабли и вычислительные сети Джейн — `technological`; колонизация не создаёт `cosmic`.
-- **`Civ[formic]`.** Формики имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Королевы и биологические формы обосновывают `biological`, а технические конструкции и флот — `technological`.
-- **`Civ[pequenino]`.** Пекениносы изначально живут на Лузитании и имеют `planet_lusitania`. Их биологические стадии обосновывают `biological`, а орудия и постройки — `technological`; ритуалы перехода к древесной форме описывают биологическое воспроизводство, а не `field`.
+- **`Civ[human]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а боевые школы, ансибли, корабли и вычислительные сети Джейн — `technological_earth`; колонизация не создаёт `cosmic`.
+- **`Civ[formic]`.** Формики имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Королевы и биологические формы обосновывают `biological_formic`, а технические конструкции и флот — `technological_formic`.
+- **`Civ[pequenino]`.** Пекениносы изначально живут на Лузитании и имеют `planet_lusitania`. Их биологические стадии обосновывают `biological_pequenino`, а орудия и постройки — `technological_pequenino`; ритуалы перехода к древесной форме описывают биологическое воспроизводство, а не `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[formic]/Basis[planet,biological,technological]`
-- `Civ[pequenino]/Basis[planet_lusitania,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[formic]/Basis[planet,biological_formic,technological_formic]`
+- `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[pequenino]/Basis[planet_lusitania,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[formic]` и `Civ[pequenino]` имеют разные способы преемственности; сохранённая королева и рассказы Эндера позволяют восстановить условия формиков без возвращения уничтоженных `U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[formic]/Basis[planet,biological,technological]`; `Civ[pequenino]/Basis[planet_lusitania,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[formic]/Basis[planet,biological_formic,technological_formic]`; `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -47,9 +47,9 @@ C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
 H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
 Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
 Civ[northern_kingdoms] <> E[elder][1..n]
-Civ[northern_kingdoms]/Basis[planet,biological,technological]
-Civ[nilfgaard]/Basis[planet,biological,technological]
-Civ[elder_races]/Basis[planet,biological,technological]
+Civ[northern_kingdoms]/Basis[planet,biological_witcher,technological]
+Civ[nilfgaard]/Basis[planet,biological_witcher,technological]
+Civ[elder_races]/Basis[planet,biological_witcher,technological]
 (Civ[elder_races]/Basis[planet,field]) = UNKNOWN
 ```
 
@@ -78,15 +78,15 @@ Civ[elder_races]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[northern_kingdoms]`.** Северные королевства существуют на планете без установленного имени, поэтому используется `planet`. Люди и старшие расы обосновывают `biological`, а кузни, замки, оружие и лаборатории — `technological`; храмы и обряды не доказывают `field`.
-- **`Civ[nilfgaard]`.** Нильфгаард имеет общую планетарную среду `planet`. Его народы обосновывают `biological`, а техническая инфраструктура — `technological`; культ Великого Солнца не создаёт `field`.
-- **`Civ[elder_races]`.** Эльфы, краснолюды и низушки имеют исходную среду `planet`. Их биология обосновывает `biological`, а города, оружие и ремёсла — `technological`. Необходимая нематериальная связь не раскрыта, поэтому дополнительная формула с `field` остаётся `UNKNOWN`.
+- **`Civ[northern_kingdoms]`.** Северные королевства существуют на планете без установленного имени, поэтому используется `planet`. Люди и старшие расы обосновывают `biological_witcher`, а кузни, замки, оружие и лаборатории — `technological`; храмы и обряды не доказывают `field`.
+- **`Civ[nilfgaard]`.** Нильфгаард имеет общую планетарную среду `planet`. Его народы обосновывают `biological_witcher`, а техническая инфраструктура — `technological`; культ Великого Солнца не создаёт `field`.
+- **`Civ[elder_races]`.** Эльфы, краснолюды и низушки имеют исходную среду `planet`. Их биология обосновывает `biological_witcher`, а города, оружие и ремёсла — `technological`. Необходимая нематериальная связь не раскрыта, поэтому дополнительная формула с `field` остаётся `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[northern_kingdoms]/Basis[planet,biological,technological]`
-- `Civ[nilfgaard]/Basis[planet,biological,technological]`
-- `Civ[elder_races]/Basis[planet,biological,technological]`
+- `Civ[northern_kingdoms]/Basis[planet,biological_witcher,technological]`
+- `Civ[nilfgaard]/Basis[planet,biological_witcher,technological]`
+- `Civ[elder_races]/Basis[planet,biological_witcher,technological]`
 - `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -103,7 +103,7 @@ Civ[elder_races]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[northern_kingdoms]`, `Civ[nilfgaard]` и общества старших рас сохраняются через войну, торговлю и письменные следы; происхождение или ремесло носителя не определяет принадлежность автоматически.
 
-**→ Ключевой вопрос 7:** `Civ[northern_kingdoms]/Basis[planet,biological,technological]`; `Civ[nilfgaard]/Basis[planet,biological,technological]`; `Civ[elder_races]/Basis[planet,biological,technological]`; `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[northern_kingdoms]/Basis[planet,biological_witcher,technological]`; `Civ[nilfgaard]/Basis[planet,biological_witcher,technological]`; `Civ[elder_races]/Basis[planet,biological_witcher,technological]`; `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

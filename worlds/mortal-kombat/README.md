@@ -47,9 +47,9 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
-Civ[earthrealm]/Basis[planet_earth,biological,technological]
-Civ[outworld]/Basis[biological,technological]
-Civ[netherrealm]/Basis[biological,technological]
+Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]
+Civ[outworld]/Basis[biological_outworld,technological]
+Civ[netherrealm]/Basis[biological_netherrealm,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -79,15 +79,15 @@ Civ[netherrealm]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earthrealm]`.** Земное Царство имеет исходную среду `planet_earth`. Люди и иные народы обосновывают `biological`, а Лин Куэй, оружие и техника — `technological`; практики и операции с душами не доказывают необходимой `field`.
-- **`Civ[outworld]`.** Внешний Мир описан как отдельная область, но не как установленная планета, поэтому планетарная основа не добавляется. Шоканы, таркатаны и эденийцы обосновывают `biological`, а оружие, крепости и артефакты — `technological`.
-- **`Civ[netherrealm]`.** Преисподняя также не получает планетарную основу без описания планеты. Её обитатели обосновывают `biological`, а оружие и артефакты — `technological`; порталы не создают `cosmic`, а культы не доказывают `field`.
+- **`Civ[earthrealm]`.** Земное Царство имеет исходную среду `planet_earth`. Люди и иные народы обосновывают `biological_earth`, а Лин Куэй, оружие и техника — `technological`; практики и операции с душами не доказывают необходимой `field`.
+- **`Civ[outworld]`.** Внешний Мир описан как отдельная область, но не как установленная планета, поэтому планетарная основа не добавляется. Шоканы, таркатаны и эденийцы обосновывают `biological_outworld`, а оружие, крепости и артефакты — `technological`.
+- **`Civ[netherrealm]`.** Преисподняя также не получает планетарную основу без описания планеты. Её обитатели обосновывают `biological_netherrealm`, а оружие и артефакты — `technological`; порталы не создают `cosmic`, а культы не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[earthrealm]/Basis[planet_earth,biological,technological]`
-- `Civ[outworld]/Basis[biological,technological]`
-- `Civ[netherrealm]/Basis[biological,technological]`
+- `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[outworld]/Basis[biological_outworld,technological]`
+- `Civ[netherrealm]/Basis[biological_netherrealm,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -103,7 +103,7 @@ Civ[netherrealm]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earthrealm]`, `Civ[outworld]` и `Civ[netherrealm]` сохраняются через правителей, реликвии и турниры; слияние миров меняет границы сетей, а возрождение воинов не восстанавливает уничтоженные общества или общее `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earthrealm]/Basis[planet_earth,biological,technological]`; `Civ[outworld]/Basis[biological,technological]`; `Civ[netherrealm]/Basis[biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`; `Civ[outworld]/Basis[biological_outworld,technological]`; `Civ[netherrealm]/Basis[biological_netherrealm,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

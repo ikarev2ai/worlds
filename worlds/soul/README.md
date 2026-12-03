@@ -32,7 +32,7 @@ M/E[22]/An[22] -> W/P[earth]/H[new]/An[22] (+H[new].U)
 An[joe] <> W/P[earth]/V[joe] -> H[joe]/An[joe]@t[3] -> ~H[joe].U
 Civ[earth] -> +O[culture,education]
 (Civ[great_before]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological,technological,field]
+Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
 ```
 
 ## Проверка применимости онтологии
@@ -58,13 +58,13 @@ Civ[earth]/Basis[planet_earth,biological,technological,field]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а школа, больница, инструменты и городская инфраструктура — `technological`. Необходимая подготовка и переход душ через Великое Перед при рождении обосновывают `field`.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а школа, больница, инструменты и городская инфраструктура — `technological`. Необходимая подготовка и переход душ через Великое Перед при рождении обосновывают `field`.
 - **Джо и 22.** Вне земных тел они описаны как `E`, связанные с отделимыми `An`; отдельные основы им не присваиваются. Наставничество изменяет их понимание через взаимодействие, а не копирование `U`.
 - **Возможная `Civ[great_before]`.** Наставники и подготовка душ образуют организованный контур, но самовоспроизводящееся общество не установлено, поэтому основы возможной цивилизации не перечисляются.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological,field]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +80,7 @@ Civ[earth]/Basis[planet_earth,biological,technological,field]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` поддерживается семьями, школами и культурой, а статус `Civ[great_before]` не установлен: организованное наставничество ещё не доказывает самовоспроизводящегося общества.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

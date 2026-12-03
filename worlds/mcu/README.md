@@ -42,9 +42,9 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[asgard]/Basis[planet_asgard,biological,technological]
-Civ[kree]/Basis[planet_hala,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]
+Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 ```
 
 ## Проверка применимости онтологии
@@ -74,15 +74,15 @@ Civ[kree]/Basis[planet_hala,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и изменённые существа обосновывают `biological`, а ИИ, корабли и техника — `technological`; экспедиции и мистические искусства не добавляют `cosmic` или `field` всей сети.
-- **`Civ[asgard]`.** Асгард является исходной средой асгардской сети, поэтому используется `planet_asgard`. Асгардианцы обосновывают `biological`, а Биврёст, корабли и техника — `technological`; обряды и представления о Вальхалле не создают `field`.
-- **`Civ[kree]`.** Хала является исходной планетой Кри, поэтому присваивается `planet_hala`. Кри обосновывают `biological`, а военная и техническая инфраструктура — `technological`; межзвёздный масштаб не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и изменённые существа обосновывают `biological_earth`, а ИИ, корабли и техника — `technological_earth`; экспедиции и мистические искусства не добавляют `cosmic` или `field` всей сети.
+- **`Civ[asgard]`.** Асгард является исходной средой асгардской сети, поэтому используется `planet_asgard`. Асгардианцы обосновывают `biological_asgard`, а Биврёст, корабли и техника — `technological_asgard`; обряды и представления о Вальхалле не создают `field`.
+- **`Civ[kree]`.** Хала является исходной планетой Кри, поэтому присваивается `planet_hala`. Кри обосновывают `biological_kree`, а военная и техническая инфраструктура — `technological_kree`; межзвёздный масштаб не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[asgard]/Basis[planet_asgard,biological,technological]`
-- `Civ[kree]/Basis[planet_hala,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`
+- `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`
 
 ## Ответы на ключевые вопросы
 
@@ -98,7 +98,7 @@ Civ[kree]/Basis[planet_hala,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[asgard]`, `Civ[kree]` и другие общества сохраняют разные сети через артефакты и институты; щелчок вызывает массовый `!V` и `~Civ`, но не единое уничтожение всех цивилизаций.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[asgard]/Basis[planet_asgard,biological,technological]`; `Civ[kree]/Basis[planet_hala,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`; `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

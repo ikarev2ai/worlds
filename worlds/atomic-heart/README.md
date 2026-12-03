@@ -31,7 +31,7 @@ A[charles] <> H[p3][messages] -> MATCH?(H[p3]) = UNKNOWN
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
 H[sechenov] -> +D[collective] -> ~Civ[soviet]
-Civ[soviet]/Basis[planet_earth,biological,technological]
+Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -58,11 +58,11 @@ Civ[soviet]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[soviet]`.** Предприятие 3826 и его люди изначально существуют на Земле, поэтому сеть имеет `planet_earth`. Люди обосновывают `biological`, а роботы, полимерные интерфейсы, перчатка ХРАЗ и «Коллектив» — `technological`. Видения Лимба не доказывают необходимой нематериальной среды для `field`.
+- **`Civ[soviet]`.** Предприятие 3826 и его люди изначально существуют на Земле, поэтому сеть имеет `planet_earth`. Люди обосновывают `biological_earth`, а роботы, полимерные интерфейсы, перчатка ХРАЗ и «Коллектив» — `technological`. Видения Лимба не доказывают необходимой нематериальной среды для `field`.
 
 **Термины онтологии.**
 
-- `Civ[soviet]/Basis[planet_earth,biological,technological]`
+- `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -78,7 +78,7 @@ Civ[soviet]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[soviet]` зависит от общей сети и робототехники; сбой или смена управления меняет цивилизацию, но не доказывает ни её полного исчезновения, ни возникновения коллективного `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[soviet]/Basis[planet_earth,biological,technological]`; централизованная автоматизация расширяет возможности, но без сохранения автономии носителей ведёт к разрушительной зависимости.
+**→ Ключевой вопрос 7:** `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`; централизованная автоматизация расширяет возможности, но без сохранения автономии носителей ведёт к разрушительной зависимости.
 
 ## Открытые вопросы
 

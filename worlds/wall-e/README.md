@@ -31,8 +31,8 @@ D/O[AUTO] + D/O[A113] -> ~W[axiom]
 H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + +W/V
 W/O[plant] -> ~Civ[axiom]
 (Civ[axiom] <> W/P[earth]) -> MAY?(+Civ[earth][returned])
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[axiom]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -58,13 +58,13 @@ Civ[axiom]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а роботы-уборщики, зонды и корабли — `technological`; массовый отлёт и глобальная программа уборки не создают дополнительных основ.
-- **`Civ[axiom]`.** Пассажиры и их новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Люди обосновывают `biological`, а корабль, кресла, экраны, AUTO и роботы — `technological`; искусственная среда корабля не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а роботы-уборщики, зонды и корабли — `technological`; массовый отлёт и глобальная программа уборки не создают дополнительных основ.
+- **`Civ[axiom]`.** Пассажиры и их новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Люди обосновывают `biological_earth`, а корабль, кресла, экраны, AUTO и роботы — `technological`; искусственная среда корабля не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[axiom]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +80,7 @@ Civ[axiom]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Прежняя `Civ[earth]` прерывает самовоспроизводство, а `Civ[axiom]` сохраняется через автоматическую инфраструктуру; возвращение меняет сеть без автоматического образования отдельной цивилизации роботов.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[axiom]/Basis[planet_earth,biological,technological]`; будущее требует восстановления Жизни и активного участия носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`; будущее требует восстановления Жизни и активного участия носителей.
 
 ## Открытые вопросы
 

@@ -41,7 +41,7 @@ H[dredd] -> !A[abc]
 REVERSIBLE?(W/H[dredd].U@t[1],W/H[dredd].U@t[0]) = FALSE
 H[rico] -> ~Civ[mega_city_one]
 W/O[justice_system] -> ~Civ[mega_city_one]
-Civ[mega_city_one]/Basis[planet_earth,biological,technological]
+Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -67,11 +67,11 @@ Civ[mega_city_one]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[mega_city_one]`.** Мега-Сити Один существует на Земле, поэтому имеет `planet_earth`. Жители, судьи и клоны обосновывают `biological`, а городская инфраструктура, Lawgiver, робот ABC и генетические лаборатории — `technological`; идеология закона не создаёт `field`.
+- **`Civ[mega_city_one]`.** Мега-Сити Один существует на Земле, поэтому имеет `planet_earth`. Жители, судьи и клоны обосновывают `biological_earth`, а городская инфраструктура, Lawgiver, робот ABC и генетические лаборатории — `technological`; идеология закона не создаёт `field`.
 
 **Термины онтологии.**
 
-- `Civ[mega_city_one]/Basis[planet_earth,biological,technological]`
+- `Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -87,7 +87,7 @@ Civ[mega_city_one]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[mega_city_one]` воспроизводится через правосудие и производство; проект Янус направлен на смену носителей и контроль преемственности, а не только на смену правителя.
 
-**→ Ключевой вопрос 7:** `Civ[mega_city_one]/Basis[planet_earth,biological,technological]`; клонирование и автоматизация не гарантируют устойчивости, если право воспроизводится через уничтожение автономии носителей.
+**→ Ключевой вопрос 7:** `Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]`; клонирование и автоматизация не гарантируют устойчивости, если право воспроизводится через уничтожение автономии носителей.
 
 ## Открытые вопросы
 

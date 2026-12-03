@@ -43,8 +43,8 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]
 ```
 
 ## Проверка применимости онтологии
@@ -73,13 +73,13 @@ Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и UAC, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а робототехника, VEGA, марсианские комплексы и порталы — `technological`; инфраструктура за пределами Земли не создаёт `cosmic`.
-- **`Civ[argent_d_nur]`.** Аргент Д’Нур является исходной средой народа, поэтому используется `planet_argent_d_nur`. Его биологические жители обосновывают `biological`, а оружие, крепости, Тетер и использование энергии Стихий — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и UAC, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а робототехника, VEGA, марсианские комплексы и порталы — `technological_earth`; инфраструктура за пределами Земли не создаёт `cosmic`.
+- **`Civ[argent_d_nur]`.** Аргент Д’Нур является исходной средой народа, поэтому используется `planet_argent_d_nur`. Его биологические жители обосновывают `biological_argent_d_nur`, а оружие, крепости, Тетер и использование энергии Стихий — `technological_argent_d_nur`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`
 
 ## Ответы на ключевые вопросы
 
@@ -95,7 +95,7 @@ Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[argent_d_nur]` и адские сети связаны энергией и войной; массовое `!V` может разрушить `Civ`, но восстановление отдельной формы не откатывает эту утрату.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

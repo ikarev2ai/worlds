@@ -26,8 +26,9 @@ H[crew] <> W/P[regis3][condor,traces,dead,city] -> ~H.U
 H[crew]@W/P[regis3] -> H[crew]@W/P[earth]
 !Civ[regis] -> +W/O[dead_city]
 (Civ[swarm]) = FALSE
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[regis]/Basis[planet_regis,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]
+W/P[regis3]/Basis[planet_regis,technological_swarm]
 ```
 
 ## Проверка применимости онтологии
@@ -53,14 +54,15 @@ Civ[regis]/Basis[planet_regis,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной планетой людей и экипажей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а звёздные крейсеры, оружие и приборы — `technological`; экспедиция к Регису не создаёт `cosmic`.
-- **`Civ[regis]`.** Регис является исходной планетой прежнего общества, поэтому присваивается `planet_regis`. Мёртвый город свидетельствует о биологических носителях и обосновывает `biological`, а техническая инфраструктура — `technological`.
-- **Механический рой.** Рой состоит из искусственных форм, но `Civ[swarm]` прямо отклоняется: координация и воспроизводство не заменяют общих социальных следов. Основы несуществующей цивилизации не перечисляются.
+- **`Civ[earth]`.** Земля является исходной планетой людей и экипажей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а звёздные крейсеры, оружие и приборы — `technological_earth`; экспедиция к Регису не создаёт `cosmic`.
+- **`Civ[regis]`.** Регис является исходной планетой прежнего общества, поэтому присваивается `planet_regis`. Мёртвый город свидетельствует о биологических носителях и обосновывает `biological_regis`, а техническая инфраструктура — `technological_regis`.
+- **Механический рой.** Некроэволюция создала на Регисе III самостоятельную техническую среду, отличную как от земных крейсеров, так и от инфраструктуры мёртвого города. Поэтому планетарный контур роя имеет `planet_regis` и `technological_swarm`. При этом `Civ[swarm]` прямо отклоняется: координация и воспроизводство не заменяют общих социальных следов.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[regis]/Basis[planet_regis,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]`
+- `W/P[regis3]/Basis[planet_regis,technological_swarm]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +78,7 @@ Civ[regis]/Basis[planet_regis,biological,technological]
 
 **→ Ключевой вопрос 6:** Мёртвый город является следом `Civ[regis]`, а экспедиция представляет `Civ[earth]`; механический рой не классифицируется как `Civ[swarm]` без накопления общих социальных следов.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[regis]/Basis[planet_regis,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]`; `W/P[regis3]/Basis[planet_regis,technological_swarm]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

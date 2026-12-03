@@ -33,8 +33,8 @@ H[ranger] <> A[dominator][combat,research,messages] -> ~H.U + ~A.U
 C(A[dominator]) -> ~W/P[x] + !V
 Civ[coalition] = {Civ[1..5],τ[1..m]}
 Civ[coalition] <> Civ[dominator][1..3]
-Civ[coalition]/Basis[planet,biological,technological]
-Civ[dominator]/Basis[technological,cosmic]
+Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]
+Civ[dominator]/Basis[technological_dominator,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -60,13 +60,13 @@ Civ[dominator]/Basis[technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[coalition]`.** Коалиция объединяет пять рас с разных исходных планет, поэтому используется `planet`. Биологические расы обосновывают `biological`, а станции, рынки, корабли и дипломатические институты — `technological`; торговля между системами не создаёт `cosmic`.
-- **`Civ[dominator]`.** Доминаторы воспроизводятся как машинные сети в открытой космической среде, поэтому имеют `cosmic`. Машинные `A`, флоты и планетарные центры обосновывают `technological`; биология их создателей не переносится автоматически.
+- **`Civ[coalition]`.** Коалиция объединяет пять рас с разных исходных планет, поэтому используется `planet`. Биологические расы обосновывают `biological_coalition`, а станции, рынки, корабли и дипломатические институты — `technological_coalition`; торговля между системами не создаёт `cosmic`.
+- **`Civ[dominator]`.** Доминаторы воспроизводятся как машинные сети в открытой космической среде, поэтому имеют `cosmic`. Машинные `A`, флоты и планетарные центры обосновывают `technological_dominator`; биология их создателей не переносится автоматически.
 
 **Термины онтологии.**
 
-- `Civ[coalition]/Basis[planet,biological,technological]`
-- `Civ[dominator]/Basis[technological,cosmic]`
+- `Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]`
+- `Civ[dominator]/Basis[technological_dominator,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +82,7 @@ Civ[dominator]/Basis[technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[coalition]` объединяет пять биологических цивилизаций, а доминаторы образуют разные машинные сети; общее машинное происхождение не создаёт ни единой цивилизации, ни общего `U`.
 
-**→ Ключевой вопрос 7:** `Civ[coalition]/Basis[planet,biological,technological]`; `Civ[dominator]/Basis[technological,cosmic]`; мир требует изменения контуров взаимного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]`; `Civ[dominator]/Basis[technological_dominator,cosmic]`; мир требует изменения контуров взаимного уничтожения.
 
 ## Открытые вопросы
 

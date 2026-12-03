@@ -39,7 +39,7 @@ C(H[coin]) -> +D/O[propaganda] -> !V
 H[katniss] -> !H[coin] -> MAY?(H -> +S(M)[new,games]) = FALSE
 W/O[hunger_games] -> ~Civ[panem]
 Civ[district_13] <> Civ[panem] -> ~Civ[panem]
-Civ[panem]/Basis[planet_earth,biological,technological]
+Civ[panem]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -67,11 +67,11 @@ Civ[panem]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[panem]`.** Панем существует на Земле и имеет `planet_earth`. Люди Капитолия и дистриктов обосновывают `biological`, а управляемые арены, силовые поля, поезда и трансляции — `technological`; политические ритуалы и медийные символы не создают `field`.
+- **`Civ[panem]`.** Панем существует на Земле и имеет `planet_earth`. Люди Капитолия и дистриктов обосновывают `biological_earth`, а управляемые арены, силовые поля, поезда и трансляции — `technological`; политические ритуалы и медийные символы не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[panem]/Basis[planet_earth,biological,technological]`
+- `Civ[panem]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -87,7 +87,7 @@ Civ[panem]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[panem]` объединяет Капитолий и дистрикты принуждением, а Дистрикт 13 сохраняет отдельную сеть; восстание меняет преемственность, но смена правителя сама по себе не создаёт устойчивого общества.
 
-**→ Ключевой вопрос 7:** `Civ[panem]/Basis[planet_earth,biological,technological]`; повторяемое зрелище поддерживает власть, но будущее требует прекращения уничтожения носителей, а не более эффективного управления Играми.
+**→ Ключевой вопрос 7:** `Civ[panem]/Basis[planet_earth,biological_earth,technological]`; повторяемое зрелище поддерживает власть, но будущее требует прекращения уничтожения носителей, а не более эффективного управления Играми.
 
 ## Открытые вопросы
 

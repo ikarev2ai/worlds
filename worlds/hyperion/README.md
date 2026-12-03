@@ -72,12 +72,12 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[planet_earth,biological,technological]
-Civ[technocore]/Basis[planet_earth,technological]
-Civ[ouster]/Basis[planet_earth,biological,technological,cosmic]
-Civ[amoiete]/Basis[planet_earth,biological,technological]
-Civ[aenean]/Basis[planet_earth,biological,technological,field]
-Civ[cinder]/Basis[biological,technological,cosmic]
+Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]
+Civ[technocore]/Basis[planet_earth,technological_technocore]
+Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]
+Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]
+Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]
+Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -107,21 +107,21 @@ Civ[cinder]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[hegemony]`.** Человеческая сеть происходит с Земли и сохраняет `planet_earth` при расселении по мирам. Люди обосновывают `biological`, а флот и дальнобои — `technological`; использование Связующей Пустоты как инфраструктуры не создаёт `field`.
-- **`Civ[technocore]`.** Техноядро возникло в земной вычислительной среде и имеет `planet_earth`. Цифровые `A` и сеть дальнобоев обосновывают `technological`; эксплуатация Пустоты для переходов и вычислений не создаёт `field`.
-- **`Civ[ouster]`.** Аустеры происходят с Земли, но формируются как сообщество открытого космоса, поэтому сочетают `planet_earth` и `cosmic`. Их биологическая адаптация и наследуемые крылья обосновывают `biological`, а корабли и орбитальные поселения — `technological`.
-- **`Civ[amoiete]`.** Спектральная Спираль имеет земное происхождение участников, поэтому сохраняет `planet_earth`. Биологические колонисты обосновывают `biological`, а цифровые `A` и техника — `technological`; искусственные космические поселения не создают `cosmic`, а наследие Энеи без необходимой нематериальной связи не добавляет `field`.
-- **`Civ[aenean]`.** Энейская общность происходит из человеческих планетарных обществ с исходной Землёй, поэтому имеет `planet_earth`. Люди обосновывают `biological`, а нанотехнологический след причастия — `technological`; Связующая Пустота непосредственно формирует их общность и развитие, обосновывая `field`.
-- **`Civ[cinder]`.** Мир внутри красного гиганта является естественной космической средой обитателей, поэтому присваивается `cosmic`. Живая сеть обосновывает `biological`, а harvester и гравитационный язык — `technological`.
+- **`Civ[hegemony]`.** Человеческая сеть происходит с Земли и сохраняет `planet_earth` при расселении по мирам. Люди обосновывают `biological_earth`, а флот и дальнобои — `technological_hegemony`; использование Связующей Пустоты как инфраструктуры не создаёт `field`.
+- **`Civ[technocore]`.** Техноядро возникло в земной вычислительной среде и имеет `planet_earth`. Цифровые `A` и сеть дальнобоев обосновывают `technological_technocore`; эксплуатация Пустоты для переходов и вычислений не создаёт `field`.
+- **`Civ[ouster]`.** Аустеры происходят с Земли, но формируются как сообщество открытого космоса, поэтому сочетают `planet_earth` и `cosmic`. Их биологическая адаптация и наследуемые крылья обосновывают `biological_ouster`, а корабли и орбитальные поселения — `technological_ouster`.
+- **`Civ[amoiete]`.** Спектральная Спираль имеет земное происхождение участников, поэтому сохраняет `planet_earth`. Биологические колонисты обосновывают `biological_earth`, а цифровые `A` и техника — `technological_amoiete`; искусственные космические поселения не создают `cosmic`, а наследие Энеи без необходимой нематериальной связи не добавляет `field`.
+- **`Civ[aenean]`.** Энейская общность происходит из человеческих планетарных обществ с исходной Землёй, поэтому имеет `planet_earth`. Люди обосновывают `biological_earth`, а нанотехнологический след причастия — `technological_aenean`; Связующая Пустота непосредственно формирует их общность и развитие, обосновывая `field`.
+- **`Civ[cinder]`.** Мир внутри красного гиганта является естественной космической средой обитателей, поэтому присваивается `cosmic`. Живая сеть обосновывает `biological_cinder`, а harvester и гравитационный язык — `technological_cinder`.
 
 **Термины онтологии.**
 
-- `Civ[hegemony]/Basis[planet_earth,biological,technological]`
-- `Civ[technocore]/Basis[planet_earth,technological]`
-- `Civ[ouster]/Basis[planet_earth,biological,technological,cosmic]`
-- `Civ[amoiete]/Basis[planet_earth,biological,technological]`
-- `Civ[aenean]/Basis[planet_earth,biological,technological,field]`
-- `Civ[cinder]/Basis[biological,technological,cosmic]`
+- `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`
+- `Civ[technocore]/Basis[planet_earth,technological_technocore]`
+- `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`
+- `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`
+- `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`
+- `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -137,7 +137,7 @@ Civ[cinder]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** поздние цивилизации продолжают преемственность разными способами: Спираль Амоа сохраняет культурные следы, Аустеры передают биологические адаптации, а наследие Энеи предлагает добровольные практики без `Civ.U`. Общее происхождение не делает эти общества одной `Civ`.
 
-**→ Ключевой вопрос 7:** `Civ[hegemony]/Basis[planet_earth,biological,technological]`; `Civ[technocore]/Basis[planet_earth,technological]`; `Civ[ouster]/Basis[planet_earth,biological,technological,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological,technological]`; `Civ[aenean]/Basis[planet_earth,biological,technological,field]`; `Civ[cinder]/Basis[biological,technological,cosmic]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`; `Civ[technocore]/Basis[planet_earth,technological_technocore]`; `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`; `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`; `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

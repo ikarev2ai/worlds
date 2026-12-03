@@ -36,8 +36,8 @@ H <> M/Uni[mini][i] -> ((!H) = FALSE OR ~W/Uni[main])
 M/Uni[mini][i] -> +W/Uni[main][mass]
 Civ[earth] <> Civ[trisolaris]
 +W/O[coordinates] -> !Civ[1]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]
 ```
 
 ## Проверка применимости онтологии
@@ -62,13 +62,13 @@ Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной планетой людей и земной Жизни, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а софоны, флот, системы сдерживания и мини-вселенные — `technological`; космические поселения не создают `cosmic`.
-- **`Civ[trisolaris]`.** Трисолярис является исходной планетой трисоляриан, поэтому присваивается `planet_trisolaris`. Их биология обосновывает `biological`, а софоны и флот — `technological`; межзвёздные операции и открытая передача мыслей не создают `cosmic` или `field`.
+- **`Civ[earth]`.** Земля является исходной планетой людей и земной Жизни, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а софоны, флот, системы сдерживания и мини-вселенные — `technological_earth`; космические поселения не создают `cosmic`.
+- **`Civ[trisolaris]`.** Трисолярис является исходной планетой трисоляриан, поэтому присваивается `planet_trisolaris`. Их биология обосновывает `biological_trisolaris`, а софоны и флот — `technological_trisolaris`; межзвёздные операции и открытая передача мыслей не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[trisolaris]` и космические общества воспроизводятся в условиях «тёмного леса»; координатный сигнал способен уничтожить сеть без прямого доступа к чужому `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]`; развитие без доверия ведёт к взаимному уничтожению, а мини-вселенные не гарантируют преемственности большой Вселенной.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`; развитие без доверия ведёт к взаимному уничтожению, а мини-вселенные не гарантируют преемственности большой Вселенной.
 
 ## Открытые вопросы
 

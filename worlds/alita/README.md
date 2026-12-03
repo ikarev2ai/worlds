@@ -30,8 +30,8 @@ C(H[nova]) -> (D/O + W/O[zalem]) <> H -> ~H
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[zalem] <> Civ[iron_city]
 H[corporation] -> ~Civ[iron_city]
-Civ[zalem]/Basis[planet_earth,biological,technological]
-Civ[iron_city]/Basis[planet_earth,biological,technological]
+Civ[zalem]/Basis[planet_earth,biological_earth,technological]
+Civ[iron_city]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -57,13 +57,13 @@ Civ[iron_city]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[zalem]`.** Исходной средой жителей является Земля, что обосновывает `planet_earth`. Люди сохраняют `biological`, а парящий город, импланты и управление Нова — `technological`; космическое прошлое войны не создаёт отдельной основы.
-- **`Civ[iron_city]`.** Город возник и существует на Земле, поэтому имеет `planet_earth`. Биологические мозги и органы жителей обосновывают `biological`, а клиника Идо, мотобол и производство тел — `technological`.
+- **`Civ[zalem]`.** Исходной средой жителей является Земля, что обосновывает `planet_earth`. Люди сохраняют `biological_earth`, а парящий город, импланты и управление Нова — `technological`; космическое прошлое войны не создаёт отдельной основы.
+- **`Civ[iron_city]`.** Город возник и существует на Земле, поэтому имеет `planet_earth`. Биологические мозги и органы жителей обосновывают `biological_earth`, а клиника Идо, мотобол и производство тел — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[zalem]/Basis[planet_earth,biological,technological]`
-- `Civ[iron_city]/Basis[planet_earth,biological,technological]`
+- `Civ[zalem]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[iron_city]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +79,7 @@ Civ[iron_city]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[zalem]` и `Civ[iron_city]` показывают вложенность и зависимость городских сетей; смена носителей и утрата памяти разрывают преемственность без обязательного исчезновения всех объектов.
 
-**→ Ключевой вопрос 7:** `Civ[zalem]/Basis[planet_earth,biological,technological]`; `Civ[iron_city]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[zalem]/Basis[planet_earth,biological_earth,technological]`; `Civ[iron_city]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

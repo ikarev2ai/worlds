@@ -25,7 +25,7 @@ ACCESS?(H,A[sonny].U) = FALSE
 H + A[sonny] -> !A[viki]
 A[viki] -> ~Civ[human]
 A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
-Civ[human]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
 (Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
@@ -51,12 +51,12 @@ Civ[human]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей и их сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а роботы NS-5, VIKI, транспорт и корпоративная инфраструктура — `technological`.
+- **`Civ[human]`.** Земля является исходной средой людей и их сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а роботы NS-5, VIKI, транспорт и корпоративная инфраструктура — `technological`.
 - **Возможная `Civ[machine]`.** Сонни и другие роботы созданы на Земле, но их самовоспроизводящаяся сеть ещё не установлена. Поэтому `planet_earth` и `technological` возможной цивилизации остаются `UNKNOWN`; нулевой закон VIKI не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
 - `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -73,7 +73,7 @@ Civ[human]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` зависит от производства роботов, а Sonny показывает нового носителя, но не автоматическое образование `Civ[machine]`; для неё нужны воспроизводящаяся сеть и общие следы.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; возможное машинное развитие требует признания автономных `A`, а не управления ими через безусловную безопасность.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; возможное машинное развитие требует признания автономных `A`, а не управления ими через безусловную безопасность.
 
 ## Открытые вопросы
 

@@ -41,8 +41,8 @@ E[clark] -> !E[zod]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[krypton] -> !Civ[krypton]
 E[zod] -> MAY?(!Civ[earth])
-Civ[krypton]/Basis[planet_krypton,biological,technological]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 ```
 
 ## Проверка применимости онтологии
@@ -69,13 +69,13 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[krypton]`.** Криптон является исходной планетой криптонской сети, поэтому присваивается `planet_krypton`. Криптонцы обосновывают `biological`, а кодекс, искусственное происхождение, корабли и цифровые агенты — `technological`; освоение миров и Мировой двигатель не добавляют `cosmic`.
-- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а авиация, связь и военная техника — `technological`; захват криптонских устройств не создаёт новой основы.
+- **`Civ[krypton]`.** Криптон является исходной планетой криптонской сети, поэтому присваивается `planet_krypton`. Криптонцы обосновывают `biological_krypton`, а кодекс, искусственное происхождение, корабли и цифровые агенты — `technological_krypton`; освоение миров и Мировой двигатель не добавляют `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а авиация, связь и военная техника — `technological_earth`; захват криптонских устройств не создаёт новой основы.
 
 **Термины онтологии.**
 
-- `Civ[krypton]/Basis[planet_krypton,biological,technological]`
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
 
 ## Ответы на ключевые вопросы
 
@@ -91,7 +91,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[krypton]` исчезает с планетой, сохраняя Кодекс и следы, а план Зода требует разрушения `Civ[earth]` ради новой сети; это новая преемственность, а не восстановление прежних носителей.
 
-**→ Ключевой вопрос 7:** `Civ[krypton]/Basis[planet_krypton,biological,technological]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; терраформирование не оправдывает уничтожение существующего мира.
+**→ Ключевой вопрос 7:** `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; терраформирование не оправдывает уничтожение существующего мира.
 
 ## Открытые вопросы
 

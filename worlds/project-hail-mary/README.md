@@ -32,10 +32,10 @@ MAY?(!H[grace])
 H[grace] <> E[rocky]
 (!Civ[earth]) = FALSE
 (!Civ[erid]) = FALSE
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[erid]/Basis[planet_erid,biological,technological]
-W/V[astrophage]/Basis[biological,cosmic]
-W/V[taumoeba]/Basis[biological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]
+W/V[astrophage]/Basis[biological_astrophage,cosmic]
+W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -61,16 +61,16 @@ W/V[taumoeba]/Basis[biological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и экосистем, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а научные институты, «Аве Мария» и зонды — `technological`; экспедиция к Тау Кита не создаёт `cosmic` у человечества.
-- **`Civ[erid]`.** Эрид является исходной планетой эридиан, поэтому присваивается `planet_erid`. Их биология обосновывает `biological`, а материалы, инженерные школы и корабль — `technological`; полёт к Тау Кита не добавляет `cosmic`.
-- **Астрофаг и таумёба.** Их естественной средой является космос без обязательной привязки к планете, поэтому обе формы Жизни имеют `cosmic`. Биологические процессы астрофага и таумёбы обосновывают также `biological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и экосистем, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а научные институты, «Аве Мария» и зонды — `technological_earth`; экспедиция к Тау Кита не создаёт `cosmic` у человечества.
+- **`Civ[erid]`.** Эрид является исходной планетой эридиан, поэтому присваивается `planet_erid`. Их биология обосновывает `biological_erid`, а материалы, инженерные школы и корабль — `technological_erid`; полёт к Тау Кита не добавляет `cosmic`.
+- **Астрофаг и таумёба.** Их естественной средой является космос без обязательной привязки к планете, поэтому обе формы Жизни имеют `cosmic`. Биологические процессы астрофага и таумёбы обосновывают также `biological_astrophage`, `biological_taumoeba`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[erid]/Basis[planet_erid,biological,technological]`
-- `W/V[astrophage]/Basis[biological,cosmic]`
-- `W/V[taumoeba]/Basis[biological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`
+- `W/V[astrophage]/Basis[biological_astrophage,cosmic]`
+- `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ W/V[taumoeba]/Basis[biological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[erid]` сохраняются через разные языки и институты; совместная работа создаёт общие следы и спасает условия обеих сетей без слияния пониманий.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[erid]/Basis[planet_erid,biological,technological]`; `W/V[astrophage]/Basis[biological,cosmic]`; `W/V[taumoeba]/Basis[biological,cosmic]`; будущее возникает из научного сотрудничества разных биологических форм, а не из замены одной другой.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`; `W/V[astrophage]/Basis[biological_astrophage,cosmic]`; `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`; будущее возникает из научного сотрудничества разных биологических форм, а не из замены одной другой.
 
 ## Открытые вопросы
 

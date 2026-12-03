@@ -34,7 +34,7 @@ G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V
 H[hero] -> ~M + ~H
 W/O[barrier] -> +Civ[colony]
 Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
-Civ[myrtana]/Basis[planet,biological,technological]
+Civ[myrtana]/Basis[planet,biological_gothic,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -60,11 +60,11 @@ Civ[myrtana]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[myrtana]`.** Миртана существует на планете без установленного в описании имени, поэтому используется `planet`. Люди и орки обосновывают `biological`, а кузни, оружие, руны и городская инфраструктура — `technological`; культы и магические практики не доказывают `field`.
+- **`Civ[myrtana]`.** Миртана существует на планете без установленного в описании имени, поэтому используется `planet`. Люди и орки обосновывают `biological_gothic`, а кузни, оружие, руны и городская инфраструктура — `technological`; культы и магические практики не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[myrtana]/Basis[planet,biological,technological]`
+- `Civ[myrtana]/Basis[planet,biological_gothic,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +80,7 @@ Civ[myrtana]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[myrtana]`, колония под Барьером и оркские общества воспроизводятся через разные институты; победа героя меняет условия, но не гарантирует сохранения прежних сетей.
 
-**→ Ключевой вопрос 7:** `Civ[myrtana]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[myrtana]/Basis[planet,biological_gothic,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

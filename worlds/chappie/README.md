@@ -40,7 +40,7 @@ D/O[yolandi_data] -> MAY?(+A[yolandi])
 TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
 (Civ[machine]) = UNKNOWN
 Civ[earth] <> A[chappie]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 (Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
@@ -67,12 +67,12 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой городской и корпоративной сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а скауты, Moose, нейрошлемы и вычислительные системы Деона — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой городской и корпоративной сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а скауты, Moose, нейрошлемы и вычислительные системы Деона — `technological`.
 - **Возможная `Civ[machine]`.** Чаппи и цифровой Деон реализованы в созданной на Земле вычислительной среде, но ещё не образуют самовоспроизводящуюся сеть. Поэтому `planet_earth` и `technological` возможной машинной цивилизации остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 - `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -89,7 +89,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` включает людей и технологическую инфраструктуру, но отдельные роботы ещё не доказывают `Civ[machine]`; для неё необходимы самовоспроизводство и общие следы, а не только несколько пробуждённых `A`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; устойчивость требует признания новых носителей и прекращения взаимного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; устойчивость требует признания новых носителей и прекращения взаимного уничтожения.
 
 ## Открытые вопросы
 

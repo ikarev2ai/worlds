@@ -46,8 +46,8 @@ H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
 Civ[future] <> Civ[present]
 W/O[algorithm] -> MAY?(!Civ[present])
-Civ[present]/Basis[planet_earth,biological,technological]
-Civ[future]/Basis[planet_earth,biological,technological]
+Civ[present]/Basis[planet_earth,biological_earth,technological]
+Civ[future]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -74,13 +74,13 @@ Civ[future]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[present]`.** Современная сеть существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а турникеты, защитные костюмы, капсулы и военная логистика — `technological`.
-- **`Civ[future]`.** Будущее человечество сохраняет исходную основу `planet_earth`. Люди обосновывают `biological`, а Алгоритм и средства обратной причинности — `technological`.
+- **`Civ[present]`.** Современная сеть существует на Земле и имеет `planet_earth`. Люди обосновывают `biological_earth`, а турникеты, защитные костюмы, капсулы и военная логистика — `technological`.
+- **`Civ[future]`.** Будущее человечество сохраняет исходную основу `planet_earth`. Люди обосновывают `biological_earth`, а Алгоритм и средства обратной причинности — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[present]/Basis[planet_earth,biological,technological]`
-- `Civ[future]/Basis[planet_earth,biological,technological]`
+- `Civ[present]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[future]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -96,7 +96,7 @@ Civ[future]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[present]` и `Civ[future]` связаны инверсированными объектами и скрытыми операциями; общая причинность не доказывает тождества цивилизаций на разных участках `W@t` или их общего понимания.
 
-**→ Ключевой вопрос 7:** `Civ[present]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; инверсия расширяет технические возможности, но Алгоритм делает будущее разрушительным без запрета массового `!Civ`.
+**→ Ключевой вопрос 7:** `Civ[present]/Basis[planet_earth,biological_earth,technological]`; `Civ[future]/Basis[planet_earth,biological_earth,technological]`; инверсия расширяет технические возможности, но Алгоритм делает будущее разрушительным без запрета массового `!Civ`.
 
 ## Открытые вопросы
 

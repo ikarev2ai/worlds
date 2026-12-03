@@ -34,7 +34,7 @@ A[sobornost][network,<>]
 C(A[sobornost])
 A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
 Civ[oubliette] <> D/O[privacy,memory]
-Civ[oubliette]/Basis[planet_mars,biological,technological]
+Civ[oubliette]/Basis[planet_mars,biological_earth,technological]
 Civ[sobornost]/Basis[planet_earth,technological]
 ```
 
@@ -62,12 +62,12 @@ Civ[sobornost]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[oubliette]`.** Ублиетт является марсианской сетью и имеет `planet_mars`. Биологические тела жителей обосновывают `biological`, а цифровая память, протоколы приватности и инфраструктура города — `technological`; связь с орбитой не создаёт `cosmic`.
+- **`Civ[oubliette]`.** Ублиетт является марсианской сетью и имеет `planet_mars`. Биологические тела жителей обосновывают `biological_earth`, а цифровая память, протоколы приватности и инфраструктура города — `technological`; связь с орбитой не создаёт `cosmic`.
 - **`Civ[sobornost]`.** Соборность происходит из земной цифровой среды и сохраняет `planet_earth`. Гоголы и вычислительные институты обосновывают `technological`; межпланетные операции и Тюрьма Дилеммы не создают `cosmic`, а общие данные и копирование носителей не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[oubliette]/Basis[planet_mars,biological,technological]`
+- `Civ[oubliette]/Basis[planet_mars,biological_earth,technological]`
 - `Civ[sobornost]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -84,7 +84,7 @@ Civ[sobornost]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[oubliette]` воспроизводится через протоколы памяти, а `Civ[sobornost]` — через гоголов; множественные `A` не доказывают `N → 1` или общего понимания, а сети имеют разную преемственность.
 
-**→ Ключевой вопрос 7:** `Civ[oubliette]/Basis[planet_mars,biological,technological]`; `Civ[sobornost]/Basis[planet_earth,technological]`; будущее зависит от приватности и автономии, а не от числа копий.
+**→ Ключевой вопрос 7:** `Civ[oubliette]/Basis[planet_mars,biological_earth,technological]`; `Civ[sobornost]/Basis[planet_earth,technological]`; будущее зависит от приватности и автономии, а не от числа копий.
 
 ## Открытые вопросы
 

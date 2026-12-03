@@ -39,8 +39,8 @@ W/O[metal_rose] -> ~H[wikus].U
 REVERSIBLE?(W/H[wikus].U@t[1],W/H[wikus].U@t[0]) = FALSE
 Civ[earth] <> Civ[prawn]
 E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[prawn]/Basis[planet,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]
 ```
 
 ## Проверка применимости онтологии
@@ -66,13 +66,13 @@ Civ[prawn]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой земной сети, поэтому присваивается `planet_earth`. Люди и превращение Викуса обосновывают `biological`, а MNU, оружие и лаборатории — `technological`; использование чужого корабля не создаёт `cosmic`.
-- **`Civ[prawn]`.** Пришельцы имеют планетарное происхождение, но их родная планета в описании не названа, поэтому используется `planet`. Их биология обосновывает `biological`, а командный модуль, корабль и оружие — `technological`; обратный рейс не добавляет `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой земной сети, поэтому присваивается `planet_earth`. Люди и превращение Викуса обосновывают `biological_earth`, а MNU, оружие и лаборатории — `technological_earth`; использование чужого корабля не создаёт `cosmic`.
+- **`Civ[prawn]`.** Пришельцы имеют планетарное происхождение, но их родная планета в описании не названа, поэтому используется `planet`. Их биология обосновывает `biological_prawn`, а командный модуль, корабль и оружие — `technological_prawn`; обратный рейс не добавляет `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[prawn]/Basis[planet,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[prawn]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и остаток `Civ[prawn]` различаются институтами и воспроизводством; изоляция Района не означает полного `!Civ[prawn]`, а возвращение Кристофера может изменить обе сети.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[prawn]/Basis[planet,biological,technological]`; устойчивый контакт зависит от прекращения эксплуатации, а не от технического превосходства.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`; устойчивый контакт зависит от прекращения эксплуатации, а не от технического превосходства.
 
 ## Открытые вопросы
 

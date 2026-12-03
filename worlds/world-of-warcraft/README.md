@@ -32,8 +32,8 @@ S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> 
 E[sargeras] -> !M/Uni[great_dark]/V
 Civ[alliance] <> Civ[horde]
 E[lich_king] -> ~Civ[1..n]
-Civ[alliance]/Basis[planet_azeroth,biological,technological]
-Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]
+Civ[alliance]/Basis[planet_azeroth,biological_azeroth,technological]
+Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_draenor,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -59,13 +59,13 @@ Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[alliance]`.** Альянс сформировался на Азероте и имеет `planet_azeroth`. Биологические народы обосновывают `biological`, а техника и инфраструктура — `technological`; межмировые экспедиции и религиозные практики не создают `cosmic` или `field` всей сети.
-- **`Civ[horde]`.** Орда соединяет народы с исходными средами Азерота и Дренора, поэтому имеет `planet_azeroth` и `planet_draenor`. Биологические народы обосновывают `biological`, а техника и инфраструктура — `technological`; кампании, шаманство и поклонение лоа не создают `cosmic` или `field` всей Орды.
+- **`Civ[alliance]`.** Альянс сформировался на Азероте и имеет `planet_azeroth`. Биологические народы обосновывают `biological_azeroth`, а техника и инфраструктура — `technological`; межмировые экспедиции и религиозные практики не создают `cosmic` или `field` всей сети.
+- **`Civ[horde]`.** Орда соединяет народы с исходными средами Азерота и Дренора, поэтому имеет `planet_azeroth` и `planet_draenor`. Биологические народы обосновывают `biological_azeroth`, `biological_draenor`, а техника и инфраструктура — `technological`; кампании, шаманство и поклонение лоа не создают `cosmic` или `field` всей Орды.
 
 **Термины онтологии.**
 
-- `Civ[alliance]/Basis[planet_azeroth,biological,technological]`
-- `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]`
+- `Civ[alliance]/Basis[planet_azeroth,biological_azeroth,technological]`
+- `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_draenor,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +81,7 @@ Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[alliance]`, `Civ[horde]` и другие народы имеют пересекающийся состав и институты; войны меняют границы, но смена правителя или формы народа не доказывает исчезновения цивилизации.
 
-**→ Ключевой вопрос 7:** `Civ[alliance]/Basis[planet_azeroth,biological,technological]`; `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[alliance]/Basis[planet_azeroth,biological_azeroth,technological]`; `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_draenor,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

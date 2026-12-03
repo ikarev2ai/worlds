@@ -21,7 +21,7 @@ M[thirteenth_floor]
 W/P[earth][H[real]] -> +S(W)[1][1990s,E[1]] -> +S(S(W)[1])[2][1937,E[2]]
 !S(W)[simulated] -> !Civ[simulated]
 (Civ[simulated][restored]) = UNKNOWN
-Civ[simulated]/Basis[planet_earth,biological,technological]
+Civ[simulated]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -47,11 +47,11 @@ Civ[simulated]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[simulated]`.** Моделируемое общество воспроизводит Землю и поддерживается земной вычислительной средой, поэтому имеет `planet_earth`. Биологические формы людей обосновывают `biological`, а автомобили, телефоны, лаборатории и вложенная симуляция — `technological`.
+- **`Civ[simulated]`.** Моделируемое общество воспроизводит Землю и поддерживается земной вычислительной средой, поэтому имеет `planet_earth`. Биологические формы людей обосновывают `biological_earth`, а автомобили, телефоны, лаборатории и вложенная симуляция — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[simulated]/Basis[planet_earth,biological,technological]`
+- `Civ[simulated]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -67,7 +67,7 @@ Civ[simulated]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Вложенные `Civ[simulated]` сохраняют институты и следы внутри `S(W)`; остановка разрушает условия их существования, но не откатывает пережитое `~H.U` участников внешнего мира.
 
-**→ Ключевой вопрос 7:** `Civ[simulated]/Basis[planet_earth,biological,technological]`; возможность перезапуска не делает их развитие необратимым опытом внешнего мира и не отменяет цены уничтожения.
+**→ Ключевой вопрос 7:** `Civ[simulated]/Basis[planet_earth,biological_earth,technological]`; возможность перезапуска не делает их развитие необратимым опытом внешнего мира и не отменяет цены уничтожения.
 
 ## Открытые вопросы
 

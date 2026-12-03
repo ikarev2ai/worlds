@@ -43,8 +43,8 @@ H[deckard] <> H[ana]
 MAY?(!H[k])
 H[replicant][1..n] <> O[underground] -> MAY?(+Civ[replicant])
 Civ[earth] -> +H[replicant][1..n]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[replicant]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[replicant]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -70,13 +70,13 @@ Civ[replicant]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и репликантов, поэтому присваивается `planet_earth`. Их биологическое происхождение обосновывает `biological`, а корпорация Уоллеса, имплантированные воспоминания и цифровая Джой — `technological`.
-- **`Civ[replicant]`.** Подпольная сеть возникает на Земле и имеет `planet_earth`. Биологические репликанты обосновывают `biological`, а скрытые коммуникации и технические средства — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и репликантов, поэтому присваивается `planet_earth`. Их биологическое происхождение обосновывает `biological_earth`, а корпорация Уоллеса, имплантированные воспоминания и цифровая Джой — `technological`.
+- **`Civ[replicant]`.** Подпольная сеть возникает на Земле и имеет `planet_earth`. Биологические репликанты обосновывают `biological_earth`, а скрытые коммуникации и технические средства — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[replicant]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[replicant]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -92,7 +92,7 @@ Civ[replicant]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` воспроизводится через производство репликантов, а их подпольная сеть может стать `Civ[replicant]`; общие воспоминания не доказывают ни общего `U`, ни тождества двух цивилизаций.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[replicant]/Basis[planet_earth,biological,technological]`; будущее зависит от признания автономии репликантов и прекращения их использования как заменяемых форм, а не от одного увеличения производства.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[replicant]/Basis[planet_earth,biological_earth,technological]`; будущее зависит от признания автономии репликантов и прекращения их использования как заменяемых форм, а не от одного увеличения производства.
 
 ## Открытые вопросы
 

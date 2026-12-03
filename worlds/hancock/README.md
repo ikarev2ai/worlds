@@ -40,9 +40,9 @@ E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
-E[hancock]/Basis[planet_earth,biological]
-E[mary]/Basis[planet_earth,biological]
-Civ[earth]/Basis[planet_earth,biological,technological]
+E[hancock]/Basis[planet_earth,biological_earth]
+E[mary]/Basis[planet_earth,biological_earth]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -68,14 +68,14 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а городская техника, транспорт, связь и медицина — `technological`.
-- **Хэнкок и Мэри.** Их исходной средой является Земля, поэтому оба имеют `planet_earth`. Кровотечение, исцеление и смертность при сближении обосновывают `biological`; долголетие и сверхспособности сами по себе не создают `field`.
+- **`Civ[earth]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а городская техника, транспорт, связь и медицина — `technological`.
+- **Хэнкок и Мэри.** Их исходной средой является Земля, поэтому оба имеют `planet_earth`. Кровотечение, исцеление и смертность при сближении обосновывают `biological_earth`; долголетие и сверхспособности сами по себе не создают `field`.
 
 **Термины онтологии.**
 
-- `E[hancock]/Basis[planet_earth,biological]`
-- `E[mary]/Basis[planet_earth,biological]`
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `E[hancock]/Basis[planet_earth,biological_earth]`
+- `E[mary]/Basis[planet_earth,biological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -91,7 +91,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` остаётся единственной установленной цивилизацией, а Хэнкок и Мэри не образуют `Civ[superhuman]`; отдельные носители и их истории не создают самовоспроизводящейся сети.
 
-**→ Ключевой вопрос 7:** `E[hancock]/Basis[planet_earth,biological]`; `E[mary]/Basis[planet_earth,biological]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; способности отдельных существ не задают нового пути человечества, а устойчивость зависит от их ответственного включения в общество.
+**→ Ключевой вопрос 7:** `E[hancock]/Basis[planet_earth,biological_earth]`; `E[mary]/Basis[planet_earth,biological_earth]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; способности отдельных существ не задают нового пути человечества, а устойчивость зависит от их ответственного включения в общество.
 
 ## Открытые вопросы
 

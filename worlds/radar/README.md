@@ -41,8 +41,8 @@ E[ark]@W/P[earth]@t[final]
 REVERSIBLE?(W/H[1..n].U@t[1],W/H[1..n].U@t[0]) = FALSE
 E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
 (Civ[earth]@t[1]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[path]/Basis[planet,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[path]/Basis[planet,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -68,13 +68,13 @@ Civ[path]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Радиогорск и земная сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а радар, радиоузел, инфразвуковая установка и военная техника — `technological`; прибытие чужих кораблей не создаёт `cosmic`.
-- **`Civ[path]`.** Посредники имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биологические формы обосновывают `biological`, а разведывательные корабли, радар и Ковчег — `technological`; поиск миров не создаёт `cosmic`, а коллективная цель не доказывает `field`.
+- **`Civ[earth]`.** Радиогорск и земная сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а радар, радиоузел, инфразвуковая установка и военная техника — `technological`; прибытие чужих кораблей не создаёт `cosmic`.
+- **`Civ[path]`.** Посредники имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биологические формы обосновывают `biological_earth`, а разведывательные корабли, радар и Ковчег — `technological`; поиск миров не создаёт `cosmic`, а коллективная цель не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[path]/Basis[planet,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[path]/Basis[planet,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -90,7 +90,7 @@ Civ[path]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[path]` связаны посредниками и радаром; локальный захват меняет земную сеть, а уничтожение разведчиков не доказывает уничтожения далёкой цивилизации.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[path]/Basis[planet,biological,technological]`; будущее контакта зависит от проверки сигналов и сохранения автономии носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[path]/Basis[planet,biological_earth,technological]`; будущее контакта зависит от проверки сигналов и сохранения автономии носителей.
 
 ## Открытые вопросы
 

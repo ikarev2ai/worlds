@@ -38,8 +38,8 @@ H[sonmi] -> +W/O[interrogation] -> H[zachry] <> O -> ~H[zachry].U
 H[zachry] <> O -> G[sonmi]
 Civ[corpocracy]@t[0] -> !Civ[corpocracy]@t[1]
 O[diary,music,interrogation] -> +Civ[valley]
-Civ[corpocracy]/Basis[planet_earth,biological,technological]
-Civ[valley]/Basis[planet_earth,biological,technological]
+Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]
+Civ[valley]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -65,13 +65,13 @@ Civ[valley]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[corpocracy]`.** Нео-Сеул и корпоративная сеть существуют на Земле, поэтому имеют `planet_earth`. Люди и выращиваемые фабриканты обосновывают `biological`, а фабрики, корабли и цифровые записи — `technological`.
-- **`Civ[valley]`.** Долина является земной средой жизни общества, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а орудия, жилища и сохранённые технические следы — `technological`; молитвы и возможная реинкарнация не устанавливают `field`.
+- **`Civ[corpocracy]`.** Нео-Сеул и корпоративная сеть существуют на Земле, поэтому имеют `planet_earth`. Люди и выращиваемые фабриканты обосновывают `biological_earth`, а фабрики, корабли и цифровые записи — `technological`.
+- **`Civ[valley]`.** Долина является земной средой жизни общества, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а орудия, жилища и сохранённые технические следы — `technological`; молитвы и возможная реинкарнация не устанавливают `field`.
 
 **Термины онтологии.**
 
-- `Civ[corpocracy]/Basis[planet_earth,biological,technological]`
-- `Civ[valley]/Basis[planet_earth,biological,technological]`
+- `Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[valley]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -87,7 +87,7 @@ Civ[valley]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[corpocracy]` и `Civ[valley]` разделены инфраструктурой и эпохами; дневники, музыка и культ Сонми поддерживают преемственность следов, но не доказывают тождества обществ или переноса `U`.
 
-**→ Ключевой вопрос 7:** `Civ[corpocracy]/Basis[planet_earth,biological,technological]`; `Civ[valley]/Basis[planet_earth,biological,technological]`; будущее зависит от сохранения носителей, а не от роста техники или одной силы веры.
+**→ Ключевой вопрос 7:** `Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]`; `Civ[valley]/Basis[planet_earth,biological_earth,technological]`; будущее зависит от сохранения носителей, а не от роста техники или одной силы веры.
 
 ## Открытые вопросы
 

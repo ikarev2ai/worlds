@@ -24,7 +24,7 @@ MATCH?(A) = FALSE
 H <> A[dialogue,commands,joint_actions] -> ~H.U + ~A.U
 Civ[human_robot] = {H[1..n],A[1..m],τ[1..k]}
 A[machines] -> ~Civ[human_robot]
-Civ[human_robot]/Basis[planet_earth,biological,technological]
+Civ[human_robot]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -49,11 +49,11 @@ Civ[human_robot]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human_robot]`.** Земля является исходной средой людей, роботов и их общей сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а роботы, позитронные мозги и управляющие Машины — `technological`; экспедиции на Меркурий и космические станции не создают `cosmic`.
+- **`Civ[human_robot]`.** Земля является исходной средой людей, роботов и их общей сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а роботы, позитронные мозги и управляющие Машины — `technological`; экспедиции на Меркурий и космические станции не создают `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[human_robot]/Basis[planet_earth,biological,technological]`
+- `Civ[human_robot]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -69,7 +69,7 @@ Civ[human_robot]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human_robot]` воспроизводится через совместный труд, производство и законы; централизованное управление меняет общую сеть, но отдельная Машина не становится её `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[human_robot]/Basis[planet_earth,biological,technological]`; устойчивое будущее зависит от автономии носителей, а не от безопасности через полное подчинение.
+**→ Ключевой вопрос 7:** `Civ[human_robot]/Basis[planet_earth,biological_earth,technological]`; устойчивое будущее зависит от автономии носителей, а не от безопасности через полное подчинение.
 
 ## Открытые вопросы
 

@@ -50,8 +50,8 @@ G[dual] -> ~H[other] + MAY?(!H) + MAY?(!V)
 H[light] + H[dark] + H[inquisition] <> G[dual]
 Civ[human] <> Civ[other]
 W/O[treaty] -> MAY?(Civ[human] <> Civ[other])
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[other]/Basis[planet_earth,biological,technological,field]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[other]/Basis[planet_earth,biological_earth,technological,field]
 ```
 
 ## Проверка применимости онтологии
@@ -81,13 +81,13 @@ Civ[other]/Basis[planet_earth,biological,technological,field]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Обычное человечество существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а города, оружие, записи и техника — `technological`; представления о Свете и Тьме не создают отдельной основы.
-- **`Civ[other]`.** Иные возникают среди земных людей и имеют `planet_earth`. Их биологическая природа обосновывает `biological`, а Дозоры, техника и институты — `technological`; инициация, способности и развитие необходимо зависят от Сумрака, обосновывая `field`.
+- **`Civ[human]`.** Обычное человечество существует на Земле и имеет `planet_earth`. Люди обосновывают `biological_earth`, а города, оружие, записи и техника — `technological`; представления о Свете и Тьме не создают отдельной основы.
+- **`Civ[other]`.** Иные возникают среди земных людей и имеют `planet_earth`. Их биологическая природа обосновывает `biological_earth`, а Дозоры, техника и институты — `technological`; инициация, способности и развитие необходимо зависят от Сумрака, обосновывая `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[other]/Basis[planet_earth,biological,technological,field]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -103,7 +103,7 @@ Civ[other]/Basis[planet_earth,biological,technological,field]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и `Civ[other]` пересекаются территориально и воспроизводят границы через Дозоры и договоры; Сумрак не является цивилизацией, а общие институты не создают общего `U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[other]/Basis[planet_earth,biological,technological,field]`; будущее зависит от ограничения вмешательства, а не от самоконтроля самого по себе.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`; будущее зависит от ограничения вмешательства, а не от самоконтроля самого по себе.
 
 ## Открытые вопросы
 

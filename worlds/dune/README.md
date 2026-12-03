@@ -34,9 +34,9 @@ H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[planet_earth,biological,technological]
-Civ[fremen]/Basis[planet_arrakis,biological,technological]
-Civ[bene_gesserit]/Basis[planet_earth,biological,technological]
+Civ[imperium]/Basis[planet_earth,biological_earth,technological]
+Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]
+Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -64,15 +64,15 @@ Civ[bene_gesserit]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[imperium]`.** Человеческая империя происходит с Земли и сохраняет `planet_earth` при расселении по другим мирам. Люди обосновывают `biological`, а корабли, оружие и инфраструктура Домов — `technological`; множество колоний не добавляет `cosmic`.
-- **`Civ[fremen]`.** Фрименская сеть сформировалась на Арракисе, поэтому имеет `planet_arrakis`. Люди обосновывают `biological`, а стилкостюмы и водная инфраструктура — `technological`; преобразование планеты и участие в межзвёздных событиях не создают дополнительных основ.
-- **`Civ[bene_gesserit]`.** Орден имеет земное человеческое происхождение, поэтому используется `planet_earth`. Его участницы обосновывают `biological`, а технические средства и школы — `technological`; телесная дисциплина и Missionaria Protectiva не создают `field`.
+- **`Civ[imperium]`.** Человеческая империя происходит с Земли и сохраняет `planet_earth` при расселении по другим мирам. Люди обосновывают `biological_earth`, а корабли, оружие и инфраструктура Домов — `technological`; множество колоний не добавляет `cosmic`.
+- **`Civ[fremen]`.** Фрименская сеть сформировалась на Арракисе, поэтому имеет `planet_arrakis`. Люди обосновывают `biological_earth`, а стилкостюмы и водная инфраструктура — `technological`; преобразование планеты и участие в межзвёздных событиях не создают дополнительных основ.
+- **`Civ[bene_gesserit]`.** Орден имеет земное человеческое происхождение, поэтому используется `planet_earth`. Его участницы обосновывают `biological_earth`, а технические средства и школы — `technological`; телесная дисциплина и Missionaria Protectiva не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[imperium]/Basis[planet_earth,biological,technological]`
-- `Civ[fremen]/Basis[planet_arrakis,biological,technological]`
-- `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`
+- `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`
+- `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[bene_gesserit]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[imperium]`, `Civ[fremen]` и Бене Гессерит воспроизводятся через пряность, отбор и практики; Рассеивание создаёт новые общества, чья преемственность Империи не следует только из происхождения.
 
-**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

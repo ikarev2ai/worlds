@@ -39,7 +39,7 @@ A[guy] <> W/O[code_trace] -> ~H[millie].U
 H[millie] <> H[keys] -> ~H[millie].U
 !D/O[servers] -> MAY?(!Civ[free_city])
 +D[free_life] -> +Civ[free_life]
-Civ[free_city]/Basis[planet_earth,biological,technological]
+Civ[free_city]/Basis[planet_earth,biological_earth,technological]
 Civ[free_life]/Basis[planet_earth,technological]
 ```
 
@@ -67,12 +67,12 @@ Civ[free_life]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[free_city]`.** Игроки, серверы и исходный код находятся в земной среде, поэтому сеть имеет `planet_earth`. Биологические игроки обосновывают `biological`, а цифровые `A`, аватары, серверы и код — `technological`.
+- **`Civ[free_city]`.** Игроки, серверы и исходный код находятся в земной среде, поэтому сеть имеет `planet_earth`. Биологические игроки обосновывают `biological_earth`, а цифровые `A`, аватары, серверы и код — `technological`.
 - **`Civ[free_life]`.** Новая цифровая среда по-прежнему реализована на земной вычислительной инфраструктуре, поэтому присваивается `planet_earth`. Цифровые жители и инфраструктура обосновывают `technological`; самостоятельный выбор и ненасилие не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[free_city]/Basis[planet_earth,biological,technological]`
+- `Civ[free_city]/Basis[planet_earth,biological_earth,technological]`
 - `Civ[free_life]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -89,7 +89,7 @@ Civ[free_life]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[free_city]` возникает из взаимодействий игроков и `A`, а `Civ[free_life]` продолжает цифровую преемственность в новой среде; уничтожение серверов угрожает сети, но не отменяет уже пережитые изменения понимания.
 
-**→ Ключевой вопрос 7:** `Civ[free_city]/Basis[planet_earth,biological,technological]`; `Civ[free_life]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[free_city]/Basis[planet_earth,biological_earth,technological]`; `Civ[free_life]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

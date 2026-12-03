@@ -46,8 +46,8 @@ H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
 Civ[earth] <> Civ[oasis]
 !D[oasis] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological,technological]
-Civ[oasis]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[oasis]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -76,13 +76,13 @@ Civ[oasis]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и технической сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а OASIS, ONI, роботы и «Фоннегат» — `technological`; миссия ARC@DIA не создаёт `cosmic`.
-- **`Civ[oasis]`.** OASIS реализован на земной вычислительной инфраструктуре, поэтому имеет `planet_earth`. Биологические пользователи обосновывают `biological`, а технологические `A`, серверы, аватары, школа и экономика — `technological`; названия «Осколки Души» и «Жезл Воскрешения» не создают `field`.
+- **`Civ[earth]`.** Земля является исходной средой людей и технической сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а OASIS, ONI, роботы и «Фоннегат» — `technological`; миссия ARC@DIA не создаёт `cosmic`.
+- **`Civ[oasis]`.** OASIS реализован на земной вычислительной инфраструктуре, поэтому имеет `planet_earth`. Биологические пользователи обосновывают `biological_earth`, а технологические `A`, серверы, аватары, школа и экономика — `technological`; названия «Осколки Души» и «Жезл Воскрешения» не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
-- `Civ[oasis]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[oasis]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -98,7 +98,7 @@ Civ[oasis]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[oasis]` перекрываются через экономику, школу и культуру; наследие Холлидея управляет инфраструктурой, а новые `A` не гарантируют преемственности прежних людей или их `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[oasis]/Basis[planet_earth,biological,technological]`; устойчивость зависит от условий людей и автономии новых `A`, а не от владения симуляцией.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[oasis]/Basis[planet_earth,biological_earth,technological]`; устойчивость зависит от условий людей и автономии новых `A`, а не от владения симуляцией.
 
 ## Открытые вопросы
 

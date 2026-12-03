@@ -31,9 +31,9 @@ H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
 Civ[republic]@t[0] -> Civ[empire]@t[1]
 !W/P[alderaan] -> ~Civ[1..n]
-Civ[republic]/Basis[planet,biological,technological]
-Civ[empire]/Basis[planet,biological,technological]
-Civ[jedi]/Basis[planet,biological,technological,field]
+Civ[republic]/Basis[planet,biological_galactic,technological]
+Civ[empire]/Basis[planet,biological_galactic,technological]
+Civ[jedi]/Basis[planet,biological_galactic,technological,field]
 ```
 
 ## Проверка применимости онтологии
@@ -62,15 +62,15 @@ Civ[jedi]/Basis[planet,biological,technological,field]
 
 **Естественный язык.**
 
-- **`Civ[republic]`.** Республика объединяет виды с множества исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а дроиды, корабли и институты — `technological`; межзвёздный масштаб не создаёт `cosmic`.
-- **`Civ[empire]`.** Империя наследует многопланетную среду `planet`. Биологические участники обосновывают `biological`, а корабли, техника и «Звезда Смерти» — `technological`.
-- **`Civ[jedi]`.** Орден объединяет носителей с разных планет и имеет обобщённый `planet`. Их биология обосновывает `biological`, а мечи, корабли и техника — `technological`; Сила необходимо определяет способности, наставничество и сохранение ордена, обосновывая `field`.
+- **`Civ[republic]`.** Республика объединяет виды с множества исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological_galactic`, а дроиды, корабли и институты — `technological`; межзвёздный масштаб не создаёт `cosmic`.
+- **`Civ[empire]`.** Империя наследует многопланетную среду `planet`. Биологические участники обосновывают `biological_galactic`, а корабли, техника и «Звезда Смерти» — `technological`.
+- **`Civ[jedi]`.** Орден объединяет носителей с разных планет и имеет обобщённый `planet`. Их биология обосновывает `biological_galactic`, а мечи, корабли и техника — `technological`; Сила необходимо определяет способности, наставничество и сохранение ордена, обосновывая `field`.
 
 **Термины онтологии.**
 
-- `Civ[republic]/Basis[planet,biological,technological]`
-- `Civ[empire]/Basis[planet,biological,technological]`
-- `Civ[jedi]/Basis[planet,biological,technological,field]`
+- `Civ[republic]/Basis[planet,biological_galactic,technological]`
+- `Civ[empire]/Basis[planet,biological_galactic,technological]`
+- `Civ[jedi]/Basis[planet,biological_galactic,technological,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[jedi]/Basis[planet,biological,technological,field]
 
 **→ Ключевой вопрос 6:** `Civ[republic]` преобразуется в `Civ[empire]`, а повстанцы поддерживают альтернативную преемственность; смена строя меняет сеть без общего `Civ.U` и без обязательной гибели всех локальных обществ.
 
-**→ Ключевой вопрос 7:** `Civ[republic]/Basis[planet,biological,technological]`; `Civ[empire]/Basis[planet,biological,technological]`; `Civ[jedi]/Basis[planet,biological,technological,field]`; сама Сила не гарантирует устойчивости при политическом уничтожении.
+**→ Ключевой вопрос 7:** `Civ[republic]/Basis[planet,biological_galactic,technological]`; `Civ[empire]/Basis[planet,biological_galactic,technological]`; `Civ[jedi]/Basis[planet,biological_galactic,technological,field]`; сама Сила не гарантирует устойчивости при политическом уничтожении.
 
 ## Открытые вопросы
 

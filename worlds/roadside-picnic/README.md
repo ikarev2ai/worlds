@@ -30,7 +30,7 @@ H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 (Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -57,12 +57,12 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и изменённых Зоной организмов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological`, а лаборатории, снаряжение, транспорт и рынок артефактов — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и изменённых Зоной организмов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological_earth`, а лаборатории, снаряжение, транспорт и рынок артефактов — `technological`.
 - **Возможная `Civ[visitors]`.** Оставленные предметы не раскрывают исходную планету, тела, технику и возможную нематериальную связь посетителей. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 - `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -79,7 +79,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` адаптируется через науку и чёрный рынок, а существование `Civ[visitors]` остаётся `UNKNOWN`; оставленные объекты меняют земную сеть без доказательства контакта с прежним обществом.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; использование чужой техники может изменить будущее без понимания её предназначения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; использование чужой техники может изменить будущее без понимания её предназначения.
 
 ## Открытые вопросы
 

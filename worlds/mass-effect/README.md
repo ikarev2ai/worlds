@@ -29,9 +29,9 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
-Civ[galactic]/Basis[planet,biological,technological]
-Civ[geth]/Basis[planet_rannoch,technological]
-Civ[reaper]/Basis[biological,technological,cosmic]
+Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
+Civ[geth]/Basis[planet_rannoch,technological_geth]
+Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -58,15 +58,15 @@ Civ[reaper]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[galactic]`.** Галактическая сеть объединяет народы с разных исходных планет, поэтому используется `planet`. Органические народы обосновывают `biological`, а Цитадель, реле, корабли и связь — `technological`; межсистемная деятельность не создаёт `cosmic`.
-- **`Civ[geth]`.** Геты возникли в вычислительной среде Ранноха, поэтому имеют `planet_rannoch`. Программы и платформы обосновывают `technological`; флот не добавляет `cosmic`, а биология квариан не переносится на них.
-- **`Civ[reaper]`.** Жнецы существуют как синтетические существа в открытой космической среде, поэтому имеют `cosmic`. Переработанная биологическая Жизнь обосновывает `biological`, а синтетические тела и реле — `technological`.
+- **`Civ[galactic]`.** Галактическая сеть объединяет народы с разных исходных планет, поэтому используется `planet`. Органические народы обосновывают `biological_galactic`, а Цитадель, реле, корабли и связь — `technological_galactic`; межсистемная деятельность не создаёт `cosmic`.
+- **`Civ[geth]`.** Геты возникли в вычислительной среде Ранноха, поэтому имеют `planet_rannoch`. Программы и платформы обосновывают `technological_geth`; флот не добавляет `cosmic`, а биология квариан не переносится на них.
+- **`Civ[reaper]`.** Жнецы существуют как синтетические существа в открытой космической среде, поэтому имеют `cosmic`. Переработанная биологическая Жизнь обосновывает `biological_reaper`, а синтетические тела и реле — `technological_reaper`.
 
 **Термины онтологии.**
 
-- `Civ[galactic]/Basis[planet,biological,technological]`
-- `Civ[geth]/Basis[planet_rannoch,technological]`
-- `Civ[reaper]/Basis[biological,technological,cosmic]`
+- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
+- `Civ[geth]/Basis[planet_rannoch,technological_geth]`
+- `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +82,7 @@ Civ[reaper]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** Жнецы последовательно производят `!Civ[prothean]` и позднейших обществ, а реле направляют новые сети; `Civ[geth]` может иметь `N → 1`, но не тождественна платформе или общему `A.U`.
 
-**→ Ключевой вопрос 7:** `Civ[galactic]/Basis[planet,biological,technological]`; `Civ[geth]/Basis[planet_rannoch,technological]`; `Civ[reaper]/Basis[biological,technological,cosmic]`; разрыв цикла требует прекращения навязанного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; `Civ[geth]/Basis[planet_rannoch,technological_geth]`; `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`; разрыв цикла требует прекращения навязанного уничтожения.
 
 ## Открытые вопросы
 

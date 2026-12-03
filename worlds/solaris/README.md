@@ -27,8 +27,8 @@ H[scientist] <> W/P[solaris]/V[experiments]
 MAY?(H[scientist] <> W/P[solaris]/V[dialogue]) = FALSE
 Civ[earth] -> +W/O[station,archives]
 (Civ[solaris]) = FALSE
-W/P[solaris]/Basis[planet_solaris,biological]
-Civ[earth]/Basis[planet_earth,biological,technological]
+W/P[solaris]/Basis[planet_solaris,biological_solaris]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -54,13 +54,13 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной планетой людей и исследовательской сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а орбитальная станция, приборы и архивы — `technological`; работа на орбите не создаёт `cosmic`.
-- **Планета Солярис.** Солярис является исходной планетарной средой Океана, поэтому присваивается `planet_solaris`. Океан как форма Жизни обосновывает `biological`; его непонятность и создание Хари не доказывают `field`, а сам Океан не образует `Civ[solaris]`.
+- **`Civ[earth]`.** Земля является исходной планетой людей и исследовательской сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а орбитальная станция, приборы и архивы — `technological`; работа на орбите не создаёт `cosmic`.
+- **Планета Солярис.** Солярис является исходной планетарной средой Океана, поэтому присваивается `planet_solaris`. Океан как форма Жизни обосновывает `biological_solaris`; его непонятность и создание Хари не доказывают `field`, а сам Океан не образует `Civ[solaris]`.
 
 **Термины онтологии.**
 
-- `W/P[solaris]/Basis[planet_solaris,biological]`
-- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `W/P[solaris]/Basis[planet_solaris,biological_solaris]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +76,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` действует через станцию и архивы, а Океан не образует автоматически `Civ[solaris]`; масштаб и создание формы не заменяют сети участников и общих следов.
 
-**→ Ключевой вопрос 7:** `W/P[solaris]/Basis[planet_solaris,biological]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; научное развитие не гарантирует понимания иной Жизни.
+**→ Ключевой вопрос 7:** `W/P[solaris]/Basis[planet_solaris,biological_solaris]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; научное развитие не гарантирует понимания иной Жизни.
 
 ## Открытые вопросы
 

@@ -35,8 +35,8 @@ C(H[phoenix]) -> !V + ~W
 W/O[cure] -> ~H[mutant]
 MAY?(H[1] ∈ Civ[human] AND H[1] ∈ Civ[mutant])
 C(H[magneto]) -> ~Civ[human]
-Civ[human]/Basis[planet_earth,biological,technological]
-Civ[mutant]/Basis[planet_earth,biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[mutant]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,13 +62,13 @@ Civ[mutant]/Basis[planet_earth,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей и мутантов, поэтому присваивается `planet_earth`. Их биология обосновывает `biological`, а Церебро, машина Магнето, лаборатории Страйкера и лекарство — `technological`.
-- **`Civ[mutant]`.** Школа Ксавьера и сети Магнето существуют на Земле и имеют `planet_earth`. Наследственные способности обосновывают `biological`, а средства обучения, связи и защиты — `technological`; способности Феникса не создают `field`.
+- **`Civ[human]`.** Земля является исходной средой людей и мутантов, поэтому присваивается `planet_earth`. Их биология обосновывает `biological_earth`, а Церебро, машина Магнето, лаборатории Страйкера и лекарство — `technological`.
+- **`Civ[mutant]`.** Школа Ксавьера и сети Магнето существуют на Земле и имеют `planet_earth`. Наследственные способности обосновывают `biological_earth`, а средства обучения, связи и защиты — `technological`; способности Феникса не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[mutant]/Basis[planet_earth,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mutant]/Basis[planet_earth,biological_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[mutant]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** Люди и мутанты образуют пересекающиеся `Civ[human]` и `Civ[mutant]`; регистрация, школы и Геноша меняют границы участия без доступа к чужому `U` и без двух обязательно изолированных обществ.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[mutant]/Basis[planet_earth,biological,technological]`; устойчивое будущее требует признания носителей, а не их уничтожения или принудительной регистрации.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[mutant]/Basis[planet_earth,biological_earth,technological]`; устойчивое будущее требует признания носителей, а не их уничтожения или принудительной регистрации.
 
 ## Открытые вопросы
 

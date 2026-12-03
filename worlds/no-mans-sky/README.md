@@ -29,7 +29,7 @@ H[1] -> +D/O[planet,name,base] -> H[2] <> O -> ~H[2].U
 MAY?(H[player] -> (S(M/Uni[atlas])@t[1] -> S(M/Uni[atlas])@t[0])) = FALSE
 !S(M/Uni[atlas]) -> !Civ[simulated]
 (Civ[simulated][restored]) = UNKNOWN
-Civ[simulated]/Basis[planet,biological,technological]
+Civ[simulated]/Basis[planet,biological_simulated,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -56,11 +56,11 @@ Civ[simulated]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[simulated]`.** Смоделированные расы изначально существуют на планетах внутри Атласа, поэтому имеют обобщённый `planet`. Их биологические формы обосновывают `biological`, а технологическая среда Атласа, корабли, базы и торговые станции — `technological`; межзвёздные переходы не создают `cosmic`.
+- **`Civ[simulated]`.** Смоделированные расы изначально существуют на планетах внутри Атласа, поэтому имеют обобщённый `planet`. Их биологические формы обосновывают `biological_simulated`, а технологическая среда Атласа, корабли, базы и торговые станции — `technological`; межзвёздные переходы не создают `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[simulated]/Basis[planet,biological,technological]`
+- `Civ[simulated]/Basis[planet,biological_simulated,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +76,7 @@ Civ[simulated]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[simulated]` воспроизводится через языки, торговлю и следы внутри Атласа; перезапуск может уничтожить условия сети, но не делает носителей копиями одного `U` и не стирает опыт внешнего игрока.
 
-**→ Ключевой вопрос 7:** `Civ[simulated]/Basis[planet,biological,technological]`; развитие зависит от сохранения их контуров, а не от бесконечных перезапусков Атласа.
+**→ Ключевой вопрос 7:** `Civ[simulated]/Basis[planet,biological_simulated,technological]`; развитие зависит от сохранения их контуров, а не от бесконечных перезапусков Атласа.
 
 ## Открытые вопросы
 

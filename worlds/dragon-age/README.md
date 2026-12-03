@@ -41,10 +41,10 @@ C(E[solas]) -> !M/O[veil] -> MAY?(!V)
 H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
 V[darkspawn] -> ~Civ[1..n]
 Civ[ferelden] <> Civ[orlais]
-E[mage]/Basis[planet,biological,field]
-Civ[ferelden]/Basis[planet,biological,technological]
-Civ[orlais]/Basis[planet,biological,technological]
-Civ[tevinter]/Basis[planet,biological,technological]
+E[mage]/Basis[planet,biological_thedas,field]
+Civ[ferelden]/Basis[planet,biological_thedas,technological]
+Civ[orlais]/Basis[planet,biological_thedas,technological]
+Civ[tevinter]/Basis[planet,biological_thedas,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -73,17 +73,17 @@ Civ[tevinter]/Basis[planet,biological,technological]
 
 **Естественный язык.**
 
-- **Маги.** Их исходной средой является планета мира Тедаса, имя которой не установлено, поэтому используется `planet`. Биологическая природа магов обосновывает `biological`, а необходимая связь способностей и обучения с Тенью — `field`.
-- **`Civ[ferelden]`.** Ферелден существует на той же неименованной планете и имеет `planet`. Люди, эльфы и другие народы обосновывают `biological`, а города, кузни и оружие — `technological`; контакты отдельных магов с Тенью не переносят `field` на всю сеть.
-- **`Civ[orlais]`.** Орлей имеет общую планетарную среду `planet`. Его народы обосновывают `biological`, а ремёсла, крепости и военная техника — `technological`; церковные институты не создают обязательной нематериальной связи.
-- **`Civ[tevinter]`.** Тевинтер имеет `planet` как общую исходную среду. Население обосновывает `biological`, а магические и технические инфраструктуры — `technological`; ритуальная магия сама по себе не определяет `field`.
+- **Маги.** Их исходной средой является планета мира Тедаса, имя которой не установлено, поэтому используется `planet`. Биологическая природа магов обосновывает `biological_thedas`, а необходимая связь способностей и обучения с Тенью — `field`.
+- **`Civ[ferelden]`.** Ферелден существует на той же неименованной планете и имеет `planet`. Люди, эльфы и другие народы обосновывают `biological_thedas`, а города, кузни и оружие — `technological`; контакты отдельных магов с Тенью не переносят `field` на всю сеть.
+- **`Civ[orlais]`.** Орлей имеет общую планетарную среду `planet`. Его народы обосновывают `biological_thedas`, а ремёсла, крепости и военная техника — `technological`; церковные институты не создают обязательной нематериальной связи.
+- **`Civ[tevinter]`.** Тевинтер имеет `planet` как общую исходную среду. Население обосновывает `biological_thedas`, а магические и технические инфраструктуры — `technological`; ритуальная магия сама по себе не определяет `field`.
 
 **Термины онтологии.**
 
-- `E[mage]/Basis[planet,biological,field]`
-- `Civ[ferelden]/Basis[planet,biological,technological]`
-- `Civ[orlais]/Basis[planet,biological,technological]`
-- `Civ[tevinter]/Basis[planet,biological,technological]`
+- `E[mage]/Basis[planet,biological_thedas,field]`
+- `Civ[ferelden]/Basis[planet,biological_thedas,technological]`
+- `Civ[orlais]/Basis[planet,biological_thedas,technological]`
+- `Civ[tevinter]/Basis[planet,biological_thedas,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -99,7 +99,7 @@ Civ[tevinter]/Basis[planet,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]` и другие общества сохраняются через разные институты и следы; войны меняют границы, но общий пантеон или происхождение не создают единой `Civ`.
 
-**→ Ключевой вопрос 7:** `E[mage]/Basis[planet,biological,field]`; `Civ[ferelden]/Basis[planet,biological,technological]`; `Civ[orlais]/Basis[planet,biological,technological]`; `Civ[tevinter]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `E[mage]/Basis[planet,biological_thedas,field]`; `Civ[ferelden]/Basis[planet,biological_thedas,technological]`; `Civ[orlais]/Basis[planet,biological_thedas,technological]`; `Civ[tevinter]/Basis[planet,biological_thedas,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
