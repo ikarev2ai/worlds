@@ -1,6 +1,6 @@
 # «Скользящие» («Путешествия в параллельные миры») — контакт с альтернативными Землями
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Группа путешественников перемещается между параллельными Землями, где одинаковые люди и города имеют иную историю; двойники не являются копиями понимания, а технология скольжения может поддерживать как спасение, так и завоевание миров.
 
@@ -34,8 +34,8 @@ H[traveler] <> E[kromagg] -> MATCH?(H[traveler]) = FALSE + ~H.U + ~E.U
 (!H[traveler]) = UNKNOWN
 Civ[kromagg] <> Civ[earth][1..n] -> ~Civ[earth][1..n]
 (Civ[earth][1] = Civ[earth][2]) = FALSE
-Civ[earth]/Basis[biological,technological]
-Civ[kromagg]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[kromagg]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,13 +61,13 @@ Civ[kromagg]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди разных параллельных Земель биологичны, а таймер, записи, транспорт и оружие обосновывают `technological`. Скольжение связывает альтернативные `Uni`, но не является освоением космической среды внутри них, поэтому `cosmic` не добавляется. Различия религий отдельных миров не обобщаются без конкретных практик в описании.
-- **`Civ[kromagg]`.** Кромагги являются биологическим видом и воспроизводят устройства скольжения, флоты и системы подавления. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Люди параллельных Земель имеют исходную основу `planet_earth`. Их биология обосновывает `biological`, а таймер, записи, транспорт и оружие — `technological`; скольжение между `Uni` не создаёт `cosmic`.
+- **`Civ[kromagg]`.** Кромагги происходят с параллельной Земли и имеют `planet_earth`. Их биология обосновывает `biological`, а устройства скольжения, флоты и системы подавления — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[kromagg]/Basis[biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[kromagg]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +83,7 @@ Civ[kromagg]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** Параллельные Земли содержат варианты `Civ[earth]` с разными институтами и следами; общее происхождение не устанавливает тождества, а экспансия `Civ[kromagg]` меняет границы через войну.
 
-**→ Ключевой вопрос 7:** Люди и кромагги сохраняют `Basis[biological,technological]`; скольжение умножает возможные траектории, но не гарантирует устойчивого контакта и не объединяет понимания двойников.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[kromagg]/Basis[planet_earth,biological,technological]`; скольжение умножает возможные траектории, но не гарантирует устойчивого контакта и не объединяет понимания двойников.
 
 ## Открытые вопросы
 

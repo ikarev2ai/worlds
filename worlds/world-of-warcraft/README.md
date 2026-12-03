@@ -1,6 +1,6 @@
 # World of Warcraft — симуляция мира и следы за её пределами
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Миллионы людей живут аватарами внутри симуляции Другого мира; события симуляции оставляют необратимые следы в естественном мире.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.25 | Аватары, Corrupted Blood и социальные следы |
-| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.25 | Саргерас и угроза уничтожения Жизни |
+| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.26 | Аватары, Corrupted Blood и социальные следы |
+| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.26 | Саргерас и угроза уничтожения Жизни |
 
 ## Основная часть
 
@@ -32,8 +32,8 @@ S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> 
 E[sargeras] -> !M/Uni[great_dark]/V
 Civ[alliance] <> Civ[horde]
 E[lich_king] -> ~Civ[1..n]
-Civ[alliance]/Basis[biological,technological,cosmic]
-Civ[horde]/Basis[biological,technological,cosmic]
+Civ[alliance]/Basis[planet_azeroth,biological,technological]
+Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -59,13 +59,13 @@ Civ[horde]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[alliance]`.** Альянс состоит из биологических народов, использует технику и ведёт межмировые экспедиции. Церковь Света, почитание Элуны, друидические обряды и магия не доказывают необходимой зависимости всей сети от нематериального контура; `field` не присваивается.
-- **`Civ[horde]`.** Орда объединяет биологические народы, технические инфраструктуры и межмировые кампании. Шаманство, поклонение лоа, обряды и магия не доказывают необходимой зависимости сохранения или развития всей Орды от нематериального контура; `field` не присваивается.
+- **`Civ[alliance]`.** Альянс сформировался на Азероте и имеет `planet_azeroth`. Биологические народы обосновывают `biological`, а техника и инфраструктура — `technological`; межмировые экспедиции и религиозные практики не создают `cosmic` или `field` всей сети.
+- **`Civ[horde]`.** Орда соединяет народы с исходными средами Азерота и Дренора, поэтому имеет `planet_azeroth` и `planet_draenor`. Биологические народы обосновывают `biological`, а техника и инфраструктура — `technological`; кампании, шаманство и поклонение лоа не создают `cosmic` или `field` всей Орды.
 
 **Термины онтологии.**
 
-- `Civ[alliance]/Basis[biological,technological,cosmic]`
-- `Civ[horde]/Basis[biological,technological,cosmic]`
+- `Civ[alliance]/Basis[planet_azeroth,biological,technological]`
+- `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +81,7 @@ Civ[horde]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[alliance]`, `Civ[horde]` и другие народы имеют пересекающийся состав и институты; войны меняют границы, но смена правителя или формы народа не доказывает исчезновения цивилизации.
 
-**→ Ключевой вопрос 7:** Альянс и Орда имеют `Basis[biological,technological,cosmic]`; религии, шаманство и магия не добавляют `Basis[field]` без необходимой зависимости всей сети от нематериального контура.
+**→ Ключевой вопрос 7:** `Civ[alliance]/Basis[planet_azeroth,biological,technological]`; `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

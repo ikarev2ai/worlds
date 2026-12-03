@@ -1,6 +1,6 @@
 # «Валериан и город тысячи планет» — сосуществование после скрытого уничтожения мира
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Альфа объединяет тысячи цивилизаций через общие следы и инфраструктуру, но её руководство скрывает уничтожение планеты Мул; выжившие восстанавливают возможность собственного мира без копирования утраченных пониманий.
 
@@ -30,8 +30,8 @@ H[valerian] + H[laureline] <> E[pearl] -> ~H.U + ~E.U
 Civ[alpha] = {Civ[1..n],O[1..m],τ[1..k]}
 !W/P[mul] -> !Civ[mul]
 E[pearl_survivor] <> O[records,technology] -> MAY?(+Civ[mul][new])
-Civ[alpha]/Basis[biological,technological,cosmic]
-Civ[mul]/Basis[biological,technological,planet]
+Civ[alpha]/Basis[planet,biological,technological]
+Civ[mul]/Basis[planet_mul,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -57,13 +57,13 @@ Civ[mul]/Basis[biological,technological,planet]
 
 **Естественный язык.**
 
-- **`Civ[alpha]`.** Альфа объединяет биологические виды, роботов, корабли и межзвёздные институты, поэтому имеет `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[mul]`.** Жемчужины являются биологическим народом и используют записи, энергетические жемчужины и конвертеры; восстановление экосистемы обосновывает `planet`. Ритуалы памяти и общие образы передаются через следы, но необходимый нематериальный контур не доказан; собственное космическое освоение также не показано, поэтому `field` и `cosmic` не присваиваются.
+- **`Civ[alpha]`.** Альфа объединяет виды с разных исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а роботы, корабли и институты — `technological`; искусственная среда станции не создаёт `cosmic`.
+- **`Civ[mul]`.** Мул является исходной планетой Жемчужин, поэтому присваивается `planet_mul`. Их биология обосновывает `biological`, а записи, энергетические жемчужины и конвертеры — `technological`; восстановление экосистемы и ритуалы памяти не создают дополнительных основ.
 
 **Термины онтологии.**
 
-- `Civ[alpha]/Basis[biological,technological,cosmic]`
-- `Civ[mul]/Basis[biological,technological,planet]`
+- `Civ[alpha]/Basis[planet,biological,technological]`
+- `Civ[mul]/Basis[planet_mul,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +79,7 @@ Civ[mul]/Basis[biological,technological,planet]
 
 **→ Ключевой вопрос 6:** `Civ[alpha]` содержит вложенные общества, а выжившие после `!Civ[mul]` создают новую сеть из сохранённых следов; это преемственность без копирования утраченных пониманий.
 
-**→ Ключевой вопрос 7:** Альфа имеет `Basis[biological,technological,cosmic]`, Мул — `Basis[biological,technological,planet]`; ритуалы памяти не добавляют `Basis[field]`, а будущее зависит от сохранения выживших, а не только объектов.
+**→ Ключевой вопрос 7:** `Civ[alpha]/Basis[planet,biological,technological]`; `Civ[mul]/Basis[planet_mul,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

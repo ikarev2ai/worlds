@@ -1,6 +1,6 @@
 # Mass Effect — циклы уничтожения и статус синтетиков
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Агент древней цивилизации «сохраняет» Жизнь через периодическую жатву цивилизаций; синтетики спрашивают о своём статусе.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.25 | Реле, Цитадель и первый контур гетов |
-| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.25 | Легион и консенсус гетов |
-| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.25 | Катализатор, жатва и финал «Уничтожение» |
+| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.26 | Реле, Цитадель и первый контур гетов |
+| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.26 | Легион и консенсус гетов |
+| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.26 | Катализатор, жатва и финал «Уничтожение» |
 
 ## Основная часть
 
@@ -29,8 +29,8 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
-Civ[galactic]/Basis[biological,technological,cosmic]
-Civ[geth]/Basis[technological,cosmic]
+Civ[galactic]/Basis[planet,biological,technological]
+Civ[geth]/Basis[planet_rannoch,technological]
 Civ[reaper]/Basis[biological,technological,cosmic]
 ```
 
@@ -58,14 +58,14 @@ Civ[reaper]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[galactic]`.** Органические народы галактики биологичны, а Цитадель, реле, корабли и сети связи обосновывают `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[geth]`.** Геты состоят из программ и платформ, поэтому имеют `technological`. Их флот, распределённая сеть и способность существовать и действовать между системами обосновывают `cosmic`; биологическая природа создателей-квариан на них автоматически не переносится.
-- **`Civ[reaper]`.** Жнецы соединяют переработанную биологическую Жизнь с синтетическими телами, а реле и галактические жатвы обосновывают `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[galactic]`.** Галактическая сеть объединяет народы с разных исходных планет, поэтому используется `planet`. Органические народы обосновывают `biological`, а Цитадель, реле, корабли и связь — `technological`; межсистемная деятельность не создаёт `cosmic`.
+- **`Civ[geth]`.** Геты возникли в вычислительной среде Ранноха, поэтому имеют `planet_rannoch`. Программы и платформы обосновывают `technological`; флот не добавляет `cosmic`, а биология квариан не переносится на них.
+- **`Civ[reaper]`.** Жнецы существуют как синтетические существа в открытой космической среде, поэтому имеют `cosmic`. Переработанная биологическая Жизнь обосновывает `biological`, а синтетические тела и реле — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[galactic]/Basis[biological,technological,cosmic]`
-- `Civ[geth]/Basis[technological,cosmic]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
+- `Civ[geth]/Basis[planet_rannoch,technological]`
 - `Civ[reaper]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
@@ -82,7 +82,7 @@ Civ[reaper]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** Жнецы последовательно производят `!Civ[prothean]` и позднейших обществ, а реле направляют новые сети; `Civ[geth]` может иметь `N → 1`, но не тождественна платформе или общему `A.U`.
 
-**→ Ключевой вопрос 7:** Галактические народы и Жнецы сочетают биологическую, технологическую и космическую основы, геты — технологическую и космическую; разрыв цикла требует прекращения навязанного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[galactic]/Basis[planet,biological,technological]`; `Civ[geth]/Basis[planet_rannoch,technological]`; `Civ[reaper]/Basis[biological,technological,cosmic]`; разрыв цикла требует прекращения навязанного уничтожения.
 
 ## Открытые вопросы
 

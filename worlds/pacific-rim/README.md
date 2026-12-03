@@ -1,6 +1,6 @@
 # «Тихоокеанский рубеж» (Pacific Rim, фильм 2013) — дрейф и защита общего мира
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Пилоты егерей связывают нейронные следы для совместного управления машиной, а Ньютон контактирует с мозгом кайдзю; дрейф меняет понимание через взаимодействие, но не делает `U` копируемым или общим.
 
@@ -41,8 +41,8 @@ H[stacker] -> !H[stacker] + !M/E[kaiju]
 H[raleigh] + H[mako] -> !W/O[breach]
 Civ[earth] <> Civ[precursor]
 !W/O[portal] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-Civ[precursor]/Basis[biological,technological,planet]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[precursor]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -69,13 +69,13 @@ Civ[precursor]/Basis[biological,technological,planet]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и кайдзю на Земле являются биологическими формами, а егери, дрейф, лаборатории и глобальная оборона обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[precursor]`.** Создатели являются биологическими существами и воспроизводят кайдзю через развитую биотехнологию. Их последовательная подготовка и изменение условий Земли через вторжение обосновывает `planet`. Антиверс относится к иному миру, поэтому разлом сам по себе не доказывает освоения космоса и не добавляет `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной обороны, поэтому присваивается `planet_earth`. Люди и кайдзю обосновывают `biological`, а егери, дрейф, лаборатории и глобальная оборона — `technological`.
+- **`Civ[precursor]`.** Создатели имеют исходную планетарную среду Антеверса без установленного имени планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а воспроизводство кайдзю и биотехнология — `technological`; разлом не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[precursor]/Basis[biological,technological,planet]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[precursor]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -91,7 +91,7 @@ Civ[precursor]/Basis[biological,technological,planet]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` создаёт общую оборону, а `Civ[precursor]` воспроизводит экспансию через кайдзю; закрытие пролива останавливает вторжение, но не доказывает уничтожения цивилизации Создателей.
 
-**→ Ключевой вопрос 7:** Люди сочетают биологическую и технологическую основы, а Создатели добавляют планетарное преобразование; совместное управление егерями развивает носителей без общего `U`.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[precursor]/Basis[planet,biological,technological]`; совместное управление егерями развивает носителей без общего `U`.
 
 ## Открытые вопросы
 

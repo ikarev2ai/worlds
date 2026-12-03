@@ -1,6 +1,6 @@
 # Star Wars — Сила и цена господства
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Галактические цивилизации связаны технологиями и Силой; могущество позволяет спасать или уничтожать миры, но не даёт объективного измерителя добра и чужого понимания.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Эпизод IV: «Новая надежда» | Джордж Лукас | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.25 | Алдераан, дроиды и начало обучения Люка |
-| Эпизод V: «Империя наносит ответный удар» | Джордж Лукас | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.25 | Йода, Вейдер и изменение понимания Люка |
-| Эпизод VI: «Возвращение джедая» | Джордж Лукас | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.25 | Изменение Анакина и необратимость жертвы |
+| Эпизод IV: «Новая надежда» | Джордж Лукас | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.26 | Алдераан, дроиды и начало обучения Люка |
+| Эпизод V: «Империя наносит ответный удар» | Джордж Лукас | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.26 | Йода, Вейдер и изменение понимания Люка |
+| Эпизод VI: «Возвращение джедая» | Джордж Лукас | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.26 | Изменение Анакина и необратимость жертвы |
 
 ## Основная часть
 
@@ -31,9 +31,9 @@ H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
 Civ[republic]@t[0] -> Civ[empire]@t[1]
 !W/P[alderaan] -> ~Civ[1..n]
-Civ[republic]/Basis[biological,technological,cosmic]
-Civ[empire]/Basis[biological,technological,cosmic]
-Civ[jedi]/Basis[biological,technological,cosmic,field]
+Civ[republic]/Basis[planet,biological,technological]
+Civ[empire]/Basis[planet,biological,technological]
+Civ[jedi]/Basis[planet,biological,technological,field]
 ```
 
 ## Проверка применимости онтологии
@@ -62,15 +62,15 @@ Civ[jedi]/Basis[biological,technological,cosmic,field]
 
 **Естественный язык.**
 
-- **`Civ[republic]`.** Республика объединяет биологические виды, дроидов, корабли и межзвёздные институты, поэтому имеет `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[empire]`.** Империя сохраняет биологических участников и технологическую космическую инфраструктуру, а «Звезда Смерти» усиливает военный контур. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[jedi]`.** Джедаи являются биологическими носителями, используют мечи, корабли и действуют на множестве миров. Сила является нематериальным контуром, необходимым для их способностей, наставничества и воспроизводимого пути развития; без связи с ней орден не сохраняет описанную форму. Поэтому `field` обоснован Силой, а не одной медитацией, кодексом или обрядами.
+- **`Civ[republic]`.** Республика объединяет виды с множества исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а дроиды, корабли и институты — `technological`; межзвёздный масштаб не создаёт `cosmic`.
+- **`Civ[empire]`.** Империя наследует многопланетную среду `planet`. Биологические участники обосновывают `biological`, а корабли, техника и «Звезда Смерти» — `technological`.
+- **`Civ[jedi]`.** Орден объединяет носителей с разных планет и имеет обобщённый `planet`. Их биология обосновывает `biological`, а мечи, корабли и техника — `technological`; Сила необходимо определяет способности, наставничество и сохранение ордена, обосновывая `field`.
 
 **Термины онтологии.**
 
-- `Civ[republic]/Basis[biological,technological,cosmic]`
-- `Civ[empire]/Basis[biological,technological,cosmic]`
-- `Civ[jedi]/Basis[biological,technological,cosmic,field]`
+- `Civ[republic]/Basis[planet,biological,technological]`
+- `Civ[empire]/Basis[planet,biological,technological]`
+- `Civ[jedi]/Basis[planet,biological,technological,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[jedi]/Basis[biological,technological,cosmic,field]
 
 **→ Ключевой вопрос 6:** `Civ[republic]` преобразуется в `Civ[empire]`, а повстанцы поддерживают альтернативную преемственность; смена строя меняет сеть без общего `Civ.U` и без обязательной гибели всех локальных обществ.
 
-**→ Ключевой вопрос 7:** Республика и Империя имеют `Basis[biological,technological,cosmic]`, джедаи добавляют `field` через необходимую связь с Силой; сама Сила не гарантирует устойчивости при политическом уничтожении.
+**→ Ключевой вопрос 7:** `Civ[republic]/Basis[planet,biological,technological]`; `Civ[empire]/Basis[planet,biological,technological]`; `Civ[jedi]/Basis[planet,biological,technological,field]`; сама Сила не гарантирует устойчивости при политическом уничтожении.
 
 ## Открытые вопросы
 

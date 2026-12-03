@@ -1,6 +1,6 @@
 # «Автостопом по галактике» (фильм 2005) — уничтожение Земли и неполный ответ
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Вогоны уничтожают Землю ради трассы, а выживший Артур обнаруживает, что планета была вычислительным контуром для вопроса; ответ «42» и новая Земля не восстанавливают утраченные `U`.
 
@@ -40,9 +40,9 @@ TRANSMIT?(H[arthur].U,H[human][new].U) = FALSE
 REVERSIBLE?(W/P[earth][new]@t[1],W/P[earth][original]@t[0]) = FALSE
 !W/P[earth] -> !Civ[earth]
 O[guide] -> ~Civ[earth][survivors]
-Civ[earth]/Basis[biological,technological]
-Civ[vogon]/Basis[biological,technological,cosmic]
-Civ[galactic]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[vogon]/Basis[planet_vogsphere,biological,technological]
+Civ[galactic]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -69,15 +69,15 @@ Civ[galactic]/Basis[biological,technological,cosmic,planet]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и земная Жизнь биологичны, а города, транспорт и вычислительная программа Глубокой Мысли связаны с технической средой. Собственного космического освоения уничтоженной человеческой сети не показано: Артур спасается на чужом корабле, а сама Земля была объектом чужого проекта.
-- **`Civ[vogon]`.** Вогоны биологичны и воспроизводят бюрократические институты, корабли и межзвёздное строительство, поэтому имеют `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[galactic]`.** Галактическая сеть объединяет биологические виды, `A`, корабли и межзвёздную экономику. Магратейская промышленность проектирует и строит целые планеты, добавляя `planet`; ответ «42» и поиск главного вопроса являются вычислительным проектом, а не доказанной религиозной практикой.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной Жизни, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological`, а города, транспорт и программа Глубокой Мысли — `technological`; спасение Артура на чужом корабле не создаёт `cosmic`.
+- **`Civ[vogon]`.** Вогсфера является исходной планетой вогонов, поэтому присваивается `planet_vogsphere`. Вогоны обосновывают `biological`, а бюрократические институты, корабли и строительство — `technological`; межзвёздные работы не создают `cosmic`.
+- **`Civ[galactic]`.** Галактическая сеть объединяет виды с разных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а `A`, корабли и магратейская промышленность — `technological`; строительство планет и ответ «42» не создают дополнительных основ.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[vogon]/Basis[biological,technological,cosmic]`
-- `Civ[galactic]/Basis[biological,technological,cosmic,planet]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[vogon]/Basis[planet_vogsphere,biological,technological]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -93,7 +93,7 @@ Civ[galactic]/Basis[biological,technological,cosmic,planet]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` исчезает ради галактической трассы, тогда как галактические институты продолжаются; «Путеводитель» и новая Земля сохраняют следы и условия без тождества исходной цивилизации.
 
-**→ Ключевой вопрос 7:** Земля имела биологическую и технологическую основы, вогоны добавляют космическую, а галактическая сеть — ещё и планетарную; восстановление планеты не восстанавливает носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[vogon]/Basis[planet_vogsphere,biological,technological]`; `Civ[galactic]/Basis[planet,biological,technological]`; восстановление планеты не восстанавливает носителей.
 
 ## Открытые вопросы
 

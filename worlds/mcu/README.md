@@ -1,6 +1,6 @@
 # Кинематографическая вселенная Marvel (MCU) — взаимодействие миров и суперсуществ
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Единая сеть связанных между собой фильмов: Земля, иные планеты, космические цивилизации, божественные описания и альтернативные реальности влияют друг на друга через субъектов, артефакты и путешествия во времени.
 
@@ -8,16 +8,16 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Мстители» | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.25 | Тессеракт и межмировой портал |
-| «Эра Альтрона» | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.25 | Ультрон и Вижн |
-| «Доктор Стрэндж» | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.25 | Камень времени и Дормамму |
-| «Стражи Галактики. Часть 2» | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.25 | Эго и планетарная `C` |
-| «Война бесконечности» | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.25 | Уничтожение половины Жизни |
-| «Финал» | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.25 | Путешествия во времени и ветви |
-| «Вечные» | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.25 | Целестиалы и цена создания Жизни |
-| «ВандаВижн» | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.25 | Локальная реальность и утрата |
-| «В мультивселенной безумия» | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.25 | Альтернативные носители и миры |
-| «Тор: Любовь и гром» | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.25 | Пантеон и культурный статус `G` |
+| «Мстители» | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.26 | Тессеракт и межмировой портал |
+| «Эра Альтрона» | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.26 | Ультрон и Вижн |
+| «Доктор Стрэндж» | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.26 | Камень времени и Дормамму |
+| «Стражи Галактики. Часть 2» | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.26 | Эго и планетарная `C` |
+| «Война бесконечности» | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.26 | Уничтожение половины Жизни |
+| «Финал» | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.26 | Путешествия во времени и ветви |
+| «Вечные» | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.26 | Целестиалы и цена создания Жизни |
+| «ВандаВижн» | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.26 | Локальная реальность и утрата |
+| «В мультивселенной безумия» | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.26 | Альтернативные носители и миры |
+| «Тор: Любовь и гром» | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.26 | Пантеон и культурный статус `G` |
 
 ## Основная часть
 
@@ -42,9 +42,9 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[asgard]/Basis[biological,technological,cosmic]
-Civ[kree]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[asgard]/Basis[planet_asgard,biological,technological]
+Civ[kree]/Basis[planet_hala,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -74,15 +74,15 @@ Civ[kree]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и изменённые существа биологичны, а ИИ, корабли и межпланетные экспедиции обосновывают `technological` и `cosmic`. Мистические искусства Камар-Таджа, учения о душе и религиозные культы не доказывают необходимой зависимости всей земной сети от нематериального контура; `field` не присваивается.
-- **`Civ[asgard]`.** Асгардианцы являются биологическими долгоживущими существами, используют Биврёст, корабли и развитую технику. Погребальные обряды, почитание предков и представления о Вальхалле не доказывают необходимой зависимости их существования или воспроизводства от нематериального контура; `field` не присваивается.
-- **`Civ[kree]`.** Кри биологичны и воспроизводят межзвёздную военную и техническую инфраструктуру, поэтому имеют `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и изменённые существа обосновывают `biological`, а ИИ, корабли и техника — `technological`; экспедиции и мистические искусства не добавляют `cosmic` или `field` всей сети.
+- **`Civ[asgard]`.** Асгард является исходной средой асгардской сети, поэтому используется `planet_asgard`. Асгардианцы обосновывают `biological`, а Биврёст, корабли и техника — `technological`; обряды и представления о Вальхалле не создают `field`.
+- **`Civ[kree]`.** Хала является исходной планетой Кри, поэтому присваивается `planet_hala`. Кри обосновывают `biological`, а военная и техническая инфраструктура — `technological`; межзвёздный масштаб не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[asgard]/Basis[biological,technological,cosmic]`
-- `Civ[kree]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[asgard]/Basis[planet_asgard,biological,technological]`
+- `Civ[kree]/Basis[planet_hala,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -98,7 +98,7 @@ Civ[kree]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[asgard]`, `Civ[kree]` и другие общества сохраняют разные сети через артефакты и институты; щелчок вызывает массовый `!V` и `~Civ`, но не единое уничтожение всех цивилизаций.
 
-**→ Ключевой вопрос 7:** Земля, Асгард и Кри имеют `Basis[biological,technological,cosmic]`; мистические искусства и религии не добавляют `Basis[field]` всей сети, а масштаб силы не гарантирует устойчивого будущего.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[asgard]/Basis[planet_asgard,biological,technological]`; `Civ[kree]/Basis[planet_hala,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «Интерстеллар» — спасение Жизни через следы в замкнутом времени
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Земля теряет пригодную для человечества биосферу, а экспедиция через червоточину должна выбрать между спасением живущих людей и продолжением вида на другой планете; решающие знания приходят через гравитационные следы, источник которых принадлежит будущему.
 
@@ -34,9 +34,9 @@ H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
 !V[crops] -> ~Civ[earth]
 H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[cooper_station]/Basis[biological,technological,cosmic]
-Civ[edmundo]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[cooper_station]/Basis[planet_earth,biological,technological]
+Civ[edmundo]/Basis[planet_edmunds,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,15 +62,15 @@ Civ[edmundo]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и исчезающие сельскохозяйственные культуры обосновывают `biological`, а NASA, роботы TARS и CASE и корабли — `technological`. Организованный межзвёздный рейс через червоточину делает `cosmic` реальным путём спасения. Деградация биосферы не является воспроизводимым управляемым преобразованием планеты, поэтому `planet` не присваивается.
-- **`Civ[cooper_station]`.** Станция сохраняет биологических людей и технически воспроизводит условия их жизни на орбите; её само существование обосновывает `cosmic`.
-- **`Civ[edmundo]`.** Колония начинается с эмбрионов и людей, использует корабельное оборудование и создаёт постоянное поселение на другой планете, поэтому сочетает те же `biological`, `technological`, `cosmic`. Одна высадка ещё не доказывает `planet`.
+- **`Civ[earth]`.** Земля является исходной средой людей и исчезающих культур, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а NASA, TARS, CASE и корабли — `technological`; рейс через червоточину не создаёт `cosmic`.
+- **`Civ[cooper_station]`.** Люди и новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Биологические люди обосновывают `biological`, а техническое воспроизводство условий жизни на орбите — `technological`; искусственная станция не создаёт `cosmic`.
+- **`Civ[edmundo]`.** Колония образует новую сеть на планете Эдмундс, поэтому имеет `planet_edmunds`. Люди и эмбрионы обосновывают `biological`, а корабельное оборудование и постоянное поселение — `technological`; высадка сама по себе не добавляет `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[cooper_station]/Basis[biological,technological,cosmic]`
-- `Civ[edmundo]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[cooper_station]/Basis[planet_earth,biological,technological]`
+- `Civ[edmundo]/Basis[planet_edmunds,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[edmundo]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` распадается как условия воспроизводства ухудшаются, а станция Купера и колония Эдмундса образуют новые контуры; спасение части людей не доказывает тождества будущей цивилизации прежней.
 
-**→ Ключевой вопрос 7:** Земля, станция Купера и колония Эдмундса сочетают биологическую, технологическую и космическую основы; будущее зависит от сохранения условий Жизни, а не только от преодоления гравитации.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[cooper_station]/Basis[planet_earth,biological,technological]`; `Civ[edmundo]/Basis[planet_edmunds,biological,technological]`; будущее зависит от сохранения условий Жизни, а не только от преодоления гравитации.
 
 ## Открытые вопросы
 

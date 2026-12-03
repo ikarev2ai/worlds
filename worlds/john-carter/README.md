@@ -1,6 +1,6 @@
 # «Джон Картер» (фильм 2012) — тело на двух планетах
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Медальон создаёт для Джона Картера действующий контур на Барсуме, тогда как его земное тело остаётся в пещере; путешествие между планетами не доказывает копирование или перенос `U`.
 
@@ -40,8 +40,8 @@ W/O[funeral_trace] -> E[thern] <> H[carter]
 H[carter] <> W/O[medallion] -> H[carter][barsoom]@W/P[barsoom]
 E[thern] -> ~Civ[barsoom][1..n]
 Civ[helium] <> Civ[zodanga]
-Civ[barsoom]/Basis[biological,technological]
-Civ[thern]/Basis[biological,technological,cosmic]
+Civ[barsoom]/Basis[planet_barsoom,biological,technological]
+Civ[thern]/Basis[planet_barsoom,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -68,13 +68,13 @@ Civ[thern]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[barsoom]`.** Красные и зелёные марсиане биологичны, а Гелиум, Зоданга, флот и девятый луч обосновывают `technological`. Паломничество к Иссе и обряды не доказывают необходимой зависимости народа от нематериального контура; `field` не присваивается. Перемещения тернов не переносят им автоматически `cosmic`.
-- **`Civ[thern]`.** Терны биологичны, применяют медальоны, изменение облика и девятый луч, а межпланетные вмешательства обосновывают `cosmic`. Институты вокруг Иссы воспроизводят религиозную манипуляцию через следы, но необходимая зависимость от нематериального контура не доказана; `field` не присваивается.
+- **`Civ[barsoom]`.** Барсум является исходной планетой красных и зелёных марсиан, поэтому присваивается `planet_barsoom`. Их биология обосновывает `biological`, а Гелиум, Зоданга, флот и девятый луч — `technological`; паломничество к Иссе не создаёт `field`.
+- **`Civ[thern]`.** Терны также имеют исходную среду `planet_barsoom`. Их биология обосновывает `biological`, а медальоны, изменение облика и девятый луч — `technological`; межпланетные вмешательства не добавляют `cosmic`, а институты Иссы не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[barsoom]/Basis[biological,technological]`
-- `Civ[thern]/Basis[biological,technological,cosmic]`
+- `Civ[barsoom]/Basis[planet_barsoom,biological,technological]`
+- `Civ[thern]/Basis[planet_barsoom,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -90,7 +90,7 @@ Civ[thern]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** Гелиум, Зоданга, зелёные марсиане и терны образуют разные общества внутри `Civ[barsoom]`; союз Картера меняет границы сетей без слияния их пониманий или автоматического исчезновения прежних институтов.
 
-**→ Ключевой вопрос 7:** Народы Барсума имеют `Basis[biological,technological]`, терны добавляют `cosmic`; религиозная манипуляция не создаёт `Basis[field]` и не доказывает истинность веры или устойчивость.
+**→ Ключевой вопрос 7:** `Civ[barsoom]/Basis[planet_barsoom,biological,technological]`; `Civ[thern]/Basis[planet_barsoom,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «ВАЛЛ-И» (WALL-E) — синтетические носители и возвращение человека к Жизни
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Созданные людьми роботы обретают собственные понимания через контакт со следами исчезнувшей цивилизации, а затем помогают людям выйти из управляемой изоляции и вернуться на Землю.
 
@@ -31,8 +31,8 @@ D/O[AUTO] + D/O[A113] -> ~W[axiom]
 H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + +W/V
 W/O[plant] -> ~Civ[axiom]
 (Civ[axiom] <> W/P[earth]) -> MAY?(+Civ[earth][returned])
-Civ[earth]/Basis[biological,technological,cosmic,planet]
-Civ[axiom]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[axiom]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -58,13 +58,13 @@ Civ[axiom]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и земная биосфера биологичны, а роботы-уборщики, зонды и корабли обосновывают `technological`. Массовый отлёт на «Аксиому» показывает `cosmic`, а глобальная программа уборки и последующее восстановление растительной Жизни — преобразование среды планетарного масштаба, то есть `planet`.
-- **`Civ[axiom]`.** Пассажиры остаются биологическими людьми, несмотря на зависимость от кресел, экранов и AUTO. Корабль и роботы обосновывают `technological`, а многолетняя автономная жизнь в космосе — `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а роботы-уборщики, зонды и корабли — `technological`; массовый отлёт и глобальная программа уборки не создают дополнительных основ.
+- **`Civ[axiom]`.** Пассажиры и их новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Люди обосновывают `biological`, а корабль, кресла, экраны, AUTO и роботы — `technological`; искусственная среда корабля не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic,planet]`
-- `Civ[axiom]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[axiom]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +80,7 @@ Civ[axiom]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** Прежняя `Civ[earth]` прерывает самовоспроизводство, а `Civ[axiom]` сохраняется через автоматическую инфраструктуру; возвращение меняет сеть без автоматического образования отдельной цивилизации роботов.
 
-**→ Ключевой вопрос 7:** Земля сочетала биологическую, технологическую, космическую и планетарную основы, «Аксиома» сохраняет первые три; будущее требует восстановления Жизни и активного участия носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[axiom]/Basis[planet_earth,biological,technological]`; будущее требует восстановления Жизни и активного участия носителей.
 
 ## Открытые вопросы
 

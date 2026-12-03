@@ -1,6 +1,6 @@
 # «Заповедник гоблинов» (К. Саймак) — открытый узел
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Планета становится открытым узлом мирного взаимодействия людей и иных сущностей.
 
@@ -21,8 +21,8 @@ M[goblin_reservation]
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]
-Civ[human]/Basis[biological,technological]
-(Civ[reservation]/Basis[field]) = UNKNOWN
+Civ[human]/Basis[planet_earth,biological,technological]
+(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -47,13 +47,13 @@ Civ[human]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Люди сохраняют биологическую природу, а исследовательские институты, книги, приборы и организация заповедника обосновывают `technological`. Прибытие пришельцев само по себе не доказывает собственного космического освоения людей.
-- **Сообщества `Civ[reservation]`.** Описание не устанавливает, образуют ли обитатели самовоспроизводящуюся сеть и зависит ли её сохранение или развитие от нематериального контура. Поэтому `field` остаётся `UNKNOWN`, а не выводится из необычных существ, магии или представлений о душе.
+- **`Civ[human]`.** Люди и организация заповедника существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а исследовательские институты, книги и приборы — `technological`; прибытие пришельцев не создаёт `cosmic`.
+- **Сообщества `Civ[reservation]`.** Заповедник находится на Земле, но самовоспроизводящаяся сеть обитателей и её необходимая нематериальная связь не установлены. Поэтому `planet_earth` и `field` в формуле возможной цивилизации остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[biological,technological]`
-- `(Civ[reservation]/Basis[field]) = UNKNOWN`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -69,7 +69,7 @@ Civ[human]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и сообщества заповедника сохраняют отдельные контуры через книги и институты; устойчивый контакт меняет их без образования общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а `Basis[field]` сообществ заповедника остаётся `UNKNOWN`; развитие через взаимодействие возможно без сведения существ к одной природе.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`; развитие через взаимодействие возможно без сведения существ к одной природе.
 
 ## Открытые вопросы
 

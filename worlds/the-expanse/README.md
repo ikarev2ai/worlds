@@ -1,6 +1,6 @@
 # The Expanse (сериал) — чужой след и политика выживания
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Протомолекула связывает людей с исчезнувшей цивилизацией через разрушительные преобразования и сеть врат, а Земля, Марс и Пояс должны выбирать между использованием следа как оружия и сохранением возможности контакта.
 
@@ -32,10 +32,10 @@ C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
 O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
 !Civ[ring_builders]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[mars]/Basis[biological,technological,cosmic,planet]
-Civ[belt]/Basis[biological,technological,cosmic]
-Civ[ring_builders]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[mars]/Basis[planet_mars,biological,technological]
+Civ[belt]/Basis[planet_earth,biological,technological]
+Civ[ring_builders]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -63,17 +63,17 @@ Civ[ring_builders]/Basis[biological,technological,cosmic,planet]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земляне биологичны и поддерживают технологическую космическую инфраструктуру, флот и поселения за пределами планеты. Их глобальная среда зависит от планетарных систем, но описание не выделяет отдельного воспроизводимого проекта преобразования Земли, поэтому присваиваются `biological`, `technological`, `cosmic`.
-- **`Civ[mars]`.** Марсиане адаптированы к иной гравитации биологически и социально, строят корабли и купола. Долговременная программа терраформирования атмосферы и биосферы Марса добавляет `planet` к биологической, технологической и космической основам.
-- **`Civ[belt]`.** Пояс состоит из биологических людей, чьи тела и общество зависят от станций, кораблей и систем жизнеобеспечения. Постоянная жизнь в космосе обосновывает `cosmic`; локальная добыча ресурсов не даёт автоматически `planet`.
-- **`Civ[ring_builders]`.** Древние создатели были биологической цивилизацией и применяли протомолекулу и врата. Их межзвёздная сеть обосновывает `cosmic`, а систематическое преобразование планетарной материи и биосфер — `planet`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной планетой землян, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а флот, техническая инфраструктура и планетарные системы — `technological`; поселения за пределами Земли не создают `cosmic`.
+- **`Civ[mars]`.** Марсианская сеть сформировалась на Марсе и имеет `planet_mars`. Люди обосновывают `biological`, а корабли, купола и программа терраформирования — `technological`; терраформирование не создаёт дополнительной основы.
+- **`Civ[belt]`.** Жители Пояса происходят с Земли и сохраняют `planet_earth`. Люди обосновывают `biological`, а станции, корабли и системы жизнеобеспечения — `technological`; искусственные поселения и адаптация к низкой гравитации не создают `cosmic`.
+- **`Civ[ring_builders]`.** Создатели врат имеют планетарное происхождение без установленной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а протомолекула, врата и техническая инфраструктура — `technological`; преобразование других планет не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[mars]/Basis[biological,technological,cosmic,planet]`
-- `Civ[belt]/Basis[biological,technological,cosmic]`
-- `Civ[ring_builders]/Basis[biological,technological,cosmic,planet]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[mars]/Basis[planet_mars,biological,technological]`
+- `Civ[belt]/Basis[planet_earth,biological,technological]`
+- `Civ[ring_builders]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -89,7 +89,7 @@ Civ[ring_builders]/Basis[biological,technological,cosmic,planet]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[mars]` и `Civ[belt]` различаются средой и институтами; следы `Civ[ring_builders]` меняют все три сети, а исчезновение создателей не прекращает действие их объектов.
 
-**→ Ключевой вопрос 7:** Человеческие общества сочетают биологическую, технологическую и космическую основы, Марс и создатели врат добавляют планетарную; будущее зависит от преодоления взаимного уничтожения, а не только от врат.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; `Civ[belt]/Basis[planet_earth,biological,technological]`; `Civ[ring_builders]/Basis[planet,biological,technological]`; будущее зависит от преодоления взаимного уничтожения, а не только от врат.
 
 ## Открытые вопросы
 

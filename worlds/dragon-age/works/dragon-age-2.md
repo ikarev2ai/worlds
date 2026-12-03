@@ -6,7 +6,7 @@
 
 **Тип:** Игра
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 ## Используемые события
 
@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[dragon_age]`; `H[hawke] <> H[mage] + H[templar] -> MAY?(H[mage] <> H[templar])`; `H[anders] -> !W/O[church] + !H`; `H[templar] <> H[mage] -> !H + ~H.U`; `E[spirit] <> H[mage] -> ((!H[mage]) = FALSE OR ~H[mage])`
+`M[dragon_age]`; `H[hawke] <> E[mage] + H[templar] -> MAY?(E[mage] <> H[templar])`; `H[anders] -> !W/O[church] + !H`; `H[templar] <> E[mage] -> !H + ~H.U`; `E[spirit] <> E[mage] -> ((!E[mage]) = FALSE OR ~E[mage])`
 
 ## Вклад в общий стресс-тест
 

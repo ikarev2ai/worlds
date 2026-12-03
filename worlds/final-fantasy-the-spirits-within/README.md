@@ -1,6 +1,6 @@
 # Final Fantasy: The Spirits Within — Гайя и следы погибшего мира
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 После появления Фантомов человечество скрывается в городах за энергетическими барьерами; Аки Росс и доктор Сид собирают восемь духовных паттернов, чтобы прекратить разрушение без уничтожения земной Гайи, а генерал Хейн готов повторить катастрофу погибшей чужой планеты.
 
@@ -39,9 +39,9 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !Civ[alien] -> +V[phantoms]
 V[phantoms] -> ~Civ[earth]
-W/P[earth]/Basis[planet,biological,field]
-Civ[earth]/Basis[biological,technological,cosmic,field]
-(Civ[alien]/Basis[biological,technological,cosmic,field]) = UNKNOWN
+W/P[earth]/Basis[planet_earth,biological,field]
+Civ[earth]/Basis[planet_earth,biological,technological,field]
+(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -68,15 +68,15 @@ Civ[earth]/Basis[biological,technological,cosmic,field]
 
 **Естественный язык.**
 
-- **Земная Гайя.** Земная Гайя описана как нематериальный контур, необходимый для сохранения и восстановления планетарной Жизни. Поэтому `W/P[earth]` сочетает `planet`, `biological`, `field`; это не выводится из одного слова «дух» или физической энергии.
-- **`Civ[earth]`.** Люди биологичны, а города-барьеры, Deep Eyes и орбитальная пушка «Зевс» обосновывают `technological` и `cosmic`. Их выживание и восстановление необходимо зависят от взаимодействия с земной Гайей и собранными духовными паттернами, поэтому земная сеть также имеет `field`.
-- **Исчезнувшая `Civ[alien]`.** Фантомы и чужая Гайя сохранились после гибели мира, но исходные носители, техника, космическое освоение и природа нематериального контура не раскрыты. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; наличие фантомов не доказывает ни одну из этих основ.
+- **Земная Гайя.** Земля является описываемой планетарной средой, поэтому присваивается `planet_earth`; планетарная Жизнь обосновывает `biological`. Гайя как нематериальная среда необходима для её сохранения и восстановления, что добавляет `field`.
+- **`Civ[earth]`.** Земная сеть имеет исходную основу `planet_earth`. Люди обосновывают `biological`, а города-барьеры, Deep Eyes и пушка «Зевс» — `technological`; орбитальное размещение пушки не создаёт `cosmic`. Необходимая связь выживания и восстановления с Гайей обосновывает `field`.
+- **Исчезнувшая `Civ[alien]`.** Фантомы и чужая Гайя не раскрывают исходную планету, носителей, технику и характер нематериальной связи. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `W/P[earth]/Basis[planet,biological,field]`
-- `Civ[earth]/Basis[biological,technological,cosmic,field]`
-- `(Civ[alien]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
+- `W/P[earth]/Basis[planet_earth,biological,field]`
+- `Civ[earth]/Basis[planet_earth,biological,technological,field]`
+- `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -92,7 +92,7 @@ Civ[earth]/Basis[biological,technological,cosmic,field]
 
 **→ Ключевой вопрос 6:** Остаток `Civ[earth]` сохраняется городами-крепостями, а исчезнувшая `Civ[alien]` представлена энергетическими следами; эти следы не восстанавливают её носителей или общее `U`.
 
-**→ Ключевой вопрос 7:** Земная Гайя имеет `Basis[planet,biological,field]`, земная сеть — `Basis[biological,technological,cosmic,field]`; основы чужой цивилизации остаются `UNKNOWN`, а выживание зависит от взаимодействия с Гайей.
+**→ Ключевой вопрос 7:** `W/P[earth]/Basis[planet_earth,biological,field]`; `Civ[earth]/Basis[planet_earth,biological,technological,field]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

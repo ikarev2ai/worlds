@@ -1,6 +1,6 @@
 # «День независимости» (Independence Day, фильм 1996) — планетарная оборона и следы чужой технологии
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Люди отвечают на истребление городов объединённым взаимодействием и использованием чужого сигнала; победа спасает часть `W/V`, но не восстанавливает погибших и не доказывает доступ к `E.U`.
 
@@ -38,8 +38,8 @@ H[1..n] -> !W/O[mothership] + !E[harvester][1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> Civ[harvester]
 !E[queen] -> !W/O[harvester_fleet]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[harvester]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[harvester]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -65,13 +65,13 @@ Civ[harvester]/Basis[biological,technological,cosmic,planet]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и земная биосфера обосновывают `biological`, а спутники, авиация, Зона 51 и компьютерный вирус — `technological`. Постоянная спутниковая инфраструктура и организованный полёт к материнскому кораблю показывают космический путь, хотя для решающего рейса использована чужая машина.
-- **`Civ[harvester]`.** Пришельцы являются биологическими существами с телепатическим контуром и технологическим флотом. Последовательное истребление миров обосновывает `cosmic`, а извлечение ресурсов и разрушение условий Жизни целых планет — `planet`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а спутники, авиация, Зона 51 и компьютерный вирус — `technological`; полёт к материнскому кораблю не создаёт `cosmic`.
+- **`Civ[harvester]`.** Пришельцы имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их тела обосновывают `biological`, а флот и технические системы — `technological`; последовательное истребление миров не создаёт `cosmic`, а телепатический контур не доказывает необходимой `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[harvester]/Basis[biological,technological,cosmic,planet]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[harvester]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -87,7 +87,7 @@ Civ[harvester]/Basis[biological,technological,cosmic,planet]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` координирует выживание через общие следы и институты, а `Civ[harvester]` — через флот и королеву; гибель экспедиции не доказывает исчезновения всей цивилизации пришельцев.
 
-**→ Ключевой вопрос 7:** Земля сочетает биологическую, технологическую и космическую основы, пришельцы добавляют планетарное преобразование; устойчивое будущее требует прекращения ресурсного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[harvester]/Basis[planet,biological,technological]`; устойчивое будущее требует прекращения ресурсного уничтожения.
 
 ## Открытые вопросы
 

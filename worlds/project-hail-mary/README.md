@@ -1,6 +1,6 @@
 # «Проект Аве Мария» (Э. Вейр) — сотрудничество ради сохранения чужой Жизни
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Райленд Грейс и эридианин Рокки не имеют общей биологии, чувственности и языка, но через совместную науку спасают свои цивилизации и выбирают риск ради друг друга.
 
@@ -32,8 +32,10 @@ MAY?(!H[grace])
 H[grace] <> E[rocky]
 (!Civ[earth]) = FALSE
 (!Civ[erid]) = FALSE
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[erid]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[erid]/Basis[planet_erid,biological,technological]
+W/V[astrophage]/Basis[biological,cosmic]
+W/V[taumoeba]/Basis[biological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -59,13 +61,16 @@ Civ[erid]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и земные экосистемы обосновывают `biological`, а научные институты, корабль «Аве Мария» и зонды — `technological`. Межзвёздная экспедиция к Тау Кита делает `cosmic` способом сохранения цивилизации. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[erid]`.** Эридиане имеют иную биологию, собственные материалы, инженерные школы и корабль, прибывший к Тау Кита. Поэтому их сеть также сочетает `biological`, `technological`, `cosmic`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и экосистем, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а научные институты, «Аве Мария» и зонды — `technological`; экспедиция к Тау Кита не создаёт `cosmic` у человечества.
+- **`Civ[erid]`.** Эрид является исходной планетой эридиан, поэтому присваивается `planet_erid`. Их биология обосновывает `biological`, а материалы, инженерные школы и корабль — `technological`; полёт к Тау Кита не добавляет `cosmic`.
+- **Астрофаг и таумёба.** Их естественной средой является космос без обязательной привязки к планете, поэтому обе формы Жизни имеют `cosmic`. Биологические процессы астрофага и таумёбы обосновывают также `biological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[erid]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[erid]/Basis[planet_erid,biological,technological]`
+- `W/V[astrophage]/Basis[biological,cosmic]`
+- `W/V[taumoeba]/Basis[biological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +86,7 @@ Civ[erid]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[erid]` сохраняются через разные языки и институты; совместная работа создаёт общие следы и спасает условия обеих сетей без слияния пониманий.
 
-**→ Ключевой вопрос 7:** Земля и Эрид сочетают биологическую, технологическую и космическую основы; будущее возникает из научного сотрудничества разных биологических форм, а не из замены одной другой.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[erid]/Basis[planet_erid,biological,technological]`; `W/V[astrophage]/Basis[biological,cosmic]`; `W/V[taumoeba]/Basis[biological,cosmic]`; будущее возникает из научного сотрудничества разных биологических форм, а не из замены одной другой.
 
 ## Открытые вопросы
 

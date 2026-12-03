@@ -1,6 +1,6 @@
 # Mortal Kombat (исходная непрерывность) — турнир миров и Армагеддон
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Турнир должен ограничивать захват одних миров другими, но Шан Цзун, Шао Кан, Шиннок, Онага и другие носители используют его правила, души и артефакты для подчинения; нарастание силы приводит к Армагеддону и следу Рейдена в прошлое.
 
@@ -8,13 +8,13 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.25 | Десятый турнир и победа Лю Канга |
-| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.25 | Турнир Внешнего Мира и Шао Кан |
-| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.25 | Синдел, слияние миров и вторжение |
-| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.25 | Шиннок, Куан Чи и Эдения |
-| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.25 | Гибель Лю Канга и армия Онаги |
-| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.25 | Шуджинко, Камидогу и возвращение Онаги |
-| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.25 | Блейз, Тэйвен и сообщение Рейдена |
+| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.26 | Десятый турнир и победа Лю Канга |
+| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.26 | Турнир Внешнего Мира и Шао Кан |
+| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.26 | Синдел, слияние миров и вторжение |
+| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.26 | Шиннок, Куан Чи и Эдения |
+| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.26 | Гибель Лю Канга и армия Онаги |
+| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.26 | Шуджинко, Камидогу и возвращение Онаги |
+| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.26 | Блейз, Тэйвен и сообщение Рейдена |
 
 Описание охватывает исходную игровую непрерывность от первого турнира до Armageddon. Последующие перезапуски, фильмы и самостоятельные ответвления не включаются; возникающая после сообщения Рейдена история является другой непрерывностью.
 
@@ -47,7 +47,7 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
-Civ[earthrealm]/Basis[biological,technological]
+Civ[earthrealm]/Basis[planet_earth,biological,technological]
 Civ[outworld]/Basis[biological,technological]
 Civ[netherrealm]/Basis[biological,technological]
 ```
@@ -79,13 +79,13 @@ Civ[netherrealm]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earthrealm]`.** Люди и иные народы биологичны, а Лин Куэй, оружие и техническая инфраструктура обосновывают `technological`. Шаолиньские практики, служение Рейдену и ритуалы с душами не доказывают необходимой зависимости Земного Царства от нематериального контура; `An` и `G` сами по себе не создают `field`.
-- **`Civ[outworld]`.** Шоканы, таркатаны, эденийцы и другие народы биологичны и используют оружие, крепости и артефакты. Храмы, ритуалы и операции с душами не доказывают необходимой зависимости воспроизводства Внешнего Мира от нематериального контура; `field` не присваивается.
-- **`Civ[netherrealm]`.** Демонические обитатели и воскрешённые носители применяют оружие и артефакты. Служение Шинноку, культы и операции с `An` не доказывают необходимой зависимости сети от нематериального контура; порталы также не добавляют `cosmic`, поэтому `field` и `cosmic` не присваиваются.
+- **`Civ[earthrealm]`.** Земное Царство имеет исходную среду `planet_earth`. Люди и иные народы обосновывают `biological`, а Лин Куэй, оружие и техника — `technological`; практики и операции с душами не доказывают необходимой `field`.
+- **`Civ[outworld]`.** Внешний Мир описан как отдельная область, но не как установленная планета, поэтому планетарная основа не добавляется. Шоканы, таркатаны и эденийцы обосновывают `biological`, а оружие, крепости и артефакты — `technological`.
+- **`Civ[netherrealm]`.** Преисподняя также не получает планетарную основу без описания планеты. Её обитатели обосновывают `biological`, а оружие и артефакты — `technological`; порталы не создают `cosmic`, а культы не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[earthrealm]/Basis[biological,technological]`
+- `Civ[earthrealm]/Basis[planet_earth,biological,technological]`
 - `Civ[outworld]/Basis[biological,technological]`
 - `Civ[netherrealm]/Basis[biological,technological]`
 
@@ -103,7 +103,7 @@ Civ[netherrealm]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earthrealm]`, `Civ[outworld]` и `Civ[netherrealm]` сохраняются через правителей, реликвии и турниры; слияние миров меняет границы сетей, а возрождение воинов не восстанавливает уничтоженные общества или общее `U`.
 
-**→ Ключевой вопрос 7:** Земное Царство, Внешний Мир и Преисподняя сочетают `Basis[biological,technological]`; магия, религия и операции с душами не создают `Basis[field]` без необходимой зависимости от нематериального контура.
+**→ Ключевой вопрос 7:** `Civ[earthrealm]/Basis[planet_earth,biological,technological]`; `Civ[outworld]/Basis[biological,technological]`; `Civ[netherrealm]/Basis[biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

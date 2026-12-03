@@ -1,6 +1,6 @@
 # Fallout — выживание после массового уничтожения и созданные носители
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 После Великой войны люди, изменённые существа и синтетические носители восстанавливают общество среди экспериментальных убежищ и воюющих фракций; сохранение цивилизации не совпадает с управлением жителями как ресурсом.
 
@@ -8,11 +8,11 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.25 | Выходец, Создатель и водный чип |
-| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.25 | Избранный, Анклав и G.E.C.K. |
-| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.25 | Одинокий Путник и очиститель воды |
-| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.25 | Курьер, фракции и независимый Нью-Вегас |
-| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.25 | Институт, синты и согласие носителей |
+| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.26 | Выходец, Создатель и водный чип |
+| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.26 | Избранный, Анклав и G.E.C.K. |
+| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.26 | Одинокий Путник и очиститель воды |
+| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.26 | Курьер, фракции и независимый Нью-Вегас |
+| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.26 | Институт, синты и согласие носителей |
 
 Описание ограничено пятью основными одиночными играми общей непрерывности. Fallout 76, телесериал и дополнения не используются как самостоятельные источники; варианты концовок рассматриваются как возможные решения, а не как обязательный единственный исход.
 
@@ -41,8 +41,8 @@ H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
 !W/V -> !Civ[prewar]
 H[survivor] + O[prewar_traces] -> +Civ[1..n]
-Civ[postwar]/Basis[biological,technological]
-Civ[institute]/Basis[biological,technological]
+Civ[postwar]/Basis[planet_earth,biological,technological]
+Civ[institute]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -71,13 +71,13 @@ Civ[institute]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[postwar]`.** Люди, гули и супермутанты биологичны, а убежища, водные системы, роботы и оружие обосновывают `technological`. Церковь Атома и другие религиозные общины передают учения и обряды, но необходимая зависимость послевоенной сети от нематериального контура не доказана; `field` не присваивается.
-- **`Civ[institute]`.** Учёные Института — биологические люди, а производство синтов, телепортация и подземная автоматизированная инфраструктура обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[postwar]`.** Послевоенные общества существуют на Земле и имеют `planet_earth`. Люди, гули и супермутанты обосновывают `biological`, а убежища, водные системы, роботы и оружие — `technological`; религиозные общины не создают обязательной нематериальной связи.
+- **`Civ[institute]`.** Институт возник и действует на Земле, поэтому имеет `planet_earth`. Его учёные обосновывают `biological`, а производство синтов, телепортация и подземная инфраструктура — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[postwar]/Basis[biological,technological]`
-- `Civ[institute]/Basis[biological,technological]`
+- `Civ[postwar]/Basis[planet_earth,biological,technological]`
+- `Civ[institute]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -93,7 +93,7 @@ Civ[institute]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** Великая война производит `!Civ[prewar]`, после чего фракции создают новые пересекающиеся сети; сохранение людей и технологий не восстанавливает прежнее общество автоматически.
 
-**→ Ключевой вопрос 7:** Послевоенные общества и Институт имеют `Basis[biological,technological]`; религии не добавляют `Basis[field]`, а устойчивость зависит от сохранения условий и выбора носителей.
+**→ Ключевой вопрос 7:** `Civ[postwar]/Basis[planet_earth,biological,technological]`; `Civ[institute]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

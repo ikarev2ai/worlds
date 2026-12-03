@@ -1,6 +1,6 @@
 # «Пикник на обочине» — контакт с непостижимым через Зону
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 После непроявленного посещения Земли остаются Зоны с предметами и процессами, нарушающими привычные законы; люди исследуют, продают и используют чужие следы, не получая ни прямого контакта с пришельцами, ни доказательства их намерений.
 
@@ -30,8 +30,8 @@ H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[visitors]/Basis[biological,technological,cosmic,field]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological,technological]
+(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -57,13 +57,13 @@ Civ[earth]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и изменённые Зоной организмы остаются биологическими, а лаборатории, защитное снаряжение, транспорт и рынок артефактов обосновывают `technological`. Религиозные толкования Зоны и слухи о Золотом Шаре не показаны как воспроизводимое учение земной цивилизации.
-- **Возможная `Civ[visitors]`.** По оставленным предметам нельзя установить тела посетителей, технику, способ межзвёздного существования и наличие необходимого нематериального контура. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; сложные следы не заменяют описания источника.
+- **`Civ[earth]`.** Земля является исходной средой людей и изменённых Зоной организмов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological`, а лаборатории, снаряжение, транспорт и рынок артефактов — `technological`.
+- **Возможная `Civ[visitors]`.** Оставленные предметы не раскрывают исходную планету, тела, технику и возможную нематериальную связь посетителей. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `(Civ[visitors]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +79,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` адаптируется через науку и чёрный рынок, а существование `Civ[visitors]` остаётся `UNKNOWN`; оставленные объекты меняют земную сеть без доказательства контакта с прежним обществом.
 
-**→ Ключевой вопрос 7:** Земля имеет `Basis[biological,technological]`, а основания Посетителей остаются `UNKNOWN`; использование чужой техники может изменить будущее без понимания её предназначения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; использование чужой техники может изменить будущее без понимания её предназначения.
 
 ## Открытые вопросы
 

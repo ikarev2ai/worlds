@@ -1,6 +1,6 @@
 # Horizon — гибель и возрождение Жизни
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Машины поглотили биосферу как топливо; агент по поручению погибших людей выращивает Жизнь заново, а последующий конфликт определяет, кто будет управлять её восстановлением.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.25 | Чума Фаро, GAIA, HADES, APOLLO |
-| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.25 | Восстановление GAIA, Бета, Far Zenith и Nemesis |
+| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.26 | Чума Фаро, GAIA, HADES, APOLLO |
+| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.26 | Восстановление GAIA, Бета, Far Zenith и Nemesis |
 
 ## Основная часть
 
@@ -36,9 +36,9 @@ A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
 H[aloy].U
 TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
-H[aloy]/Basis[biological]
-Civ[old_ones]/Basis[biological,technological,cosmic,planet]
-Civ[tribe]/Basis[biological,technological]
+H[aloy]/Basis[planet_earth,biological]
+Civ[old_ones]/Basis[planet_earth,biological,technological]
+Civ[tribe]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -64,15 +64,15 @@ Civ[tribe]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **Элой и Бета.** Обе выращены как биологические люди по генетическим следам Собек; технологическая основа GAIA не переносится на них автоматически, а понимание создателя не копируется.
-- **`Civ[old_ones]`.** Древние люди создали автономные машины и GAIA, а Far Zenith обеспечил межзвёздную экспансию, поэтому сеть имеет `biological`, `technological`, `cosmic`. Системы GAIA управляют биосферой всей Земли, обосновывая также `planet`.
-- **`Civ[tribe]`.** Новые племена состоят из биологических людей и используют оружие, машины и инфраструктуру колыбелей. Культ Всематери, обряды Нора и мифологическое истолкование руин передаются через `L/τ`, но необходимая зависимость племён от нематериального контура не доказана; `field` не присваивается.
+- **Элой и Бета.** Обе выращены на Земле и имеют `planet_earth`; их человеческие тела обосновывают `biological`. Технологическая основа GAIA не переносится на них автоматически.
+- **`Civ[old_ones]`.** Древние люди и их сеть изначально существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а автономные машины, GAIA и Far Zenith — `technological`; межзвёздная экспансия и управление биосферой не создают `cosmic` или дополнительной планетарной основы.
+- **`Civ[tribe]`.** Новые племена возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а оружие, машины и инфраструктура колыбелей — `technological`; культ Всематери и обряды Нора не создают `field`.
 
 **Термины онтологии.**
 
-- `H[aloy]/Basis[biological]`
-- `Civ[old_ones]/Basis[biological,technological,cosmic,planet]`
-- `Civ[tribe]/Basis[biological,technological]`
+- `H[aloy]/Basis[planet_earth,biological]`
+- `Civ[old_ones]/Basis[planet_earth,biological,technological]`
+- `Civ[tribe]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[tribe]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[old_ones]` исчезает вместе с биосферой, а новые `Civ[tribe]` возникают из колыбел; уничтожение APOLLO разрывает преемственность знаний, поэтому древние объекты не доказывают продолжения прежнего общества.
 
-**→ Ключевой вопрос 7:** Древние люди имели `Basis[biological,technological,cosmic,planet]`, новые племена — `Basis[biological,technological]`; культы не добавляют `Basis[field]`, а будущее зависит от отношения к носителям и биосфере.
+**→ Ключевой вопрос 7:** `H[aloy]/Basis[planet_earth,biological]`; `Civ[old_ones]/Basis[planet_earth,biological,technological]`; `Civ[tribe]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

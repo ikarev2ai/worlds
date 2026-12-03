@@ -1,6 +1,6 @@
 # «Исходный код» (Source Code, фильм 2011) — повторяемая симуляция и новая ветвь
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Колтер Стивенс многократно входит в восстановленные восемь минут жизни пассажира поезда, но обнаруживает внутри повторяемого контура самостоятельную ветвь мира, а не только запись прошлого.
 
@@ -35,8 +35,8 @@ H[stevens][fentress]@W[alternate]
 W/O[message]@W[alternate] -> ~H[goodwin][alternate].U
 REVERSIBLE?(W[alternate]@t[1],W@t[0]) = FALSE
 S(W)[source_code]@t[0] -> +W[source_branch]@t[1] -> +Civ[source_branch]
-Civ[earth]/Basis[biological,technological]
-Civ[source_branch]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[source_branch]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,13 +62,13 @@ Civ[source_branch]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди сохраняют биологическую природу, а лаборатория Ратледжа, жизнеобеспечение Стивенса и программа реконструкции памяти обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[source_branch]`.** Альтернативная ветвь содержит биологических пассажиров и исходные технические средства поезда и связи, поэтому также сочетает `biological` и `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и лаборатории, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатория Ратледжа, жизнеобеспечение Стивенса и программа реконструкции памяти — `technological`.
+- **`Civ[source_branch]`.** Альтернативная ветвь воспроизводит земную среду и имеет `planet_earth`. Биологические пассажиры обосновывают `biological`, а технические средства поезда и связи — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[source_branch]/Basis[biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[source_branch]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[source_branch]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` использует программу для предотвращения теракта, а устойчивая альтернативная ветвь может развивать `Civ[source_branch]`; повторяемые реконструкции поезда сами по себе не являются цивилизацией.
 
-**→ Ключевой вопрос 7:** Обе человеческие ветви сохраняют `Basis[biological,technological]`; техническое повторение сценария расширяет возможности спасения, но не отменяет необратимости исходного мира и пережитого опыта Стивенса.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[source_branch]/Basis[planet_earth,biological,technological]`; техническое повторение сценария расширяет возможности спасения, но не отменяет необратимости исходного мира и пережитого опыта Стивенса.
 
 ## Открытые вопросы
 

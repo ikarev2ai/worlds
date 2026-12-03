@@ -1,6 +1,6 @@
 # Dragon Age — Завеса, духи и ложные описания богов
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Тедас связан с Тенью через сны, магию и Завесу; религиозные описания Создателя, Древних Богов и эльфийского пантеона сталкиваются с действиями конкретных носителей, а уничтожение Завесы ставит под угрозу оба мира.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.25 | Мор, Серые Стражи и Архидемон |
-| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.25 | Хоук, Киркволл и война магов с храмовниками |
-| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.25 | Корифей, Якорь и Солас |
-| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.25 | Эванурис, Рук и разрушение Завесы |
+| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.26 | Мор, Серые Стражи и Архидемон |
+| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.26 | Хоук, Киркволл и война магов с храмовниками |
+| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.26 | Корифей, Якорь и Солас |
+| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.26 | Эванурис, Рук и разрушение Завесы |
 
 Описание ограничено четырьмя основными играми. Выборы игрока сохраняются как возможные исходы одного мира, а не как обязательная фиксированная история.
 
@@ -33,18 +33,18 @@
 
 ```
 M[dragon_age]
-H[mage] <> M[fade] + E[spirit] -> C(H[mage]) + MAY?(~H[mage])
+E[mage] <> M[fade] + E[spirit] -> C(E[mage]) + MAY?(~E[mage])
 E[archdemon] -> E/V[darkspawn_swarm] -> !V + ~M
-H[templar] <> H[mage] -> ~H[mage] + !H
+H[templar] <> E[mage] -> ~E[mage] + !H
 C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas]
 C(E[solas]) -> !M/O[veil] -> MAY?(!V)
 H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
 V[darkspawn] -> ~Civ[1..n]
 Civ[ferelden] <> Civ[orlais]
-H[mage]/Basis[biological,field]
-Civ[ferelden]/Basis[biological,technological]
-Civ[orlais]/Basis[biological,technological]
-Civ[tevinter]/Basis[biological,technological]
+E[mage]/Basis[planet,biological,field]
+Civ[ferelden]/Basis[planet,biological,technological]
+Civ[orlais]/Basis[planet,biological,technological]
+Civ[tevinter]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -73,17 +73,17 @@ Civ[tevinter]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **Маги.** Способности, обучение и дальнейшее развитие магов необходимо зависят от взаимодействия с Тенью как нематериальным контуром, включая контакт с духами и риск вселения. Поэтому `H[mage]/Basis[biological,field]` обоснована для магов, но не переносится на всех жителей Тедаса.
-- **`Civ[ferelden]`.** Люди, эльфы и другие народы биологичны, а города, кузни и оружие обосновывают `technological`. Церковь, обряды храмовников и контакты магов с духами Тени не доказывают необходимой зависимости всей сети от нематериального контура, поэтому `field` не присваивается.
-- **`Civ[orlais]`.** Орлей сочетает биологические народы с ремёслами, крепостями и военной техникой. Церковные институты и обучение воспроизводят религию через следы, но не доказывают необходимой зависимости существования или развития Орлея от нематериального контура; `field` не присваивается.
-- **`Civ[tevinter]`.** Тевинтер сочетает биологическое население с магическими и техническими инфраструктурами. Имперская Церковь, культы и ритуальная магия сами по себе не устанавливают необходимую зависимость цивилизации от нематериального контура; поэтому `field` не присваивается.
+- **Маги.** Их исходной средой является планета мира Тедаса, имя которой не установлено, поэтому используется `planet`. Биологическая природа магов обосновывает `biological`, а необходимая связь способностей и обучения с Тенью — `field`.
+- **`Civ[ferelden]`.** Ферелден существует на той же неименованной планете и имеет `planet`. Люди, эльфы и другие народы обосновывают `biological`, а города, кузни и оружие — `technological`; контакты отдельных магов с Тенью не переносят `field` на всю сеть.
+- **`Civ[orlais]`.** Орлей имеет общую планетарную среду `planet`. Его народы обосновывают `biological`, а ремёсла, крепости и военная техника — `technological`; церковные институты не создают обязательной нематериальной связи.
+- **`Civ[tevinter]`.** Тевинтер имеет `planet` как общую исходную среду. Население обосновывает `biological`, а магические и технические инфраструктуры — `technological`; ритуальная магия сама по себе не определяет `field`.
 
 **Термины онтологии.**
 
-- `H[mage]/Basis[biological,field]`
-- `Civ[ferelden]/Basis[biological,technological]`
-- `Civ[orlais]/Basis[biological,technological]`
-- `Civ[tevinter]/Basis[biological,technological]`
+- `E[mage]/Basis[planet,biological,field]`
+- `Civ[ferelden]/Basis[planet,biological,technological]`
+- `Civ[orlais]/Basis[planet,biological,technological]`
+- `Civ[tevinter]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -99,7 +99,7 @@ Civ[tevinter]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]` и другие общества сохраняются через разные институты и следы; войны меняют границы, но общий пантеон или происхождение не создают единой `Civ`.
 
-**→ Ключевой вопрос 7:** Маги имеют `Basis[biological,field]` из-за необходимой связи с Тенью; Ферелден, Орлей и Тевинтер как целые сети сохраняют `Basis[biological,technological]` без переноса основы магов на всех участников.
+**→ Ключевой вопрос 7:** `E[mage]/Basis[planet,biological,field]`; `Civ[ferelden]/Basis[planet,biological,technological]`; `Civ[orlais]/Basis[planet,biological,technological]`; `Civ[tevinter]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

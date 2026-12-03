@@ -1,6 +1,6 @@
 # «Задача трёх тел» (Лю Цысинь) — закрытое H.U
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Цивилизация с открытой передачей мыслей сталкивается с закрытым пониманием людей — и космос становится «тёмным лесом».
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Задача трёх тел» | Лю Цысинь | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.25 | Первый контакт и открытые мысли трисоляриан |
-| «Тёмный лес» | Лю Цысинь | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.25 | Превентивное уничтожение и сдерживание |
-| «Вечная жизнь смерти» | Лю Цысинь | [`deaths-end.md`](works/deaths-end.md) | UWI v1.25 | Двумерный удар, мини-вселенные и цена выживания |
+| «Задача трёх тел» | Лю Цысинь | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.26 | Первый контакт и открытые мысли трисоляриан |
+| «Тёмный лес» | Лю Цысинь | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.26 | Превентивное уничтожение и сдерживание |
+| «Вечная жизнь смерти» | Лю Цысинь | [`deaths-end.md`](works/deaths-end.md) | UWI v1.26 | Двумерный удар, мини-вселенные и цена выживания |
 
 ## Основная часть
 
@@ -36,8 +36,8 @@ H <> M/Uni[mini][i] -> ((!H) = FALSE OR ~W/Uni[main])
 M/Uni[mini][i] -> +W/Uni[main][mass]
 Civ[earth] <> Civ[trisolaris]
 +W/O[coordinates] -> !Civ[1]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[trisolaris]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,13 +62,13 @@ Civ[trisolaris]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и земная Жизнь биологичны, а софоны, флот, системы сдерживания и мини-вселенные связаны с развитой техникой. Межзвёздные операции и космические поселения обосновывают `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[trisolaris]`.** Трисоляриане являются биологическим видом с техническими софонами и межзвёздным флотом, поэтому сочетают `biological`, `technological`, `cosmic`. Открытая передача мыслей относится к следам и `<>`, но не доказывает необходимой зависимости от нематериального контура и не создаёт `field` и не открывает целостное `U`.
+- **`Civ[earth]`.** Земля является исходной планетой людей и земной Жизни, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а софоны, флот, системы сдерживания и мини-вселенные — `technological`; космические поселения не создают `cosmic`.
+- **`Civ[trisolaris]`.** Трисолярис является исходной планетой трисоляриан, поэтому присваивается `planet_trisolaris`. Их биология обосновывает `biological`, а софоны и флот — `technological`; межзвёздные операции и открытая передача мыслей не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[trisolaris]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[trisolaris]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[trisolaris]` и космические общества воспроизводятся в условиях «тёмного леса»; координатный сигнал способен уничтожить сеть без прямого доступа к чужому `U`.
 
-**→ Ключевой вопрос 7:** Земля и Трисолярис сочетают биологическую, технологическую и космическую основы; развитие без доверия ведёт к взаимному уничтожению, а мини-вселенные не гарантируют преемственности большой Вселенной.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[trisolaris]/Basis[planet_trisolaris,biological,technological]`; развитие без доверия ведёт к взаимному уничтожению, а мини-вселенные не гарантируют преемственности большой Вселенной.
 
 ## Открытые вопросы
 

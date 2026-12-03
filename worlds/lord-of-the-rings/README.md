@@ -1,6 +1,6 @@
 # «Властелин колец» (Дж. Р. Р. Толкин) — след, подчиняющий носителей
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Артефакт сохраняет волю создателя и изменяет носителей; разрушение следа становится условием освобождения мира без уничтожения его Жизни.
 
@@ -25,9 +25,9 @@ H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
 E[valar] <> M[carriers,traces]
 Civ[gondor] <> Civ[rohan]
 !E[sauron] -> ~Civ[middle_earth]
-Civ[gondor]/Basis[biological,technological]
-Civ[rohan]/Basis[biological,technological]
-Civ[elf]/Basis[biological,technological]
+Civ[gondor]/Basis[planet_arda,biological,technological]
+Civ[rohan]/Basis[planet_arda,biological,technological]
+Civ[elf]/Basis[planet_arda,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -55,15 +55,15 @@ Civ[elf]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[gondor]`.** Люди Гондора биологичны и воспроизводят каменное строительство, оружие, письменность и военную инфраструктуру. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[rohan]`.** Рохиррим — биологическое общество с конным транспортом, кузницами, крепостями и передаваемыми песнями, поэтому имеет `biological` и `technological`. Их клятвы и погребальные песни сами по себе не используются здесь для присвоения `field`.
-- **`Civ[elf]`.** Эльфы являются долгоживущей биологической формой и создают ремёсла, корабли и артефакты. Песни, обращение к Валар, связь с Валинором и уход из Средиземья не доказывают необходимой зависимости сохранения или развития эльфийской сети от нематериального контура; `field` не присваивается.
+- **`Civ[gondor]`.** Гондор существует в мире Арда, поэтому имеет `planet_arda`. Люди обосновывают `biological`, а каменное строительство, оружие, письменность и военная инфраструктура — `technological`.
+- **`Civ[rohan]`.** Рохан имеет общую исходную среду `planet_arda`. Рохиррим обосновывают `biological`, а конный транспорт, кузницы и крепости — `technological`; клятвы и погребальные песни не создают `field`.
+- **`Civ[elf]`.** Эльфийская сеть изначально существует в Арде и имеет `planet_arda`. Долгоживущие биологические существа обосновывают `biological`, а ремёсла, корабли и артефакты — `technological`; связь с Валинором не доказывает необходимой `field`.
 
 **Термины онтологии.**
 
-- `Civ[gondor]/Basis[biological,technological]`
-- `Civ[rohan]/Basis[biological,technological]`
-- `Civ[elf]/Basis[biological,technological]`
+- `Civ[gondor]/Basis[planet_arda,biological,technological]`
+- `Civ[rohan]/Basis[planet_arda,biological,technological]`
+- `Civ[elf]/Basis[planet_arda,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +79,7 @@ Civ[elf]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[gondor]`, `Civ[rohan]` и эльфийские общества различаются памятью и институтами; уход эльфов завершает прежний контур в Средиземье без обязательного уничтожения всех носителей и следов.
 
-**→ Ключевой вопрос 7:** Биологические народы, включая эльфов, имеют `Basis[biological,technological]`; священные практики не добавляют `Basis[field]`, а преемственность сохраняется через память без общего `U`.
+**→ Ключевой вопрос 7:** `Civ[gondor]/Basis[planet_arda,biological,technological]`; `Civ[rohan]/Basis[planet_arda,biological,technological]`; `Civ[elf]/Basis[planet_arda,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

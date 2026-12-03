@@ -1,6 +1,6 @@
 # «Создатель» (The Creator, фильм 2023) — война с синтетическими носителями
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Джошуа обнаруживает, что оружие Альфи является ребёнком и носителем, а восстановленная по памяти Майя не доказывает возвращение прежнего `U`; уничтожение NOMAD прекращает войну, но не отменяет гибель людей и `A`.
 
@@ -39,9 +39,9 @@ H[joshua] + A[alphie] -> !W/O[nomad]
 A[alphie] -> A[nirmata][new]
 Civ[western] -> MAY?(!Civ[simulant])
 Civ[new_asia] <> Civ[simulant]
-Civ[western]/Basis[biological,technological,cosmic]
-Civ[new_asia]/Basis[biological,technological]
-Civ[simulant]/Basis[technological]
+Civ[western]/Basis[planet_earth,biological,technological]
+Civ[new_asia]/Basis[planet_earth,biological,technological]
+Civ[simulant]/Basis[planet_earth,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -67,15 +67,15 @@ Civ[simulant]/Basis[technological]
 
 **Естественный язык.**
 
-- **`Civ[western]`.** Западные государства состоят из биологических людей и используют робототехнику, корабли и орбитальную NOMAD, поэтому имеют `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[new_asia]`.** Новая Азия сочетает биологических людей и технологических симулянтов, их города и инфраструктуру. Буддийские монастыри, обряды и почитание Нирматы передаются сообществами через следы, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
-- **`Civ[simulant]`.** Симулянты являются технологическими носителями и поддерживают поселения, память и религиозные службы. Почитание Нирматы изменяет `A.U` через взаимодействия и следы, но не доказывает необходимой зависимости их сети от нематериального контура; `field` и `biological` не присваиваются.
+- **`Civ[western]`.** Западные государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а робототехника, корабли и орбитальная NOMAD — `technological`; орбитальная система не создаёт `cosmic`.
+- **`Civ[new_asia]`.** Новая Азия имеет исходную среду `planet_earth`. Люди обосновывают `biological`, а симулянты, города и инфраструктура — `technological`; монастыри и почитание Нирматы не создают `field`.
+- **`Civ[simulant]`.** Симулянты возникли в земной технической среде и имеют `planet_earth`. Их носители, поселения и цифровая память обосновывают `technological`; религиозные службы не создают `field` или `biological`.
 
 **Термины онтологии.**
 
-- `Civ[western]/Basis[biological,technological,cosmic]`
-- `Civ[new_asia]/Basis[biological,technological]`
-- `Civ[simulant]/Basis[technological]`
+- `Civ[western]/Basis[planet_earth,biological,technological]`
+- `Civ[new_asia]/Basis[planet_earth,biological,technological]`
+- `Civ[simulant]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -91,7 +91,7 @@ Civ[simulant]/Basis[technological]
 
 **→ Ключевой вопрос 6:** `Civ[western]`, `Civ[new_asia]` и `Civ[simulant]` различаются отношением к `A` и инфраструктурой; Нирмата и записи Майи поддерживают преемственность без копирования `U`.
 
-**→ Ключевой вопрос 7:** Запад имеет `Basis[biological,technological,cosmic]`, Новая Азия — `Basis[biological,technological]`, симулянты — `Basis[technological]`; религии не создают `Basis[field]`, а будущее требует прекращения войны.
+**→ Ключевой вопрос 7:** `Civ[western]/Basis[planet_earth,biological,technological]`; `Civ[new_asia]/Basis[planet_earth,biological,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

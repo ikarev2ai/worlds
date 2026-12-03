@@ -1,6 +1,6 @@
 # Half-Life — межмировое вторжение и управление ставкой носителей
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Инцидент в Чёрной Мезе связывает Землю с Зеном и открывает путь Альянсу; сопротивление людей и вортигонтов строится через совместные действия, тогда как G-Man способен изымать носителей из привычного времени и изменять уже показанные исходы.
 
@@ -8,11 +8,11 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.25 | Каскадный резонанс, Зен и Нихилант |
-| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.25 | Оккупация Земли и восстание в Сити 17 |
-| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.25 | Эвакуация и разрушение Цитадели |
-| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.25 | Белая Роща, ракета и гибель Илая |
-| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.25 | Освобождение G-Man и изменение исхода |
+| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.26 | Каскадный резонанс, Зен и Нихилант |
+| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.26 | Оккупация Земли и восстание в Сити 17 |
+| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.26 | Эвакуация и разрушение Цитадели |
+| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.26 | Белая Роща, ракета и гибель Илая |
+| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.26 | Освобождение G-Man и изменение исхода |
 
 Описание ограничено пятью основными играми Valve; самостоятельные дополнения и Portal не используются.
 
@@ -44,8 +44,8 @@ H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
-Civ[earth]/Basis[biological,technological]
-Civ[combine]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[combine]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -74,13 +74,13 @@ G-Man и его наниматели могут быть пределом чел
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и вортигонты — биологические носители, а лаборатории Чёрной Мезы, транспорт, оружие и связь Сопротивления обосновывают `technological`. Запуск ракеты в Episode Two решает локальную задачу закрытия портала, но не показывает устойчивого космического освоения земной сети.
-- **`Civ[combine]`.** Альянс состоит из биологических видов и их синтетически изменённых форм, использует порталы, армии и машинную инфраструктуру. Его постоянное подчинение множества миров обосновывает `cosmic`, а поле подавления, перестройка тел и осушение ресурсов целых планет — `planet`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и вортигонты обосновывают `biological`, а лаборатории Чёрной Мезы, оружие и связь Сопротивления — `technological`; запуск ракеты не создаёт `cosmic`.
+- **`Civ[combine]`.** Альянс объединяет виды с разных планет, поэтому используется обобщённый `planet`. Биологические и синтетически изменённые формы обосновывают `biological`, а порталы, армии и машинная инфраструктура — `technological`; подчинение миров и осушение ресурсов не создают `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[combine]/Basis[biological,technological,cosmic,planet]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[combine]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -96,7 +96,7 @@ G-Man и его наниматели могут быть пределом чел
 
 **→ Ключевой вопрос 6:** `Civ[combine]` воспроизводится через ассимиляцию, а земная `Civ[earth]` — через оккупационные и сопротивленческие сети; смена форм участников не создаёт общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** Земляне сочетают биологическую и технологическую основы, а Альянс добавляет космическую и планетарную; ассимиляция без сохранения носителей разрушает цивилизацию.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[combine]/Basis[planet,biological,technological]`; ассимиляция без сохранения носителей разрушает цивилизацию.
 
 ## Открытые вопросы
 

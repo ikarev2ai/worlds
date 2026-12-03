@@ -1,6 +1,6 @@
 # «Гиперион» — воскрешение, время и освобождение от Техноядра
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Четыре романа и новелла «Сироты спирали» Дэна Симмонса связывают паломничество к Гробницам времени, Падение Всемирной Сети, борьбу Энеи с Паксом и позднейшее развитие человечества: восстановление тела не доказывает сохранение носителя, а воздействие через след не является переносом понимания.
 
@@ -8,11 +8,11 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Гиперион» | Дэн Симмонс | [`hyperion.md`](works/hyperion.md) | UWI v1.25 | Паломники, крестообразный паразит, Рейчел и сибрид Китса |
-| «Падение Гипериона» | Дэн Симмонс | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.25 | Вторая персона Китса, Монета и разрушение Всемирной Сети |
-| «Эндимион» | Дэн Симмонс | [`endymion.md`](works/endymion.md) | UWI v1.25 | Пакс, путь Энеи и серийные воскрешения де Сойи |
-| «Вознесение Эндимиона» | Дэн Симмонс | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.25 | Причастие Энеи, её гибель и восстание против Техноядра |
-| «Сироты спирали» | Дэн Симмонс | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.25 | Космические Аустеры, harvester и добровольное наследие Энеи |
+| «Гиперион» | Дэн Симмонс | [`hyperion.md`](works/hyperion.md) | UWI v1.26 | Паломники, крестообразный паразит, Рейчел и сибрид Китса |
+| «Падение Гипериона» | Дэн Симмонс | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.26 | Вторая персона Китса, Монета и разрушение Всемирной Сети |
+| «Эндимион» | Дэн Симмонс | [`endymion.md`](works/endymion.md) | UWI v1.26 | Пакс, путь Энеи и серийные воскрешения де Сойи |
+| «Вознесение Эндимиона» | Дэн Симмонс | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.26 | Причастие Энеи, её гибель и восстание против Техноядра |
+| «Сироты спирали» | Дэн Симмонс | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.26 | Космические Аустеры, harvester и добровольное наследие Энеи |
 
 ## Основная часть
 
@@ -72,11 +72,11 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[biological,technological,cosmic]
-Civ[technocore]/Basis[technological,cosmic]
-Civ[ouster]/Basis[biological,technological,cosmic]
-Civ[amoiete]/Basis[biological,technological,cosmic]
-Civ[aenean]/Basis[biological,technological,cosmic,field]
+Civ[hegemony]/Basis[planet_earth,biological,technological]
+Civ[technocore]/Basis[planet_earth,technological]
+Civ[ouster]/Basis[planet_earth,biological,technological,cosmic]
+Civ[amoiete]/Basis[planet_earth,biological,technological]
+Civ[aenean]/Basis[planet_earth,biological,technological,field]
 Civ[cinder]/Basis[biological,technological,cosmic]
 ```
 
@@ -107,20 +107,20 @@ Civ[cinder]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[hegemony]`.** Биологические жители сотен миров связаны флотом и технической инфраструктурой, поэтому имеют `biological`, `technological`, `cosmic`. Дальнобои используют Связующую Пустоту как среду перехода, но для Гегемонии это технологическая инфраструктура, а не способ воспроизводства участников или их преемственности. Распад Всемирной Сети показывает важность инфраструктуры, но не создаёт `field`.
-- **`Civ[technocore]`.** Техноядро состоит из цифровых `A` и существует через межзвёздную сеть дальнобоев, поэтому сочетает `technological` и `cosmic`. Оно использует Связующую Пустоту и носителей при переходах для вычислений, но это описывает эксплуатацию среды и чужих контуров. Доказательства, что Пустота составляет воспроизводство самой сети `A`, нет, поэтому `field` не присваивается.
-- **`Civ[ouster]`.** Аустеры биологически адаптируются к открытому космосу, используют корабли и орбитальные поселения. Их наследуемые крылья и звёздное энергообеспечение обосновывают `biological` и `cosmic`, а воспроизводимая техника — `technological`.
-- **`Civ[amoiete]`.** Спектральная Спираль сочетает биологических колонистов, цифровых `A` и космическую колонизацию. Добровольное принятие наследия Энеи и практики самопознания изменяют носителей через следы, но необходимая зависимость этой сети от нематериального контура не доказана; `field` не присваивается.
-- **`Civ[aenean]`.** Последователи Энеи остаются биологическими людьми и используют нанотехнологический след причастия. В отличие от инфраструктурного использования дальнобоев, их новая общность непосредственно формируется через восприятие Связующей Пустоты: эмпатию, добровольное развитие и свободное перемещение. Пустота составляет этот способ существования, обосновывая `field` наряду с `biological`, `technological`, `cosmic`.
-- **`Civ[cinder]`.** Миллиарды обитателей мира внутри красного гиганта образуют живую сеть, применяют harvester и гравитационный язык и воспроизводят существование в экстремальной космической среде. Это обосновывает `biological`, `technological`, `cosmic`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[hegemony]`.** Человеческая сеть происходит с Земли и сохраняет `planet_earth` при расселении по мирам. Люди обосновывают `biological`, а флот и дальнобои — `technological`; использование Связующей Пустоты как инфраструктуры не создаёт `field`.
+- **`Civ[technocore]`.** Техноядро возникло в земной вычислительной среде и имеет `planet_earth`. Цифровые `A` и сеть дальнобоев обосновывают `technological`; эксплуатация Пустоты для переходов и вычислений не создаёт `field`.
+- **`Civ[ouster]`.** Аустеры происходят с Земли, но формируются как сообщество открытого космоса, поэтому сочетают `planet_earth` и `cosmic`. Их биологическая адаптация и наследуемые крылья обосновывают `biological`, а корабли и орбитальные поселения — `technological`.
+- **`Civ[amoiete]`.** Спектральная Спираль имеет земное происхождение участников, поэтому сохраняет `planet_earth`. Биологические колонисты обосновывают `biological`, а цифровые `A` и техника — `technological`; искусственные космические поселения не создают `cosmic`, а наследие Энеи без необходимой нематериальной связи не добавляет `field`.
+- **`Civ[aenean]`.** Энейская общность происходит из человеческих планетарных обществ с исходной Землёй, поэтому имеет `planet_earth`. Люди обосновывают `biological`, а нанотехнологический след причастия — `technological`; Связующая Пустота непосредственно формирует их общность и развитие, обосновывая `field`.
+- **`Civ[cinder]`.** Мир внутри красного гиганта является естественной космической средой обитателей, поэтому присваивается `cosmic`. Живая сеть обосновывает `biological`, а harvester и гравитационный язык — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[hegemony]/Basis[biological,technological,cosmic]`
-- `Civ[technocore]/Basis[technological,cosmic]`
-- `Civ[ouster]/Basis[biological,technological,cosmic]`
-- `Civ[amoiete]/Basis[biological,technological,cosmic]`
-- `Civ[aenean]/Basis[biological,technological,cosmic,field]`
+- `Civ[hegemony]/Basis[planet_earth,biological,technological]`
+- `Civ[technocore]/Basis[planet_earth,technological]`
+- `Civ[ouster]/Basis[planet_earth,biological,technological,cosmic]`
+- `Civ[amoiete]/Basis[planet_earth,biological,technological]`
+- `Civ[aenean]/Basis[planet_earth,biological,technological,field]`
 - `Civ[cinder]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
@@ -137,7 +137,7 @@ Civ[cinder]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** поздние цивилизации продолжают преемственность разными способами: Спираль Амоа сохраняет культурные следы, Аустеры передают биологические адаптации, а наследие Энеи предлагает добровольные практики без `Civ.U`. Общее происхождение не делает эти общества одной `Civ`.
 
-**→ Ключевой вопрос 7:** Только энейская сеть имеет `Basis[field]`: Пустота непосредственно формирует её общность и развитие. Гегемония и Техноядро используют Пустоту через технологии и вычисления, но это не делает её их конститутивной основой.
+**→ Ключевой вопрос 7:** `Civ[hegemony]/Basis[planet_earth,biological,technological]`; `Civ[technocore]/Basis[planet_earth,technological]`; `Civ[ouster]/Basis[planet_earth,biological,technological,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological,technological]`; `Civ[aenean]/Basis[planet_earth,biological,technological,field]`; `Civ[cinder]/Basis[biological,technological,cosmic]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

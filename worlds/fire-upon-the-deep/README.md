@@ -1,6 +1,6 @@
 # «Пламя над бездной» (В. Виндж) — коллективный носитель
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Понимание одного субъекта распределено по стае организмов — гибель особи меняет само понимание.
 
@@ -22,8 +22,8 @@ V[1..n] -> E[tines].U
 !V[1] -> ~E[tines].U
 Civ[human] <> Civ[tines][N → 1]
 C(E[blight]) -> !Civ[1..n]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[tines]/Basis[biological,technological]
+Civ[human]/Basis[planet,biological,technological]
+Civ[tines]/Basis[planet_tines_world,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -49,13 +49,13 @@ Civ[tines]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Люди — биологические носители, чьи корабли, архивы и вычислительные системы обосновывают `technological`. Межзвёздные экспедиции и распространение обществ по Зонам делают `cosmic` неотъемлемым способом существования.
-- **`Civ[tines]`.** Когтяне — биологические организмы, образующие носителей `N → 1`; их устойчивые поселения, орудия и письменные следы обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[human]`.** Описываемые человеческие общества имеют планетарное происхождение без единой исходной планеты, поэтому используется `planet`. Люди обосновывают `biological`, а корабли, архивы и вычислительные системы — `technological`; распространение по Зонам не создаёт `cosmic`.
+- **`Civ[tines]`.** Когтяне изначально живут на собственной планете, обозначенной `planet_tines_world`. Их биологические организмы и носители `N → 1` обосновывают `biological`, а поселения, орудия и письменные следы — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[tines]/Basis[biological,technological]`
+- `Civ[human]/Basis[planet,biological,technological]`
+- `Civ[tines]/Basis[planet_tines_world,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -71,7 +71,7 @@ Civ[tines]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и `Civ[tines]` сохраняют следы через разные формы и топологии; состав стаи может меняться без исчезновения цивилизации, а спасённый архив влияет на будущие сети без переноса прежних `U`.
 
-**→ Ключевой вопрос 7:** Люди сочетают биологическую, технологическую и космическую основы, когтяне — первые две; развитие зависит от условий Зон и сохранения контуров носителей.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet,biological,technological]`; `Civ[tines]/Basis[planet_tines_world,biological,technological]`; развитие зависит от условий Зон и сохранения контуров носителей.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # The Elder Scrolls — сон Спящего и обратимые ошибки
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Мир, который является сном (симуляцией): его обитатели могут осознать это изнутри, игрок снаружи совершает обратимые ошибки ради необратимого понимания, а Нумидиум ветвит само время.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.25 | Нумидиум и Разрыв Дракона |
-| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.25 | CHIM, Сердце Лорхана и откаты игрока |
+| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.26 | Нумидиум и Разрыв Дракона |
+| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.26 | CHIM, Сердце Лорхана и откаты игрока |
 
 ## Основная часть
 
@@ -33,7 +33,7 @@ E <> M/O[heart] -> C(E) + ~E.U
 M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
 Civ[empire]@t[0] -> Civ[empire]@t[1][a]
 Civ[empire]@t[0] -> Civ[empire]@t[1][b]
-Civ[empire]/Basis[biological,technological]
+Civ[empire]/Basis[planet_nirn,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,11 +62,11 @@ Civ[empire]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[empire]`.** Люди, меры и зверорасы биологичны, а города, кузни, двемерские механизмы и Нумидиум обосновывают `technological`. Храмы, паломничества, культ Трибунала и обучение CHIM не доказывают необходимой зависимости Империи от нематериального контура; магия и осознание симуляции также не создают `field`.
+- **`Civ[empire]`.** Нирн является исходной планетой Империи, поэтому присваивается `planet_nirn`. Люди, меры и зверорасы обосновывают `biological`, а города, кузни, двемерские механизмы и Нумидиум — `technological`; храмы, CHIM и осознание симуляции не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[empire]/Basis[biological,technological]`
+- `Civ[empire]/Basis[planet_nirn,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +82,7 @@ Civ[empire]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[empire]` и провинциальные общества сохраняются через религию, магию и письменные следы; Разрыв Дракона допускает несовместимые истории без автоматического тождества прежних и последующих состояний.
 
-**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`; религия, CHIM и магия не добавляют `Basis[field]` без необходимой зависимости от нематериального контура.
+**→ Ключевой вопрос 7:** `Civ[empire]/Basis[planet_nirn,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

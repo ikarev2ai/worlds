@@ -1,6 +1,6 @@
 # Ready Player One и Ready Player Two — симуляция, нейроконтакт и цифровые носители
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Человечество замыкает сенсорный контур на OASIS, а наследие Халлидея сначала передаёт управление миром через пасхалку, затем создаёт нейроинтерфейс и самостоятельные цифровые носители; записанный опыт и нейроданные не делают чужое понимание непосредственно доступным или копируемым.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Ready Player One | Эрнест Клайн | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.25 | Пасхалка Халлидея и контроль над OASIS |
-| Ready Player Two | Эрнест Клайн | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.25 | ONI, Анорнак, Левкозия и цифровые копии |
+| Ready Player One | Эрнест Клайн | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.26 | Пасхалка Халлидея и контроль над OASIS |
+| Ready Player Two | Эрнест Клайн | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.26 | ONI, Анорнак, Левкозия и цифровые копии |
 
 Описание относится к книжной непрерывности Эрнеста Клайна; фильм не используется.
 
@@ -46,8 +46,8 @@ H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
 Civ[earth] <> Civ[oasis]
 !D[oasis] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[oasis]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[oasis]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -76,13 +76,13 @@ Civ[oasis]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди сохраняют биологическую природу, а OASIS, ONI, роботы и корабль «Фоннегат» обосновывают `technological`. Организованная межзвёздная миссия ARC@DIA добавляет `cosmic`. Названия «Осколки Души» и «Жезл Воскрешения» относятся к данным и программам, поэтому сами по себе не доказывают необходимой зависимости от нематериального контура и не создают `field`.
-- **`Civ[oasis]`.** Цифровая сеть связывает биологических пользователей и технологических `A`, а её экономика, школа и культура воспроизводятся через серверы и аватары. Создание автономного мира и отправка носителей к Проксиме Центавра обосновывают `cosmic`; биологическая основа относится к участвующим людям, а не к программным копиям.
+- **`Civ[earth]`.** Земля является исходной средой людей и технической сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а OASIS, ONI, роботы и «Фоннегат» — `technological`; миссия ARC@DIA не создаёт `cosmic`.
+- **`Civ[oasis]`.** OASIS реализован на земной вычислительной инфраструктуре, поэтому имеет `planet_earth`. Биологические пользователи обосновывают `biological`, а технологические `A`, серверы, аватары, школа и экономика — `technological`; названия «Осколки Души» и «Жезл Воскрешения» не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[oasis]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[oasis]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -98,7 +98,7 @@ Civ[oasis]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[oasis]` перекрываются через экономику, школу и культуру; наследие Холлидея управляет инфраструктурой, а новые `A` не гарантируют преемственности прежних людей или их `U`.
 
-**→ Ключевой вопрос 7:** Земля и OASIS сочетают биологическую, технологическую и космическую основы; устойчивость зависит от условий людей и автономии новых `A`, а не от владения симуляцией.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[oasis]/Basis[planet_earth,biological,technological]`; устойчивость зависит от условий людей и автономии новых `A`, а не от владения симуляцией.
 
 ## Открытые вопросы
 

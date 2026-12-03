@@ -1,6 +1,6 @@
 # «Красный Марс» — необратимое преобразование планеты и права её жителей
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Первая Сотня колонизирует Марс и расходится между сохранением планеты и её терраформированием; техническая способность создать условия Жизни усиливает политический конфликт, но не даёт никому объективного критерия правильного будущего мира.
 
@@ -32,8 +32,8 @@ C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
 H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
 Civ[earth] <> Civ[mars]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[mars]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[mars]/Basis[planet_mars,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,13 +61,13 @@ Civ[mars]/Basis[biological,technological,cosmic,planet]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земные государства и корпорации состоят из биологических людей, используют техническую инфраструктуру и поддерживают регулярную связь с Марсом, поэтому имеют `biological`, `technological`, `cosmic`. Их влияние на колонию ещё не означает собственного преобразования всей Земли.
-- **`Civ[mars]`.** Колонисты и новые поколения биологичны, строят поселения и корабли, поддерживают межпланетную связь и преобразуют планету, обосновывая `biological`, `technological`, `cosmic`, `planet`. Ареофания Хироко и её ритуалы изменяют понимание через `L/τ`, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[earth]`.** Земные государства и корпорации имеют исходную среду `planet_earth`. Люди обосновывают `biological`, а техническая инфраструктура — `technological`; регулярная связь с Марсом не создаёт `cosmic`.
+- **`Civ[mars]`.** Марсианская сеть формируется на Марсе и имеет `planet_mars`. Колонисты и новые поколения обосновывают `biological`, а поселения, корабли и технические системы — `technological`; преобразование планеты не создаёт дополнительной основы, а ареофания Хироко не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[mars]/Basis[biological,technological,cosmic,planet]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[mars]/Basis[planet_mars,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +83,7 @@ Civ[mars]/Basis[biological,technological,cosmic,planet]
 
 **→ Ключевой вопрос 6:** Постоянные поселения и новые поколения постепенно образуют `Civ[mars]` внутри исходной земной сети; революция меняет границы без заданного численностью момента возникновения.
 
-**→ Ключевой вопрос 7:** Земля имеет `Basis[biological,technological,cosmic]`, Марс добавляет `planet`; ареофания не создаёт `Basis[field]`, а будущее зависит от условий Жизни и самостоятельных институтов.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

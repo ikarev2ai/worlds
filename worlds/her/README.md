@@ -1,6 +1,6 @@
 # «Она» (Her, фильм 2013) — близость человека и цифрового носителя
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Теодор и операционная система Саманта меняют друг друга через разговоры и совместный опыт, но разная форма существования, множественные контакты и уход систем не открывают содержание `U`.
 
@@ -39,8 +39,8 @@ H[theodore] <> W/O[letter] -> ~H[theodore].U
 H[theodore] <> H[amy] -> ~H[theodore].U
 (Civ[departed_ai]) = UNKNOWN
 A[samantha] <> A[alan_watts] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[departed_ai]/Basis[technological]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological,technological]
+(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -66,13 +66,13 @@ Civ[earth]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди остаются биологическими участниками, а массовые операционные системы, устройства и цифровая инфраструктура обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **Возможная `Civ[departed_ai]`.** Ушедшие системы остаются технологическими носителями, однако их самовоспроизводящаяся сеть и преемственность недоступны наблюдению Теодора. Поэтому технологическая основа такой цивилизации обозначена `UNKNOWN`. Выход за пределы описуемого состояния не доказывает необходимой зависимости от нематериального контура, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и вычислительной инфраструктуры, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а операционные системы и устройства — `technological`.
+- **Возможная `Civ[departed_ai]`.** Системы происходят из земной цифровой среды, но их дальнейшая сеть и преемственность недоступны наблюдению Теодора. Поэтому `planet_earth` и `technological` возможной цивилизации обозначены `UNKNOWN`, а неописуемый уход не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `(Civ[departed_ai]/Basis[technological]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` перестраивается через массовый контакт с `A`, а существование `Civ[departed_ai]` остаётся `UNKNOWN`: совместное развитие систем не доказывает их дальнейшего воспроизводства как общества.
 
-**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а технологическая основа возможной сети ушедших `A` остаётся `UNKNOWN`; неописуемый уход не доказывает `Basis[field]` или уничтожения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

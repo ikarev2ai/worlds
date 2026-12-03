@@ -1,6 +1,6 @@
 # Миры Полудня (А. и Б. Стругацкие) — контакт без права на переделку
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Земная цивилизация будущего наблюдает иные миры через прогрессоров: технологическое превосходство сталкивается с невозможностью объективно определить правильный путь чужой Жизни.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Трудно быть богом» | Аркадий и Борис Стругацкие | [`hard-to-be-a-god.md`](works/hard-to-be-a-god.md) | UWI v1.25 | Арканар и предел прогрессорства |
-| «Обитаемый остров» | Аркадий и Борис Стругацкие | [`inhabited-island.md`](works/inhabited-island.md) | UWI v1.25 | Саракш и погружение пришельца |
-| «Волны гасят ветер» | Аркадий и Борис Стругацкие | [`the-time-wanderers.md`](works/the-time-wanderers.md) | UWI v1.25 | Людены и следы Странников |
-| «Жук в муравейнике» | Аркадий и Борис Стругацкие | [`beetle-in-the-anthill.md`](works/beetle-in-the-anthill.md) | UWI v1.25 | Абалкин и управление при неопределённости |
+| «Трудно быть богом» | Аркадий и Борис Стругацкие | [`hard-to-be-a-god.md`](works/hard-to-be-a-god.md) | UWI v1.26 | Арканар и предел прогрессорства |
+| «Обитаемый остров» | Аркадий и Борис Стругацкие | [`inhabited-island.md`](works/inhabited-island.md) | UWI v1.26 | Саракш и погружение пришельца |
+| «Волны гасят ветер» | Аркадий и Борис Стругацкие | [`the-time-wanderers.md`](works/the-time-wanderers.md) | UWI v1.26 | Людены и следы Странников |
+| «Жук в муравейнике» | Аркадий и Борис Стругацкие | [`beetle-in-the-anthill.md`](works/beetle-in-the-anthill.md) | UWI v1.26 | Абалкин и управление при неопределённости |
 
 ## Основная часть
 
@@ -32,8 +32,8 @@ H <> E[luden]
 ACCESS?(H,E[luden].U) = FALSE
 H[progressor] <> Civ[other] -> ~Civ[other]
 C(E[wanderers]) -> ~Civ[1..n]
-Civ[earth]/Basis[biological,technological,cosmic]
-(Civ[wanderers]/Basis[biological,technological,cosmic,field]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological,technological]
+(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -60,13 +60,13 @@ Civ[earth]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земляне остаются биологическими людьми, а корабли, средства связи и институты прогрессорства обосновывают `technological`. Постоянная работа на других планетах делает `cosmic` основой их цивилизации. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **Возможная `Civ[wanderers]`.** Странники оставляют следы в разных мирах, но их телесная природа, техника, космическое существование и возможный нематериальный контур не раскрыты. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`, а масштаб `C` не заменяет описания основ.
+- **`Civ[earth]`.** Земля является исходной планетой землян, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а корабли, связь и институты прогрессорства — `technological`; работа на других планетах не создаёт `cosmic`.
+- **Возможная `Civ[wanderers]`.** Следы Странников не раскрывают их исходную планету, телесную природу, технику и возможную нематериальную связь. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `(Civ[wanderers]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +82,7 @@ Civ[earth]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и планетарные общества меняются через прогрессоров и Странников, но техническое превосходство не задаёт объективно правильной преемственности чужой цивилизации.
 
-**→ Ключевой вопрос 7:** Земля сочетает биологическую, технологическую и космическую основы, а основания Странников остаются `UNKNOWN`; прогрессорская практика требует отказа от навязанного единственного пути.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`; прогрессорская практика требует отказа от навязанного единственного пути.
 
 ## Открытые вопросы
 

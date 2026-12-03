@@ -1,6 +1,6 @@
 # «Периферийные устройства» — информационная связь с ответвлённым прошлым
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Люди посткатастрофического будущего связываются с прошлым через данные и создают независимое ответвление истории; Флинн Фишер управляет искусственным телом на расстоянии, но её понимание не переносится и не копируется в периферийное устройство.
 
@@ -33,9 +33,9 @@ C(H[future_faction]) -> D/W/O -> ~W[stub] + MAY?(!V)
 REVERSIBLE?(W[future]@t[1],W[future]@t[0]) = FALSE
 H[future] -> +W[stub] -> +Civ[stub]
 (Civ[stub] = Civ[past]) = FALSE
-Civ[past]/Basis[biological,technological]
-Civ[future]/Basis[biological,technological]
-Civ[stub]/Basis[biological,technological]
+Civ[past]/Basis[planet_earth,biological,technological]
+Civ[future]/Basis[planet_earth,biological,technological]
+Civ[stub]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,15 +62,15 @@ Civ[stub]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[past]`.** Люди до Джекпота биологичны и зависят от местной техники, связи, транспорта и производства. Дистанционная периферия не переносит `H.U`, а создаёт технический интерфейс взаимодействия; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[future]`.** Выжившие будущего остаются биологическими людьми, а вычислительные каналы, биотехнологии и искусственные тела обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[stub]`.** Население стаба сохраняет биологическую природу и использует как исходную технику, так и переданные будущим устройства. Поэтому сеть сочетает `biological` и `technological`; происхождение от информационного контакта не делает её менее самостоятельной.
+- **`Civ[past]`.** Общество до Джекпота существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а местная техника, связь, транспорт и производство — `technological`; дистанционная периферия не создаёт `field`.
+- **`Civ[future]`.** Будущее человечество сохраняет исходную `planet_earth`. Люди обосновывают `biological`, а вычислительные каналы, биотехнологии и искусственные тела — `technological`.
+- **`Civ[stub]`.** Стаб воспроизводит земную среду и имеет `planet_earth`. Его население обосновывает `biological`, а исходная и переданная будущим техника — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[past]/Basis[biological,technological]`
-- `Civ[future]/Basis[biological,technological]`
-- `Civ[stub]/Basis[biological,technological]`
+- `Civ[past]/Basis[planet_earth,biological,technological]`
+- `Civ[future]/Basis[planet_earth,biological,technological]`
+- `Civ[stub]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[stub]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[past]`, `Civ[future]` и `Civ[stub]` развиваются независимо после ответвления; вмешательство будущих фракций меняет стаб, но не отменяет `!Civ` исходной истории и не делает сети одной.
 
-**→ Ключевой вопрос 7:** Люди и цифровые участники сохраняют `Basis[biological,technological]`; передача технологий между ветвями меняет будущее без отмены уже произошедших разрушений.
+**→ Ключевой вопрос 7:** `Civ[past]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; `Civ[stub]/Basis[planet_earth,biological,technological]`; передача технологий между ветвями меняет будущее без отмены уже произошедших разрушений.
 
 ## Открытые вопросы
 

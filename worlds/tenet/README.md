@@ -1,6 +1,6 @@
 # «Довод» (Tenet, фильм 2020) — инверсия и встреча носителя с собой
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Инверсия позволяет носителям и объектам двигаться навстречу базовому времени, создаёт несколько одновременных личных состояний одного субъекта и связывает спасение мира с уже пережитой гибелью Нила.
 
@@ -46,8 +46,8 @@ H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
 Civ[future] <> Civ[present]
 W/O[algorithm] -> MAY?(!Civ[present])
-Civ[present]/Basis[biological,technological]
-Civ[future]/Basis[biological,technological]
+Civ[present]/Basis[planet_earth,biological,technological]
+Civ[future]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -74,13 +74,13 @@ Civ[future]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[present]`.** Современные люди остаются биологическими носителями, а турникеты, защитные костюмы, капсулы и военная логистика обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[future]`.** Будущее человечество также биологично и способно создавать Алгоритм и сложные средства обратной причинности, поэтому сочетает те же две основы. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[present]`.** Современная сеть существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а турникеты, защитные костюмы, капсулы и военная логистика — `technological`.
+- **`Civ[future]`.** Будущее человечество сохраняет исходную основу `planet_earth`. Люди обосновывают `biological`, а Алгоритм и средства обратной причинности — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[present]/Basis[biological,technological]`
-- `Civ[future]/Basis[biological,technological]`
+- `Civ[present]/Basis[planet_earth,biological,technological]`
+- `Civ[future]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -96,7 +96,7 @@ Civ[future]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[present]` и `Civ[future]` связаны инверсированными объектами и скрытыми операциями; общая причинность не доказывает тождества цивилизаций на разных участках `W@t` или их общего понимания.
 
-**→ Ключевой вопрос 7:** Люди обоих направлений сохраняют `Basis[biological,technological]`; инверсия расширяет технические возможности, но Алгоритм делает будущее разрушительным без запрета массового `!Civ`.
+**→ Ключевой вопрос 7:** `Civ[present]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; инверсия расширяет технические возможности, но Алгоритм делает будущее разрушительным без запрета массового `!Civ`.
 
 ## Открытые вопросы
 

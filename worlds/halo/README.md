@@ -1,6 +1,6 @@
 # Halo — древние оружия, синтетические носители и наследие уничтожения
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Люди, Ковенант, Потоп и созданные разумы борются за наследие Предтеч; кольца Halo способны уничтожить разумную Жизнь галактики, а Кортана и Оружие показывают, что общий цифровой прообраз не создаёт общего понимания.
 
@@ -8,13 +8,13 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.25 | Первое кольцо, Потоп и 343 Guilty Spark |
-| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.25 | Арбитр, Гробница и распад Ковенанта |
-| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.25 | Ковчег и остановка запуска колец |
-| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.25 | Жертва Noble Team и доставка Кортаны |
-| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.25 | Дидакт, Композер и утрата Кортаны |
-| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.25 | Созданные, Стражи и принудительный мир |
-| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.25 | Изгнанные, Оружие и Zeta Halo |
+| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.26 | Первое кольцо, Потоп и 343 Guilty Spark |
+| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.26 | Арбитр, Гробница и распад Ковенанта |
+| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.26 | Ковчег и остановка запуска колец |
+| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.26 | Жертва Noble Team и доставка Кортаны |
+| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.26 | Дидакт, Композер и утрата Кортаны |
+| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.26 | Созданные, Стражи и принудительный мир |
+| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.26 | Изгнанные, Оружие и Zeta Halo |
 
 Описание ограничено кампаниями семи основных игр; романы, сериал и ответвления не используются как источники.
 
@@ -48,10 +48,10 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
-Civ[unsc]/Basis[biological,technological,cosmic]
-Civ[covenant]/Basis[biological,technological,cosmic]
-Civ[forerunner]/Basis[biological,technological,cosmic,planet]
-Civ[flood]/Basis[biological,cosmic]
+Civ[unsc]/Basis[planet_earth,biological,technological]
+Civ[covenant]/Basis[planet,biological,technological]
+Civ[forerunner]/Basis[planet,biological,technological]
+Civ[flood]/Basis[biological]
 ```
 
 ## Проверка применимости онтологии
@@ -81,17 +81,17 @@ Civ[flood]/Basis[biological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[unsc]`.** Люди и спартанцы сохраняют биологическую природу, а корабли, ИИ и военная инфраструктура обосновывают `technological`. Межзвёздные колонии и экспедиции делают `cosmic` обычным условием существования UNSC.
-- **`Civ[covenant]`.** Многовидовой союз биологичен, использует флот и технику Предтеч и существует как межзвёздная сеть. Пророки, храмы и ритуалы Великого Путешествия воспроизводят ложное религиозное учение, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
-- **`Civ[forerunner]`.** Предтечи были биологическими существами, создавали мониторов, корабли и межзвёздные сооружения. Кольца, Ковчег и управление экосистемами целых миров обосновывают также `planet`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[flood]`.** Потоп является биологической сетью, способной распространяться между мирами через заражённые корабли, поэтому имеет `biological` и `cosmic`. Использование чужой техники не создаёт собственной технологической основы.
+- **`Civ[unsc]`.** Земля является исходной планетой людей и UNSC, поэтому присваивается `planet_earth`. Люди и спартанцы обосновывают `biological`, а корабли, ИИ и военная инфраструктура — `technological`; колонии не добавляют `cosmic`.
+- **`Civ[covenant]`.** Многовидовой союз имеет несколько исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а флот и техника Предтеч — `technological`; Великое Путешествие не создаёт необходимой `field`.
+- **`Civ[forerunner]`.** Предтечи имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а мониторы, корабли, Кольца и Ковчег — `technological`; управление экосистемами не добавляет отдельной основы.
+- **`Civ[flood]`.** Потоп является биологической сетью, поэтому имеет `biological`. Его исходная естественная среда в описании не установлена, а распространение через заражённые чужие корабли не создаёт `cosmic` или собственной `technological`.
 
 **Термины онтологии.**
 
-- `Civ[unsc]/Basis[biological,technological,cosmic]`
-- `Civ[covenant]/Basis[biological,technological,cosmic]`
-- `Civ[forerunner]/Basis[biological,technological,cosmic,planet]`
-- `Civ[flood]/Basis[biological,cosmic]`
+- `Civ[unsc]/Basis[planet_earth,biological,technological]`
+- `Civ[covenant]/Basis[planet,biological,technological]`
+- `Civ[forerunner]/Basis[planet,biological,technological]`
+- `Civ[flood]/Basis[biological]`
 
 ## Ответы на ключевые вопросы
 
@@ -107,7 +107,7 @@ Civ[flood]/Basis[biological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[unsc]`, `Civ[covenant]` и `Civ[forerunner]` сохраняются через разные институты и артефакты; раскол Ковенанта меняет границы сети, а кольца способны уничтожить цивилизации без отката их истории.
 
-**→ Ключевой вопрос 7:** UNSC и Ковенант имеют `Basis[biological,technological,cosmic]`, Предтечи добавляют `planet`, Потоп имеет `Basis[biological,cosmic]`; религия Ковенанта не создаёт `Basis[field]`.
+**→ Ключевой вопрос 7:** `Civ[unsc]/Basis[planet_earth,biological,technological]`; `Civ[covenant]/Basis[planet,biological,technological]`; `Civ[forerunner]/Basis[planet,biological,technological]`; `Civ[flood]/Basis[biological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

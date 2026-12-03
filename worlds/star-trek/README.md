@@ -1,6 +1,6 @@
 # «Звёздный путь» (трилогия 2009–2016) — альтернативная история и восстановленные носители
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Неро создаёт ветвь истории уничтожением Вулкана, а экипаж «Энтерпрайза» проходит через гибель и восстановление Кирка, превращение Эдисона в Кралла и выбор между местью и сохранением носителей.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Звёздный путь» | Дж. Дж. Абрамс | [`star-trek.md`](works/star-trek.md) | UWI v1.25 | Неро, красная материя и разрушение Вулкана |
-| «Стартрек: Возмездие» | Дж. Дж. Абрамс | [`into-darkness.md`](works/into-darkness.md) | UWI v1.25 | Хан, милитаризация Федерации и восстановление Кирка |
-| «Стартрек: Бесконечность» | Джастин Лин | [`beyond.md`](works/beyond.md) | UWI v1.25 | Рой Кралла, превращение Эдисона и защита Йорктауна |
+| «Звёздный путь» | Дж. Дж. Абрамс | [`star-trek.md`](works/star-trek.md) | UWI v1.26 | Неро, красная материя и разрушение Вулкана |
+| «Стартрек: Возмездие» | Дж. Дж. Абрамс | [`into-darkness.md`](works/into-darkness.md) | UWI v1.26 | Хан, милитаризация Федерации и восстановление Кирка |
+| «Стартрек: Бесконечность» | Джастин Лин | [`beyond.md`](works/beyond.md) | UWI v1.26 | Рой Кралла, превращение Эдисона и защита Йорктауна |
 
 ## Основная часть
 
@@ -50,10 +50,10 @@ H[kirk] -> !E[krall]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[vulcan] -> ~Civ[vulcan]
 Civ[federation]@t[1][kelvin] <> Civ[romulan]
-Civ[federation]/Basis[biological,technological,cosmic]
-Civ[klingon]/Basis[biological,technological,cosmic]
-Civ[romulan]/Basis[biological,technological,cosmic]
-Civ[vulcan]/Basis[biological,technological,cosmic]
+Civ[federation]/Basis[planet,biological,technological]
+Civ[klingon]/Basis[planet_qos,biological,technological]
+Civ[romulan]/Basis[planet_romulus,biological,technological]
+Civ[vulcan]/Basis[planet_vulcan,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -81,17 +81,17 @@ Civ[vulcan]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[federation]`.** Люди и иные биологические народы используют корабли, станции и медицинские технологии, а межзвёздная интеграция обосновывает `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[klingon]`.** Клингоны биологичны и развивают флот и военную технику. Обряды чести, погребальные ритуалы и представления о Сто-Во-Коре передаются через семьи и институты, но необходимая зависимость цивилизации от нематериального контура не доказана; `field` не присваивается.
-- **`Civ[romulan]`.** Ромулане являются биологическим народом с развитыми кораблями и межзвёздной политикой. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[vulcan]`.** Вулканцы биологичны и обладают космической техникой. Медитация, телепатия, обряды и катра описывают взаимодействия, следы и возможный `An`, но не доказывают необходимой зависимости существования или развития вулканской сети от нематериального контура; `field` не присваивается.
+- **`Civ[federation]`.** Федерация объединяет народы с разных исходных планет, поэтому используется `planet`. Биологические народы обосновывают `biological`, а корабли, станции и медицина — `technological`; интеграция миров не создаёт `cosmic`.
+- **`Civ[klingon]`.** Клингоны происходят с Кроноса и имеют `planet_qos`. Их биология обосновывает `biological`, а флот и военная техника — `technological`; обряды чести и представления о Сто-Во-Коре не создают `field`.
+- **`Civ[romulan]`.** Ромуланская сеть сформировалась на Ромулусе и имеет `planet_romulus`. Ромулане обосновывают `biological`, а корабли и техническая инфраструктура — `technological`.
+- **`Civ[vulcan]`.** Вулкан является исходной планетой вулканцев, поэтому присваивается `planet_vulcan`. Их биология обосновывает `biological`, а корабли и техника — `technological`; медитация, телепатия и катра не доказывают необходимой `field` всей сети.
 
 **Термины онтологии.**
 
-- `Civ[federation]/Basis[biological,technological,cosmic]`
-- `Civ[klingon]/Basis[biological,technological,cosmic]`
-- `Civ[romulan]/Basis[biological,technological,cosmic]`
-- `Civ[vulcan]/Basis[biological,technological,cosmic]`
+- `Civ[federation]/Basis[planet,biological,technological]`
+- `Civ[klingon]/Basis[planet_qos,biological,technological]`
+- `Civ[romulan]/Basis[planet_romulus,biological,technological]`
+- `Civ[vulcan]/Basis[planet_vulcan,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -107,7 +107,7 @@ Civ[vulcan]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[federation]`, `Civ[klingon]`, `Civ[romulan]` и вулканцы сохраняют разные сети; альтернативная линия меняет их траектории, а уничтожение Вулкана не доказывает исчезновения всех выживших и следов.
 
-**→ Ключевой вопрос 7:** Федерация, ромулане, клингоны и вулканцы имеют `Basis[biological,technological,cosmic]`; обряды, телепатия и катра не добавляют `Basis[field]` без необходимой зависимости от нематериального контура.
+**→ Ключевой вопрос 7:** `Civ[federation]/Basis[planet,biological,technological]`; `Civ[klingon]/Basis[planet_qos,biological,technological]`; `Civ[romulan]/Basis[planet_romulus,biological,technological]`; `Civ[vulcan]/Basis[planet_vulcan,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

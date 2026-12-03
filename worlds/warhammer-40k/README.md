@@ -1,6 +1,6 @@
 # Warhammer 40,000 — галактическая война носителей и варп
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Империум человечества, инопланетные цивилизации и силы Хаоса связаны технологиями, психическим воздействием и варпом; почти каждая сторона объявляет чужое существование угрозой, а религиозная атрибуция событий не даёт объективного доступа к богам или их пониманию.
 
@@ -36,12 +36,12 @@ N → 1[E[tyranid],E[hive_mind]]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
 Civ[tyranid][N → 1]
 C(E[1..n]) -> !Civ[1..n]
-Civ[imperium]/Basis[biological,technological,cosmic,planet]
-Civ[eldar]/Basis[biological,technological,cosmic,planet,field]
-Civ[ork]/Basis[biological,technological,cosmic,field]
-Civ[tau]/Basis[biological,technological,cosmic]
-Civ[necron]/Basis[technological,cosmic,planet]
-Civ[tyranid]/Basis[biological,cosmic,planet,field]
+Civ[imperium]/Basis[planet_earth,biological,technological]
+Civ[eldar]/Basis[planet,biological,technological,field]
+Civ[ork]/Basis[planet,biological,technological,field]
+Civ[tau]/Basis[planet_tau,biological,technological]
+Civ[necron]/Basis[planet,technological]
+Civ[tyranid]/Basis[biological,cosmic,field]
 ```
 
 ## Проверка применимости онтологии
@@ -71,21 +71,21 @@ Civ[tyranid]/Basis[biological,cosmic,planet,field]
 
 **Естественный язык.**
 
-- **`Civ[imperium]`.** Люди и космодесантники биологичны, а флот, сервиторы, Механикум и преобразование миров обосновывают `technological`, `cosmic`, `planet`. Варп используется как канал навигации, связи и работы Астрономикона, то есть как критически важная инфраструктура. Это не доказывает, что нематериальный контур составляет воспроизводство или преемственность человеческой сети, поэтому `field` не присваивается; вера и обряды также её не создают.
-- **`Civ[eldar]`.** Эльдар биологичны, используют корабли, миры-кузни и планетарные технологии. Их сохранение и развитие необходимо связаны с варпом: психические способности, камни душ и защита от Слаанеш поддерживают существование носителей и сети. Поэтому `field` обоснован нематериальным контуром варпа, а не ритуальным отношением к мёртвым самим по себе.
-- **`Civ[ork]`.** Орки биологически размножаются спорами, создают оружие и корабли и распространяются между мирами. Их иерархия, массовая координация и воспроизводимые кампании необходимо зависят от коллективного психического поля Вааагх!, поэтому `field` обоснован организацией сети, а не верой в Горка и Морка или упрощённым тезисом о работе любой техники через веру.
-- **`Civ[tau]`.** Тау и союзные виды биологичны, а батлсьюты, дроны и флот обосновывают `technological` и `cosmic`. Высшее Благо является философско-политическим учением; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[necron]`.** Некроны существуют в технологических телах и воспроизводят династии, гробницы и межзвёздную инфраструктуру. Их космические и планетарные технологии обосновывают `technological`, `cosmic`, `planet`; биологическая основа некронтир не переносится автоматически.
-- **`Civ[tyranid]`.** Тираниды являются биологическими роями, перемещаются между галактиками и поглощают биосферы. Синаптическая связь с нематериальным Разумом роя необходимо поддерживает координацию и развитие описанной сети, обосновывая `field`; органические формы не требуют `technological`.
+- **`Civ[imperium]`.** Империум происходит с Земли и сохраняет `planet_earth`. Люди и космодесантники обосновывают `biological`, а флот, сервиторы и Механикум — `technological`; преобразование миров не создаёт `cosmic`, а использование Варпа как навигационной инфраструктуры не создаёт `field`.
+- **`Civ[eldar]`.** Эльдар имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а корабли и миры-кузни — `technological`; варп, камни душ и защита от Слаанеш необходимо поддерживают существование носителей и сети, обосновывая `field`.
+- **`Civ[ork]`.** Орки имеют планетарное происхождение без установленной родной планеты, поэтому используется `planet`. Их биология и споровое размножение обосновывают `biological`, а оружие и корабли — `technological`; коллективное поле Вааагх! необходимо организует иерархию и массовые кампании, обосновывая `field`.
+- **`Civ[tau]`.** Планета Тау является исходной средой сети, поэтому присваивается `planet_tau`. Тау и союзные виды обосновывают `biological`, а батлсьюты, дроны и флот — `technological`; Высшее Благо не создаёт `field`.
+- **`Civ[necron]`.** Некроны имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Технологические тела, династии, гробницы и инфраструктура обосновывают `technological`; биология некронтир не переносится автоматически, а межзвёздная деятельность не создаёт `cosmic`.
+- **`Civ[tyranid]`.** Тираниды существуют как рои в межгалактической космической среде, поэтому имеют `cosmic` без планетарной основы. Биологические формы обосновывают `biological`, а необходимая синаптическая связь с Разумом роя — `field`.
 
 **Термины онтологии.**
 
-- `Civ[imperium]/Basis[biological,technological,cosmic,planet]`
-- `Civ[eldar]/Basis[biological,technological,cosmic,planet,field]`
-- `Civ[ork]/Basis[biological,technological,cosmic,field]`
-- `Civ[tau]/Basis[biological,technological,cosmic]`
-- `Civ[necron]/Basis[technological,cosmic,planet]`
-- `Civ[tyranid]/Basis[biological,cosmic,planet,field]`
+- `Civ[imperium]/Basis[planet_earth,biological,technological]`
+- `Civ[eldar]/Basis[planet,biological,technological,field]`
+- `Civ[ork]/Basis[planet,biological,technological,field]`
+- `Civ[tau]/Basis[planet_tau,biological,technological]`
+- `Civ[necron]/Basis[planet,technological]`
+- `Civ[tyranid]/Basis[biological,cosmic,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -101,7 +101,7 @@ Civ[tyranid]/Basis[biological,cosmic,planet,field]
 
 **→ Ключевой вопрос 6:** Империум, эльдар, орки, тау, некроны и тираниды воспроизводятся разными способами; экстерминатус связывает `!V` с `!Civ`, а Разум роя не отождествляется со всей цивилизационной сетью.
 
-**→ Ключевой вопрос 7:** Все галактические сети имеют `cosmic`; `field` имеют эльдар через сохранение носителей в связи с варпом, орки через организацию орд Вааагх! и тираниды через синаптическую топологию; инфраструктурное использование варпа Империумом основы не создаёт.
+**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological,technological]`; `Civ[eldar]/Basis[planet,biological,technological,field]`; `Civ[ork]/Basis[planet,biological,technological,field]`; `Civ[tau]/Basis[planet_tau,biological,technological]`; `Civ[necron]/Basis[planet,technological]`; `Civ[tyranid]/Basis[biological,cosmic,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

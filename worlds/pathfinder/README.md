@@ -1,6 +1,6 @@
 # Pathfinder (Owlcat) — носитель между властью, мифом и богами
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Правитель Украденных земель и Командир крестового похода получают возможность изменять целые народы, но их решения остаются локальными выборами носителей, а не прямым исполнением доступной воли богов.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.25 | Баронство, Нирисса и Фонарный король |
-| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.25 | Мировая Язва, мифические пути и Ареелу |
+| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.26 | Баронство, Нирисса и Фонарный король |
+| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.26 | Мировая Язва, мифические пути и Ареелу |
 
 ## Основная часть
 
@@ -35,7 +35,7 @@ REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
-Civ[stolen_lands]/Basis[biological,technological]
+Civ[stolen_lands]/Basis[planet_golarion,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,11 +61,11 @@ Civ[stolen_lands]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[stolen_lands]`.** Баронство объединяет биологических людей и иных существ, строит поселения, кузницы и дороги и использует артефакты. Храмы, жреческое обучение, молитвы и обряды не доказывают необходимой зависимости баронства от нематериального контура; мифический путь правителя также не создаёт `field`.
+- **`Civ[stolen_lands]`.** Голарион является исходной планетой баронства, поэтому присваивается `planet_golarion`. Люди и иные существа обосновывают `biological`, а поселения, кузницы, дороги и артефакты — `technological`; храмы и мифический путь правителя не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[stolen_lands]/Basis[biological,technological]`
+- `Civ[stolen_lands]/Basis[planet_golarion,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +81,7 @@ Civ[stolen_lands]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[stolen_lands]` возникает из поселений, законов и союзов; исчезновение правителя не обязательно разрушает сеть, если институты и следы продолжают воспроизводиться.
 
-**→ Ключевой вопрос 7:** Баронство имеет `Basis[biological,technological]`; религиозные институты и мифический путь не добавляют `Basis[field]`, а устойчивость зависит от воспроизводимых условий сосуществования.
+**→ Ключевой вопрос 7:** `Civ[stolen_lands]/Basis[planet_golarion,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «Заводная» — синтетическая Жизнь и монополия на воспроизводство
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Калорийные корпорации управляют выживанием через патентованные семена и созданные формы Жизни; Эмико, созданная человеком носительница `U`, считается вещью, а борьба за генетический банк завершается уничтожением городской защиты.
 
@@ -33,9 +33,9 @@ H[kanya] <> H[corporation] -> !H
 C(H[kanya]) -> W/O[dams] -> ~W + !V
 H[kanya] -> !W/O[dams] -> !Civ[bangkok]
 O[seed_bank] -> MAY?(+Civ[future])
-Civ[thailand]/Basis[biological,technological]
-Civ[bangkok]/Basis[biological,technological]
-Civ[calorie_company]/Basis[biological,technological,planet]
+Civ[thailand]/Basis[planet_earth,biological,technological]
+Civ[bangkok]/Basis[planet_earth,biological,technological]
+Civ[calorie_company]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,15 +62,15 @@ Civ[calorie_company]/Basis[biological,technological,planet]
 
 **Естественный язык.**
 
-- **`Civ[thailand]`.** Люди и созданные организмы биологичны, а генераторы, фабрики и генетические лаборатории обосновывают `technological`. Буддийские храмы, обряды и представления о карме и душе передаются через `L/τ`, но не доказывают необходимой зависимости страны от нематериального контура; `field` не присваивается.
-- **`Civ[bangkok]`.** Городская сеть сохраняет биологических жителей, техническую энергетику, дамбы и транспорт. Храмы и религиозные обряды не доказывают необходимой зависимости существования или развития Бангкока от нематериального контура; разрушение дамб также не создаёт `planet`, поэтому `field` и `planet` не присваиваются.
-- **`Civ[calorie_company]`.** Корпорации состоят из биологических людей и воспроизводят генетическое проектирование, патенты и логистику. Их семена и патогены системно изменяют сельское хозяйство и биосферы множества стран, обосновывая `planet`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[thailand]`.** Таиланд существует на Земле и имеет `planet_earth`. Люди и созданные организмы обосновывают `biological`, а генераторы, фабрики и генетические лаборатории — `technological`; храмы и представления о карме не создают `field`.
+- **`Civ[bangkok]`.** Бангкок имеет исходную среду `planet_earth`. Жители обосновывают `biological`, а энергетика, дамбы и транспорт — `technological`; разрушение дамб не меняет основы.
+- **`Civ[calorie_company]`.** Калорийные корпорации возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а генетическое проектирование, патенты и логистика — `technological`; изменение биосфер других стран не создаёт дополнительной основы.
 
 **Термины онтологии.**
 
-- `Civ[thailand]/Basis[biological,technological]`
-- `Civ[bangkok]/Basis[biological,technological]`
-- `Civ[calorie_company]/Basis[biological,technological,planet]`
+- `Civ[thailand]/Basis[planet_earth,biological,technological]`
+- `Civ[bangkok]/Basis[planet_earth,biological,technological]`
+- `Civ[calorie_company]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[calorie_company]/Basis[biological,technological,planet]
 
 **→ Ключевой вопрос 6:** `Civ[thailand]`, `Civ[bangkok]` и калорийные компании борются за воспроизводство питания; разрушение города не уничтожает автоматически все связанные сети, а семенной банк поддерживает лишь условия будущей преемственности.
 
-**→ Ключевой вопрос 7:** Таиланд и Бангкок имеют `Basis[biological,technological]`, калорийные компании добавляют `planet`; религии не создают `Basis[field]`, а контроль биологии без сохранения `V` ведёт к разрушению.
+**→ Ключевой вопрос 7:** `Civ[thailand]/Basis[planet_earth,biological,technological]`; `Civ[bangkok]/Basis[planet_earth,biological,technological]`; `Civ[calorie_company]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

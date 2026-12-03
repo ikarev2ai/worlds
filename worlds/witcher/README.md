@@ -1,6 +1,6 @@
 # «Ведьмак» — Сопряжение Сфер и самостоятельность носителей
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Люди, старшие расы, ведьмаки и чудовища делят мир, сформированный сопряжением разных сфер; Старшая Кровь Цири открывает путь между мирами, но предназначение, магия и чужое происхождение не раскрывают понимания и не оправдывают взаимного уничтожения.
 
@@ -8,15 +8,15 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Последнее желание» | Анджей Сапковский | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.25 | Геральт, Йеннифэр и моральная неоднозначность чудовищ |
-| «Меч Предназначения» | Анджей Сапковский | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.25 | Цири, Брокилон и Предназначение |
-| «Кровь эльфов» | Анджей Сапковский | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.25 | Обучение Цири и начало охоты на неё |
-| «Час презрения» | Анджей Сапковский | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.25 | Переворот на Танедде и разделение носителей |
-| «Крещение огнём» | Анджей Сапковский | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.25 | Дружина Геральта и Цири среди Крыс |
-| «Башня Ласточки» | Анджей Сапковский | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.25 | Бонарт, Высогота и Башня Ласточки |
-| «Владычица Озера» | Анджей Сапковский | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.25 | Мир Aen Elle, война и Ривия |
-| «Сезон гроз» | Анджей Сапковский | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.25 | Молодой Геральт и магические эксперименты |
-| «Перекрёсток воронов» | Анджей Сапковский | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.25 | Становление Геральта и Престон Хольт |
+| «Последнее желание» | Анджей Сапковский | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.26 | Геральт, Йеннифэр и моральная неоднозначность чудовищ |
+| «Меч Предназначения» | Анджей Сапковский | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.26 | Цири, Брокилон и Предназначение |
+| «Кровь эльфов» | Анджей Сапковский | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.26 | Обучение Цири и начало охоты на неё |
+| «Час презрения» | Анджей Сапковский | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.26 | Переворот на Танедде и разделение носителей |
+| «Крещение огнём» | Анджей Сапковский | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.26 | Дружина Геральта и Цири среди Крыс |
+| «Башня Ласточки» | Анджей Сапковский | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.26 | Бонарт, Высогота и Башня Ласточки |
+| «Владычица Озера» | Анджей Сапковский | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.26 | Мир Aen Elle, война и Ривия |
+| «Сезон гроз» | Анджей Сапковский | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.26 | Молодой Геральт и магические эксперименты |
+| «Перекрёсток воронов» | Анджей Сапковский | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.26 | Становление Геральта и Престон Хольт |
 
 Описание охватывает девять книг основной литературной истории, включая оба самостоятельных приквела. Игры, сериалы и адаптации не используются как источники.
 
@@ -47,10 +47,10 @@ C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
 H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
 Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
 Civ[northern_kingdoms] <> E[elder][1..n]
-Civ[northern_kingdoms]/Basis[biological,technological]
-Civ[nilfgaard]/Basis[biological,technological]
-Civ[elder_races]/Basis[biological,technological]
-(Civ[elder_races]/Basis[field]) = UNKNOWN
+Civ[northern_kingdoms]/Basis[planet,biological,technological]
+Civ[nilfgaard]/Basis[planet,biological,technological]
+Civ[elder_races]/Basis[planet,biological,technological]
+(Civ[elder_races]/Basis[planet,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -78,16 +78,16 @@ Civ[elder_races]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[northern_kingdoms]`.** Люди и старшие расы Севера биологичны, а кузни, замки, оружие и лаборатории обосновывают `technological`. Храмы Мелитэле, культ Вечного Огня и обряды не доказывают необходимой зависимости королевств от нематериального контура; `field` не присваивается.
-- **`Civ[nilfgaard]`.** Нильфгаард состоит из биологических народов и обладает развитой технической инфраструктурой. Культ Великого Солнца и императорские обряды не доказывают необходимой зависимости государства от нематериального контура; `field` не присваивается.
-- **`Civ[elder_races]`.** Эльфы, краснолюды и низушки биологичны и создают города, оружие и ремёсла. Их верования, легенды и магия не раскрывают ни общего нематериального контура, ни необходимой зависимости от него, поэтому `field` остаётся `UNKNOWN`, а не утверждается.
+- **`Civ[northern_kingdoms]`.** Северные королевства существуют на планете без установленного имени, поэтому используется `planet`. Люди и старшие расы обосновывают `biological`, а кузни, замки, оружие и лаборатории — `technological`; храмы и обряды не доказывают `field`.
+- **`Civ[nilfgaard]`.** Нильфгаард имеет общую планетарную среду `planet`. Его народы обосновывают `biological`, а техническая инфраструктура — `technological`; культ Великого Солнца не создаёт `field`.
+- **`Civ[elder_races]`.** Эльфы, краснолюды и низушки имеют исходную среду `planet`. Их биология обосновывает `biological`, а города, оружие и ремёсла — `technological`. Необходимая нематериальная связь не раскрыта, поэтому дополнительная формула с `field` остаётся `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[northern_kingdoms]/Basis[biological,technological]`
-- `Civ[nilfgaard]/Basis[biological,technological]`
-- `Civ[elder_races]/Basis[biological,technological]`
-- `(Civ[elder_races]/Basis[field]) = UNKNOWN`
+- `Civ[northern_kingdoms]/Basis[planet,biological,technological]`
+- `Civ[nilfgaard]/Basis[planet,biological,technological]`
+- `Civ[elder_races]/Basis[planet,biological,technological]`
+- `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -103,7 +103,7 @@ Civ[elder_races]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[northern_kingdoms]`, `Civ[nilfgaard]` и общества старших рас сохраняются через войну, торговлю и письменные следы; происхождение или ремесло носителя не определяет принадлежность автоматически.
 
-**→ Ключевой вопрос 7:** Север, Нильфгаард и старшие расы имеют `Basis[biological,technological]`; у старших рас `Basis[field]` остаётся `UNKNOWN`, а религии и магия не задают единого будущего.
+**→ Ключевой вопрос 7:** `Civ[northern_kingdoms]/Basis[planet,biological,technological]`; `Civ[nilfgaard]/Basis[planet,biological,technological]`; `Civ[elder_races]/Basis[planet,biological,technological]`; `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «Основание» (Академия, А. Азимов) — модель истории без доступа к U
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Гарри Селдон оставляет после смерти план и записи, направляющие цивилизации; статистическая предсказуемость масс не открывает понимание отдельного носителя.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Основание» | Айзек Азимов | [`foundation.md`](works/foundation.md) | UWI v1.25 | План Селдона и посмертные записи |
-| «Основание и Империя» | Айзек Азимов | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.25 | Мул и предел психоистории |
-| «Вторая Академия» | Айзек Азимов | [`second-foundation.md`](works/second-foundation.md) | UWI v1.25 | Скрытая коррекция истории |
+| «Основание» | Айзек Азимов | [`foundation.md`](works/foundation.md) | UWI v1.26 | План Селдона и посмертные записи |
+| «Основание и Империя» | Айзек Азимов | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.26 | Мул и предел психоистории |
+| «Вторая Академия» | Айзек Азимов | [`second-foundation.md`](works/second-foundation.md) | UWI v1.26 | Скрытая коррекция истории |
 
 ## Основная часть
 
@@ -31,9 +31,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
-Civ[empire]/Basis[biological,technological,cosmic]
-Civ[foundation]/Basis[biological,technological,cosmic]
-Civ[second_foundation]/Basis[biological,technological,cosmic]
+Civ[empire]/Basis[planet_trantor,biological,technological]
+Civ[foundation]/Basis[planet_terminus,biological,technological]
+Civ[second_foundation]/Basis[planet_trantor,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -60,15 +60,15 @@ Civ[second_foundation]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[empire]`.** Галактическая Империя состоит из биологических людей и воспроизводится через техническую инфраструктуру и межзвёздное управление, поэтому имеет `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[foundation]`.** Первая Академия использует биологических специалистов, ядерную технику и межзвёздную торговлю, обосновывая `biological`, `technological`, `cosmic`. Техножрецы, миссионерские храмы и ритуальное обслуживание являются инструментом влияния через `L/τ`; они не доказывают необходимой зависимости от нематериального контура, поэтому `field` не присваивается.
-- **`Civ[second_foundation]`.** Вторая Академия состоит из биологических людей, пользуется галактической связью и техникой. Ментальная тренировка и скрытая коррекция истории изменяют взаимодействия и понимание, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[empire]`.** Трантор является исходным центром формирования имперской сети, поэтому используется `planet_trantor`. Люди обосновывают `biological`, а техническая инфраструктура и управление — `technological`; межзвёздный масштаб не добавляет `cosmic`.
+- **`Civ[foundation]`.** Первая Академия изначально основана на Терминусе и имеет `planet_terminus`. Её специалисты обосновывают `biological`, а ядерная техника и торговля — `technological`; техножрецы и миссионерские храмы не создают `field`.
+- **`Civ[second_foundation]`.** Вторая Академия связывает своё происхождение и скрытую сеть с Трантором, поэтому имеет `planet_trantor`. Люди обосновывают `biological`, а галактическая связь и техника — `technological`; ментальная тренировка не устанавливает `field`.
 
 **Термины онтологии.**
 
-- `Civ[empire]/Basis[biological,technological,cosmic]`
-- `Civ[foundation]/Basis[biological,technological,cosmic]`
-- `Civ[second_foundation]/Basis[biological,technological,cosmic]`
+- `Civ[empire]/Basis[planet_trantor,biological,technological]`
+- `Civ[foundation]/Basis[planet_terminus,biological,technological]`
+- `Civ[second_foundation]/Basis[planet_trantor,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +84,7 @@ Civ[second_foundation]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[empire]` распадается, а два Основания создают разные сети преемственности через знания и практики; выполнение плана не гарантирует тождества будущей цивилизации исходной Империи.
 
-**→ Ключевой вопрос 7:** Империя и обе Академии сочетают биологическую, технологическую и космическую основы, а Первая Академия дополнительно воспроизводит религиозные институты; устойчивость зависит от автономии носителей, а не только от прогноза.
+**→ Ключевой вопрос 7:** `Civ[empire]/Basis[planet_trantor,biological,technological]`; `Civ[foundation]/Basis[planet_terminus,biological,technological]`; `Civ[second_foundation]/Basis[planet_trantor,biological,technological]`; устойчивость зависит от автономии носителей, а не только от прогноза.
 
 ## Открытые вопросы
 

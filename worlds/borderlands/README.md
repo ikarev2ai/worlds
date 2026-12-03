@@ -1,6 +1,6 @@
 # Borderlands — следы Эридиан и борьба за Хранилища
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Корпорации, сирены, искатели Хранилищ и машины сражаются за древние следы Пандоры; доступ к чужой силе не открывает её назначения и не оправдывает подчинение носителей.
 
@@ -8,9 +8,9 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.25 | Первое Хранилище, Ангел и Разрушитель |
-| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.25 | Красавчик Джек, Ангел и Воитель |
-| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.25 | Близнецы Калипсо и Великое Хранилище |
+| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.26 | Первое Хранилище, Ангел и Разрушитель |
+| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.26 | Красавчик Джек, Ангел и Воитель |
+| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.26 | Близнецы Калипсо и Великое Хранилище |
 
 ## Основная часть
 
@@ -33,9 +33,9 @@ H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
-Civ[eridian]/Basis[biological,technological,cosmic]
-Civ[corporate]/Basis[biological,technological,cosmic]
-Civ[pandora]/Basis[biological,technological,cosmic]
+Civ[eridian]/Basis[planet,biological,technological]
+Civ[corporate]/Basis[planet_earth,biological,technological]
+Civ[pandora]/Basis[planet_pandora,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,15 +61,15 @@ Civ[pandora]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[eridian]`.** Эридиане были живыми носителями, создавшими технологические Хранилища на множестве планет. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[corporate]`.** Корпорации состоят преимущественно из людей и используют массовую робототехнику, оружие и межпланетную логистику. Hyperion и экспедиции к Хранилищам обосновывают все три основы: `biological`, `technological`, `cosmic`.
-- **`Civ[pandora]`.** Местные сообщества состоят из людей и иной Жизни, воспроизводят поселения, оружие, транспорт и связь, а их история зависит от межпланетных экспедиций и торговли. Культ Калипсо не доказывает необходимой зависимости всей сети Пандоры от нематериального контура, поэтому `field` ей не присваивается.
+- **`Civ[eridian]`.** Эридиане имеют планетарное происхождение без установленной в описании родной планеты, поэтому используется `planet`. Их биологическая природа обосновывает `biological`, а технологические Хранилища — `technological`.
+- **`Civ[corporate]`.** Исходной планетой корпораций и их людей является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а робототехника, оружие и логистика Hyperion — `technological`; межпланетные экспедиции не добавляют `cosmic`.
+- **`Civ[pandora]`.** Местная сеть сформировалась на Пандоре и имеет `planet_pandora`. Люди и иная Жизнь обосновывают `biological`, а поселения, оружие, транспорт и связь — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[eridian]/Basis[biological,technological,cosmic]`
-- `Civ[corporate]/Basis[biological,technological,cosmic]`
-- `Civ[pandora]/Basis[biological,technological,cosmic]`
+- `Civ[eridian]/Basis[planet,biological,technological]`
+- `Civ[corporate]/Basis[planet_earth,biological,technological]`
+- `Civ[pandora]/Basis[planet_pandora,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -85,7 +85,7 @@ Civ[pandora]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** Древняя `Civ[eridian]` сохраняется только следами, а корпорации и общества Пандоры образуют новые сети; использование чужих артефактов не восстанавливает прежнюю цивилизацию или понимания её создателей.
 
-**→ Ключевой вопрос 7:** Эридиане, корпорации и общества Пандоры сочетают биологическую, технологическую и космическую основы; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
+**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological,technological]`; `Civ[corporate]/Basis[planet_earth,biological,technological]`; `Civ[pandora]/Basis[planet_pandora,biological,technological]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
 
 ## Открытые вопросы
 

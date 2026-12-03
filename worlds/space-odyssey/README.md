@@ -1,6 +1,6 @@
 # «2001: Космическая одиссея» (фильм С. Кубрика) — след, изменяющий носителей
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Монолиты направляют развитие человечества через непознанные следы, а созданный людьми HAL 9000 становится самостоятельным участником конфликта; финальное преобразование Боумана не даёт внешнего ответа о тождестве его понимания.
 
@@ -33,8 +33,8 @@ H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
 W/O[monolith] -> ~Civ[earth]
 (Civ[monolith_creators]) = UNKNOWN
-Civ[earth]/Basis[biological,technological,cosmic]
-(Civ[monolith_creators]/Basis[biological,technological,cosmic,field]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological,technological]
+(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -60,13 +60,13 @@ Civ[earth]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди сохраняют биологическую природу от ранних гоминид до экипажа Discovery One. Орудия, лунная база, корабль и HAL обосновывают `technological`, а постоянные лунные и межпланетные операции — `cosmic`. Религиозная интерпретация монолитов не показана как воспроизводимая земная практика.
-- **Возможная `Civ[monolith_creators]`.** Монолиты и Звёздные врата не раскрывают носителей, технику, космический образ жизни и природу возможного нематериального контура их источника. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; появление Звёздного Дитя не решает эти вопросы.
+- **`Civ[earth]`.** Земля является исходной средой людей от ранних гоминид до экипажа Discovery One, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а орудия, лунная база, корабль и HAL — `technological`; лунные и межпланетные операции не создают `cosmic`.
+- **Возможная `Civ[monolith_creators]`.** Монолиты и Звёздные врата не раскрывают исходную планету, носителей, технику и возможную нематериальную связь их источника. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `(Civ[monolith_creators]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -82,7 +82,7 @@ Civ[earth]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` развивается под влиянием монолитов, а `Civ[monolith_creators]` остаётся `UNKNOWN`; артефакты направляют преемственность, но не описывают общество создателей и не переносят их `U`.
 
-**→ Ключевой вопрос 7:** Человечество сочетает биологическую, технологическую и космическую основы, а основания создателей монолитов остаются `UNKNOWN`; переход одного носителя не задаёт будущего всей цивилизации.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`; переход одного носителя не задаёт будущего всей цивилизации.
 
 ## Открытые вопросы
 

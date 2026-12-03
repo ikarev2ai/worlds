@@ -1,6 +1,6 @@
 # «История твоей жизни» (Т. Чианг) — язык и предзнание без возврата времени
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Изучение письменности гептаподов позволяет Луизе Бэнкс переживать будущее собственной жизни, но не даёт ни доступа к чужому пониманию, ни возможности отменить пережитые события.
 
@@ -29,8 +29,8 @@ W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 Civ[earth] <> Civ[heptapod]
 (H[louise] <> L[heptapod]) -> ~H[louise].U
-Civ[earth]/Basis[biological,technological]
-Civ[heptapod]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[heptapod]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -56,13 +56,13 @@ Civ[heptapod]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди и дочь Луизы биологичны, а лаборатории, средства связи и технические сеансы контакта обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[heptapod]`.** Гептаподы являются биологическими существами, используют корабли и технические средства обмена и прибывают из другого мира. Поэтому их сеть сочетает `biological`, `technological`, `cosmic`. Одновременное восприятие времени — особенность носителей и языка; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатории, связь и технические сеансы контакта — `technological`.
+- **`Civ[heptapod]`.** Гептаподы имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological`, а корабли и средства обмена — `technological`; прибытие из другого мира и восприятие времени не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[heptapod]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[heptapod]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -78,7 +78,7 @@ Civ[heptapod]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[heptapod]` обмениваются следами без установления общей цивилизации; язык поддерживает преемственность контакта, но не открывает коллективного `U`.
 
-**→ Ключевой вопрос 7:** Земля имеет `Basis[biological,technological]`, гептаподы добавляют `cosmic`; изменение восприятия времени не делает развитие обратимым и не создаёт `Basis[field]`.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[heptapod]/Basis[planet,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «Хэнкок» (Hancock, фильм 2008) — близость как условие уязвимости
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Хэнкок и Мэри сохраняют сверхспособности только вдали друг от друга, поэтому забота требует разделения; потеря памяти и смена силы не открывают их `U` и не отменяют пережитые отношения.
 
@@ -40,9 +40,9 @@ E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
-E[hancock]/Basis[biological]
-E[mary]/Basis[biological]
-Civ[earth]/Basis[biological,technological]
+E[hancock]/Basis[planet_earth,biological]
+E[mary]/Basis[planet_earth,biological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -68,14 +68,14 @@ Civ[earth]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди живут как биологические существа и воспроизводят городскую технику, транспорт, связь и медицину. Поэтому человеческая сеть имеет `biological` и `technological`; прошлые названия Хэнкока и Мэри богами не доказывают существования устойчивого культа.
-- **Хэнкок и Мэри.** Их тела кровоточат, исцеляются и становятся смертными при сближении, поэтому необычные `E` сохраняют биологическую основу. Долголетие, амнезия и сверхспособности не доказывают необходимой зависимости от нематериального контура и не создают `field` и не образуют отдельной цивилизации.
+- **`Civ[earth]`.** Земля является исходной средой человечества, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а городская техника, транспорт, связь и медицина — `technological`.
+- **Хэнкок и Мэри.** Их исходной средой является Земля, поэтому оба имеют `planet_earth`. Кровотечение, исцеление и смертность при сближении обосновывают `biological`; долголетие и сверхспособности сами по себе не создают `field`.
 
 **Термины онтологии.**
 
-- `E[hancock]/Basis[biological]`
-- `E[mary]/Basis[biological]`
-- `Civ[earth]/Basis[biological,technological]`
+- `E[hancock]/Basis[planet_earth,biological]`
+- `E[mary]/Basis[planet_earth,biological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -91,7 +91,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` остаётся единственной установленной цивилизацией, а Хэнкок и Мэри не образуют `Civ[superhuman]`; отдельные носители и их истории не создают самовоспроизводящейся сети.
 
-**→ Ключевой вопрос 7:** Люди сохраняют `Basis[biological,technological]`; способности отдельных существ не задают нового пути человечества, а устойчивость зависит от их ответственного включения в общество.
+**→ Ключевой вопрос 7:** `E[hancock]/Basis[planet_earth,biological]`; `E[mary]/Basis[planet_earth,biological]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; способности отдельных существ не задают нового пути человечества, а устойчивость зависит от их ответственного включения в общество.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «Дети времени» (А. Чайковски) — синтез вместо уничтожения
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Иная разумная Жизнь избегает войны с людьми через прямой контакт — сопряжение двух ветвей Жизни.
 
@@ -23,9 +23,9 @@ E[portia] <> H[biological,trace] -> ~H.U
 (!V) = FALSE
 Civ[human] <> Civ[portia]
 (Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
-Civ[portia]/Basis[biological,technological,cosmic]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[joint]/Basis[biological,technological,cosmic]
+Civ[portia]/Basis[planet_portia,biological,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -51,15 +51,15 @@ Civ[joint]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[portia]`.** Пауки — биологический вид с наследственной памятью; их вибрационные инструменты, постройки и развитие техники обосновывают `biological` и `technological`. Выход к орбитальной среде и контакт с прибывшим кораблём показывают воспроизводимый космический путь.
-- **`Civ[human]`.** Выжившие люди сохраняют биологическую природу, пользуются архивами и корабельной инфраструктурой, а межзвёздное путешествие к терраформированной планете обосновывает `cosmic`. Само проживание на изменённой планете не даёт им `planet`.
-- **`Civ[joint]`.** Возможная общая сеть наследует биологическую природу людей и пауков, технические знания обеих сторон и их космические возможности. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[portia]`.** Портия является исходной планетой пауков, поэтому присваивается `planet_portia`. Их биология и наследственная память обосновывают `biological`, а вибрационные инструменты и постройки — `technological`; выход на орбиту не добавляет `cosmic`.
+- **`Civ[human]`.** Выжившие люди происходят с Земли и сохраняют `planet_earth` несмотря на переселение. Их природа обосновывает `biological`, а архивы и корабельная инфраструктура — `technological`.
+- **`Civ[joint]`.** Общая сеть соединяет исходные среды людей и пауков, поэтому имеет `planet_earth` и `planet_portia`. Биологические участники обеих сторон обосновывают `biological`, а их общие технические знания — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[portia]/Basis[biological,technological,cosmic]`
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[joint]/Basis[biological,technological,cosmic]`
+- `Civ[portia]/Basis[planet_portia,biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -75,7 +75,7 @@ Civ[joint]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[portia]` воспроизводится через наследственную память и технику, `Civ[human]` — через архивы и выживших; их контакт может создать `Civ[joint]` с новой преемственностью, а не простым слиянием прежних пониманий.
 
-**→ Ключевой вопрос 7:** Люди, пауки и возможная совместная цивилизация сочетают биологическую, технологическую и космическую основы; устойчивость возникает из признания иной Жизни, а не из ассимиляции или уничтожения.
+**→ Ключевой вопрос 7:** `Civ[portia]/Basis[planet_portia,biological,technological]`; `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological,technological]`; устойчивость возникает из признания иной Жизни, а не из ассимиляции или уничтожения.
 
 ## Открытые вопросы
 

@@ -1,6 +1,6 @@
 # «Матрица» — сенсорный изолятор
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Люди телесно живут в капсулах, а их восприятие замкнуто на глобальную симуляцию, управляемую машинами.
 
@@ -8,8 +8,8 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Матрица» | Лана и Лилли Вачовски | [`the-matrix.md`](works/the-matrix.md) | UWI v1.25 | Пробуждение и сенсорный контур |
-| «Матрица: Перезагрузка» | Лана и Лилли Вачовски | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.25 | Архитектор и управление симуляцией |
+| «Матрица» | Лана и Лилли Вачовски | [`the-matrix.md`](works/the-matrix.md) | UWI v1.26 | Пробуждение и сенсорный контур |
+| «Матрица: Перезагрузка» | Лана и Лилли Вачовски | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.26 | Архитектор и управление симуляцией |
 
 ## Основная часть
 
@@ -28,9 +28,9 @@ E[smith] ∈ S(W)
 H[neo] ∈ W
 Civ[zion] <> Civ[machine]
 S(W)[matrix] -> ~Civ[matrix]
-Civ[zion]/Basis[biological,technological]
-Civ[machine]/Basis[technological]
-Civ[matrix]/Basis[biological,technological]
+Civ[zion]/Basis[planet_earth,biological,technological]
+Civ[machine]/Basis[planet_earth,technological]
+Civ[matrix]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -56,15 +56,15 @@ Civ[matrix]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[zion]`.** Свободные люди биологичны, а корабли, капсулы, оружие и цифровые подключения обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[machine]`.** Машинная сеть состоит из цифровых агентов и технической инфраструктуры, поддерживающей капсулы и Матрицу. Её основа `technological`; использование биологических тел людей не переносит на неё `biological`.
-- **`Civ[matrix]`.** Моделируемое человеческое общество состоит из биологических людей, чьи тела находятся в `W`, и из цифровых носителей и объектов. Поэтому сеть сочетает `biological` и `technological`; пророчество об Избранном остаётся управляющим описанием системы и не доказывает необходимой зависимости от нематериального контура, поэтому `field` не присваивается.
+- **`Civ[zion]`.** Зион и свободные люди происходят с Земли и имеют `planet_earth`. Люди обосновывают `biological`, а корабли, капсулы, оружие и цифровые подключения — `technological`.
+- **`Civ[machine]`.** Машинная сеть возникла на Земле и имеет `planet_earth`. Цифровые агенты и инфраструктура капсул и Матрицы обосновывают `technological`; использование человеческих тел не добавляет `biological`.
+- **`Civ[matrix]`.** Моделируемое общество воспроизводит земную среду и поддерживается земной инфраструктурой, поэтому имеет `planet_earth`. Биологические люди обосновывают `biological`, а цифровые носители и объекты — `technological`; пророчество об Избранном не создаёт `field`.
 
 **Термины онтологии.**
 
-- `Civ[zion]/Basis[biological,technological]`
-- `Civ[machine]/Basis[technological]`
-- `Civ[matrix]/Basis[biological,technological]`
+- `Civ[zion]/Basis[planet_earth,biological,technological]`
+- `Civ[machine]/Basis[planet_earth,technological]`
+- `Civ[matrix]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +80,7 @@ Civ[matrix]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[zion]`, `Civ[machine]` и `Civ[matrix]` различают свободный город, машинную сеть и моделируемое общество; перезапуск Матрицы меняет сеть без отката накопленного опыта носителей.
 
-**→ Ключевой вопрос 7:** Люди и моделируемые люди имеют `Basis[biological,technological]`, машины — технологическое; договор Нео открывает сосуществование без слияния `U` и без обязательного уничтожения одной сети.
+**→ Ключевой вопрос 7:** `Civ[zion]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; `Civ[matrix]/Basis[planet_earth,biological,technological]`; договор Нео открывает сосуществование без слияния `U` и без обязательного уничтожения одной сети.
 
 ## Открытые вопросы
 

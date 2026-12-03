@@ -1,6 +1,6 @@
 # StarCraft и StarCraft II — коллективная Жизнь и свобода носителей
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Терраны, протоссы и зерги взаимодействуют через войну, телепатию и артефакты; коллективное управление зергами ставит вопрос о локализации понимания и освобождении носителей.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.25 | Сверхразум и заражение Керриган |
-| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.25 | Кел-Морианский артефакт |
-| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.25 | Керриган и управление роем |
-| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.25 | Амон, зел'нага и союз видов |
+| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.26 | Сверхразум и заражение Керриган |
+| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.26 | Кел-Морианский артефакт |
+| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.26 | Керриган и управление роем |
+| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.26 | Амон, зел'нага и союз видов |
 
 ## Основная часть
 
@@ -34,9 +34,9 @@ E[amon] -> !V[hybrids,swarms]
 +M/O[kel_morian_artifact] -> ~E[kerrigan]
 Civ[zerg][N → 1]
 Civ[terran] <> Civ[protoss] <> Civ[zerg]
-Civ[terran]/Basis[biological,technological,cosmic]
-Civ[protoss]/Basis[biological,technological,cosmic,field]
-Civ[zerg]/Basis[biological,cosmic,field]
+Civ[terran]/Basis[planet_earth,biological,technological]
+Civ[protoss]/Basis[planet_aiur,biological,technological,field]
+Civ[zerg]/Basis[planet_zerus,biological,field]
 ```
 
 ## Проверка применимости онтологии
@@ -65,15 +65,15 @@ Civ[zerg]/Basis[biological,cosmic,field]
 
 **Естественный язык.**
 
-- **`Civ[terran]`.** Терраны являются биологическими потомками земных экспедиций, воспроизводят корабли, оружие и колонии. Поэтому их сеть имеет `biological`, `technological`, `cosmic`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[protoss]`.** Протоссы биологичны и используют развитую технику и межзвёздный флот. Хала и Пустота являются нематериальными псионическими контурами, через которые разные ветви протоссов поддерживают общность, обучение и воспроизводимое развитие; разрыв Халы меняет саму цивилизацию. Поэтому `field` обоснован необходимой зависимостью, а не храмовыми обрядами или преданиями о зел’нага сами по себе.
-- **`Civ[zerg]`.** Зерги являются биологическими роевыми формами с межзвёздным распространением и ассимиляцией. Их связь, координация и развитие управляемого роя необходимо зависят от псионического контура Сверхразума, церебратов или Керриган; потеря управления превращает особей в диких зергов. Поэтому `field` добавляется не за телепатию саму по себе, а за необходимую зависимость сети.
+- **`Civ[terran]`.** Терраны являются потомками земных экспедиций и сохраняют `planet_earth`. Их биология обосновывает `biological`, а корабли, оружие и колонии — `technological`; расселение не создаёт `cosmic`.
+- **`Civ[protoss]`.** Айур является исходной планетой протоссов, поэтому присваивается `planet_aiur`. Их биология обосновывает `biological`, а техника и флот — `technological`; Хала и Пустота необходимо поддерживают общность, обучение и развитие ветвей, обосновывая `field`.
+- **`Civ[zerg]`.** Зерус является исходной планетой зергов, поэтому присваивается `planet_zerus`. Их биологические роевые формы обосновывают `biological`; псионическая связь Сверхразума, церебратов или Керриган необходимо определяет управляемый рой, обосновывая `field`, а межзвёздное распространение не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[terran]/Basis[biological,technological,cosmic]`
-- `Civ[protoss]/Basis[biological,technological,cosmic,field]`
-- `Civ[zerg]/Basis[biological,cosmic,field]`
+- `Civ[terran]/Basis[planet_earth,biological,technological]`
+- `Civ[protoss]/Basis[planet_aiur,biological,technological,field]`
+- `Civ[zerg]/Basis[planet_zerus,biological,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -89,7 +89,7 @@ Civ[zerg]/Basis[biological,cosmic,field]
 
 **→ Ключевой вопрос 6:** `Civ[terran]`, `Civ[protoss]` и `Civ[zerg]` сохраняются через государства, кланы и роевые контуры; ассимиляция и союз по-разному меняют границы без отождествления всей сети с одним `U`.
 
-**→ Ключевой вопрос 7:** Терраны имеют `Basis[biological,technological,cosmic]`; протоссы и зерги добавляют `field` через псионические контуры Халы/Пустоты и роевого управления; мир требует освобождения принудительного управления.
+**→ Ключевой вопрос 7:** `Civ[terran]/Basis[planet_earth,biological,technological]`; `Civ[protoss]/Basis[planet_aiur,biological,technological,field]`; `Civ[zerg]/Basis[planet_zerus,biological,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

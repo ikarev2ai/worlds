@@ -1,6 +1,6 @@
 # Sonic — сила изумрудов и пробуждение машины
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Соник и его союзники защищают миры от робототехники Эггмана и силы Хаоса, а E-102 Гамма изменяет собственную цель через контакт и жертвует формой ради освобождения Жизни.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.25 | Эггман, роботизация и Изумруды Хаоса |
-| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.25 | Тейлз и Крыло Смерти |
-| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.25 | Наклз, Мастер Изумруд и доверие |
-| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.25 | Хаос и самопожертвование Гаммы |
+| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.26 | Эггман, роботизация и Изумруды Хаоса |
+| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.26 | Тейлз и Крыло Смерти |
+| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.26 | Наклз, Мастер Изумруд и доверие |
+| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.26 | Хаос и самопожертвование Гаммы |
 
 ## Основная часть
 
@@ -34,8 +34,8 @@ A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
 !Civ[echidna] -> +O[emeralds,temples]
 H[robotnik] -> ~Civ[1..n]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[echidna]/Basis[biological,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[echidna]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -61,13 +61,13 @@ Civ[echidna]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Люди, включая Эггмана, биологичны; его роботы, летающие базы и орбитальное Крыло Смерти обосновывают `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[echidna]`.** Древние ехидны были биологическим народом и оставили храмы, механизмы и письменные следы. Ритуалы вокруг Мастер Изумруда, служение хранителей и обращение к Хаосу не доказывают необходимой зависимости народа от нематериального контура; энергия изумрудов также не создаёт `field`.
+- **`Civ[human]`.** Люди и их сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а роботы Эггмана, летающие базы и Крыло Смерти — `technological`; орбитальная база не создаёт `cosmic`.
+- **`Civ[echidna]`.** Древние ехидны также имеют исходную среду `planet_earth`. Их биология обосновывает `biological`, а храмы, механизмы и письменные следы — `technological`; ритуалы вокруг Мастер Изумруда и энергия изумрудов не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[echidna]/Basis[biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[echidna]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +83,7 @@ Civ[echidna]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[echidna]` и локальные общества животных сохраняются через храмы и следы; парк роботов сам по себе не является цивилизацией, а артефакты не восстанавливают прежние сети.
 
-**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological,cosmic]`, древние ехидны — `Basis[biological,technological]`; ритуалы и энергия изумрудов не создают `Basis[field]`.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[echidna]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

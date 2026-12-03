@@ -1,6 +1,6 @@
 # «Игра Эндера» и продолжения (О. С. Кард) — контакт после ксеноцида
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Командир уничтожает чужую цивилизацию, приняв реальность за симуляцию; последующие книги ищут способ понять и сохранить иные формы Жизни, цифровой носитель и саму возможность контакта.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Игра Эндера» | Орсон Скотт Кард | [`enders-game.md`](works/enders-game.md) | UWI v1.25 | Скрытая ставка симуляции и ксеноцид |
-| «Голос для мёртвых» | Орсон Скотт Кард | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.25 | Рассказы, пекениносы и Джейн |
-| «Ксеноцид» | Орсон Скотт Кард | [`xenocide.md`](works/xenocide.md) | UWI v1.25 | Десколада и конфликт форм Жизни |
-| «Дети разума» | Орсон Скотт Кард | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.25 | `aiua`, Outside и формы носителей |
+| «Игра Эндера» | Орсон Скотт Кард | [`enders-game.md`](works/enders-game.md) | UWI v1.26 | Скрытая ставка симуляции и ксеноцид |
+| «Голос для мёртвых» | Орсон Скотт Кард | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.26 | Рассказы, пекениносы и Джейн |
+| «Ксеноцид» | Орсон Скотт Кард | [`xenocide.md`](works/xenocide.md) | UWI v1.26 | Десколада и конфликт форм Жизни |
+| «Дети разума» | Орсон Скотт Кард | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.26 | `aiua`, Outside и формы носителей |
 
 ## Основная часть
 
@@ -34,9 +34,9 @@ V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[formic]/Basis[biological,technological,cosmic]
-Civ[pequenino]/Basis[biological,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[formic]/Basis[planet,biological,technological]
+Civ[pequenino]/Basis[planet_lusitania,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -64,15 +64,15 @@ Civ[pequenino]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Люди остаются биологическими носителями, а боевые школы, ансибли, корабли и вычислительные сети Джейн обосновывают `technological`. Межзвёздная колонизация и командование флотом делают `cosmic` воспроизводимым путём человечества.
-- **`Civ[formic]`.** Формики — биологическая сеть коллективных носителей с королевами, техническими конструкциями и космическим флотом. Отсюда `biological`, `technological`, `cosmic`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[pequenino]`.** Пекениносы проходят биологические стадии Жизни и используют орудия и постройки. Ритуалы перехода к древесной форме выражают их биологическое воспроизводство, а почитание отцов передаётся через следы; необходимый нематериальный контур не доказан, поэтому `field` не присваивается.
+- **`Civ[human]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а боевые школы, ансибли, корабли и вычислительные сети Джейн — `technological`; колонизация не создаёт `cosmic`.
+- **`Civ[formic]`.** Формики имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Королевы и биологические формы обосновывают `biological`, а технические конструкции и флот — `technological`.
+- **`Civ[pequenino]`.** Пекениносы изначально живут на Лузитании и имеют `planet_lusitania`. Их биологические стадии обосновывают `biological`, а орудия и постройки — `technological`; ритуалы перехода к древесной форме описывают биологическое воспроизводство, а не `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[formic]/Basis[biological,technological,cosmic]`
-- `Civ[pequenino]/Basis[biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[formic]/Basis[planet,biological,technological]`
+- `Civ[pequenino]/Basis[planet_lusitania,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[pequenino]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[formic]` и `Civ[pequenino]` имеют разные способы преемственности; сохранённая королева и рассказы Эндера позволяют восстановить условия формиков без возвращения уничтоженных `U`.
 
-**→ Ключевой вопрос 7:** Люди и формики имеют `Basis[biological,technological,cosmic]`, пекениносы — `Basis[biological,technological]`; биологические и ритуальные переходы не создают `Basis[field]`, а устойчивость требует отказа от ксеноцида.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[formic]/Basis[planet,biological,technological]`; `Civ[pequenino]/Basis[planet_lusitania,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

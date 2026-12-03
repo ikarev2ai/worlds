@@ -1,6 +1,6 @@
 # «Планета обезьян» (фильм 1968) — Земля после смены цивилизаций
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Тейлор принимает развитых обезьян за чужую цивилизацию, но обнаруживает следы погибшего человеческого мира на собственной Земле; смена форм Жизни и господства не делает чужое `U` наблюдаемым.
 
@@ -37,8 +37,8 @@ REVERSIBLE?(W@t[future],W@t[past]) = FALSE
 REVERSIBLE?(W/H[taylor].U@t[1],W/H[taylor].U@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
 O[forbidden_zone] -> ~Civ[ape]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[ape]/Basis[biological,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[ape]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -64,13 +64,13 @@ Civ[ape]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Древнее человечество состоит из биологических людей и создаёт корабли, анабиоз и технические артефакты, позднее найденные в Запретной зоне. Длительный полёт Тейлора обосновывает `cosmic`; после гибели прежней сети эти основы сохраняются лишь в следах.
-- **`Civ[ape]`.** Развитые обезьяны биологичны и воспроизводят оружие, одежду, письменность и городскую инфраструктуру. Религиозная каста, священные тексты и официальные обряды служат институтами власти и передаются через следы, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[human]`.** Древнее человечество происходит с Земли и имеет `planet_earth`. Люди обосновывают `biological`, а корабли, анабиоз и найденные технические артефакты — `technological`; полёт Тейлора не создаёт `cosmic`.
+- **`Civ[ape]`.** Общество обезьян возникло на Земле и имеет `planet_earth`. Развитые обезьяны обосновывают `biological`, а оружие, одежда, письменность и городская инфраструктура — `technological`; религиозная каста и обряды не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[ape]/Basis[biological,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[ape]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[ape]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** Прежняя `Civ[human]` исчезает как господствующая сеть, а `Civ[ape]` воспроизводится через касты и законы; древние артефакты связывают эпохи, но не восстанавливают прежние общества и понимания.
 
-**→ Ключевой вопрос 7:** Древние люди имели `Basis[biological,technological,cosmic]`, общество обезьян — `Basis[biological,technological]`; официальная религия не создаёт `Basis[field]` и не гарантирует устойчивости.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[ape]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

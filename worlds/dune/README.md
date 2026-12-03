@@ -1,6 +1,6 @@
 # «Дюна» (четыре книги Ф. Герберта) — предвидение и цена Золотого пути
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Пряности связывают миры и усиливают носителей, а религиозные следы превращают лидера в бога; предвидение не отменяет необратимых жертв и невозможности измерить чужое понимание.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| «Дюна» | Фрэнк Герберт | [`dune.md`](works/dune.md) | UWI v1.25 | Пряность, Муад'Диб и Missionaria Protectiva |
-| «Мессия Дюны» | Фрэнк Герберт | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.25 | Джихад и самостоятельность религиозного следа |
-| «Дети Дюны» | Фрэнк Герберт | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.25 | Алия, личности предков и начало Золотого пути |
-| «Бог-император Дюны» | Фрэнк Герберт | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.25 | Золотой путь и длительное принуждение |
+| «Дюна» | Фрэнк Герберт | [`dune.md`](works/dune.md) | UWI v1.26 | Пряность, Муад'Диб и Missionaria Protectiva |
+| «Мессия Дюны» | Фрэнк Герберт | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.26 | Джихад и самостоятельность религиозного следа |
+| «Дети Дюны» | Фрэнк Герберт | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.26 | Алия, личности предков и начало Золотого пути |
+| «Бог-император Дюны» | Фрэнк Герберт | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.26 | Золотой путь и длительное принуждение |
 
 ## Основная часть
 
@@ -34,9 +34,9 @@ H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[biological,technological,cosmic]
-Civ[fremen]/Basis[biological,technological,cosmic,planet]
-Civ[bene_gesserit]/Basis[biological,technological,cosmic]
+Civ[imperium]/Basis[planet_earth,biological,technological]
+Civ[fremen]/Basis[planet_arrakis,biological,technological]
+Civ[bene_gesserit]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -64,15 +64,15 @@ Civ[bene_gesserit]/Basis[biological,technological,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[imperium]`.** Человеческие Дома биологичны, используют корабли, оружие и инфраструктуру и воспроизводят порядок на множестве миров, что обосновывает `biological`, `technological`, `cosmic`. Культ Муад’Диба и религиозные институты влияют на власть через `L/τ`, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
-- **`Civ[fremen]`.** Фримены являются биологическими сообществами, используют стилкостюмы и водную инфраструктуру, участвуют в межзвёздных событиях и преобразуют Арракис, что обосновывает `biological`, `technological`, `cosmic`, `planet`. Молитвы, обряды воды и почитание Муад’Диба сами по себе не создают необходимой зависимости от нематериального контура, поэтому `field` не добавляется.
-- **`Civ[bene_gesserit]`.** Орден состоит из биологических людей и использует технические средства, межпланетные школы и Missionaria Protectiva, обосновывая `biological`, `technological`, `cosmic`. Телесная дисциплина, работа с памятью, мифами и ритуалами изменяет носителей через взаимодействия и следы, но не доказывает необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[imperium]`.** Человеческая империя происходит с Земли и сохраняет `planet_earth` при расселении по другим мирам. Люди обосновывают `biological`, а корабли, оружие и инфраструктура Домов — `technological`; множество колоний не добавляет `cosmic`.
+- **`Civ[fremen]`.** Фрименская сеть сформировалась на Арракисе, поэтому имеет `planet_arrakis`. Люди обосновывают `biological`, а стилкостюмы и водная инфраструктура — `technological`; преобразование планеты и участие в межзвёздных событиях не создают дополнительных основ.
+- **`Civ[bene_gesserit]`.** Орден имеет земное человеческое происхождение, поэтому используется `planet_earth`. Его участницы обосновывают `biological`, а технические средства и школы — `technological`; телесная дисциплина и Missionaria Protectiva не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[imperium]/Basis[biological,technological,cosmic]`
-- `Civ[fremen]/Basis[biological,technological,cosmic,planet]`
-- `Civ[bene_gesserit]/Basis[biological,technological,cosmic]`
+- `Civ[imperium]/Basis[planet_earth,biological,technological]`
+- `Civ[fremen]/Basis[planet_arrakis,biological,technological]`
+- `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +88,7 @@ Civ[bene_gesserit]/Basis[biological,technological,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[imperium]`, `Civ[fremen]` и Бене Гессерит воспроизводятся через пряность, отбор и практики; Рассеивание создаёт новые общества, чья преемственность Империи не следует только из происхождения.
 
-**→ Ключевой вопрос 7:** Империя, фримены и Бене Гессерит имеют `Basis[biological,technological,cosmic]`, фримены добавляют `planet`; религия и дисциплина не создают `Basis[field]` и не гарантируют устойчивости при принуждении.
+**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

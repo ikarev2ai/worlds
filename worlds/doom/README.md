@@ -1,6 +1,6 @@
 # DOOM (современная трилогия) — эксплуатация Ада и самостоятельность Палача
 
-**Версия онтологии:** UWI v1.25
+**Версия онтологии:** UWI v1.26
 
 Люди и майкры используют энергию Ада и Палача как средство спасения и власти; война миров требует различать демонические формы, носителей `U`, искусственный разум VEGA и возможность прекратить контур поглощения без нового господства.
 
@@ -8,10 +8,10 @@
 
 | Произведение | Автор | Файл | Версия описания | Вклад в стресс-тест |
 |--------------|-------|------|-----------------|---------------------|
-| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.25 | UAC, аргент-энергия и VEGA |
-| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.25 | Хан Майкр, Урдак и Икона Греха |
-| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.25 | Давот и завершение контура Урдака |
-| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.25 | Аргент Д'Нур, Тетер и освобождение Палача |
+| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.26 | UAC, аргент-энергия и VEGA |
+| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.26 | Хан Майкр, Урдак и Икона Греха |
+| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.26 | Давот и завершение контура Урдака |
+| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.26 | Аргент Д'Нур, Тетер и освобождение Палача |
 
 Описание ограничено современной связанной трилогией и The Ancient Gods как необходимым продолжением Eternal. The Dark Ages используется как приквел к DOOM (2016); классические игры, DOOM 3 и остальные дополнения не включаются.
 
@@ -43,8 +43,8 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[argent_d_nur]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -73,13 +73,13 @@ Civ[argent_d_nur]/Basis[biological,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Люди сохраняют биологическую природу, а UAC массово использует робототехнику, VEGA, марсианские комплексы и порталы. Постоянная инфраструктура за пределами Земли обосновывает `cosmic`, добыча аргент-энергии — `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
-- **`Civ[argent_d_nur]`.** Народ Аргент Д’Нур биологичен, а оружие, крепости, Тетер и использование энергии Стихий обосновывают `technological`. Ритуалы Ночных Стражей и обращение к майкрам не доказывают необходимой зависимости воспроизводства народа от нематериального контура; `field` не присваивается.
+- **`Civ[earth]`.** Земля является исходной средой людей и UAC, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а робототехника, VEGA, марсианские комплексы и порталы — `technological`; инфраструктура за пределами Земли не создаёт `cosmic`.
+- **`Civ[argent_d_nur]`.** Аргент Д’Нур является исходной средой народа, поэтому используется `planet_argent_d_nur`. Его биологические жители обосновывают `biological`, а оружие, крепости, Тетер и использование энергии Стихий — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[argent_d_nur]/Basis[biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -95,7 +95,7 @@ Civ[argent_d_nur]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[argent_d_nur]` и адские сети связаны энергией и войной; массовое `!V` может разрушить `Civ`, но восстановление отдельной формы не откатывает эту утрату.
 
-**→ Ключевой вопрос 7:** Земля имеет `Basis[biological,technological,cosmic]`, Аргент Д’Нур — `Basis[biological,technological]`; культы не создают `Basis[field]`, а энергетическая экспансия без ограничения `!V` ведёт к уничтожению.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
