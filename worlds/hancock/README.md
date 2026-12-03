@@ -40,6 +40,8 @@ E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
+E[hancock]/Basis[biological]
+E[mary]/Basis[biological]
 Civ[earth]/Basis[biological,technological]
 ```
 
@@ -64,7 +66,16 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди живут как биологические существа и воспроизводят городскую технику, транспорт, связь и медицину. Поэтому человеческая сеть имеет `biological` и `technological`; прошлые названия Хэнкока и Мэри богами не доказывают существования устойчивого культа.
+- **Хэнкок и Мэри.** Их тела кровоточат, исцеляются и становятся смертными при сближении, поэтому необычные `E` сохраняют биологическую основу. Долголетие, амнезия и сверхспособности не доказывают необходимой зависимости от нематериального контура и не создают `field` и не образуют отдельной цивилизации.
+
+**Термины онтологии.**
+
+- `E[hancock]/Basis[biological]`
+- `E[mary]/Basis[biological]`
+- `Civ[earth]/Basis[biological,technological]`
 
 ## Ответы на ключевые вопросы
 

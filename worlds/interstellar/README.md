@@ -34,9 +34,9 @@ H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
 !V[crops] -> ~Civ[earth]
 H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
-Civ[earth]/Basis[biological,technological]
-Civ[cooper_station]/Basis[biological,technological]
-Civ[edmundo]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[cooper_station]/Basis[biological,technological,cosmic]
+Civ[edmundo]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -60,7 +60,17 @@ Civ[edmundo]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[cooper_station]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[edmundo]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди и исчезающие сельскохозяйственные культуры обосновывают `biological`, а NASA, роботы TARS и CASE и корабли — `technological`. Организованный межзвёздный рейс через червоточину делает `cosmic` реальным путём спасения. Деградация биосферы не является воспроизводимым управляемым преобразованием планеты, поэтому `planet` не присваивается.
+- **`Civ[cooper_station]`.** Станция сохраняет биологических людей и технически воспроизводит условия их жизни на орбите; её само существование обосновывает `cosmic`.
+- **`Civ[edmundo]`.** Колония начинается с эмбрионов и людей, использует корабельное оборудование и создаёт постоянное поселение на другой планете, поэтому сочетает те же `biological`, `technological`, `cosmic`. Одна высадка ещё не доказывает `planet`.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `Civ[cooper_station]/Basis[biological,technological,cosmic]`
+- `Civ[edmundo]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +86,7 @@ Civ[edmundo]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` распадается как условия воспроизводства ухудшаются, а станция Купера и колония Эдмундса образуют новые контуры; спасение части людей не доказывает тождества будущей цивилизации прежней.
 
-**→ Ключевой вопрос 7:** Все человеческие контуры сохраняют `Basis[biological,technological]`; будущее зависит от воспроизводства условий `V` и ответственного использования знаний, а не только от преодоления гравитации.
+**→ Ключевой вопрос 7:** Земля, станция Купера и колония Эдмундса сочетают биологическую, технологическую и космическую основы; будущее зависит от сохранения условий Жизни, а не только от преодоления гравитации.
 
 ## Открытые вопросы
 

@@ -35,8 +35,8 @@ C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
 Civ[earth] <> Civ[mondoshawan]
 O[elements] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-Civ[mondoshawan]/Basis[biological,technological,spiritual]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[mondoshawan]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -60,7 +60,15 @@ Civ[mondoshawan]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[mondoshawan]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди биологичны, а лаборатория воссоздания Лилу, транспорт и космический курорт обосновывают `technological` и `cosmic`. Орден Вито Корнелиуса передаёт тексты, предметы и ритуал пяти элементов, но необходимая зависимость земной цивилизации от нематериального контура не доказана; `field` не присваивается.
+- **`Civ[mondoshawan]`.** Мондошаваны биологичны, используют корабли, саркофаги и камни и совершают межзвёздные экспедиции. Храмовые обряды и сохранение ритуала не доказывают необходимой зависимости их сети от нематериального контура; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `Civ[mondoshawan]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +84,7 @@ Civ[mondoshawan]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[mondoshawan]` сохраняют защиту через смену поколений, язык и артефакты; восстановление Лилу не восстанавливает прежние цивилизации или чужое `U`.
 
-**→ Ключевой вопрос 7:** Биологические цивилизации имеют `Basis[biological,technological]`, мондошаваны добавляют духовные практики ответственности за Жизнь; устойчивость зависит от выбора сохранения мира.
+**→ Ключевой вопрос 7:** Земля и мондошаваны имеют `Basis[biological,technological,cosmic]`; ритуалы не создают `Basis[field]`, а устойчивое спасение зависит от выбора носителя и сохранения Жизни.
 
 ## Открытые вопросы
 

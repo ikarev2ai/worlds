@@ -39,7 +39,7 @@ H[joshua] + A[alphie] -> !W/O[nomad]
 A[alphie] -> A[nirmata][new]
 Civ[western] -> MAY?(!Civ[simulant])
 Civ[new_asia] <> Civ[simulant]
-Civ[western]/Basis[biological,technological]
+Civ[western]/Basis[biological,technological,cosmic]
 Civ[new_asia]/Basis[biological,technological]
 Civ[simulant]/Basis[technological]
 ```
@@ -65,7 +65,17 @@ Civ[simulant]/Basis[technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[western]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[new_asia]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Цифровая или машинная природа участников `Civ[simulant]` задаёт обязательный `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[western]`.** Западные государства состоят из биологических людей и используют робототехнику, корабли и орбитальную NOMAD, поэтому имеют `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[new_asia]`.** Новая Азия сочетает биологических людей и технологических симулянтов, их города и инфраструктуру. Буддийские монастыри, обряды и почитание Нирматы передаются сообществами через следы, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[simulant]`.** Симулянты являются технологическими носителями и поддерживают поселения, память и религиозные службы. Почитание Нирматы изменяет `A.U` через взаимодействия и следы, но не доказывает необходимой зависимости их сети от нематериального контура; `field` и `biological` не присваиваются.
+
+**Термины онтологии.**
+
+- `Civ[western]/Basis[biological,technological,cosmic]`
+- `Civ[new_asia]/Basis[biological,technological]`
+- `Civ[simulant]/Basis[technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +91,7 @@ Civ[simulant]/Basis[technological]
 
 **→ Ключевой вопрос 6:** `Civ[western]`, `Civ[new_asia]` и `Civ[simulant]` различаются отношением к `A` и инфраструктурой; Нирмата и записи Майи поддерживают преемственность без копирования `U`.
 
-**→ Ключевой вопрос 7:** Люди и смешанные общества имеют `Basis[biological,technological]`, симулянты — технологическое; будущее зависит от прекращения войны и признания машинных носителей.
+**→ Ключевой вопрос 7:** Запад имеет `Basis[biological,technological,cosmic]`, Новая Азия — `Basis[biological,technological]`, симулянты — `Basis[technological]`; религии не создают `Basis[field]`, а будущее требует прекращения войны.
 
 ## Открытые вопросы
 

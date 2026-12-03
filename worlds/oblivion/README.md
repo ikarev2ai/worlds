@@ -40,7 +40,7 @@ A[tet] -> ~Civ[human]
 !A[tet] -> ~Civ[human]
 (Civ[alien]) = UNKNOWN
 Civ[human]/Basis[biological,technological]
-(Civ[alien]/Basis[biological,technological]) = UNKNOWN
+(Civ[alien]/Basis[biological,technological,cosmic]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -64,7 +64,15 @@ Civ[human]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[alien]` утверждение о `Basis[biological,technological]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[human]`.** Выжившие люди и биологически созданные клоны сохраняют `biological`, а гидростанции, дроны, радиосвязь и укрытия обосновывают `technological`. Древняя экспедиция к Титану относится к погибшему довоенному обществу; остаток людей не показан сохраняющим собственное космическое освоение.
+- **Возможная `Civ[alien]`.** Тет доказывает существование создателей сложной машины, но не раскрывает их природу и самовоспроизводящуюся сеть. Поэтому приписывание им биологической, технологической и космической основ как цивилизации остаётся `UNKNOWN`; возможности одного `A` не переносятся на неустановленную `Civ` автоматически.
+
+**Термины онтологии.**
+
+- `Civ[human]/Basis[biological,technological]`
+- `(Civ[alien]/Basis[biological,technological,cosmic]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 

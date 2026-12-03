@@ -31,9 +31,9 @@ H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
 Civ[republic]@t[0] -> Civ[empire]@t[1]
 !W/P[alderaan] -> ~Civ[1..n]
-Civ[republic]/Basis[biological,technological]
-Civ[empire]/Basis[biological,technological]
-Civ[jedi]/Basis[biological,technological,spiritual]
+Civ[republic]/Basis[biological,technological,cosmic]
+Civ[empire]/Basis[biological,technological,cosmic]
+Civ[jedi]/Basis[biological,technological,cosmic,field]
 ```
 
 ## Проверка применимости онтологии
@@ -60,7 +60,17 @@ Civ[jedi]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[republic]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[empire]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[jedi]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[republic]`.** Республика объединяет биологические виды, дроидов, корабли и межзвёздные институты, поэтому имеет `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[empire]`.** Империя сохраняет биологических участников и технологическую космическую инфраструктуру, а «Звезда Смерти» усиливает военный контур. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[jedi]`.** Джедаи являются биологическими носителями, используют мечи, корабли и действуют на множестве миров. Сила является нематериальным контуром, необходимым для их способностей, наставничества и воспроизводимого пути развития; без связи с ней орден не сохраняет описанную форму. Поэтому `field` обоснован Силой, а не одной медитацией, кодексом или обрядами.
+
+**Термины онтологии.**
+
+- `Civ[republic]/Basis[biological,technological,cosmic]`
+- `Civ[empire]/Basis[biological,technological,cosmic]`
+- `Civ[jedi]/Basis[biological,technological,cosmic,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +86,7 @@ Civ[jedi]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[republic]` преобразуется в `Civ[empire]`, а повстанцы поддерживают альтернативную преемственность; смена строя меняет сеть без общего `Civ.U` и без обязательной гибели всех локальных обществ.
 
-**→ Ключевой вопрос 7:** Биологические народы и дроиды сочетают `Basis[biological,technological]`, джедаи добавляют духовные практики; Сила не гарантирует устойчивости при политическом уничтожении.
+**→ Ключевой вопрос 7:** Республика и Империя имеют `Basis[biological,technological,cosmic]`, джедаи добавляют `field` через необходимую связь с Силой; сама Сила не гарантирует устойчивости при политическом уничтожении.
 
 ## Открытые вопросы
 

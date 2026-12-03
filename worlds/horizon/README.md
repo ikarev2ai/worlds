@@ -34,10 +34,10 @@ A[nemesis] -> MAY?(!V)
 !Civ[old_ones]
 A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
-H[aloy]/Basis[biological]
 H[aloy].U
 TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
-Civ[old_ones]/Basis[biological,technological]
+H[aloy]/Basis[biological]
+Civ[old_ones]/Basis[biological,technological,cosmic,planet]
 Civ[tribe]/Basis[biological,technological]
 ```
 
@@ -62,8 +62,17 @@ Civ[tribe]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Выращенные машинами GAIA люди, включая Элой и Бету, остаются биологическими `H` и `V`: `H[aloy]/Basis[biological]`. Технологическая основа создателя не переносится на созданного человека, а понимание GAIA не копируется в `H[aloy].U`.
-- Живая природа участников `Civ[old_ones]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[tribe]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **Элой и Бета.** Обе выращены как биологические люди по генетическим следам Собек; технологическая основа GAIA не переносится на них автоматически, а понимание создателя не копируется.
+- **`Civ[old_ones]`.** Древние люди создали автономные машины и GAIA, а Far Zenith обеспечил межзвёздную экспансию, поэтому сеть имеет `biological`, `technological`, `cosmic`. Системы GAIA управляют биосферой всей Земли, обосновывая также `planet`.
+- **`Civ[tribe]`.** Новые племена состоят из биологических людей и используют оружие, машины и инфраструктуру колыбелей. Культ Всематери, обряды Нора и мифологическое истолкование руин передаются через `L/τ`, но необходимая зависимость племён от нематериального контура не доказана; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `H[aloy]/Basis[biological]`
+- `Civ[old_ones]/Basis[biological,technological,cosmic,planet]`
+- `Civ[tribe]/Basis[biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +88,7 @@ Civ[tribe]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[old_ones]` исчезает вместе с биосферой, а новые `Civ[tribe]` возникают из колыбел; уничтожение APOLLO разрывает преемственность знаний, поэтому древние объекты не доказывают продолжения прежнего общества.
 
-**→ Ключевой вопрос 7:** Старые и новые люди имеют `Basis[biological,technological]`; будущее зависит от восстановления знаний и отношения к машинам и биосфере, а не от одной сохранившейся техники.
+**→ Ключевой вопрос 7:** Древние люди имели `Basis[biological,technological,cosmic,planet]`, новые племена — `Basis[biological,technological]`; культы не добавляют `Basis[field]`, а будущее зависит от отношения к носителям и биосфере.
 
 ## Открытые вопросы
 

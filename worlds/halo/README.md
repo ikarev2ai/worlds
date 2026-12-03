@@ -48,10 +48,10 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
-Civ[unsc]/Basis[biological,technological]
-Civ[covenant]/Basis[biological,technological]
-Civ[forerunner]/Basis[biological,technological]
-Civ[flood]/Basis[biological]
+Civ[unsc]/Basis[biological,technological,cosmic]
+Civ[covenant]/Basis[biological,technological,cosmic]
+Civ[forerunner]/Basis[biological,technological,cosmic,planet]
+Civ[flood]/Basis[biological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -79,7 +79,19 @@ Civ[flood]/Basis[biological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[unsc]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[covenant]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[forerunner]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. `Civ[flood]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`.
+**Естественный язык.**
+
+- **`Civ[unsc]`.** Люди и спартанцы сохраняют биологическую природу, а корабли, ИИ и военная инфраструктура обосновывают `technological`. Межзвёздные колонии и экспедиции делают `cosmic` обычным условием существования UNSC.
+- **`Civ[covenant]`.** Многовидовой союз биологичен, использует флот и технику Предтеч и существует как межзвёздная сеть. Пророки, храмы и ритуалы Великого Путешествия воспроизводят ложное религиозное учение, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[forerunner]`.** Предтечи были биологическими существами, создавали мониторов, корабли и межзвёздные сооружения. Кольца, Ковчег и управление экосистемами целых миров обосновывают также `planet`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[flood]`.** Потоп является биологической сетью, способной распространяться между мирами через заражённые корабли, поэтому имеет `biological` и `cosmic`. Использование чужой техники не создаёт собственной технологической основы.
+
+**Термины онтологии.**
+
+- `Civ[unsc]/Basis[biological,technological,cosmic]`
+- `Civ[covenant]/Basis[biological,technological,cosmic]`
+- `Civ[forerunner]/Basis[biological,technological,cosmic,planet]`
+- `Civ[flood]/Basis[biological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -95,7 +107,7 @@ Civ[flood]/Basis[biological]
 
 **→ Ключевой вопрос 6:** `Civ[unsc]`, `Civ[covenant]` и `Civ[forerunner]` сохраняются через разные институты и артефакты; раскол Ковенанта меняет границы сети, а кольца способны уничтожить цивилизации без отката их истории.
 
-**→ Ключевой вопрос 7:** Люди и иные биологические расы имеют `Basis[biological,technological]`, Потоп — биологическое основание; технологическая и религиозная экспансия не гарантирует устойчивости при массовом `!V`.
+**→ Ключевой вопрос 7:** UNSC и Ковенант имеют `Basis[biological,technological,cosmic]`, Предтечи добавляют `planet`, Потоп имеет `Basis[biological,cosmic]`; религия Ковенанта не создаёт `Basis[field]`.
 
 ## Открытые вопросы
 

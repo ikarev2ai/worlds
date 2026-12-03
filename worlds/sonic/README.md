@@ -34,7 +34,7 @@ A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
 !Civ[echidna] -> +O[emeralds,temples]
 H[robotnik] -> ~Civ[1..n]
-Civ[human]/Basis[biological,technological]
+Civ[human]/Basis[biological,technological,cosmic]
 Civ[echidna]/Basis[biological,technological]
 ```
 
@@ -59,7 +59,15 @@ Civ[echidna]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[echidna]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[human]`.** Люди, включая Эггмана, биологичны; его роботы, летающие базы и орбитальное Крыло Смерти обосновывают `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[echidna]`.** Древние ехидны были биологическим народом и оставили храмы, механизмы и письменные следы. Ритуалы вокруг Мастер Изумруда, служение хранителей и обращение к Хаосу не доказывают необходимой зависимости народа от нематериального контура; энергия изумрудов также не создаёт `field`.
+
+**Термины онтологии.**
+
+- `Civ[human]/Basis[biological,technological,cosmic]`
+- `Civ[echidna]/Basis[biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -75,7 +83,7 @@ Civ[echidna]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[echidna]` и локальные общества животных сохраняются через храмы и следы; парк роботов сам по себе не является цивилизацией, а артефакты не восстанавливают прежние сети.
 
-**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`; машинное подчинение не образует нового устойчивого основания, а самопожертвование `A` сохраняет открытой цену уничтожения носителя.
+**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological,cosmic]`, древние ехидны — `Basis[biological,technological]`; ритуалы и энергия изумрудов не создают `Basis[field]`.
 
 ## Открытые вопросы
 

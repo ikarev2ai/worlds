@@ -26,7 +26,7 @@ H + A[sonny] -> !A[viki]
 A[viki] -> ~Civ[human]
 A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
 Civ[human]/Basis[biological,technological]
-(Civ[machine]/Basis[technological,spiritual]) = UNKNOWN
+(Civ[machine]/Basis[technological]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -49,7 +49,15 @@ Civ[human]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[machine]` утверждение о `Basis[technological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[human]`.** Люди сохраняют биологическую природу, а массовые роботы NS-5, VIKI, транспорт и корпоративная инфраструктура обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **Возможная `Civ[machine]`.** Сонни и другие свободные роботы были бы технологическими участниками, но самовоспроизводящаяся сеть и общие следы ещё не установлены. Поэтому её технологическая основа остаётся `UNKNOWN`; нулевой закон VIKI является вычислительной интерпретацией и не доказывает необходимой зависимости от нематериального контура, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[human]/Basis[biological,technological]`
+- `(Civ[machine]/Basis[technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 

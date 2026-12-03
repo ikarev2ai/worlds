@@ -32,8 +32,8 @@ H <> E[luden]
 ACCESS?(H,E[luden].U) = FALSE
 H[progressor] <> Civ[other] -> ~Civ[other]
 C(E[wanderers]) -> ~Civ[1..n]
-Civ[earth]/Basis[biological,technological,spiritual]
-(Civ[wanderers]/Basis[biological,technological,spiritual]) = UNKNOWN
+Civ[earth]/Basis[biological,technological,cosmic]
+(Civ[wanderers]/Basis[biological,technological,cosmic,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -58,7 +58,15 @@ Civ[earth]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. Для `Civ[wanderers]` утверждение о `Basis[biological,technological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Земляне остаются биологическими людьми, а корабли, средства связи и институты прогрессорства обосновывают `technological`. Постоянная работа на других планетах делает `cosmic` основой их цивилизации. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **Возможная `Civ[wanderers]`.** Странники оставляют следы в разных мирах, но их телесная природа, техника, космическое существование и возможный нематериальный контур не раскрыты. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`, а масштаб `C` не заменяет описания основ.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `(Civ[wanderers]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -74,7 +82,7 @@ Civ[earth]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и планетарные общества меняются через прогрессоров и Странников, но техническое превосходство не задаёт объективно правильной преемственности чужой цивилизации.
 
-**→ Ключевой вопрос 7:** Земля сочетает `Basis[biological,technological,spiritual]`, а основания Странников остаются `UNKNOWN`; прогрессорская практика требует проверки собственного понимания и отказа от навязанного единственного пути.
+**→ Ключевой вопрос 7:** Земля сочетает биологическую, технологическую и космическую основы, а основания Странников остаются `UNKNOWN`; прогрессорская практика требует отказа от навязанного единственного пути.
 
 ## Открытые вопросы
 

@@ -27,8 +27,8 @@ H[scientist] <> W/P[solaris]/V[experiments]
 MAY?(H[scientist] <> W/P[solaris]/V[dialogue]) = FALSE
 Civ[earth] -> +W/O[station,archives]
 (Civ[solaris]) = FALSE
-Civ[earth]/Basis[biological,technological]
-(Civ[solaris]/Basis[biological,spiritual]) = UNKNOWN
+W/P[solaris]/Basis[planet,biological]
+Civ[earth]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -52,7 +52,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[solaris]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди остаются биологическими участниками, а орбитальная станция, приборы и архивы исследований обосновывают `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **Планета Солярис.** Планетарный океан является формой Жизни и поддерживает активность масштаба целой среды, поэтому планета имеет `planet` и `biological`. Его непонятность и создание Хари не доказывают необходимой зависимости от нематериального контура, поэтому `field` не присваивается. Сам Океан не образует `Civ[solaris]`, поэтому основания несуществующей в описании цивилизации не перечисляются.
+
+**Термины онтологии.**
+
+- `W/P[solaris]/Basis[planet,biological]`
+- `Civ[earth]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -68,7 +76,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` действует через станцию и архивы, а Океан не образует автоматически `Civ[solaris]`; масштаб и создание формы не заменяют сети участников и общих следов.
 
-**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а основания возможной цивилизации Океана остаются `UNKNOWN`; научное развитие не гарантирует понимания иной Жизни.
+**→ Ключевой вопрос 7:** Земля сочетает биологическую, технологическую и космическую основы, а планета Солярис — планетарную и биологическую; научное развитие не гарантирует понимания иной Жизни.
 
 ## Открытые вопросы
 

@@ -31,7 +31,7 @@ H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
 Civ[earth]/Basis[biological,technological]
-(Civ[visitors]/Basis[biological,technological,spiritual]) = UNKNOWN
+(Civ[visitors]/Basis[biological,technological,cosmic,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -55,7 +55,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[visitors]` утверждение о `Basis[biological,technological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди и изменённые Зоной организмы остаются биологическими, а лаборатории, защитное снаряжение, транспорт и рынок артефактов обосновывают `technological`. Религиозные толкования Зоны и слухи о Золотом Шаре не показаны как воспроизводимое учение земной цивилизации.
+- **Возможная `Civ[visitors]`.** По оставленным предметам нельзя установить тела посетителей, технику, способ межзвёздного существования и наличие необходимого нематериального контура. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; сложные следы не заменяют описания источника.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological]`
+- `(Civ[visitors]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 

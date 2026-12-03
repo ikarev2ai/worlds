@@ -39,8 +39,9 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !Civ[alien] -> +V[phantoms]
 V[phantoms] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[alien]/Basis[spiritual]) = UNKNOWN
+W/P[earth]/Basis[planet,biological,field]
+Civ[earth]/Basis[biological,technological,cosmic,field]
+(Civ[alien]/Basis[biological,technological,cosmic,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -65,7 +66,17 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[alien]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **Земная Гайя.** Земная Гайя описана как нематериальный контур, необходимый для сохранения и восстановления планетарной Жизни. Поэтому `W/P[earth]` сочетает `planet`, `biological`, `field`; это не выводится из одного слова «дух» или физической энергии.
+- **`Civ[earth]`.** Люди биологичны, а города-барьеры, Deep Eyes и орбитальная пушка «Зевс» обосновывают `technological` и `cosmic`. Их выживание и восстановление необходимо зависят от взаимодействия с земной Гайей и собранными духовными паттернами, поэтому земная сеть также имеет `field`.
+- **Исчезнувшая `Civ[alien]`.** Фантомы и чужая Гайя сохранились после гибели мира, но исходные носители, техника, космическое освоение и природа нематериального контура не раскрыты. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; наличие фантомов не доказывает ни одну из этих основ.
+
+**Термины онтологии.**
+
+- `W/P[earth]/Basis[planet,biological,field]`
+- `Civ[earth]/Basis[biological,technological,cosmic,field]`
+- `(Civ[alien]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -81,7 +92,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** Остаток `Civ[earth]` сохраняется городами-крепостями, а исчезнувшая `Civ[alien]` представлена энергетическими следами; эти следы не восстанавливают её носителей или общее `U`.
 
-**→ Ключевой вопрос 7:** Земля опирается на `Basis[biological,technological]`, а духовное основание чужой цивилизации остаётся `UNKNOWN`; выживание требует понимания последствий энергии, а не только масштабного оружия.
+**→ Ключевой вопрос 7:** Земная Гайя имеет `Basis[planet,biological,field]`, земная сеть — `Basis[biological,technological,cosmic,field]`; основы чужой цивилизации остаются `UNKNOWN`, а выживание зависит от взаимодействия с Гайей.
 
 ## Открытые вопросы
 

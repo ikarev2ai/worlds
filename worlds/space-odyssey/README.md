@@ -33,8 +33,8 @@ H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
 W/O[monolith] -> ~Civ[earth]
 (Civ[monolith_creators]) = UNKNOWN
-Civ[earth]/Basis[biological,technological]
-(Civ[monolith_creators]/Basis[biological,technological,spiritual]) = UNKNOWN
+Civ[earth]/Basis[biological,technological,cosmic]
+(Civ[monolith_creators]/Basis[biological,technological,cosmic,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -58,7 +58,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[monolith_creators]` утверждение о `Basis[biological,technological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди сохраняют биологическую природу от ранних гоминид до экипажа Discovery One. Орудия, лунная база, корабль и HAL обосновывают `technological`, а постоянные лунные и межпланетные операции — `cosmic`. Религиозная интерпретация монолитов не показана как воспроизводимая земная практика.
+- **Возможная `Civ[monolith_creators]`.** Монолиты и Звёздные врата не раскрывают носителей, технику, космический образ жизни и природу возможного нематериального контура их источника. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; появление Звёздного Дитя не решает эти вопросы.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `(Civ[monolith_creators]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -74,7 +82,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` развивается под влиянием монолитов, а `Civ[monolith_creators]` остаётся `UNKNOWN`; артефакты направляют преемственность, но не описывают общество создателей и не переносят их `U`.
 
-**→ Ключевой вопрос 7:** Человечество сочетает `Basis[biological,technological]`, а основания создателей монолитов неизвестны; переход отдельного носителя не задаёт автоматически будущего всей цивилизации.
+**→ Ключевой вопрос 7:** Человечество сочетает биологическую, технологическую и космическую основы, а основания создателей монолитов остаются `UNKNOWN`; переход одного носителя не задаёт будущего всей цивилизации.
 
 ## Открытые вопросы
 

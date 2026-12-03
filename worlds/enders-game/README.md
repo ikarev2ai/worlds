@@ -34,9 +34,9 @@ V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[biological,technological]
-Civ[formic]/Basis[biological,technological]
-Civ[pequenino]/Basis[biological,spiritual]
+Civ[human]/Basis[biological,technological,cosmic]
+Civ[formic]/Basis[biological,technological,cosmic]
+Civ[pequenino]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -62,7 +62,17 @@ Civ[pequenino]/Basis[biological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[formic]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[pequenino]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[human]`.** Люди остаются биологическими носителями, а боевые школы, ансибли, корабли и вычислительные сети Джейн обосновывают `technological`. Межзвёздная колонизация и командование флотом делают `cosmic` воспроизводимым путём человечества.
+- **`Civ[formic]`.** Формики — биологическая сеть коллективных носителей с королевами, техническими конструкциями и космическим флотом. Отсюда `biological`, `technological`, `cosmic`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[pequenino]`.** Пекениносы проходят биологические стадии Жизни и используют орудия и постройки. Ритуалы перехода к древесной форме выражают их биологическое воспроизводство, а почитание отцов передаётся через следы; необходимый нематериальный контур не доказан, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[human]/Basis[biological,technological,cosmic]`
+- `Civ[formic]/Basis[biological,technological,cosmic]`
+- `Civ[pequenino]/Basis[biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -78,7 +88,7 @@ Civ[pequenino]/Basis[biological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[formic]` и `Civ[pequenino]` имеют разные способы преемственности; сохранённая королева и рассказы Эндера позволяют восстановить условия формиков без возвращения уничтоженных `U`.
 
-**→ Ключевой вопрос 7:** Биологическое и технологическое развитие видов может дополняться духовными практиками пекениносов; устойчивое будущее строится на контакте и рассказе, а не ксеноциде.
+**→ Ключевой вопрос 7:** Люди и формики имеют `Basis[biological,technological,cosmic]`, пекениносы — `Basis[biological,technological]`; биологические и ритуальные переходы не создают `Basis[field]`, а устойчивость требует отказа от ксеноцида.
 
 ## Открытые вопросы
 

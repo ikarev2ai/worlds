@@ -53,8 +53,8 @@ H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
 Civ[earth] <> Civ[galactic]
 W/O[neuralyzer] -> ~Civ[earth][knowledge]
-Civ[earth]/Basis[biological,technological]
-Civ[galactic]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic,planet]
+Civ[galactic]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -80,7 +80,15 @@ Civ[galactic]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[galactic]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди и поселённые пришельцы имеют биологическую природу, а MIB использует нейрализаторы, транспорт, лунную тюрьму и инопланетные устройства. Apollo 11 и постоянные контакты за пределами Земли обосновывают `cosmic`; АркНет воспроизводит защитный контур планетарного масштаба, добавляя `planet`.
+- **`Civ[galactic]`.** Множество инопланетных видов биологичны, а их корабли, артефакты и межзвёздные поселения обосновывают `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic,planet]`
+- `Civ[galactic]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -96,7 +104,7 @@ Civ[galactic]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[galactic]` пересекаются через поселения и MIB; нейрализаторы меняют доступ к следам, а изменение прошлого меняет сеть без отмены фактического участия обществ друг в друге.
 
-**→ Ключевой вопрос 7:** Люди и пришельцы имеют `Basis[biological,technological]`; сокрытие контакта не устраняет общих ставок, а устойчивое будущее требует ответственного управления следами и разрушением.
+**→ Ключевой вопрос 7:** Земля сочетает биологическую, технологическую, космическую и планетарную основы, галактическая сеть — первые три; устойчивое будущее требует ответственного управления следами и разрушением.
 
 ## Открытые вопросы
 

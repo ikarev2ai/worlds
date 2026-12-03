@@ -27,8 +27,8 @@ W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[biological,technological]
-Civ[vorlon]/Basis[biological,technological,spiritual]
+Civ[younger_races]/Basis[biological,technological,cosmic]
+Civ[vorlon]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -52,7 +52,15 @@ Civ[vorlon]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[younger_races]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[vorlon]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[younger_races]`.** Люди, минбарцы, нарны и центавриане являются биологическими народами, чьи корабли и станции обосновывают `technological` и `cosmic`. Религиозные обряды, наследие Валена и культы передаются через следы и институты, но необходимая зависимость сети от нематериального контура не доказана; `field` не присваивается.
+- **`Civ[vorlon]`.** Ворлоны — древняя живая форма, использующая encounter-костюмы, корабли и межзвёздное вмешательство; отсюда `biological`, `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[younger_races]/Basis[biological,technological,cosmic]`
+- `Civ[vorlon]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -68,7 +76,7 @@ Civ[vorlon]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** Земляне, минбарцы, нарны и центавриане сохраняют разные `Civ` через институты и общие следы; дипломатия создаёт пересекающиеся сети, а вмешательство древних рас меняет траектории без объединения `U`.
 
-**→ Ключевой вопрос 7:** Младшие расы развиваются через `Basis[biological,technological]`, Ворлоны добавляют духовные практики; навязанное направление развития не заменяет собственного понимания цивилизаций и может разрушать сосуществование.
+**→ Ключевой вопрос 7:** Младшие расы и Ворлоны имеют `Basis[biological,technological,cosmic]`; религии не добавляют `Basis[field]`, а навязанное древними развитие не заменяет собственного понимания цивилизаций.
 
 ## Открытые вопросы
 

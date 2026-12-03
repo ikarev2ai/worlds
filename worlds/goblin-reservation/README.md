@@ -22,7 +22,7 @@ W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]
 Civ[human]/Basis[biological,technological]
-(Civ[magical]/Basis[spiritual]) = UNKNOWN
+(Civ[reservation]/Basis[field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -45,7 +45,15 @@ Civ[human]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[human]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[magical]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[human]`.** Люди сохраняют биологическую природу, а исследовательские институты, книги, приборы и организация заповедника обосновывают `technological`. Прибытие пришельцев само по себе не доказывает собственного космического освоения людей.
+- **Сообщества `Civ[reservation]`.** Описание не устанавливает, образуют ли обитатели самовоспроизводящуюся сеть и зависит ли её сохранение или развитие от нематериального контура. Поэтому `field` остаётся `UNKNOWN`, а не выводится из необычных существ, магии или представлений о душе.
+
+**Термины онтологии.**
+
+- `Civ[human]/Basis[biological,technological]`
+- `(Civ[reservation]/Basis[field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -61,7 +69,7 @@ Civ[human]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и сообщества заповедника сохраняют отдельные контуры через книги и институты; устойчивый контакт меняет их без образования общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а духовное основание иных сообществ остаётся `UNKNOWN`; развитие через взаимодействие возможно без сведения всех существ к одной природе.
+**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а `Basis[field]` сообществ заповедника остаётся `UNKNOWN`; развитие через взаимодействие возможно без сведения существ к одной природе.
 
 ## Открытые вопросы
 

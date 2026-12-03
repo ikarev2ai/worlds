@@ -42,9 +42,9 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
-Civ[earth]/Basis[biological,technological]
-Civ[asgard]/Basis[biological,technological]
-Civ[kree]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[asgard]/Basis[biological,technological,cosmic]
+Civ[kree]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -72,7 +72,17 @@ Civ[kree]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[asgard]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[kree]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди и изменённые существа биологичны, а ИИ, корабли и межпланетные экспедиции обосновывают `technological` и `cosmic`. Мистические искусства Камар-Таджа, учения о душе и религиозные культы не доказывают необходимой зависимости всей земной сети от нематериального контура; `field` не присваивается.
+- **`Civ[asgard]`.** Асгардианцы являются биологическими долгоживущими существами, используют Биврёст, корабли и развитую технику. Погребальные обряды, почитание предков и представления о Вальхалле не доказывают необходимой зависимости их существования или воспроизводства от нематериального контура; `field` не присваивается.
+- **`Civ[kree]`.** Кри биологичны и воспроизводят межзвёздную военную и техническую инфраструктуру, поэтому имеют `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `Civ[asgard]/Basis[biological,technological,cosmic]`
+- `Civ[kree]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +98,7 @@ Civ[kree]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[asgard]`, `Civ[kree]` и другие общества сохраняют разные сети через артефакты и институты; щелчок вызывает массовый `!V` и `~Civ`, но не единое уничтожение всех цивилизаций.
 
-**→ Ключевой вопрос 7:** Биологические народы сохраняют `Basis[biological,technological]`, а отдельные общества добавляют духовные практики; масштаб силы не гарантирует устойчивого будущего без сопряжения целей и защиты условий существования.
+**→ Ключевой вопрос 7:** Земля, Асгард и Кри имеют `Basis[biological,technological,cosmic]`; мистические искусства и религии не добавляют `Basis[field]` всей сети, а масштаб силы не гарантирует устойчивого будущего.
 
 ## Открытые вопросы
 

@@ -26,9 +26,9 @@ H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
 O@M/Uni[i] -> O@M/Uni[j]
 Civ[united_colonies] <> Civ[freestar]
 (Civ[1] = Civ[2]) = UNKNOWN
-Civ[united_colonies]/Basis[biological,technological]
-Civ[freestar]/Basis[biological,technological]
-(Civ[starborn]/Basis[biological,spiritual]) = UNKNOWN
+Civ[united_colonies]/Basis[biological,technological,cosmic]
+Civ[freestar]/Basis[biological,technological,cosmic]
+(Civ[starborn]/Basis[biological,technological,cosmic,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -54,7 +54,17 @@ Civ[freestar]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[united_colonies]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[freestar]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[starborn]` утверждение о `Basis[biological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[united_colonies]`.** Объединённые Колонии состоят из биологических людей, воспроизводят корабли, города и архивы и поддерживают постоянные межзвёздные поселения. Отсюда `biological`, `technological`, `cosmic`; контакт с артефактами отдельных исследователей не меняет автоматически основы всей сети.
+- **`Civ[freestar]`.** Коллектив Вольной Звезды также состоит из людей и технических межзвёздных поселений, поэтому имеет те же три основы. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **Возможная `Civ[starborn]`.** Звёздные сохраняют человеческие тела и используют корабли и храмы, но их самовоспроизводящаяся сеть, институты и природа возможного нематериального контура Единства не установлены. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; сам переход Единства не доказывает необходимой зависимости.
+
+**Термины онтологии.**
+
+- `Civ[united_colonies]/Basis[biological,technological,cosmic]`
+- `Civ[freestar]/Basis[biological,technological,cosmic]`
+- `(Civ[starborn]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -70,7 +80,7 @@ Civ[freestar]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[united_colonies]`, `Civ[freestar]` и другие поселения воспроизводят различия через корабли и архивы; переход через Единство не доказывает тождества цивилизаций разных вселенных.
 
-**→ Ключевой вопрос 7:** Люди сохраняют `Basis[biological,technological]`, а возможное основание Звёздных остаётся `UNKNOWN`; повторный поиск в другой вселенной не отменяет последствий прежней.
+**→ Ключевой вопрос 7:** Обе человеческие державы сочетают биологическую, технологическую и космическую основы, а основания возможной сети Звёздных остаются `UNKNOWN`; новый цикл не отменяет последствий прежнего.
 
 ## Открытые вопросы
 

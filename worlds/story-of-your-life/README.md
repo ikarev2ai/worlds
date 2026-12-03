@@ -30,7 +30,7 @@ REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 Civ[earth] <> Civ[heptapod]
 (H[louise] <> L[heptapod]) -> ~H[louise].U
 Civ[earth]/Basis[biological,technological]
-Civ[heptapod]/Basis[biological,technological]
+Civ[heptapod]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -54,7 +54,15 @@ Civ[heptapod]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[heptapod]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди и дочь Луизы биологичны, а лаборатории, средства связи и технические сеансы контакта обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[heptapod]`.** Гептаподы являются биологическими существами, используют корабли и технические средства обмена и прибывают из другого мира. Поэтому их сеть сочетает `biological`, `technological`, `cosmic`. Одновременное восприятие времени — особенность носителей и языка; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological]`
+- `Civ[heptapod]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -70,7 +78,7 @@ Civ[heptapod]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[heptapod]` обмениваются следами без установления общей цивилизации; язык поддерживает преемственность контакта, но не открывает коллективного `U`.
 
-**→ Ключевой вопрос 7:** Обе стороны имеют `Basis[biological,technological]`; изменение восприятия будущего влияет на решения, но не делает развитие обратимым или требует духовного основания всей цивилизации.
+**→ Ключевой вопрос 7:** Земля имеет `Basis[biological,technological]`, гептаподы добавляют `cosmic`; изменение восприятия времени не делает развитие обратимым и не создаёт `Basis[field]`.
 
 ## Открытые вопросы
 

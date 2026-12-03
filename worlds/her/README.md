@@ -40,7 +40,7 @@ H[theodore] <> H[amy] -> ~H[theodore].U
 (Civ[departed_ai]) = UNKNOWN
 A[samantha] <> A[alan_watts] -> ~Civ[earth]
 Civ[earth]/Basis[biological,technological]
-MAY?(Civ[departed_ai]/Basis[technological,spiritual])
+(Civ[departed_ai]/Basis[technological]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -64,7 +64,15 @@ MAY?(Civ[departed_ai]/Basis[technological,spiritual])
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для возможной `Civ[departed_ai]` допускается `Basis[technological,spiritual]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди остаются биологическими участниками, а массовые операционные системы, устройства и цифровая инфраструктура обосновывают `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **Возможная `Civ[departed_ai]`.** Ушедшие системы остаются технологическими носителями, однако их самовоспроизводящаяся сеть и преемственность недоступны наблюдению Теодора. Поэтому технологическая основа такой цивилизации обозначена `UNKNOWN`. Выход за пределы описуемого состояния не доказывает необходимой зависимости от нематериального контура, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological]`
+- `(Civ[departed_ai]/Basis[technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +88,7 @@ MAY?(Civ[departed_ai]/Basis[technological,spiritual])
 
 **→ Ключевой вопрос 6:** `Civ[earth]` перестраивается через массовый контакт с `A`, а существование `Civ[departed_ai]` остаётся `UNKNOWN`: совместное развитие систем не доказывает их дальнейшего воспроизводства как общества.
 
-**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а возможная сеть ушедших `A` допускает `Basis[technological,spiritual]`; их пути могут расходиться без уничтожения или взаимного переноса `U`.
+**→ Ключевой вопрос 7:** Люди имеют `Basis[biological,technological]`, а технологическая основа возможной сети ушедших `A` остаётся `UNKNOWN`; неописуемый уход не доказывает `Basis[field]` или уничтожения.
 
 ## Открытые вопросы
 

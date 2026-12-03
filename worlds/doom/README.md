@@ -43,7 +43,7 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
 Civ[argent_d_nur]/Basis[biological,technological]
 ```
 
@@ -71,7 +71,15 @@ Civ[argent_d_nur]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[argent_d_nur]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди сохраняют биологическую природу, а UAC массово использует робототехнику, VEGA, марсианские комплексы и порталы. Постоянная инфраструктура за пределами Земли обосновывает `cosmic`, добыча аргент-энергии — `technological`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[argent_d_nur]`.** Народ Аргент Д’Нур биологичен, а оружие, крепости, Тетер и использование энергии Стихий обосновывают `technological`. Ритуалы Ночных Стражей и обращение к майкрам не доказывают необходимой зависимости воспроизводства народа от нематериального контура; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `Civ[argent_d_nur]/Basis[biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -87,7 +95,7 @@ Civ[argent_d_nur]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[argent_d_nur]` и адские сети связаны энергией и войной; массовое `!V` может разрушить `Civ`, но восстановление отдельной формы не откатывает эту утрату.
 
-**→ Ключевой вопрос 7:** Люди и древние человекоподобные общества имеют `Basis[biological,technological]`; энергетическая экспансия без ограничения `!V` ведёт к уничтожению, а не устойчивому развитию.
+**→ Ключевой вопрос 7:** Земля имеет `Basis[biological,technological,cosmic]`, Аргент Д’Нур — `Basis[biological,technological]`; культы не создают `Basis[field]`, а энергетическая экспансия без ограничения `!V` ведёт к уничтожению.
 
 ## Открытые вопросы
 

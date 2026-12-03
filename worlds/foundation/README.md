@@ -31,9 +31,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
-Civ[empire]/Basis[biological,technological]
-Civ[foundation]/Basis[biological,technological]
-Civ[second_foundation]/Basis[biological,technological,spiritual]
+Civ[empire]/Basis[biological,technological,cosmic]
+Civ[foundation]/Basis[biological,technological,cosmic]
+Civ[second_foundation]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -58,7 +58,17 @@ Civ[second_foundation]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[empire]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[foundation]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[second_foundation]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[empire]`.** Галактическая Империя состоит из биологических людей и воспроизводится через техническую инфраструктуру и межзвёздное управление, поэтому имеет `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[foundation]`.** Первая Академия использует биологических специалистов, ядерную технику и межзвёздную торговлю, обосновывая `biological`, `technological`, `cosmic`. Техножрецы, миссионерские храмы и ритуальное обслуживание являются инструментом влияния через `L/τ`; они не доказывают необходимой зависимости от нематериального контура, поэтому `field` не присваивается.
+- **`Civ[second_foundation]`.** Вторая Академия состоит из биологических людей, пользуется галактической связью и техникой. Ментальная тренировка и скрытая коррекция истории изменяют взаимодействия и понимание, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[empire]/Basis[biological,technological,cosmic]`
+- `Civ[foundation]/Basis[biological,technological,cosmic]`
+- `Civ[second_foundation]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -74,7 +84,7 @@ Civ[second_foundation]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[empire]` распадается, а два Основания создают разные сети преемственности через знания и практики; выполнение плана не гарантирует тождества будущей цивилизации исходной Империи.
 
-**→ Ключевой вопрос 7:** `Basis[biological,technological]` дополняется духовными дисциплинами Второго Основания; устойчивое будущее зависит от сохранения автономии носителей, а не только от управляемого прогноза.
+**→ Ключевой вопрос 7:** Империя и обе Академии сочетают биологическую, технологическую и космическую основы, а Первая Академия дополнительно воспроизводит религиозные институты; устойчивость зависит от автономии носителей, а не только от прогноза.
 
 ## Открытые вопросы
 

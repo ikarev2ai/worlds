@@ -28,8 +28,8 @@ H[povlov] <> H[posse][infosphere,L] -> ~H.U + ~W
 E[alien] <> H[artifacts,messages]
 (Civ[alien]) = UNKNOWN
 W/O[crystal] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[alien]/Basis[biological,technological,spiritual]) = UNKNOWN
+Civ[earth]/Basis[biological,technological,cosmic]
+(Civ[alien]/Basis[biological,technological,cosmic,field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -53,7 +53,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earth]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Для `Civ[alien]` утверждение о `Basis[biological,technological,spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[earth]`.** Люди и дельфины — биологические участники исследовательской сети. Орбитальная работа Джеральда, инфосфера и распределённые технические средства проверки обосновывают `technological` и `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **Возможная `Civ[alien]`.** Доступные следы не раскрывают исходных носителей, технику, космическое существование и природу возможного нематериального контура. Поэтому `biological`, `technological`, `cosmic`, `field` остаются `UNKNOWN`; `field` не выводится из масштаба следов или необычных способностей.
+
+**Термины онтологии.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `(Civ[alien]/Basis[biological,technological,cosmic,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -69,7 +77,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` может измениться или исчезнуть после принятия чужих инструкций, а существование `Civ[alien]` выводится лишь из артефактов и остаётся `UNKNOWN`; следы не доказывают преемственность сторон.
 
-**→ Ключевой вопрос 7:** Земное `Basis[biological,technological]` способно перестраиваться через чужую технику, но без проверки последствий это может разрушить цивилизацию; основания источника остаются `UNKNOWN`.
+**→ Ключевой вопрос 7:** Земля сочетает биологическую, технологическую и космическую основы, а основания источника артефактов остаются `UNKNOWN`; принятие чужой техники без проверки может разрушить цивилизацию.
 
 ## Открытые вопросы
 

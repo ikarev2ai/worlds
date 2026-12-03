@@ -32,8 +32,8 @@ S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> 
 E[sargeras] -> !M/Uni[great_dark]/V
 Civ[alliance] <> Civ[horde]
 E[lich_king] -> ~Civ[1..n]
-Civ[alliance]/Basis[biological,technological]
-Civ[horde]/Basis[biological,technological,spiritual]
+Civ[alliance]/Basis[biological,technological,cosmic]
+Civ[horde]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -57,7 +57,15 @@ Civ[horde]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[alliance]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[horde]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[alliance]`.** Альянс состоит из биологических народов, использует технику и ведёт межмировые экспедиции. Церковь Света, почитание Элуны, друидические обряды и магия не доказывают необходимой зависимости всей сети от нематериального контура; `field` не присваивается.
+- **`Civ[horde]`.** Орда объединяет биологические народы, технические инфраструктуры и межмировые кампании. Шаманство, поклонение лоа, обряды и магия не доказывают необходимой зависимости сохранения или развития всей Орды от нематериального контура; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[alliance]/Basis[biological,technological,cosmic]`
+- `Civ[horde]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -73,7 +81,7 @@ Civ[horde]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[alliance]`, `Civ[horde]` и другие народы имеют пересекающийся состав и институты; войны меняют границы, но смена правителя или формы народа не доказывает исчезновения цивилизации.
 
-**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`, а шаманские практики Орды добавляют духовное; смена формы и власти не заменяет устойчивых условий сосуществования.
+**→ Ключевой вопрос 7:** Альянс и Орда имеют `Basis[biological,technological,cosmic]`; религии, шаманство и магия не добавляют `Basis[field]` без необходимой зависимости всей сети от нематериального контура.
 
 ## Открытые вопросы
 

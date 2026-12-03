@@ -33,9 +33,9 @@ H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
-Civ[eridian]/Basis[biological,technological]
-Civ[corporate]/Basis[biological,technological]
-Civ[pandora]/Basis[biological,technological]
+Civ[eridian]/Basis[biological,technological,cosmic]
+Civ[corporate]/Basis[biological,technological,cosmic]
+Civ[pandora]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -59,7 +59,17 @@ Civ[pandora]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[eridian]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[corporate]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[pandora]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`.
+**Естественный язык.**
+
+- **`Civ[eridian]`.** Эридиане были живыми носителями, создавшими технологические Хранилища на множестве планет. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[corporate]`.** Корпорации состоят преимущественно из людей и используют массовую робототехнику, оружие и межпланетную логистику. Hyperion и экспедиции к Хранилищам обосновывают все три основы: `biological`, `technological`, `cosmic`.
+- **`Civ[pandora]`.** Местные сообщества состоят из людей и иной Жизни, воспроизводят поселения, оружие, транспорт и связь, а их история зависит от межпланетных экспедиций и торговли. Культ Калипсо не доказывает необходимой зависимости всей сети Пандоры от нематериального контура, поэтому `field` ей не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[eridian]/Basis[biological,technological,cosmic]`
+- `Civ[corporate]/Basis[biological,technological,cosmic]`
+- `Civ[pandora]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -75,7 +85,7 @@ Civ[pandora]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** Древняя `Civ[eridian]` сохраняется только следами, а корпорации и общества Пандоры образуют новые сети; использование чужих артефактов не восстанавливает прежнюю цивилизацию или понимания её создателей.
 
-**→ Ключевой вопрос 7:** Все основные общества имеют `Basis[biological,technological]`; будущее определяется не масштабом древней техники, а тем, предотвращают ли новые носители повторение цикла войны и уничтожения.
+**→ Ключевой вопрос 7:** Эридиане, корпорации и общества Пандоры сочетают биологическую, технологическую и космическую основы; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
 
 ## Открытые вопросы
 

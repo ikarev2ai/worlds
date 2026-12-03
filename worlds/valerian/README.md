@@ -30,8 +30,8 @@ H[valerian] + H[laureline] <> E[pearl] -> ~H.U + ~E.U
 Civ[alpha] = {Civ[1..n],O[1..m],τ[1..k]}
 !W/P[mul] -> !Civ[mul]
 E[pearl_survivor] <> O[records,technology] -> MAY?(+Civ[mul][new])
-Civ[alpha]/Basis[biological,technological]
-Civ[mul]/Basis[biological,spiritual]
+Civ[alpha]/Basis[biological,technological,cosmic]
+Civ[mul]/Basis[biological,technological,planet]
 ```
 
 ## Проверка применимости онтологии
@@ -55,7 +55,15 @@ Civ[mul]/Basis[biological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[alpha]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[mul]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[alpha]`.** Альфа объединяет биологические виды, роботов, корабли и межзвёздные институты, поэтому имеет `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[mul]`.** Жемчужины являются биологическим народом и используют записи, энергетические жемчужины и конвертеры; восстановление экосистемы обосновывает `planet`. Ритуалы памяти и общие образы передаются через следы, но необходимый нематериальный контур не доказан; собственное космическое освоение также не показано, поэтому `field` и `cosmic` не присваиваются.
+
+**Термины онтологии.**
+
+- `Civ[alpha]/Basis[biological,technological,cosmic]`
+- `Civ[mul]/Basis[biological,technological,planet]`
 
 ## Ответы на ключевые вопросы
 
@@ -71,7 +79,7 @@ Civ[mul]/Basis[biological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[alpha]` содержит вложенные общества, а выжившие после `!Civ[mul]` создают новую сеть из сохранённых следов; это преемственность без копирования утраченных пониманий.
 
-**→ Ключевой вопрос 7:** Альфа имеет смешанное `Basis[biological,technological]`, Мул сочетала биологическое и духовное; будущее зависит от сохранения выживших и их практик, а не только восстановления объектов.
+**→ Ключевой вопрос 7:** Альфа имеет `Basis[biological,technological,cosmic]`, Мул — `Basis[biological,technological,planet]`; ритуалы памяти не добавляют `Basis[field]`, а будущее зависит от сохранения выживших, а не только объектов.
 
 ## Открытые вопросы
 

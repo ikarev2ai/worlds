@@ -70,12 +70,12 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[biological,technological]
-Civ[technocore]/Basis[technological]
-Civ[ouster]/Basis[biological,technological]
-Civ[amoiete]/Basis[biological,technological,spiritual]
-Civ[aenean]/Basis[biological,spiritual]
-Civ[cinder]/Basis[biological,technological]
+Civ[hegemony]/Basis[biological,technological,cosmic]
+Civ[technocore]/Basis[technological,cosmic]
+Civ[ouster]/Basis[biological,technological,cosmic]
+Civ[amoiete]/Basis[biological,technological,cosmic]
+Civ[aenean]/Basis[biological,technological,cosmic,field]
+Civ[cinder]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -103,7 +103,23 @@ Civ[cinder]/Basis[biological,technological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[hegemony]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Цифровая или машинная природа участников `Civ[technocore]` задаёт обязательный `Basis[technological]`. Живая природа участников `Civ[ouster]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[amoiete]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. Живая природа участников `Civ[aenean]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`. Живая природа участников `Civ[cinder]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. У Аустеров биологическая природа включает наследуемую адаптацию к космосу; наследие Энеи соединяет биологические изменения с добровольными духовными практиками.
+**Естественный язык.**
+
+- **`Civ[hegemony]`.** Биологические жители сотен миров связаны дальнобоями, флотом и технической инфраструктурой, поэтому имеют `biological`, `technological`, `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[technocore]`.** Техноядро состоит из цифровых `A` и существует через межзвёздную сеть дальнобоев, поэтому сочетает `technological` и `cosmic` без обязательной биологической природы.
+- **`Civ[ouster]`.** Аустеры биологически адаптируются к открытому космосу, используют корабли и орбитальные поселения. Их наследуемые крылья и звёздное энергообеспечение обосновывают `biological` и `cosmic`, а воспроизводимая техника — `technological`.
+- **`Civ[amoiete]`.** Спектральная Спираль сочетает биологических колонистов, цифровых `A` и космическую колонизацию. Добровольное принятие наследия Энеи и практики самопознания изменяют носителей через следы, но необходимая зависимость этой сети от нематериального контура не доказана; `field` не присваивается.
+- **`Civ[aenean]`.** Последователи Энеи остаются биологическими людьми и используют нанотехнологический след причастия. Их описанное развитие и перемещение между мирами необходимо зависят от взаимодействия со Связующей Пустотой как нематериальным контуром; это обосновывает `field` наряду с `biological`, `technological`, `cosmic`, а не одно учение или причастие.
+- **`Civ[cinder]`.** Миллиарды обитателей мира внутри красного гиганта образуют живую сеть, применяют harvester и гравитационный язык и воспроизводят существование в экстремальной космической среде. Это обосновывает `biological`, `technological`, `cosmic`; необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[hegemony]/Basis[biological,technological,cosmic]`
+- `Civ[technocore]/Basis[technological,cosmic]`
+- `Civ[ouster]/Basis[biological,technological,cosmic]`
+- `Civ[amoiete]/Basis[biological,technological,cosmic]`
+- `Civ[aenean]/Basis[biological,technological,cosmic,field]`
+- `Civ[cinder]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -119,7 +135,7 @@ Civ[cinder]/Basis[biological,technological]
 
 **→ Ключевой вопрос 6:** поздние цивилизации продолжают преемственность разными способами: Спираль Амоа сохраняет культурные следы, Аустеры передают биологические адаптации, а наследие Энеи предлагает добровольные практики без `Civ.U`. Общее происхождение не делает эти общества одной `Civ`.
 
-**→ Ключевой вопрос 7:** будущее человечества не сводится к замене биологии машинами. Аустеры развивают возможности тела, «Геликс» сочетает людей и `A`, а последователи Энеи распространяют возможность изменения понимания через добровольный контакт. Устойчивое развитие требует также нового языка и проверки чужой ставки до применения `!`.
+**→ Ключевой вопрос 7:** Энейская сеть добавляет `Basis[field]` к биологической, технологической и космической основам через необходимую связь со Связующей Пустотой; Спектральная Спираль её не получает только за наследие Энеи.
 
 ## Открытые вопросы
 

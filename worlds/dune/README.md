@@ -34,9 +34,9 @@ H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[biological,technological,spiritual]
-Civ[fremen]/Basis[biological,spiritual]
-Civ[bene_gesserit]/Basis[biological,spiritual]
+Civ[imperium]/Basis[biological,technological,cosmic]
+Civ[fremen]/Basis[biological,technological,cosmic,planet]
+Civ[bene_gesserit]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -62,7 +62,17 @@ Civ[bene_gesserit]/Basis[biological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[imperium]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. Живая природа участников `Civ[fremen]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`. Живая природа участников `Civ[bene_gesserit]` задаёт обязательный `Basis[biological]`, а воспроизводимые духовные практики добавляют `Basis[spiritual]`. У фрименов и Бене Гессерит биологическая природа дополняется воспроизводимыми практиками развития тела, самонаблюдения и понимания.
+**Естественный язык.**
+
+- **`Civ[imperium]`.** Человеческие Дома биологичны, используют корабли, оружие и инфраструктуру и воспроизводят порядок на множестве миров, что обосновывает `biological`, `technological`, `cosmic`. Культ Муад’Диба и религиозные институты влияют на власть через `L/τ`, но не доказывают необходимой зависимости от нематериального контура; `field` не присваивается.
+- **`Civ[fremen]`.** Фримены являются биологическими сообществами, используют стилкостюмы и водную инфраструктуру, участвуют в межзвёздных событиях и преобразуют Арракис, что обосновывает `biological`, `technological`, `cosmic`, `planet`. Молитвы, обряды воды и почитание Муад’Диба сами по себе не создают необходимой зависимости от нематериального контура, поэтому `field` не добавляется.
+- **`Civ[bene_gesserit]`.** Орден состоит из биологических людей и использует технические средства, межпланетные школы и Missionaria Protectiva, обосновывая `biological`, `technological`, `cosmic`. Телесная дисциплина, работа с памятью, мифами и ритуалами изменяет носителей через взаимодействия и следы, но не доказывает необходимой зависимости от нематериального контура; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[imperium]/Basis[biological,technological,cosmic]`
+- `Civ[fremen]/Basis[biological,technological,cosmic,planet]`
+- `Civ[bene_gesserit]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -78,7 +88,7 @@ Civ[bene_gesserit]/Basis[biological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[imperium]`, `Civ[fremen]` и Бене Гессерит воспроизводятся через пряность, отбор и практики; Рассеивание создаёт новые общества, чья преемственность Империи не следует только из происхождения.
 
-**→ Ключевой вопрос 7:** Сочетание биологического, технологического и духовного оснований показывает развитие без мыслящих машин; однако отбор и духовная дисциплина не гарантируют устойчивости при джихаде и принуждении.
+**→ Ключевой вопрос 7:** Империя, фримены и Бене Гессерит имеют `Basis[biological,technological,cosmic]`, фримены добавляют `planet`; религия и дисциплина не создают `Basis[field]` и не гарантируют устойчивости при принуждении.
 
 ## Открытые вопросы
 

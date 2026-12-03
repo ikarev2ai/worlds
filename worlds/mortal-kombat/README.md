@@ -47,9 +47,9 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
-Civ[earthrealm]/Basis[biological,technological,spiritual]
+Civ[earthrealm]/Basis[biological,technological]
 Civ[outworld]/Basis[biological,technological]
-Civ[netherrealm]/Basis[biological,technological,spiritual]
+Civ[netherrealm]/Basis[biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -77,7 +77,17 @@ Civ[netherrealm]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[earthrealm]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`. Живая природа участников `Civ[outworld]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[netherrealm]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[earthrealm]`.** Люди и иные народы биологичны, а Лин Куэй, оружие и техническая инфраструктура обосновывают `technological`. Шаолиньские практики, служение Рейдену и ритуалы с душами не доказывают необходимой зависимости Земного Царства от нематериального контура; `An` и `G` сами по себе не создают `field`.
+- **`Civ[outworld]`.** Шоканы, таркатаны, эденийцы и другие народы биологичны и используют оружие, крепости и артефакты. Храмы, ритуалы и операции с душами не доказывают необходимой зависимости воспроизводства Внешнего Мира от нематериального контура; `field` не присваивается.
+- **`Civ[netherrealm]`.** Демонические обитатели и воскрешённые носители применяют оружие и артефакты. Служение Шинноку, культы и операции с `An` не доказывают необходимой зависимости сети от нематериального контура; порталы также не добавляют `cosmic`, поэтому `field` и `cosmic` не присваиваются.
+
+**Термины онтологии.**
+
+- `Civ[earthrealm]/Basis[biological,technological]`
+- `Civ[outworld]/Basis[biological,technological]`
+- `Civ[netherrealm]/Basis[biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -93,7 +103,7 @@ Civ[netherrealm]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[earthrealm]`, `Civ[outworld]` и `Civ[netherrealm]` сохраняются через правителей, реликвии и турниры; слияние миров меняет границы сетей, а возрождение воинов не восстанавливает уничтоженные общества или общее `U`.
 
-**→ Ключевой вопрос 7:** Земное Царство сочетает биологическое, технологическое и духовное основания; другие миры имеют смешанную природу участников, но магическая сила сама по себе не обеспечивает устойчивого развития.
+**→ Ключевой вопрос 7:** Земное Царство, Внешний Мир и Преисподняя сочетают `Basis[biological,technological]`; магия, религия и операции с душами не создают `Basis[field]` без необходимой зависимости от нематериального контура.
 
 ## Открытые вопросы
 

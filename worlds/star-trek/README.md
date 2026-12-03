@@ -50,10 +50,10 @@ H[kirk] -> !E[krall]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[vulcan] -> ~Civ[vulcan]
 Civ[federation]@t[1][kelvin] <> Civ[romulan]
-Civ[federation]/Basis[biological,technological]
-Civ[klingon]/Basis[biological,technological]
-Civ[romulan]/Basis[biological,technological]
-Civ[vulcan]/Basis[biological,technological,spiritual]
+Civ[federation]/Basis[biological,technological,cosmic]
+Civ[klingon]/Basis[biological,technological,cosmic]
+Civ[romulan]/Basis[biological,technological,cosmic]
+Civ[vulcan]/Basis[biological,technological,cosmic]
 ```
 
 ## Проверка применимости онтологии
@@ -79,7 +79,19 @@ Civ[vulcan]/Basis[biological,technological,spiritual]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[federation]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[klingon]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[romulan]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[vulcan]` задаёт обязательный `Basis[biological]`, технологические формы или инфраструктура — `Basis[technological]`, а духовные сущности или воспроизводимые практики — `Basis[spiritual]`.
+**Естественный язык.**
+
+- **`Civ[federation]`.** Люди и иные биологические народы используют корабли, станции и медицинские технологии, а межзвёздная интеграция обосновывает `cosmic`. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[klingon]`.** Клингоны биологичны и развивают флот и военную технику. Обряды чести, погребальные ритуалы и представления о Сто-Во-Коре передаются через семьи и институты, но необходимая зависимость цивилизации от нематериального контура не доказана; `field` не присваивается.
+- **`Civ[romulan]`.** Ромулане являются биологическим народом с развитыми кораблями и межзвёздной политикой. Необходимая зависимость от нематериального контура не доказана, поэтому `field` не присваивается.
+- **`Civ[vulcan]`.** Вулканцы биологичны и обладают космической техникой. Медитация, телепатия, обряды и катра описывают взаимодействия, следы и возможный `An`, но не доказывают необходимой зависимости существования или развития вулканской сети от нематериального контура; `field` не присваивается.
+
+**Термины онтологии.**
+
+- `Civ[federation]/Basis[biological,technological,cosmic]`
+- `Civ[klingon]/Basis[biological,technological,cosmic]`
+- `Civ[romulan]/Basis[biological,technological,cosmic]`
+- `Civ[vulcan]/Basis[biological,technological,cosmic]`
 
 ## Ответы на ключевые вопросы
 
@@ -95,7 +107,7 @@ Civ[vulcan]/Basis[biological,technological,spiritual]
 
 **→ Ключевой вопрос 6:** `Civ[federation]`, `Civ[klingon]`, `Civ[romulan]` и вулканцы сохраняют разные сети; альтернативная линия меняет их траектории, а уничтожение Вулкана не доказывает исчезновения всех выживших и следов.
 
-**→ Ключевой вопрос 7:** Биологические расы имеют `Basis[biological,technological]`, вулканцы добавляют духовные дисциплины; альтернативное будущее сохраняет природу участников, но не тождество прежней истории.
+**→ Ключевой вопрос 7:** Федерация, ромулане, клингоны и вулканцы имеют `Basis[biological,technological,cosmic]`; обряды, телепатия и катра не добавляют `Basis[field]` без необходимой зависимости от нематериального контура.
 
 ## Открытые вопросы
 

@@ -49,8 +49,8 @@ Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
 Civ[northern_kingdoms] <> E[elder][1..n]
 Civ[northern_kingdoms]/Basis[biological,technological]
 Civ[nilfgaard]/Basis[biological,technological]
-Civ[elder_races]/Basis[biological]
-(Civ[elder_races]/Basis[spiritual]) = UNKNOWN
+Civ[elder_races]/Basis[biological,technological]
+(Civ[elder_races]/Basis[field]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -76,7 +76,18 @@ Civ[elder_races]/Basis[biological]
 
 ## Основания развития (`Basis`)
 
-- Живая природа участников `Civ[northern_kingdoms]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. Живая природа участников `Civ[nilfgaard]` задаёт обязательный `Basis[biological]`, а воспроизводимая техника и инфраструктура — `Basis[technological]`. `Civ[elder_races]` имеет биологическую природу участников, поэтому обязательно содержит `Basis[biological]`. Для `Civ[elder_races]` утверждение о `Basis[spiritual]` остаётся `UNKNOWN`.
+**Естественный язык.**
+
+- **`Civ[northern_kingdoms]`.** Люди и старшие расы Севера биологичны, а кузни, замки, оружие и лаборатории обосновывают `technological`. Храмы Мелитэле, культ Вечного Огня и обряды не доказывают необходимой зависимости королевств от нематериального контура; `field` не присваивается.
+- **`Civ[nilfgaard]`.** Нильфгаард состоит из биологических народов и обладает развитой технической инфраструктурой. Культ Великого Солнца и императорские обряды не доказывают необходимой зависимости государства от нематериального контура; `field` не присваивается.
+- **`Civ[elder_races]`.** Эльфы, краснолюды и низушки биологичны и создают города, оружие и ремёсла. Их верования, легенды и магия не раскрывают ни общего нематериального контура, ни необходимой зависимости от него, поэтому `field` остаётся `UNKNOWN`, а не утверждается.
+
+**Термины онтологии.**
+
+- `Civ[northern_kingdoms]/Basis[biological,technological]`
+- `Civ[nilfgaard]/Basis[biological,technological]`
+- `Civ[elder_races]/Basis[biological,technological]`
+- `(Civ[elder_races]/Basis[field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -92,7 +103,7 @@ Civ[elder_races]/Basis[biological]
 
 **→ Ключевой вопрос 6:** `Civ[northern_kingdoms]`, `Civ[nilfgaard]` и общества старших рас сохраняются через войну, торговлю и письменные следы; происхождение или ремесло носителя не определяет принадлежность автоматически.
 
-**→ Ключевой вопрос 7:** Биологические народы имеют `Basis[biological,technological]`, а духовный путь старших рас остаётся `UNKNOWN`; магия и мутации не задают единого будущего цивилизаций.
+**→ Ключевой вопрос 7:** Север, Нильфгаард и старшие расы имеют `Basis[biological,technological]`; у старших рас `Basis[field]` остаётся `UNKNOWN`, а религии и магия не задают единого будущего.
 
 ## Открытые вопросы
 
