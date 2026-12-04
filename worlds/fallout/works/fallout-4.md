@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[fallout]`; `H[institute] -> +A[synth] + ~W/O[human_replacement]`; `H[sole_survivor] <> H[shaun] -> ~H.U`; `MATCH?(H[sole_survivor]) = FALSE`; `H[railroad] <> A[synth] -> (!A[synth]) = FALSE`; `C(H[brotherhood]) -> MAY?(!A[synth])`; `H[sole_survivor] -> (!W/O[institute] OR (!W/O[institute]) = FALSE)`
+`M[fallout]`; `H[institute] -> +A[synth] + ~W/O[human_replacement]`; `H[sole_survivor] <> H[shaun] -> ~H.U`; `MISMATCH?(H[sole_survivor].U,H[sole_survivor] <> H[shaun]) = TRUE`; `H[railroad] <> A[synth] -> (!A[synth]) = FALSE`; `C(H[brotherhood]) -> MAY?(!A[synth])`; `H[sole_survivor] -> (!W/O[institute] OR (!W/O[institute]) = FALSE)`
 
 ## Вклад в общий стресс-тест
 

@@ -26,7 +26,7 @@
 ```
 M[space_rangers]
 H/E[coalition] <> W/O[stations,markets] -> +W/O[trade] + ~H.U + ~E.U
-E[klissan] <> H/E[coalition] -> MATCH?(E[klissan]) = FALSE + ~H.U
+E[klissan] <> H/E[coalition] -> MISMATCH?(E[klissan].U,E[klissan] <> H/E[coalition]) = TRUE + ~H.U
 A[blazer] + A[keller] + A[terron] -> !V
 A[blazer] <> A[keller] + A[terron]
 H[ranger] <> A[dominator][combat,research,messages] -> ~H.U + ~A.U

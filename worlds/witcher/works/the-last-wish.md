@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[witcher]`; `H[geralt] <> V/E -> ((!V) = FALSE OR !V)`; `(E.U) = UNKNOWN`; `H[geralt] <> H[yennefer] -> ~H.U`; `H <> H[witcher][prejudices] -> ~H.U + MATCH?(H) = FALSE`
+`M[witcher]`; `H[geralt] <> V/E -> ((!V) = FALSE OR !V)`; `(E.U) = UNKNOWN`; `H[geralt] <> H[yennefer] -> ~H.U`; `H <> H[witcher][prejudices] -> ~H.U + MISMATCH?(H.U,H <> H[witcher][prejudices]) = TRUE`
 
 ## Вклад в общий стресс-тест
 

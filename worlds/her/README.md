@@ -28,7 +28,7 @@ ACCESS?(H[theodore],A[samantha].U) = FALSE
 ACCESS?(A[samantha],H[theodore].U) = FALSE
 A[samantha] <> H[isabella]
 H[isabella] <> H[theodore]
-MATCH?(H[theodore]) = FALSE
+MISMATCH?(H[theodore].U,H[isabella] <> H[theodore]) = TRUE
 A[samantha] <> A[alan_watts] -> ~A[samantha].U
 A[samantha] <> H[1..n] -> ~A[samantha].U
 TRANSMIT?(H[theodore].U,A[samantha].U) = FALSE

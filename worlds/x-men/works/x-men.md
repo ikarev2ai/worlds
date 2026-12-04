@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[x_men]`; `H[mutant] <> H[human] -> MATCH?(H[mutant]) = FALSE + +W/O[registration]`; `C(H[magneto]) + W/O[machine] + H[rogue] -> ~H`; `H[wolverine] <> H[rogue] -> ~H.U`
+`M[x_men]`; `H[mutant] <> H[human] -> MISMATCH?(H[mutant].U,H[mutant] <> H[human]) = TRUE + +W/O[registration]`; `C(H[magneto]) + W/O[machine] + H[rogue] -> ~H`; `H[wolverine] <> H[rogue] -> ~H.U`
 
 ## Вклад в общий стресс-тест
 

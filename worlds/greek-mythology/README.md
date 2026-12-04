@@ -39,7 +39,7 @@ G -> ~H[daphne] + ~H[arachne] -> +M/V
 (H[daphne].U) = UNKNOWN
 (H[arachne].U) = UNKNOWN
 H[orpheus] <> G[hades] + G[persephone] -> MAY?(H[eurydice]@M -> H[eurydice]@W)
-MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
+MISMATCH?(H[orpheus].U,H[orpheus] <> G[hades]) = TRUE -> !H[eurydice]
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
 Civ[human]/Basis[planet_earth,biological_earth,technological]

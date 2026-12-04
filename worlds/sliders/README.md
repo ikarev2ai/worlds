@@ -29,7 +29,7 @@ H[traveler]@W/Uni[i] -> H[traveler]@W/Uni[j]
 H[traveler] <> H[double][i][L,joint,actions] -> ~H.U
 TRANSMIT?(H[double][i].U,H[traveler].U) = FALSE
 C(E[kromagg]) -> W/O[sliding] -> ~W/Uni[i]/P[earth] + !V
-H[traveler] <> E[kromagg] -> MATCH?(H[traveler]) = FALSE + ~H.U + ~E.U
+H[traveler] <> E[kromagg] -> MISMATCH?(H[traveler].U,H[traveler] <> E[kromagg]) = TRUE + ~H.U + ~E.U
 ~W/O[timer] -> ~H[traveler]
 (!H[traveler]) = UNKNOWN
 Civ[kromagg] <> Civ[earth][1..n] -> ~Civ[earth][1..n]

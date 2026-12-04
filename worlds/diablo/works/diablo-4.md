@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[diablo]`; `C(E[lilith])[blood,cults] -> ~H.U + !V`; `E[inarius] <> E[lilith] -> MATCH?(E[inarius]) = FALSE`; `H[wanderer] + H[allies] -> !E[lilith]`; `H[neyrelle] <> M/O[mephisto_stone] -> MAY?(!V)`
+`M[diablo]`; `C(E[lilith])[blood,cults] -> ~H.U + !V`; `E[inarius] <> E[lilith] -> MISMATCH?(E[inarius].U,E[inarius] <> E[lilith]) = TRUE`; `H[wanderer] + H[allies] -> !E[lilith]`; `H[neyrelle] <> M/O[mephisto_stone] -> MAY?(!V)`
 
 ## Вклад в общий стресс-тест
 

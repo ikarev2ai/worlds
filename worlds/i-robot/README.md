@@ -20,7 +20,7 @@
 M[i_robot]
 H -> +D/O[three_laws] + W/O[robots]
 A ∈ D; (!V) = FALSE
-MATCH?(A) = FALSE
+MISMATCH?(A.U,H <> A[dialogue,commands,joint_actions]) = TRUE
 H <> A[dialogue,commands,joint_actions] -> ~H.U + ~A.U
 Civ[human_robot] = {H[1..n],A[1..m],τ[1..k]}
 A[machines] -> ~Civ[human_robot]

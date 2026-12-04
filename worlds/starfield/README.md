@@ -22,7 +22,7 @@
 M[starfield]
 H[constellation] <> M/O[artifacts,temples] -> ~H.U + C(H)
 H[player] <> M/O[unity] -> H[starborn]@M/Uni[i] -> H[starborn]@M/Uni[j]
-H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
+H[hunter] <> H[emissary] -> MISMATCH?(H[hunter].U,H[hunter] <> H[emissary]) = TRUE
 O@M/Uni[i] -> O@M/Uni[j]
 Civ[united_colonies] <> Civ[freestar]
 (Civ[1] = Civ[2]) = UNKNOWN
