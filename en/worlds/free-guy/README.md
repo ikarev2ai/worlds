@@ -1,6 +1,6 @@
 # Free Guy — digital media and restart of the world
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The non-player character Guy becomes the interaction side, experiences memory deletion and helps people recognize the independence of digital media, but the restart does not prove the identity of the restored `A`.
 
@@ -39,8 +39,8 @@ A[guy] <> W/O[code_trace] -> ~H[millie].U
 H[millie] <> H[keys] -> ~H[millie].U
 !D/O[servers] -> MAY?(!Civ[free_city])
 +D[free_life] -> +Civ[free_life]
-Civ[free_city]/Basis[biological,technological]
-Civ[free_life]/Basis[technological]
+Civ[free_city]/Basis[planet_earth,biological_earth,technological]
+Civ[free_life]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -65,7 +65,15 @@ Civ[free_life]/Basis[technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[free_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[free_life]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[free_city]`.** The players, servers, and source code are located in the earthly environment, so the network has `planet_earth`. Biological players justify `biological_earth`, while digital `A`, avatars, servers, and code justify `technological`.
+- **`Civ[free_life]`.** The new digital environment is still implemented on earthly computational infrastructure, so `planet_earth` is assigned. Digital inhabitants and infrastructure justify `technological`; autonomous choice and nonviolence do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[free_city]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[free_life]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -81,7 +89,7 @@ Civ[free_life]/Basis[technological]
 
 **→ Key question 6:** `Civ[free_city]` emerges from interactions between players and `A`, while `Civ[free_life]` continues digital continuity in a new environment; destroying the servers threatens the network but does not undo changes in understanding already experienced.
 
-**→ Key question 7:** `Civ[free_city]` connects biological players and technological `A`, while `Civ[free_life]` adds a spiritual foundation of autonomous development; the future depends on carrier freedom, not the owner of the code.
+**→ Key question 7:** `Civ[free_city]/Basis[planet_earth,biological_earth,technological]`; `Civ[free_life]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

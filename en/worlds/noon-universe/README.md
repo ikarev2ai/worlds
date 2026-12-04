@@ -1,6 +1,6 @@
 # Noon Universe — contact without right of alteration
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The terrestrial civilization of the future observes other worlds through progressives: technological superiority faces the impossibility of objectively determining the correct path of alien life.
 
@@ -8,10 +8,10 @@ The terrestrial civilization of the future observes other worlds through progres
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Hard to Be a God | Arkady and Boris Strugatsky | [`hard-to-be-a-god.md`](works/hard-to-be-a-god.md) | UWI v1.25 | Arcanar and the limit of progression |
-| Inhabited Island | Arkady and Boris Strugatsky | [`inhabited-island.md`](works/inhabited-island.md) | UWI v1.25 | Saraksh and alien immersion |
-| The Time Wanderers | Arkady and Boris Strugatsky | [`the-time-wanderers.md`](works/the-time-wanderers.md) | UWI v1.25 | Ludens and Traces of Wanderers |
-| Beetle in the Anthill | Arkady and Boris Strugatsky | [`beetle-in-the-anthill.md`](works/beetle-in-the-anthill.md) | UWI v1.25 | Abalkin and Uncertainty Management |
+| Hard to Be a God | Arkady and Boris Strugatsky | [`hard-to-be-a-god.md`](works/hard-to-be-a-god.md) | UWI v1.26 | Arcanar and the limit of progression |
+| Inhabited Island | Arkady and Boris Strugatsky | [`inhabited-island.md`](works/inhabited-island.md) | UWI v1.26 | Saraksh and alien immersion |
+| The Time Wanderers | Arkady and Boris Strugatsky | [`the-time-wanderers.md`](works/the-time-wanderers.md) | UWI v1.26 | Ludens and Traces of Wanderers |
+| Beetle in the Anthill | Arkady and Boris Strugatsky | [`beetle-in-the-anthill.md`](works/beetle-in-the-anthill.md) | UWI v1.26 | Abalkin and Uncertainty Management |
 
 ## Main part
 
@@ -32,8 +32,8 @@ H <> E[luden]
 ACCESS?(H,E[luden].U) = FALSE
 H[progressor] <> Civ[other] -> ~Civ[other]
 C(E[wanderers]) -> ~Civ[1..n]
-Civ[earth]/Basis[biological,technological,cosmic]
-(Civ[wanderers]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -58,7 +58,15 @@ Aliens and Wanderers can receive the status of `G` in local cults and mythologie
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. For `Civ[wanderers]` the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the Earthlings' original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while ships, communications, and progressor institutions justify `technological`; working on other planets does not create `cosmic`.
+- **Possible `Civ[wanderers]`.** The Wanderers' traces reveal neither their original planet, bodily nature, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -74,7 +82,7 @@ Aliens and Wanderers can receive the status of `G` in local cults and mythologie
 
 **→ Key question 6:** `Civ[earth]` and planetary societies change through progressors and Wanderers, but technical superiority does not define an objectively correct continuity for another civilization.
 
-**→ Key question 7:** Earth combines `Basis[biological,technological,spiritual]`, while the Wanderers' foundations remain `UNKNOWN`; progressor practice requires examining one's own understanding and abandoning an imposed single path.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`; progressor practice requires abandoning an imposed single path.
 
 ## Open questions
 

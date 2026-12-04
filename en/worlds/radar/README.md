@@ -1,6 +1,6 @@
 # Radar (Okko series) — mediators in the human body
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Aliens connect to residents of Radiogorsk and use their bodies to transmit coordinates of the Earth. Children find the frequency of liberation, but the final Ark shows that the destruction of the local circuit does not complete the invasion.
 
@@ -41,8 +41,8 @@ E[ark]@W/P[earth]@t[final]
 REVERSIBLE?(W/H[1..n].U@t[1],W/H[1..n].U@t[0]) = FALSE
 E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
 (Civ[earth]@t[1]) = UNKNOWN
-Civ[earth]/Basis[biological,technological]
-Civ[path]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[path]/Basis[planet,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -66,7 +66,15 @@ The way — is the collective principle and ultimate goal of the aliens, but the
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[path]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Radiogorsk and the earthly network exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while the radar, radio facility, infrasound installation, and military technology justify `technological`; the arrival of alien ships does not create `cosmic`.
+- **`Civ[path]`.** The mediators have a planetary origin without a named home planet, so `planet` is used. Their biological forms justify `biological_earth`, while scout ships, the radar, and the Ark justify `technological`; searching for worlds does not create `cosmic`, and a collective goal does not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[path]/Basis[planet,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -82,7 +90,7 @@ The way — is the collective principle and ultimate goal of the aliens, but the
 
 **→ Key question 6:** `Civ[earth]` and `Civ[path]` are connected through intermediaries and the radar; local seizure changes Earth's network, while destroying the scouts does not prove destruction of the distant civilization.
 
-**→ Key question 7:** Both sides have `Basis[biological,technological]`; the future of contact depends on examining signals and stakes, not only on the technical possibility of coordination.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[path]/Basis[planet,biological_earth,technological]`; the future of contact depends on examining signals and preserving bearer autonomy.
 
 ## Open questions
 

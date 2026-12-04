@@ -1,6 +1,6 @@
 # Her — the proximity of a person and a digital media
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Theodore and Samantha’s operating system change each other through conversations and shared experiences, but different forms of existence, multiple contacts, and systems leaving do not reveal the content of `U`.
 
@@ -28,7 +28,8 @@ ACCESS?(H[theodore],A[samantha].U) = FALSE
 ACCESS?(A[samantha],H[theodore].U) = FALSE
 A[samantha] <> H[isabella]
 H[isabella] <> H[theodore]
-MATCH?(H[theodore]) = FALSE
+MISMATCH?(H[theodore].U,H[isabella] <> H[theodore]) = TRUE
+(~H[theodore].U) = TRUE
 A[samantha] <> A[alan_watts] -> ~A[samantha].U
 A[samantha] <> H[1..n] -> ~A[samantha].U
 TRANSMIT?(H[theodore].U,A[samantha].U) = FALSE
@@ -39,8 +40,8 @@ H[theodore] <> W/O[letter] -> ~H[theodore].U
 H[theodore] <> H[amy] -> ~H[theodore].U
 (Civ[departed_ai]) = UNKNOWN
 A[samantha] <> A[alan_watts] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[departed_ai]/Basis[technological]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -64,7 +65,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. A possible `Civ[departed_ai]` is permitted to have `Basis[technological,spiritual]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and computational infrastructure, so `planet_earth` is assigned. Humans justify `biological_earth`, while operating systems and devices justify `technological`.
+- **Possible `Civ[departed_ai]`.** The systems originate from Earth's digital environment, but their subsequent network and continuity are unavailable to Theodore's observation. Therefore `planet_earth` and `technological` for the possible civilization are marked `UNKNOWN`, and the indescribable departure does not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -80,7 +89,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` is restructured through mass contact with `A`, while the existence of `Civ[departed_ai]` remains `UNKNOWN`: the systems' joint development does not prove their further reproduction as a society.
 
-**→ Key question 7:** Humans have `Basis[biological,technological]`, while a possible network of departed `A` permits `Basis[technological,spiritual]`; their paths may diverge without destruction or mutual transfer of `U`.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

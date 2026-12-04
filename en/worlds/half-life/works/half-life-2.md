@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 ## Events used
 
@@ -16,7 +16,7 @@ G-Man returns Gordon to Earth years after the Seven Hours War. The Alliance cont
 
 ## UWI contour
 
-`M[half_life]`; `C(E[combine]) -> ~W/P[earth] + ~V + !H`; `H[breen] <> E[combine] -> L + O <> H -> ~H`; `H[gordon] + H[alyx] <> E[vortigaunt] -> MATCH?(E[combine]) = FALSE`; `H[resistance] -> ~W/O[citadel]`; `C(E[gman]) -> ~H[gordon]`
+`M[half_life]`; `C(E[combine]) -> ~W/P[earth] + ~V + !H`; `H[breen] <> E[combine] -> L + O <> H -> ~H`; `H[gordon] + H[alyx] <> E[vortigaunt] -> MISMATCH?(E[combine].U,E[combine] <> H[gordon]) = TRUE`; `(~E[combine].U) = UNKNOWN`; `H[resistance] -> ~W/O[citadel]`; `C(E[gman]) -> ~H[gordon]`
 
 ## Contribution to the overall stress test
 

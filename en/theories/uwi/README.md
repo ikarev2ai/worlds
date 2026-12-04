@@ -4,13 +4,13 @@
 
 **Type:** Formal ontological theory
 
-**Description version:** UWI v1.25
+**Description version:** UWI v1.26
 
 **Status:** Concepts, questions, and axioms correspond to the current manifest; Hypothesis 1 is an open research assumption and is not among the canonical axioms.
 
 ## Original theory
 
-UWI describes worlds `M[i]` within `Uni` through bearers of understanding `U`, objects `O`, traces, languages `L`, simulations `S(...)`, and time `T`. Specializations of `M[i]` include natural `W`, digital `D`, and worlds created by bearers in their own understanding. Each bearer `H`, `A`, or `E` has local and integral understanding. `Basis` bases describe the cosmic, planetary, biological, technological, or spiritual foundation of worlds, planetary contours, and subjects `H/A/E`, as well as the nature of participants and reproducible development paths of civilizations `Civ`; combinations are permitted.
+UWI describes worlds `M[i]` within `Uni` through bearers of understanding `U`, objects `O`, traces, languages `L`, simulations `S(...)`, and time `T`. Specializations of `M[i]` include natural `W`, digital `D`, and worlds created by bearers in their own understanding. Each bearer `H`, `A`, or `E` has local and integral understanding. `Basis` describes the cosmic, planetary, biological, technological, or field foundation of worlds, planetary contours, and subjects `H/A/E`, as well as the nature of participants and reproducible development paths of civilizations `Civ`; combinations are permitted.
 
 The theory investigates not only individual interactions but also the conditions for the coexistence of worlds and civilizations, bearer identity, irreversibility of events, and possible trajectories of development. Fictional worlds serve as stress tests: they refine criteria and reveal loads on the ontology, but do not provide empirical proof of claims about the natural world.
 
@@ -20,7 +20,7 @@ Current Axiom 3 states that understanding is neither transferred nor copied: `U`
 
 **The understandings of beings with different bases and from different worlds can change through interaction beyond a single basis.**
 
-The hypothesis permits `~X.U` and `~Y.U` after interaction between bearers participating in civilizations with different `Basis`. No cosmic, planetary, biological, technological, or spiritual foundation of their development is considered an absolute barrier to such change. Different bases imply neither mandatory change upon every contact nor identical results for the participants.
+The hypothesis permits `~X.U` and `~Y.U` after interaction between bearers participating in civilizations with different `Basis`. No cosmic, planetary, biological, technological, or field foundation of their development is considered an absolute barrier to such change. Different bases imply neither mandatory change upon every contact nor identical results for the participants.
 
 This is not about transferring complete or partial understanding. Each bearer retains its own local `U`, which may change through direct contact, language `L`, objects `O`, or other traces `τ`. A received message, image, or intention does not become a copy of the source's understanding.
 
@@ -43,7 +43,7 @@ The hypothesis does not assert direct access to another's `U` or make understand
 X,Y ∈ {H,A,E}; X ≠ Y
 X ∈ M[1]
 Y ∈ M[2]
-B[1],B[2] ∈ {cosmic,planet,biological,technological,spiritual}
+B[1],B[2] ∈ {cosmic,planet,biological,technological,field}
 X ∈ Civ[1]
 Y ∈ Civ[2]
 Civ[1]/Basis[B[1]]
@@ -59,10 +59,10 @@ TRANSMIT?(Y.U,X.U) = FALSE
 ## Ontology applicability check
 
 - **Sufficiency** — existing `U`, `<>`, `MAY?`, `Basis`, `Civ`, and `M[i]` allow the hypothesis to be formulated without new terms. Testing it requires descriptions in which interaction between different bases leads to local `~U`, rather than merely moving objects or changing the environment.
-- **Axiom 1** — satisfied: the contour preserves `ACCESS?(X,Y.U) = FALSE`. Each party detects match or mismatch within its own understanding; the possibility of mutual change does not open another's `U` to an external observer.
+- **Axiom 1** — satisfied: the contour preserves `ACCESS?(X,Y.U) = FALSE`. Each party detects a mismatch within its own understanding; the possibility of mutual change does not open another's `U` to an external observer.
 - **Axiom 2** — not loaded: a change of understanding through interaction is not a rollback of a world or simulation. After `~X.U@t[1]`, the experienced change remains irreversible in `W`.
 - **Axiom 3** — satisfied: both parties may change through `<>`, but `TRANSMIT?` remains `FALSE` in both directions. The hypothesis specifies the axiom-permitted change for different `Basis` and does not require a new manifest version.
-- **Translation assumptions** — change means only local `~U` after interaction, not receipt of a copy or part of another's understanding. The contour investigates `Basis` through bearers as participants in `Civ`, and environmental bases are not attributed to them automatically.
+- **Translation assumptions** — change means only local `~U` after interaction, not receipt of a copy or part of another's understanding. `Basis` also applies to individual subjects; the contour investigates bearers as participants in `Civ`, and environmental foundations are not attributed to them automatically.
 
 ## UWI key questions
 
@@ -99,7 +99,7 @@ How will human and machine civilizations develop in the natural and digital worl
 ## Open questions
 
 - Which interactions can cause `~U` between bearers with different `Basis`, and which leave understanding unchanged?
-- How should asymmetry of results be described when only one party changes after a single `<>`, or when the parties arrive at different `MATCH?`?
+- How should asymmetry of results be described when only one party changes after a single `<>`, or when one party detects a mismatch through `MISMATCH?` while the other does not?
 - What roles do language `L`, objects `O`, direct contact, and duration `dT` play in cross-basis change?
 - How should the influence of environmental, subject, and `Civ` bases on bearer change be distinguished without automatically attributing world or planetary properties to participants?
 - All previously identified ontology gaps remain part of UWI research and are maintained in the single [registry of open questions](../../ontology/questions.md), without duplicating their statuses in the theory description.

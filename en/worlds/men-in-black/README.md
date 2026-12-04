@@ -1,6 +1,6 @@
 # Men in Black (trilogy) — Hidden Coexistence and a Changed History
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Agents J and K protect Earth and aliens through treaties, cover-ups, and personal sacrifices. Neuraliser changes memory, and a trip to 1969 creates a new sequence without recoiling. `U`.
 
@@ -8,9 +8,9 @@ Agents J and K protect Earth and aliens through treaties, cover-ups, and persona
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Men in Black | Barry Sonnenfeld | [`men-in-black.md`](works/men-in-black.md) | UWI v1.25 | Galaxy in the artifact, Beetle and recruitment J |
-| Men in Black II | Barry Sonnenfeld | [`men-in-black-ii.md`](works/men-in-black-ii.md) | UWI v1.25 | Memory recovery K and Zarta Light |
-| Men in Black 3 | Barry Sonnenfeld | [`men-in-black-3.md`](works/men-in-black-3.md) | UWI v1.25 | Boris, ArkNet, Griffin and the Death of Father J |
+| Men in Black | Barry Sonnenfeld | [`men-in-black.md`](works/men-in-black.md) | UWI v1.26 | Galaxy in the artifact, Beetle and recruitment J |
+| Men in Black II | Barry Sonnenfeld | [`men-in-black-ii.md`](works/men-in-black-ii.md) | UWI v1.26 | Memory recovery K and Zarta Light |
+| Men in Black 3 | Barry Sonnenfeld | [`men-in-black-3.md`](works/men-in-black-3.md) | UWI v1.26 | Boris, ArkNet, Griffin and the Death of Father J |
 
 ## Main part
 
@@ -53,8 +53,8 @@ H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
 Civ[earth] <> Civ[galactic]
 W/O[neuralyzer] -> ~Civ[earth][knowledge]
-Civ[earth]/Basis[biological,technological,cosmic,planet]
-Civ[galactic]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]
+Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
 ```
 
 ## Ontology applicability check
@@ -80,7 +80,15 @@ Civ[galactic]/Basis[biological,technological,cosmic]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the earthly MIB network, so `planet_earth` is assigned. Humans and settled aliens justify `biological_earth` and `biological_galactic`, while neuralyzers, transport, the lunar prison, and ArcNet justify `technological_earth`; contact beyond Earth does not create `cosmic`.
+- **`Civ[galactic]`.** The galactic network unites species from different planets, so `planet` is used. Biological species justify `biological_galactic`, while ships, artifacts, and settlements justify `technological_galactic`; interstellar travel does not add `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]`
+- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
 
 ## Answers to key questions
 
@@ -96,8 +104,8 @@ Civ[galactic]/Basis[biological,technological,cosmic]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[galactic]` intersect through settlements and the MIB; neuralyzers change access to traces, while changing the past changes the network without undoing the societies' actual participation in each other.
 
-**→ Key question 7:** Humans and aliens have `Basis[biological,technological]`; concealing contact does not eliminate shared stakes, while a sustainable future requires responsible management of traces and destruction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]`; `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; a sustainable future requires responsible management of traces and destruction.
 
 ## Open questions
 
-The jumps of Boris and J, the coexistence of carrier states, the preservation of J memory and the change of the 2012 branch belong to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt). A new separate question is not required.
+The jumps of Boris and J, the coexistence of carrier states, the preservation of J memory and the change of the 2012 branch belong to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt). A new separate question is not required.

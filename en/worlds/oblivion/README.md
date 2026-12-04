@@ -1,6 +1,6 @@
 # Oblivion (2013 film) — Created copies and independence of understanding
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 An alien machine uses clones of humans and a false history of war to extract Earth's resources. Shared bodies and prepared memories do not make Jack-49 and Jack-52 a single carrier, and contact with survivors allows the clone to change his own understanding.
 
@@ -39,8 +39,8 @@ H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
 A[tet] -> ~Civ[human]
 !A[tet] -> ~Civ[human]
 (Civ[alien]) = UNKNOWN
-Civ[human]/Basis[biological,technological]
-(Civ[alien]/Basis[biological,technological,cosmic]) = UNKNOWN
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -64,7 +64,15 @@ Civ[human]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]` the assertion of `Basis[biological,technological]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[human]`.** Earth is the original environment of the surviving humans and clones, so `planet_earth` is assigned. Their biology justifies `biological_earth`, while hydrostations, drones, radio communications, and shelters justify `technological`; the ancient expedition to Titan does not create `cosmic` for the remaining humans.
+- **Possible `Civ[alien]`.** The Tet reveals neither its creators' nature, their original planet, nor a self-reproducing network. Therefore `planet`, `biological`, and `technological` for a possible civilization remain `UNKNOWN`; the capabilities of one `A` are not automatically transferred to it.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -80,7 +88,7 @@ Civ[human]/Basis[biological,technological]
 
 **→ Key question 6:** The survivors preserve `Civ[human]`, while the clones live within the Tet's controlled contour; destroying the Tet changes the infrastructure but restores neither the original society nor the dead carriers.
 
-**→ Key question 7:** Humans have `Basis[biological,technological]`, while the nature of the Tet's creators remains `UNKNOWN`; the future depends on restoring autonomy and conditions for Life, not on mass-producing identical forms.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`; the future depends on restoring autonomy and conditions for Life, not on mass-producing identical forms.
 
 ## Open questions
 

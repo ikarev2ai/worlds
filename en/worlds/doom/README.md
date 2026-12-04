@@ -1,6 +1,6 @@
 # DOOM (modern trilogy) — Operation of Hell and Independence of the Executioner
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humans and Maikras use the energy of Hell and Executioner as a means of salvation and power. The war of the worlds requires the distinction between demonic forms, carriers `U`, artificial intelligence VEGA and the ability to end the absorption circuit without new domination.
 
@@ -8,10 +8,10 @@ Humans and Maikras use the energy of Hell and Executioner as a means of salvatio
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.25 | UAC, Argent energy and VEGA |
-| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.25 | Han Maikr, Urdak and Icon of Sin |
-| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.25 | Davot and Conclusion of Urdak |
-| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.25 | Argent D'Noor, Teter and release of the Executioner |
+| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.26 | UAC, Argent energy and VEGA |
+| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.26 | Han Maikr, Urdak and Icon of Sin |
+| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.26 | Davot and Conclusion of Urdak |
+| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.26 | Argent D'Noor, Teter and release of the Executioner |
 
 The description is limited to the modern related trilogy and The Ancient Gods as a necessary sequel to Eternal. The Dark Ages is used as a prequel to DOOM (2016) Classic games, DOOM 3 and other add-ons are not included.
 
@@ -43,8 +43,8 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[argent_d_nur]/Basis[biological,technological,spiritual]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]
 ```
 
 ## Ontology applicability check
@@ -73,13 +73,13 @@ Davot and Father receive the status of creators `G` In religious and cosmologica
 
 **Natural language.**
 
-- **`Civ[earth]`.** Humans retain their biological nature, while UAC makes mass use of robotics, VEGA, Martian complexes, and portals. Permanent infrastructure beyond Earth establishes `cosmic`, and Argent-energy extraction establishes `technological`. Cultic practices of individual employees are not shown as a spiritual basis for Earth's entire network.
-- **`Civ[argent_d_nur]`.** The people of Argent D'Nur are biological, while their weapons, fortresses, Tether, and use of Elemental energy establish `technological`. The Night Sentinels' rites, appeals to the Maykrs, and the religious framing of Khan Maykr's rule are reproduced through orders and temples, adding `spiritual`. Interworld portals alone do not imply cosmic exploration.
+- **`Civ[earth]`.** Earth is the original environment of humans and the UAC, so `planet_earth` is assigned. Humans justify `biological_earth`, while robotics, VEGA, Martian complexes, and portals justify `technological_earth`; infrastructure beyond Earth does not create `cosmic`.
+- **`Civ[argent_d_nur]`.** Argent D'Nur is the people's original environment, so `planet_argent_d_nur` is used. Its biological inhabitants justify `biological_argent_d_nur`, while weapons, fortresses, the Tether, and use of Elemental energy justify `technological_argent_d_nur`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `Civ[argent_d_nur]/Basis[biological,technological,spiritual]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`
 
 ## Answers to key questions
 
@@ -95,7 +95,7 @@ Davot and Father receive the status of creators `G` In religious and cosmologica
 
 **→ Key question 6:** `Civ[earth]`, `Civ[argent_d_nur]`, and the networks of Hell are connected by energy and war; mass `!V` may destroy `Civ`, but restoring an individual form does not roll back that loss.
 
-**→ Key question 7:** Humans and ancient humanlike societies have `Basis[biological,technological]`; energy expansion without limiting `!V` leads to destruction rather than sustainable development.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

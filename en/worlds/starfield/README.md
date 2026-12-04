@@ -1,6 +1,6 @@
 # Starfield — Unity and Repeatability of Worlds
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Researchers collect artifacts and discover the transition between universes. Repetitive search enhances media, but does not make their understanding identical to alternative versions.
 
@@ -22,13 +22,14 @@ The Hunter and the Emissary show two ways to use repetitiveness: to accumulate p
 M[starfield]
 H[constellation] <> M/O[artifacts,temples] -> ~H.U + C(H)
 H[player] <> M/O[unity] -> H[starborn]@M/Uni[i] -> H[starborn]@M/Uni[j]
-H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
+H[hunter] <> H[emissary] -> MISMATCH?(H[hunter].U,H[hunter] <> H[emissary]) = TRUE
+(~H[hunter].U) = UNKNOWN
 O@M/Uni[i] -> O@M/Uni[j]
 Civ[united_colonies] <> Civ[freestar]
 (Civ[1] = Civ[2]) = UNKNOWN
-Civ[united_colonies]/Basis[biological,technological]
-Civ[freestar]/Basis[biological,technological]
-(Civ[starborn]/Basis[biological,spiritual]) = UNKNOWN
+Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]
+Civ[freestar]/Basis[planet_akila,biological_earth,technological]
+(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -54,7 +55,17 @@ Unity can be given the status `G` as the limit of understanding the origin of wo
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[united_colonies]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[freestar]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[starborn]` the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[united_colonies]`.** The United Colonies formed around New Atlantis on Jemison and therefore have `planet_jemison`. Humans justify `biological_earth`, while ships, cities, and archives justify `technological`; settlements on other worlds do not create `cosmic`.
+- **`Civ[freestar]`.** The Freestar Collective formed around Akila City and has `planet_akila`. Humans justify `biological_earth`, while ships, cities, and technical systems justify `technological`.
+- **Possible `Civ[starborn]`.** The Starborn retain human bodies and use ships, but their shared original planet, self-reproducing network, and connection to the Unity are not established. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]`
+- `Civ[freestar]/Basis[planet_akila,biological_earth,technological]`
+- `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -70,8 +81,8 @@ Unity can be given the status `G` as the limit of understanding the origin of wo
 
 **→ Key question 6:** `Civ[united_colonies]`, `Civ[freestar]`, and other settlements reproduce differences through spacecraft and archives; passage through the Unity does not prove that civilizations in different universes are identical.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`, while the possible foundation of the Starborn remains `UNKNOWN`; repeating the search in another universe does not undo the previous one's consequences.
+**→ Key question 7:** `Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]`; `Civ[freestar]/Basis[planet_akila,biological_earth,technological]`; `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`; a new cycle does not undo the previous one's consequences.
 
 ## Open questions
 
-The transition of carriers between alternate universes and the difference of the cycle from the return by `W@t` refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open questions" section.
+The transition of carriers between alternate universes and the difference of the cycle from the return by `W@t` refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section.

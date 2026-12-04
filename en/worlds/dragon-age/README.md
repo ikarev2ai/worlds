@@ -1,6 +1,6 @@
 # Dragon Age (main games) — Veils, perfumes and false descriptions of gods
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Thedas is connected with the Shadow through dreams, magic and the Veil. The religious descriptions of the Creator, the Ancient Gods, and the Elvish pantheon collide with the actions of specific bearers, and the destruction of the Veil endangers both worlds.
 
@@ -8,10 +8,10 @@ Thedas is connected with the Shadow through dreams, magic and the Veil. The reli
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.25 | Mor, Grey Guardians and Archidemon |
-| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.25 | Hawk. Kirkwall and the war of magicians with temples |
-| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.25 | Corifeius Anchor and Solas |
-| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.25 | Evanouris Hand and destruction of the veil |
+| Dragon Age: Origins | BioWare | [`origins.md`](works/origins.md) | UWI v1.26 | Mor, Grey Guardians and Archidemon |
+| Dragon Age II | BioWare | [`dragon-age-2.md`](works/dragon-age-2.md) | UWI v1.26 | Hawk. Kirkwall and the war of magicians with temples |
+| Dragon Age: Inquisition | BioWare | [`inquisition.md`](works/inquisition.md) | UWI v1.26 | Corifeius Anchor and Solas |
+| Dragon Age: The Veilguard | BioWare | [`the-veilguard.md`](works/the-veilguard.md) | UWI v1.26 | Evanouris Hand and destruction of the veil |
 
 The description is limited to four main games. Player choices are saved as possible outcomes of one world, not as a mandatory fixed history.
 
@@ -33,17 +33,18 @@ In The Veilguard, Rook and the Allies confront Elgar'nan, Gilan'Nein and Solas' 
 
 ```
 M[dragon_age]
-H[mage] <> M[fade] + E[spirit] -> C(H[mage]) + MAY?(~H[mage])
+E[mage] <> M[fade] + E[spirit] -> C(E[mage]) + MAY?(~E[mage])
 E[archdemon] -> E/V[darkspawn_swarm] -> !V + ~M
-H[templar] <> H[mage] -> ~H[mage] + !H
+H[templar] <> E[mage] -> ~E[mage] + !H
 C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas]
 C(E[solas]) -> !M/O[veil] -> MAY?(!V)
 H[rook] + companions <> E[evanuris] -> (!M[thedas]) = FALSE
 V[darkspawn] -> ~Civ[1..n]
 Civ[ferelden] <> Civ[orlais]
-Civ[ferelden]/Basis[biological,technological,spiritual]
-Civ[orlais]/Basis[biological,technological,spiritual]
-Civ[tevinter]/Basis[biological,technological,spiritual]
+E[mage]/Basis[planet,biological_thedas,field]
+Civ[ferelden]/Basis[planet,biological_thedas,technological]
+Civ[orlais]/Basis[planet,biological_thedas,technological]
+Civ[tevinter]/Basis[planet,biological_thedas,technological]
 ```
 
 ## Ontology applicability check
@@ -72,15 +73,17 @@ The Creator, Ancient Gods, and Elf Gods occupy different places in the religious
 
 **Natural language.**
 
-- **`Civ[ferelden]`.** Humans, elves, and other peoples are biological, while cities, forges, and weapons support a technological basis. The Chantry, Templar rites, and mages' regular interaction with spirits of the Fade establish `spiritual` independently of the truth of the teaching about the Maker.
-- **`Civ[orlais]`.** Orlais likewise consists of biological peoples and reproduces crafts, fortresses, and military technology. As the center of the Chantry and Templar system, it institutionally reproduces religious rites and training and therefore has `spiritual`, not merely a political ideology.
-- **`Civ[tevinter]`.** Tevinter combines a biological population with advanced magical and technical infrastructures. The Imperial Chantry, cults of the Old Gods, and mages' ritual practices address the divine and spirits, so `spiritual` applies here as well; magic apart from these practices would not be sufficient grounds.
+- **Mages.** Their original environment is the planet of Thedas's world, whose name is not established, so `planet` is used. The mages' biological nature justifies `biological_thedas`, while the necessary connection of their abilities and training to the Fade justifies `field`.
+- **`Civ[ferelden]`.** Ferelden exists on the same unnamed planet and has `planet`. Humans, elves, and other peoples justify `biological_thedas`, while cities, forges, and weapons justify `technological`; individual mages' contacts with the Fade do not transfer `field` to the entire network.
+- **`Civ[orlais]`.** Orlais has the shared planetary environment `planet`. Its peoples justify `biological_thedas`, while crafts, fortresses, and military technology justify `technological`; church institutions do not create a necessary immaterial connection.
+- **`Civ[tevinter]`.** Tevinter has `planet` as a shared original environment. Its population justifies `biological_thedas`, while magical and technical infrastructures justify `technological`; ritual magic alone does not determine `field`.
 
 **Ontology terms.**
 
-- `Civ[ferelden]/Basis[biological,technological,spiritual]`
-- `Civ[orlais]/Basis[biological,technological,spiritual]`
-- `Civ[tevinter]/Basis[biological,technological,spiritual]`
+- `E[mage]/Basis[planet,biological_thedas,field]`
+- `Civ[ferelden]/Basis[planet,biological_thedas,technological]`
+- `Civ[orlais]/Basis[planet,biological_thedas,technological]`
+- `Civ[tevinter]/Basis[planet,biological_thedas,technological]`
 
 ## Answers to key questions
 
@@ -96,7 +99,7 @@ The Creator, Ancient Gods, and Elf Gods occupy different places in the religious
 
 **→ Key question 6:** `Civ[ferelden]`, `Civ[orlais]`, `Civ[tevinter]`, and other societies persist through distinct institutions and traces; wars change boundaries, but a shared pantheon or origin does not create a single `Civ`.
 
-**→ Key question 7:** Biological peoples use `Basis[biological,technological]`, while religious teachings and contact with spirits add `Basis[spiritual]`; magical development is sustainable only when bearers and their autonomy are preserved.
+**→ Key question 7:** `E[mage]/Basis[planet,biological_thedas,field]`; `Civ[ferelden]/Basis[planet,biological_thedas,technological]`; `Civ[orlais]/Basis[planet,biological_thedas,technological]`; `Civ[tevinter]/Basis[planet,biological_thedas,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

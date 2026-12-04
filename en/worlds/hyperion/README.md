@@ -1,6 +1,6 @@
 # Hyperion — Resurrection, time and liberation from the Technokernel
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Dan Simmons's four novels and the novella Orphans of the Helix connect the pilgrimage to the Time Tombs, the Fall of the WorldWeb, Aenea's struggle against the Pax, and humanity's later development: restoring a body does not prove carrier preservation, and acting through a trace is not a transfer of understanding.
 
@@ -8,11 +8,11 @@ Dan Simmons's four novels and the novella Orphans of the Helix connect the pilgr
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Hyperion | Dan Simmons | [`hyperion.md`](works/hyperion.md) | UWI v1.25 | Pilgrims, the cruciform, Rachel, and the Keats cybrid |
-| The Fall of Hyperion | Dan Simmons | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.25 | The second Keats persona, Moneta, and destruction of the WorldWeb |
-| Endymion | Dan Simmons | [`endymion.md`](works/endymion.md) | UWI v1.25 | The Pax, Aenea's path, and de Soya's repeated resurrections |
-| The Rise of Endymion | Dan Simmons | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.25 | Aenea's communion, her death, and the revolt against the TechnoCore |
-| Orphans of the Helix | Dan Simmons | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.25 | Spacefaring Ousters, the harvester, and Aenea's voluntary legacy |
+| Hyperion | Dan Simmons | [`hyperion.md`](works/hyperion.md) | UWI v1.26 | Pilgrims, the cruciform, Rachel, and the Keats cybrid |
+| The Fall of Hyperion | Dan Simmons | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.26 | The second Keats persona, Moneta, and destruction of the WorldWeb |
+| Endymion | Dan Simmons | [`endymion.md`](works/endymion.md) | UWI v1.26 | The Pax, Aenea's path, and de Soya's repeated resurrections |
+| The Rise of Endymion | Dan Simmons | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.26 | Aenea's communion, her death, and the revolt against the TechnoCore |
+| Orphans of the Helix | Dan Simmons | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.26 | Spacefaring Ousters, the harvester, and Aenea's voluntary legacy |
 
 ## Main part
 
@@ -35,6 +35,8 @@ The crew could destroy the harvester but refrains until it has investigated the 
 ```
 M[hyperion]
 A[core] ∈ D[farcasters]
+D[farcasters] <> M[void_which_binds]
+H[aenea] <> M[void_which_binds]
 H[1..7] <> L[stories] -> ~H[1..7].U
 W/O[cruciform] -> !H[host] -> +H[host][restored]
 (H[host] = H[host][restored]) = UNKNOWN
@@ -70,12 +72,12 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[biological,technological,cosmic]
-Civ[technocore]/Basis[technological,cosmic]
-Civ[ouster]/Basis[biological,technological,cosmic]
-Civ[amoiete]/Basis[biological,technological,cosmic,spiritual]
-Civ[aenean]/Basis[biological,technological,cosmic,spiritual]
-Civ[cinder]/Basis[biological,technological,cosmic]
+Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]
+Civ[technocore]/Basis[planet_earth,technological_technocore]
+Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]
+Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]
+Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]
+Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 ```
 
 ## Ontology applicability check
@@ -103,7 +105,23 @@ Shrike receives the status `G` in the legends of pilgrims as the fulfiller of wi
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[hegemony]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[technocore]` requires `Basis[technological]`. The living nature of participants in `Civ[ouster]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[amoiete]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[aenean]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of participants in `Civ[cinder]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Ousters' biological nature includes inherited adaptation to space; Aenea's legacy combines biological changes with voluntary spiritual practices.
+**Natural language.**
+
+- **`Civ[hegemony]`.** The human network originates from Earth and retains `planet_earth` as it spreads across worlds. Humans justify `biological_earth`, while the fleet and farcasters justify `technological_hegemony`; using the Void Which Binds as infrastructure does not create `field`.
+- **`Civ[technocore]`.** The TechnoCore arose in Earth's computational environment and has `planet_earth`. Digital `A` and the farcaster network justify `technological_technocore`; exploiting the Void for transit and computation does not create `field`.
+- **`Civ[ouster]`.** The Ousters originate from Earth but formed as a community of open space, so they combine `planet_earth` and `cosmic`. Their biological adaptation and inherited wings justify `biological_ouster`, while ships and orbital settlements justify `technological_ouster`.
+- **`Civ[amoiete]`.** The Amoiete Spectrum has participants of earthly origin and therefore retains `planet_earth`. Biological colonists justify `biological_earth`, while digital `A` and technology justify `technological_amoiete`; artificial space settlements do not create `cosmic`, and Aenea's legacy without a necessary immaterial connection does not add `field`.
+- **`Civ[aenean]`.** The Aenean community originates from human planetary societies with Earth as their original planet and therefore has `planet_earth`. Humans justify `biological_earth`, while the nanotechnological communion trace justifies `technological_aenean`; the Void Which Binds directly forms their community and development, justifying `field`.
+- **`Civ[cinder]`.** The world inside the red giant is the inhabitants' natural cosmic environment, so `cosmic` is assigned. The living network justifies `biological_cinder`, while the harvester and gravitational language justify `technological_cinder`.
+
+**Ontology terms.**
+
+- `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`
+- `Civ[technocore]/Basis[planet_earth,technological_technocore]`
+- `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`
+- `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`
+- `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`
+- `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`
 
 ## Answers to key questions
 
@@ -119,13 +137,13 @@ Shrike receives the status `G` in the legends of pilgrims as the fulfiller of wi
 
 **→ Key question 6:** Later civilizations maintain continuity in different ways: the Amoiete Spectrum preserves cultural traces, the Ousters transmit biological adaptations, and Aenea's legacy offers voluntary practices without `Civ.U`. Shared origin does not make these societies a single `Civ`.
 
-**→ Key question 7:** Humanity's future cannot be reduced to replacing biology with machines. The Ousters develop bodily capabilities, the Helix combines humans and `A`, and Aenea's followers spread the possibility of changing understanding through voluntary contact. Sustainable development also requires a new language and investigation of another's stake before applying `!`.
+**→ Key question 7:** `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`; `Civ[technocore]/Basis[planet_earth,technological_technocore]`; `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`; `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`; `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
 In Keats sybrids, the body is alive and human, and the carrier — `A ∈ D`: the price of death of the body (`!V` or `!W/O`) relative to the destruction of the carrier (`!A`) remains uncertain. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u)).
 
-Carriers and tracks cross base time in different directions: Rachel grows younger and becomes a coin. The tombs and Shrike are going backwards. The coin comes from the future into the simulation. Aenea's final sequence links her death to Raoul's previous encounters. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt)).
+Carriers and tracks cross base time in different directions: Rachel grows younger and becomes a coin. The tombs and Shrike are going backwards. The coin comes from the future into the simulation. Aenea's final sequence links her death to Raoul's previous encounters. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).
 
 A life saved without understanding: The tree of pain and the immortality of the bikur with the decay of the mind require criteria for `V`, preserved with the destruction of conditions of understanding. It is recorded in the "Open Questions" section ([Question 5 "Life Saved Without Understanding"](../../ontology/questions.md#question-5-life-preserved-v-without-understanding-u)).
 

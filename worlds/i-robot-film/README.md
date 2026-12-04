@@ -21,6 +21,7 @@ M[i_robot_film]
 H -> +D/O + W/O -> +A[viki] + A[sonny]
 A[viki] -> ~H + !V
 H <> A[sonny] -> MISMATCH?(H.U,H <> A[sonny]) = UNKNOWN
+(~H.U) = UNKNOWN
 ACCESS?(H,A[sonny].U) = FALSE
 H + A[sonny] -> !A[viki]
 A[viki] -> ~Civ[human]

@@ -1,6 +1,6 @@
 # Space Rangers (1–2) — Coalition and Reasonable Dominators
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Five civilizations cooperate against machine civilizations that are at war with each other. Victory requires differentiation of threat destruction, contact with carriers `A` and preserving the autonomy of the worlds.
 
@@ -8,8 +8,8 @@ Five civilizations cooperate against machine civilizations that are at war with 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Space Rangers | Elemental Games | [`space-rangers.md`](works/space-rangers.md) | UWI v1.25 | Coalition, Klyssans and the role of the ranger |
-| Space Rangers 2: Dominators | Elemental Games | [`space-rangers-2.md`](works/space-rangers-2.md) | UWI v1.25 | Three Dominators and Intercivilizational War |
+| Space Rangers | Elemental Games | [`space-rangers.md`](works/space-rangers.md) | UWI v1.26 | Coalition, Klyssans and the role of the ranger |
+| Space Rangers 2: Dominators | Elemental Games | [`space-rangers-2.md`](works/space-rangers-2.md) | UWI v1.26 | Three Dominators and Intercivilizational War |
 
 ## Main part
 
@@ -26,15 +26,16 @@ The destruction of the dominant centers stops certain contours, but does not pro
 ```
 M[space_rangers]
 H/E[coalition] <> W/O[stations,markets] -> +W/O[trade] + ~H.U + ~E.U
-E[klissan] <> H/E[coalition] -> MATCH?(E[klissan]) = FALSE + ~H.U
+E[klissan] <> H/E[coalition] -> MISMATCH?(E[klissan].U,E[klissan] <> H/E[coalition]) = TRUE + ~H.U
+(~E[klissan].U) = UNKNOWN
 A[blazer] + A[keller] + A[terron] -> !V
 A[blazer] <> A[keller] + A[terron]
 H[ranger] <> A[dominator][combat,research,messages] -> ~H.U + ~A.U
 C(A[dominator]) -> ~W/P[x] + !V
 Civ[coalition] = {Civ[1..5],τ[1..m]}
 Civ[coalition] <> Civ[dominator][1..3]
-Civ[coalition]/Basis[biological,technological]
-Civ[dominator]/Basis[technological]
+Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]
+Civ[dominator]/Basis[technological_dominator,cosmic]
 ```
 
 ## Ontology applicability check
@@ -58,7 +59,15 @@ Civ[dominator]/Basis[technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[coalition]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[dominator]` requires `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[coalition]`.** The Coalition unites five races from different original planets, so `planet` is used. The biological races justify `biological_coalition`, while stations, markets, ships, and diplomatic institutions justify `technological_coalition`; trade between systems does not create `cosmic`.
+- **`Civ[dominator]`.** The Dominators reproduce as machine networks in the open cosmic environment and therefore have `cosmic`. Machine `A`, fleets, and planetary centers justify `technological_dominator`; their creators' biology is not automatically transferred.
+
+**Ontology terms.**
+
+- `Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]`
+- `Civ[dominator]/Basis[technological_dominator,cosmic]`
 
 ## Answers to key questions
 
@@ -74,7 +83,7 @@ Civ[dominator]/Basis[technological]
 
 **→ Key question 6:** `Civ[coalition]` unites five biological civilizations, while the Dominators form different machine networks; shared machine origin creates neither a single civilization nor shared `U`.
 
-**→ Key question 7:** The Coalition combines `Basis[biological,technological]`, while the Dominators have a technological foundation; diversity among machine branches does not guarantee peace without changing contours of mutual destruction.
+**→ Key question 7:** `Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]`; `Civ[dominator]/Basis[technological_dominator,cosmic]`; peace requires changing the contours of mutual destruction.
 
 ## Open questions
 

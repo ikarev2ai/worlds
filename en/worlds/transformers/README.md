@@ -1,6 +1,6 @@
 # Transformers (first three films) — Autonomous media and the war for resources
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Autobots and Decepticons bring Cybertron’s war to Earth, and humans become allies and targets. Allspark, Matrix, and Body Reconstruction provide no external proof of creation or identity. `U`.
 
@@ -8,9 +8,9 @@ Autobots and Decepticons bring Cybertron’s war to Earth, and humans become all
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Transformers | Michael Bay | [`transformers.md`](works/transformers.md) | UWI v1.25 | Contact with Autobots, Allspark and Megatron Destruction |
-| Transformers: Revenge of the Fallen | Michael Bay | [`revenge-of-the-fallen.md`](works/revenge-of-the-fallen.md) | UWI v1.25 | Resurrection of Optimus, Matrix and Fallen |
-| Transformers: Dark of the Moon | Michael Bay | [`dark-of-the-moon.md`](works/dark-of-the-moon.md) | UWI v1.25 | Space Bridge, Sentinel's betrayal and the death of Cybertron |
+| Transformers | Michael Bay | [`transformers.md`](works/transformers.md) | UWI v1.26 | Contact with Autobots, Allspark and Megatron Destruction |
+| Transformers: Revenge of the Fallen | Michael Bay | [`revenge-of-the-fallen.md`](works/revenge-of-the-fallen.md) | UWI v1.26 | Resurrection of Optimus, Matrix and Fallen |
+| Transformers: Dark of the Moon | Michael Bay | [`dark-of-the-moon.md`](works/dark-of-the-moon.md) | UWI v1.26 | Space Bridge, Sentinel's betrayal and the death of Cybertron |
 
 ## Main part
 
@@ -50,8 +50,8 @@ E[optimus] -> !E[megatron] + !E[sentinel]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[cybertron] = {E[autobot][1..n],E[decepticon][1..m],τ[1..k]}
 C(E[megatron]) -> MAY?(!Civ[earth])
-Civ[cybertron]/Basis[technological]
-Civ[earth]/Basis[biological,technological]
+Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 ```
 
 ## Ontology applicability check
@@ -77,7 +77,15 @@ Allspark serves as the source of forms and ultimate myth of cybertrons, but in e
 
 ## Foundations of development (`Basis`)
 
-- The digital or machine nature of participants in `Civ[cybertron]` requires `Basis[technological]`. The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[cybertron]`.** Cybertron is the Cybertronians' original planet, so `planet_cybertron` is assigned. Mechanical bearers, bodies, ships, and technical infrastructure justify `technological_cybertron`; interstellar war and the space bridge do not create `cosmic`.
+- **`Civ[earth]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while transport, weapons, communications, and lunar research justify `technological_earth`; research on the Moon does not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
 
 ## Answers to key questions
 
@@ -93,7 +101,7 @@ Allspark serves as the source of forms and ultimate myth of cybertrons, but in e
 
 **→ Key question 6:** `Civ[cybertron]` is divided into factions, while `Civ[earth]` becomes a resource for restoring it; the AllSpark creates conditions for new carriers without shared `U`, while survivors maintain the network after their planet's destruction.
 
-**→ Key question 7:** Humans have `Basis[biological,technological]`, while Cybertronians have a technological foundation; restoring one civilization by destroying another is not sustainable development.
+**→ Key question 7:** `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; saving one civilization at another's expense is not sustainable development.
 
 ## Open questions
 

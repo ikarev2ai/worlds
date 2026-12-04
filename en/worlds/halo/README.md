@@ -1,6 +1,6 @@
 # Halo (main games) — Ancient weapons, synthetic carriers and legacy of destruction
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humans, the Covenant, the Flood, and created minds fight for the legacy of the Forerunners. Halo rings are capable of destroying intelligent life in the galaxy, and Cortana and the Weapon show that a common digital prototype does not create a common understanding.
 
@@ -8,13 +8,13 @@ Humans, the Covenant, the Flood, and created minds fight for the legacy of the F
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.25 | First ring, Flood and 343 Guilty Spark |
-| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.25 | Arbitrator, Tomb and disintegration of the Covenant |
-| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.25 | Ark and Ring Launch Stop |
-| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.25 | Noble Team victim and Cortana delivery |
-| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.25 | Didact, Composer and loss of Cortana |
-| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.25 | Created, Guardians and forced peace |
-| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.25 | Expelled, Weapons and Zeta Halo |
+| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.26 | First ring, Flood and 343 Guilty Spark |
+| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.26 | Arbitrator, Tomb and disintegration of the Covenant |
+| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.26 | Ark and Ring Launch Stop |
+| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.26 | Noble Team victim and Cortana delivery |
+| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.26 | Didact, Composer and loss of Cortana |
+| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.26 | Created, Guardians and forced peace |
+| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.26 | Expelled, Weapons and Zeta Halo |
 
 The description is limited to the campaigns of the seven main games. Novels, series and offshoots are not used as sources.
 
@@ -48,10 +48,10 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
-Civ[unsc]/Basis[biological,technological,cosmic]
-Civ[covenant]/Basis[biological,technological,cosmic,spiritual]
-Civ[forerunner]/Basis[biological,technological,cosmic,planet]
-Civ[flood]/Basis[biological,cosmic]
+Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]
+Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]
+Civ[flood]/Basis[biological_flood]
 ```
 
 ## Ontology applicability check
@@ -79,7 +79,19 @@ The Covenant describes the Forerunner as gods, and the rings — as a means of e
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[unsc]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[covenant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[forerunner]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[flood]` has biological participants and therefore necessarily contains `Basis[biological]`.
+**Natural language.**
+
+- **`Civ[unsc]`.** Earth is the original planet of humans and the UNSC, so `planet_earth` is assigned. Humans and Spartans justify `biological_earth`, while ships, AI, and military infrastructure justify `technological_earth`; colonies do not add `cosmic`.
+- **`Civ[covenant]`.** The multispecies alliance has several original planets, so `planet` is used. Its biological species justify `biological_covenant`, while the fleet and Forerunner technology justify `technological_covenant`; the Great Journey does not create a necessary `field`.
+- **`Civ[forerunner]`.** The Forerunners have a planetary origin without needing to specify the planet, so `planet` is used. Their biology justifies `biological_forerunner`, while monitors, ships, the Rings, and the Ark justify `technological_forerunner`; managing ecosystems adds no separate foundation.
+- **`Civ[flood]`.** The Flood is a biological network and therefore has `biological_flood`. Its original natural environment is not established in the description, and spreading through infected alien ships creates neither `cosmic` nor its own `technological`.
+
+**Ontology terms.**
+
+- `Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]`
+- `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`
+- `Civ[flood]/Basis[biological_flood]`
 
 ## Answers to key questions
 
@@ -95,7 +107,7 @@ The Covenant describes the Forerunner as gods, and the rings — as a means of e
 
 **→ Key question 6:** `Civ[unsc]`, `Civ[covenant]`, and `Civ[forerunner]` persist through different institutions and artifacts; the Covenant's schism changes the network's boundaries, while the rings can destroy civilizations without rolling back their histories.
 
-**→ Key question 7:** Humans and other biological races have `Basis[biological,technological]`, while the Flood has a biological foundation; technological and religious expansion does not guarantee sustainability amid mass `!V`.
+**→ Key question 7:** `Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]`; `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`; `Civ[flood]/Basis[biological_flood]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

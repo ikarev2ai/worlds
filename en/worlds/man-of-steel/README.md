@@ -1,6 +1,6 @@
 # Man of Steel (2013) — The legacy of Krypton and the choice of Earth
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Kal-El preserves the biological and digital traces of the deceased Krypton, but chooses to protect terrestrial carriers. Jor-El's interactive model does not prove the transfer of it `U`.
 
@@ -41,8 +41,8 @@ E[clark] -> !E[zod]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[krypton] -> !Civ[krypton]
 E[zod] -> MAY?(!Civ[earth])
-Civ[krypton]/Basis[biological,technological,cosmic,planet]
-Civ[earth]/Basis[biological,technological]
+Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 ```
 
 ## Ontology applicability check
@@ -67,7 +67,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[krypton]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[krypton]`.** Krypton is the original planet of the Kryptonian network, so `planet_krypton` is assigned. Kryptonians justify `biological_krypton`, while the Codex, artificial reproduction, ships, and digital agents justify `technological_krypton`; exploring worlds and the World Engine do not add `cosmic`.
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while aviation, communications, and military technology justify `technological_earth`; capturing Kryptonian devices does not create a new foundation.
+
+**Ontology terms.**
+
+- `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
 
 ## Answers to key questions
 
@@ -83,7 +91,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[krypton]` disappears with the planet, leaving the Codex and traces, while Zod's plan requires destroying `Civ[earth]` for a new network; this is new continuity, not restoration of former carriers.
 
-**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; controlled origin and terraforming do not justify destroying an existing world.
+**→ Key question 7:** `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; terraforming does not justify destroying an existing world.
 
 ## Open questions
 

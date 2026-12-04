@@ -1,6 +1,6 @@
 # The Matrix — sensory insulator
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humans live in capsules, and their perception is closed to a global simulation controlled by machines.
 
@@ -8,8 +8,8 @@ Humans live in capsules, and their perception is closed to a global simulation c
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Matrix | Lana and Lilly Wachowski | [`the-matrix.md`](works/the-matrix.md) | UWI v1.25 | Awakening and sensory circuit |
-| The Matrix Reloaded | Lana and Lilly Wachowski | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.25 | Architect and Simulation Management |
+| The Matrix | Lana and Lilly Wachowski | [`the-matrix.md`](works/the-matrix.md) | UWI v1.26 | Awakening and sensory circuit |
+| The Matrix Reloaded | Lana and Lilly Wachowski | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.26 | Architect and Simulation Management |
 
 ## Main part
 
@@ -28,9 +28,9 @@ E[smith] ∈ S(W)
 H[neo] ∈ W
 Civ[zion] <> Civ[machine]
 S(W)[matrix] -> ~Civ[matrix]
-Civ[zion]/Basis[biological,technological]
-Civ[machine]/Basis[technological]
-Civ[matrix]/Basis[biological,technological]
+Civ[zion]/Basis[planet_earth,biological_earth,technological]
+Civ[machine]/Basis[planet_earth,technological]
+Civ[matrix]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -54,7 +54,17 @@ Civ[matrix]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[zion]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[machine]` requires `Basis[technological]`. The living nature of participants in `Civ[matrix]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[zion]`.** Zion and the free humans originate from Earth and have `planet_earth`. Humans justify `biological_earth`, while ships, pods, weapons, and digital connections justify `technological`.
+- **`Civ[machine]`.** The machine network arose on Earth and has `planet_earth`. Digital agents and the infrastructure of the pods and Matrix justify `technological`; using human bodies does not add `biological_earth`.
+- **`Civ[matrix]`.** The simulated society reproduces the earthly environment and is supported by earthly infrastructure, so it has `planet_earth`. Biological humans justify `biological_earth`, while digital bearers and objects justify `technological`; the prophecy of the One does not create `field`.
+
+**Ontology terms.**
+
+- `Civ[zion]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[machine]/Basis[planet_earth,technological]`
+- `Civ[matrix]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -70,7 +80,7 @@ Civ[matrix]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[zion]`, `Civ[machine]`, and `Civ[matrix]` distinguish the free city, machine network, and simulated society; restarting the Matrix changes the network without rolling back carriers' accumulated experience.
 
-**→ Key question 7:** Humans and simulated humans have `Basis[biological,technological]`, while machines have a technological foundation; Neo's agreement opens coexistence without merging `U` and without necessarily destroying either network.
+**→ Key question 7:** `Civ[zion]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; `Civ[matrix]/Basis[planet_earth,biological_earth,technological]`; Neo's agreement opens coexistence without merging `U` and without requiring the destruction of either network.
 
 ## Open questions
 

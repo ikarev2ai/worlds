@@ -1,6 +1,6 @@
 # The Hitchhiker's Guide to the Galaxy (2005 film) — Earth Destruction and Incomplete Response
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The Vogons destroy the Earth for the sake of the track, and the surviving Arthur discovers that the planet was a computational contour for the question. The answer "42" and the new Earth do not restore the lost `U`.
 
@@ -40,9 +40,9 @@ TRANSMIT?(H[arthur].U,H[human][new].U) = FALSE
 REVERSIBLE?(W/P[earth][new]@t[1],W/P[earth][original]@t[0]) = FALSE
 !W/P[earth] -> !Civ[earth]
 O[guide] -> ~Civ[earth][survivors]
-Civ[earth]/Basis[biological,technological]
-Civ[vogon]/Basis[biological,technological]
-Civ[galactic]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]
+Civ[galactic]/Basis[planet,biological_galactic,technological]
 ```
 
 ## Ontology applicability check
@@ -67,7 +67,17 @@ Deep Thought and the creators of the planets are not `G`They answer questions an
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[vogon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and earthly Life, so `planet_earth` is assigned. Biological participants justify `biological_earth`, while cities, transport, and Deep Thought's program justify `technological`; Arthur's rescue on an alien ship does not create `cosmic`.
+- **`Civ[vogon]`.** Vogsphere is the Vogons' original planet, so `planet_vogsphere` is assigned. Vogons justify `biological_vogsphere`, while bureaucratic institutions, ships, and construction justify `technological`; interstellar work does not create `cosmic`.
+- **`Civ[galactic]`.** The galactic network unites species from different planets, so `planet` is used. Biological species justify `biological_galactic`, while `A`, ships, and Magrathean industry justify `technological`; building planets and the answer “42” create no additional foundations.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`
+- `Civ[galactic]/Basis[planet,biological_galactic,technological]`
 
 ## Answers to key questions
 
@@ -83,7 +93,7 @@ Deep Thought and the creators of the planets are not `G`They answer questions an
 
 **→ Key question 6:** `Civ[earth]` disappears for a galactic bypass, while galactic institutions continue; the Guide and new Earth preserve traces and conditions without identity with the original civilization.
 
-**→ Key question 7:** Biological peoples have `Basis[biological,technological]`; technically restoring a planet guarantees neither restoration of carriers nor sustainable coexistence.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`; `Civ[galactic]/Basis[planet,biological_galactic,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

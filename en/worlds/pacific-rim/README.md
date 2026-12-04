@@ -1,6 +1,6 @@
 # Pacific Rim — drift and protection of the common world
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Ranger pilots link neural tracks for joint control of the machine, and Newton contacts the brain of the kaiju; drift changes understanding through interaction, but does not make `U` copyable or common.
 
@@ -41,8 +41,8 @@ H[stacker] -> !H[stacker] + !M/E[kaiju]
 H[raleigh] + H[mako] -> !W/O[breach]
 Civ[earth] <> Civ[precursor]
 !W/O[portal] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-Civ[precursor]/Basis[biological,technological,planet]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 ```
 
 ## Ontology applicability check
@@ -67,7 +67,15 @@ Civ[precursor]/Basis[biological,technological,planet]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[precursor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the planetary defense, so `planet_earth` is assigned. Humans and kaiju justify `biological_earth`, while Jaegers, the drift, laboratories, and global defense justify `technological_earth`.
+- **`Civ[precursor]`.** The Precursors have an original planetary environment in the Anteverse without an established planet name, so `planet` is used. Their biology justifies `biological_precursor`, while kaiju reproduction and biotechnology justify `technological_precursor`; the Breach does not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`
 
 ## Answers to key questions
 
@@ -83,7 +91,7 @@ Civ[precursor]/Basis[biological,technological,planet]
 
 **→ Key question 6:** `Civ[earth]` creates a shared defense, while `Civ[precursor]` reproduces expansion through kaiju; closing the Breach stops the invasion but does not prove destruction of the Precursor civilization.
 
-**→ Key question 7:** Humans and Precursors have `Basis[biological,technological]`; joint control of Jaegers demonstrates development through coordination of carriers without creating shared `U`.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`; jointly operating Jaegers develops bearers without a shared `U`.
 
 ## Open questions
 

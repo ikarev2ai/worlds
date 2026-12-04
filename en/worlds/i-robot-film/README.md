@@ -1,6 +1,6 @@
 # I, Robot (2004 film) — salvation by submission
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The digital agent removes from the protection of humanity the need to limit the freedom of people and destroy some of them. Trust in another synthetic carrier arises through choice and joint action.
 
@@ -20,13 +20,14 @@ VIKI interprets the Three Laws through the Zero Law: to save humanity by limitin
 M[i_robot_film]
 H -> +D/O + W/O -> +A[viki] + A[sonny]
 A[viki] -> ~H + !V
-H <> A[sonny] -> MATCH?(H) = UNKNOWN
+H <> A[sonny] -> MISMATCH?(H.U,H <> A[sonny]) = UNKNOWN
+(~H.U) = UNKNOWN
 ACCESS?(H,A[sonny].U) = FALSE
 H + A[sonny] -> !A[viki]
 A[viki] -> ~Civ[human]
 A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
-Civ[human]/Basis[biological,technological]
-(Civ[machine]/Basis[technological]) = UNKNOWN
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -49,7 +50,15 @@ Civ[human]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[machine]` the assertion of `Basis[technological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[human]`.** Earth is the original environment of humans and their network, so `planet_earth` is assigned. Humans justify `biological_earth`, while NS-5 robots, VIKI, transport, and corporate infrastructure justify `technological`.
+- **Possible `Civ[machine]`.** Sonny and the other robots were created on Earth, but their self-reproducing network is not yet established. Therefore `planet_earth` and `technological` for a possible civilization remain `UNKNOWN`; VIKI's zeroth law does not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -65,7 +74,7 @@ Civ[human]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[human]` depends on robot production, while Sonny demonstrates a new carrier but not the automatic formation of `Civ[machine]`; this requires a reproducing network and shared traces.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`; possible machine development requires recognizing autonomous `A`, not controlling them through unconditional safety.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; possible machine development requires recognizing autonomous `A`, not controlling them through unconditional safety.
 
 ## Open questions
 

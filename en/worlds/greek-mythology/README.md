@@ -1,6 +1,6 @@
 # Greek Myths and Legends — Interaction between humans and many gods
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 People, heroes, titans and Olympians connect through signs, prophecies, artifacts and metamorphoses. Divine power does not reveal the understanding of the other side and does not make the consequences of actions reversible.
 
@@ -39,11 +39,12 @@ G -> ~H[daphne] + ~H[arachne] -> +M/V
 (H[daphne].U) = UNKNOWN
 (H[arachne].U) = UNKNOWN
 H[orpheus] <> G[hades] + G[persephone] -> MAY?(H[eurydice]@M -> H[eurydice]@W)
-MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
+MISMATCH?(H[orpheus].U,H[orpheus] <> G[hades]) = TRUE -> !H[eurydice]
+(~H[orpheus].U) = UNKNOWN
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
-Civ[human]/Basis[biological,technological]
-Civ[hellenic]/Basis[biological,technological,spiritual]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -69,7 +70,15 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[hellenic]` has biological participants and therefore necessarily contains `Basis[biological]`. Reproducible cults, myths, and rites add `Basis[spiritual]`, but require neither shared faith nor proof of a soul or access to `G.U`.
+**Natural language.**
+
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Biological reproduction justifies `biological_earth`, while the knowledge, crafts, weapons, and construction received from Prometheus justify `technological`.
+- **`Civ[hellenic]`.** City-states exist on Earth and have `planet_earth`. Humans justify `biological_earth`, while crafts, construction, and written traces justify `technological`; temples, mysteries, and oracles do not establish a necessary `field`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -85,7 +94,7 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 **→ Key question 6:** City-states and cults form intersecting `Civ[hellenic]`; myths transmit norms between generations, while divine participation does not create a single civilization with humans.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`, while reproducible myths, cults, and rites add `Basis[spiritual]`; this development requires neither shared faith nor access to `G.U`.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

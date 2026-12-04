@@ -1,6 +1,6 @@
 # The Watch series — The Treaty of Light and Darkness without Common Understanding
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The Light and Dark Others limit mutual destruction to the Treaty, the Night and Day Watch and the Inquisition, but use people and each other in covert operations. Predictions, magic and Twilight do not provide an objective measure of someone else's understanding.
 
@@ -8,12 +8,12 @@ The Light and Dark Others limit mutual destruction to the Treaty, the Night and 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Night Watch | Sergey Lukyanenko | [`night-watch.md`](works/night-watch.md) | UWI v1.25 | Contract, Anton, Svetlana and Yegor |
-| Day Watch | Sergey Lukyanenko, Vladimir Vasiliev | [`day-watch.md`](works/day-watch.md) | UWI v1.25 | Alice, Mirror and Mel Destiny |
-| Twilight Watch | Sergey Lukyanenko | [`twilight-watch.md`](works/twilight-watch.md) | UWI v1.25 | Fuaran and the transformation of man into the Other |
-| Last Watch | Sergey Lukyanenko | [`last-watch.md`](works/last-watch.md) | UWI v1.25 | Merlin and the Protection of Humanity |
-| New Watch | Sergey Lukyanenko | [`new-watch.md`](works/new-watch.md) | UWI v1.25 | Prophet Kesh and Tiger |
-| Sixth Watch | Sergey Lukyanenko | [`sixth-watch.md`](works/sixth-watch.md) | UWI v1.25 | Double and Alliance against General Annihilation |
+| Night Watch | Sergey Lukyanenko | [`night-watch.md`](works/night-watch.md) | UWI v1.26 | Contract, Anton, Svetlana and Yegor |
+| Day Watch | Sergey Lukyanenko, Vladimir Vasiliev | [`day-watch.md`](works/day-watch.md) | UWI v1.26 | Alice, Mirror and Mel Destiny |
+| Twilight Watch | Sergey Lukyanenko | [`twilight-watch.md`](works/twilight-watch.md) | UWI v1.26 | Fuaran and the transformation of man into the Other |
+| Last Watch | Sergey Lukyanenko | [`last-watch.md`](works/last-watch.md) | UWI v1.26 | Merlin and the Protection of Humanity |
+| New Watch | Sergey Lukyanenko | [`new-watch.md`](works/new-watch.md) | UWI v1.26 | Prophet Kesh and Tiger |
+| Sixth Watch | Sergey Lukyanenko | [`sixth-watch.md`](works/sixth-watch.md) | UWI v1.26 | Double and Alliance against General Annihilation |
 
 The description is limited to six completed novels of the main cycle. The unfinished Eternal Watch, short stories, works by other authors, and cinematic adaptations are not used.
 
@@ -50,8 +50,8 @@ G[dual] -> ~H[other] + MAY?(!H) + MAY?(!V)
 H[light] + H[dark] + H[inquisition] <> G[dual]
 Civ[human] <> Civ[other]
 W/O[treaty] -> MAY?(Civ[human] <> Civ[other])
-Civ[human]/Basis[biological,technological]
-Civ[other]/Basis[biological,technological,spiritual]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[other]/Basis[planet_earth,biological_earth,technological,field]
 ```
 
 ## Ontology applicability check
@@ -79,7 +79,15 @@ Light and Darkness are the ultimate bases in the descriptions of the Others, but
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[other]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[human]`.** Ordinary humanity exists on Earth and has `planet_earth`. Humans justify `biological_earth`, while cities, weapons, records, and technology justify `technological`; ideas of Light and Darkness do not create a separate foundation.
+- **`Civ[other]`.** The Others arise among earthly humans and have `planet_earth`. Their biological nature justifies `biological_earth`, while the Watches, technology, and institutions justify `technological`; initiation, abilities, and development necessarily depend on the Twilight, justifying `field`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`
 
 ## Answers to key questions
 
@@ -95,8 +103,8 @@ Light and Darkness are the ultimate bases in the descriptions of the Others, but
 
 **→ Key question 6:** `Civ[human]` and `Civ[other]` overlap territorially and reproduce their boundaries through the Watches and treaties; the Twilight is not a civilization, and shared institutions do not create a shared `U`.
 
-**→ Key question 7:** humans and Others have biological and technological bases, while training and self-control add a spiritual one; the future depends on limiting intervention, not merely on magical power.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`; the future depends on limiting intervention, not on self-control alone.
 
 ## Open questions
 
-Prophets receive information about the future by staying in the current tact and not creating a proven time loop. An example of Kesha and later predictions is attached to [Question 8 "Foreshadowing without a time loop"](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-wt) of the "Open questions" section; No new question is required.
+Prophets receive information about the future by staying in the current tact and not creating a proven time loop. An example of Kesha and later predictions is attached to [Question 8 "Foreshadowing without a time loop"](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-uniwt) of the "Open questions" section; No new question is required.

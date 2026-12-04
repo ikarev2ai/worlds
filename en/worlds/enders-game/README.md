@@ -1,6 +1,6 @@
 # Ender's Game and sequels — contact after xenocide
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The commander destroys an alien civilization, mistaking reality for a simulation. The following books look for ways to understand and preserve other forms of life, digital media, and the very possibility of contact.
 
@@ -8,10 +8,10 @@ The commander destroys an alien civilization, mistaking reality for a simulation
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Ender's Game | Orson Scott Card | [`enders-game.md`](works/enders-game.md) | UWI v1.25 | Hidden Simulation Rate and Xenocide |
-| Speaker for the Dead | Orson Scott Card | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.25 | Stories, Pekeninos and Jane |
-| Xenocide | Orson Scott Card | [`xenocide.md`](works/xenocide.md) | UWI v1.25 | Descolate and the conflict of life forms |
-| Children of the Mind | Orson Scott Card | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.25 | `aiua`, Outside and media forms |
+| Ender's Game | Orson Scott Card | [`enders-game.md`](works/enders-game.md) | UWI v1.26 | Hidden Simulation Rate and Xenocide |
+| Speaker for the Dead | Orson Scott Card | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.26 | Stories, Pekeninos and Jane |
+| Xenocide | Orson Scott Card | [`xenocide.md`](works/xenocide.md) | UWI v1.26 | Descolate and the conflict of life forms |
+| Children of the Mind | Orson Scott Card | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.26 | `aiua`, Outside and media forms |
 
 ## Main part
 
@@ -34,9 +34,9 @@ V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[formic]/Basis[biological,technological,cosmic]
-Civ[pequenino]/Basis[biological,technological,spiritual]
+Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[formic]/Basis[planet,biological_formic,technological_formic]
+Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]
 ```
 
 ## Ontology applicability check
@@ -64,15 +64,15 @@ Civ[pequenino]/Basis[biological,technological,spiritual]
 
 **Natural language.**
 
-- **`Civ[human]`.** Humans remain biological bearers, while battle schools, ansibles, ships, and Jane's computing networks establish `technological`. Interstellar colonization and fleet command make `cosmic` a reproducible path for humanity.
-- **`Civ[formic]`.** Formics are a biological network of collective bearers with queens, technical constructions, and a space fleet. Hence `biological`, `technological`, `cosmic`; philotic connection alone is not a spiritual teaching.
-- **`Civ[pequenino]`.** Pequeninos pass through biological stages of Life and use tools and buildings. Their rites of transition to arboreal form, veneration of fathers, and special ceremonies involving human participants reproduce a sacred relation to death and continuation, establishing `spiritual`. Remaining on Lusitania does not automatically give them `cosmic`.
+- **`Civ[human]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while battle schools, ansibles, ships, and Jane's computing networks justify `technological_earth`; colonization does not create `cosmic`.
+- **`Civ[formic]`.** Formics have a planetary origin without needing to specify the planet, so `planet` is used. Queens and biological forms justify `biological_formic`, while technical constructions and the fleet justify `technological_formic`.
+- **`Civ[pequenino]`.** Pequeninos originally live on Lusitania and have `planet_lusitania`. Their biological stages justify `biological_pequenino`, while tools and buildings justify `technological_pequenino`; rites of transition to arboreal form describe biological reproduction, not `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[formic]/Basis[biological,technological,cosmic]`
-- `Civ[pequenino]/Basis[biological,technological,spiritual]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[formic]/Basis[planet,biological_formic,technological_formic]`
+- `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`
 
 ## Answers to key questions
 
@@ -88,7 +88,7 @@ Civ[pequenino]/Basis[biological,technological,spiritual]
 
 **→ Key question 6:** `Civ[human]`, `Civ[formic]`, and `Civ[pequenino]` have different means of continuity; the preserved queen and Ender's accounts make it possible to restore conditions for the formics without bringing back destroyed `U`.
 
-**→ Key question 7:** Species' biological and technological development may be complemented by the pequeninos' spiritual practices; a sustainable future is built through contact and storytelling, not xenocide.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[formic]/Basis[planet,biological_formic,technological_formic]`; `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

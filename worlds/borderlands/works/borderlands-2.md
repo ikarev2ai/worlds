@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[borderlands]`; `C(H[jack]) -> ~H[angel] + !H[roland]`; `H[angel] <> H[vault_hunter] -> MISMATCH?(H[angel].U,H[angel] <> H[vault_hunter]) = TRUE -> ~H.U`; `W/O[vault] -> +E[warrior] -> MAY?(!V)`
+`M[borderlands]`; `C(H[jack]) -> ~H[angel] + !H[roland]`; `H[angel] <> H[vault_hunter] -> MISMATCH?(H[angel].U,H[angel] <> H[vault_hunter]) = TRUE -> ~H.U`; `(~H[angel].U) = TRUE`; `W/O[vault] -> +E[warrior] -> MAY?(!V)`
 
 ## Вклад в общий стресс-тест
 

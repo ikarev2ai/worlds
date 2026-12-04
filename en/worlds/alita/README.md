@@ -1,6 +1,6 @@
 # Alita: Battle Angel — Human Carrier in Cybernetic Body
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Alita retains the human brain and local understanding as the body changes. The restoration of the past through traces and struggle does not make it a copy of the former man, nor does it make the body a measure of the value of the bearer.
 
@@ -30,8 +30,8 @@ C(H[nova]) -> (D/O + W/O[zalem]) <> H -> ~H
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[zalem] <> Civ[iron_city]
 H[corporation] -> ~Civ[iron_city]
-Civ[zalem]/Basis[biological,technological]
-Civ[iron_city]/Basis[biological,technological]
+Civ[zalem]/Basis[planet_earth,biological_earth,technological]
+Civ[iron_city]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -57,13 +57,13 @@ Civ[iron_city]/Basis[biological,technological]
 
 **Natural language.**
 
-- **`Civ[zalem]`.** Zalem's inhabitants remain human, while Nova's rule relies on the floating city, technical implants, and the connection with Iron City. This combines participants' biological nature with technological reproduction of the environment; the cosmic past of the war does not prove continued independent exploration of space.
-- **`Civ[iron_city]`.** Humans and cyborgs live through biological brains and organs, while hunter-warriors, Ido's clinic, motorball, and body production rely on machines. The city therefore combines `biological` and `technological`; replacing body parts does not cancel the biological nature of Alita and other humans.
+- **`Civ[zalem]`.** Earth is the inhabitants' original environment, justifying `planet_earth`. Humans retain `biological_earth`, while the floating city, implants, and Nova's control justify `technological`; the war's cosmic past does not create a separate foundation.
+- **`Civ[iron_city]`.** The city arose and exists on Earth and therefore has `planet_earth`. Residents' biological brains and organs justify `biological_earth`, while Ido's clinic, motorball, and body production justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[zalem]/Basis[biological,technological]`
-- `Civ[iron_city]/Basis[biological,technological]`
+- `Civ[zalem]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[iron_city]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -79,7 +79,7 @@ Civ[iron_city]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[zalem]` and `Civ[iron_city]` demonstrate nested and interdependent urban networks; changing carriers and losing memory break continuity without necessarily eliminating every object.
 
-**→ Key question 7:** Combining `Basis[biological,technological]` makes it possible to rebuild bodies and society, but does not guarantee equality or sustainability: these depend on resource distribution and refraining from destroying carriers.
+**→ Key question 7:** `Civ[zalem]/Basis[planet_earth,biological_earth,technological]`; `Civ[iron_city]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

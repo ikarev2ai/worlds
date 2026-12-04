@@ -1,6 +1,6 @@
 # The Quantum Thief — Gogols, memory and independence of copies
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Posthumans create multiple digital versions of themselves and manage memory through technical protocols. The same origin does not make gogols one carrier, and the removal of Jean le Flambert from prison does not return the original person.
 
@@ -34,8 +34,8 @@ A[sobornost][network,<>]
 C(A[sobornost])
 A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
 Civ[oubliette] <> D/O[privacy,memory]
-Civ[oubliette]/Basis[biological,technological]
-Civ[sobornost]/Basis[technological]
+Civ[oubliette]/Basis[planet_mars,biological_earth,technological]
+Civ[sobornost]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,15 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[oubliette]` requires `Basis[biological]`, while technological forms and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[sobornost]` requires `Basis[technological]`. Digital memory, gogols, and copy management create neither `Basis[spiritual]` nor a need for `An`.
+**Natural language.**
+
+- **`Civ[oubliette]`.** Oubliette is a Martian network and has `planet_mars`. Residents' biological bodies justify `biological_earth`, while digital memory, privacy protocols, and the city's infrastructure justify `technological`; communication with orbit does not create `cosmic`.
+- **`Civ[sobornost]`.** Sobornost originates from Earth's digital environment and retains `planet_earth`. Gogols and computational institutions justify `technological`; interplanetary operations and the Dilemma Prison do not create `cosmic`, while shared data and copying bearers do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[oubliette]/Basis[planet_mars,biological_earth,technological]`
+- `Civ[sobornost]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -76,7 +84,7 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 
 **→ Key question 6:** `Civ[oubliette]` reproduces itself through memory protocols, while `Civ[sobornost]` does so through gogols; multiple `A` do not prove `N → 1` or shared understanding, and the networks have different continuity.
 
-**→ Key question 7:** Oubliette combines `Basis[biological,technological]`, while Sobornost relies on the technological basis; the future depends on preserving privacy and autonomy, not merely the number of copies. Digital data and memory alone do not create a spiritual basis.
+**→ Key question 7:** `Civ[oubliette]/Basis[planet_mars,biological_earth,technological]`; `Civ[sobornost]/Basis[planet_earth,technological]`; the future depends on privacy and autonomy, not on the number of copies.
 
 ## Open questions
 

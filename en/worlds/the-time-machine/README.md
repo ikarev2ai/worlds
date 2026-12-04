@@ -1,6 +1,6 @@
 # The Time Machine — travel through base time and the collapse of the world
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The traveler observes the possible future of mankind, divided into Eloi and Morlocks. The machine allows you to cross `W@t`, but does not turn evolution, death and experienced changes into a reversible simulation.
 
@@ -25,7 +25,10 @@ The traveler visits a more distant future with a fading Life, after which he ret
 ```
 M[the_time_machine]
 H[traveller] <> W/O[machine] -> W@t[0] -> W@t[future]
-H[traveller] <> H[eloi] + H[morlock] -> ~H.U + MATCH?(H[traveller]) = FALSE
+H[traveller] <> H[eloi] + H[morlock] -> ~H.U
+MISMATCH?(H[traveller].U,H[traveller] <> H[eloi]) = TRUE
+MISMATCH?(H[traveller].U,H[traveller] <> H[morlock]) = TRUE
+(~H[traveller].U) = TRUE
 H[traveller] <> H[weena] -> ~H.U
 !H[weena]
 W/O[machine] -> H[traveller]@t[future] -> H[traveller]@t[0]
@@ -33,9 +36,9 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 H[traveller] -> +W/O/L[story] -> ~H[listener].U
 Civ[human]@t[0] -> (Civ[eloi] + Civ[morlock])@t[future]
 Civ[eloi] <> Civ[morlock]
-Civ[human]/Basis[biological,technological]
-Civ[eloi]/Basis[biological]
-Civ[morlock]/Basis[biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[eloi]/Basis[planet_earth,biological_earth]
+Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -59,7 +62,17 @@ Civ[morlock]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[eloi]` has biological participants and therefore necessarily contains `Basis[biological]`. The living nature of participants in `Civ[morlock]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** The Traveller's contemporaries have the original environment `planet_earth`. Their biology justifies `biological_earth`, while the time machine, written traces, and infrastructure justify `technological`; moving through `W@t` creates no new foundation.
+- **`Civ[eloi]`.** The Eloi are descendants of earthly humans and have `planet_earth`. Their biology justifies `biological_earth`; the absence of reproducible complex technology does not add `technological`.
+- **`Civ[morlock]`.** The Morlocks also have `planet_earth` and `biological_earth` as descendants of humans. Their underground machines and hidden infrastructure justify `technological`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[eloi]/Basis[planet_earth,biological_earth]`
+- `Civ[morlock]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -75,8 +88,8 @@ Civ[morlock]/Basis[biological,technological]
 
 **→ Key question 6:** The shared `Civ[human]` disintegrates, while the Eloi and Morlocks form interdependent societies with different continuity; shared origin preserves neither a single civilization nor mutual understanding.
 
-**→ Key question 7:** Humans and Morlocks combine biological and technological foundations, while the Eloi retain a biological one; division into species is not progress and does not ensure sustainable coexistence.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[eloi]/Basis[planet_earth,biological_earth]`; `Civ[morlock]/Basis[planet_earth,biological_earth,technological]`; division into species is not progress and does not ensure sustainable coexistence.
 
 ## Open questions
 
-The traveler moves back and forth in base time, preserving his own experience and not canceling the events of the visited eras. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open Questions" section; No new question is required.
+The traveler moves back and forth in base time, preserving his own experience and not canceling the events of the visited eras. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; No new question is required.

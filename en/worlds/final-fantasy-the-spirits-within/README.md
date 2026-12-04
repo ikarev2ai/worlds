@@ -1,6 +1,6 @@
 # Final Fantasy: The Spirits Within — Gaia and the Traces of a Lost World
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 After the appearance of Phantoms, humanity hides behind energy barriers in cities. Aki Ross and Dr. Sid gather eight spiritual patterns to stop the destruction without destroying the earthly Gaia, and General Hayne is ready to repeat the catastrophe of a lost alien planet.
 
@@ -39,8 +39,9 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !Civ[alien] -> +V[phantoms]
 V[phantoms] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
-(Civ[alien]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN
+W/P[earth]/Basis[planet_earth,biological_earth,field]
+Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
+(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -65,7 +66,17 @@ Gaia receives the status `G[gaia]` as the ultimate image of the unity of Life in
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]` the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **Earthly Gaia.** Earth is the described planetary environment, so `planet_earth` is assigned; planetary Life justifies `biological_earth`. Gaia as an immaterial environment is necessary for its preservation and restoration, adding `field`.
+- **`Civ[earth]`.** The earthly network has the original foundation `planet_earth`. Humans justify `biological_earth`, while barrier cities, Deep Eyes, and the Zeus cannon justify `technological`; the cannon's orbital placement does not create `cosmic`. Survival and restoration necessarily depend on Gaia, justifying `field`.
+- **Vanished `Civ[alien]`.** The Phantoms and alien Gaia reveal neither the original planet, bearers, technology, nor the nature of the immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
+
+**Ontology terms.**
+
+- `W/P[earth]/Basis[planet_earth,biological_earth,field]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`
+- `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -81,7 +92,7 @@ Gaia receives the status `G[gaia]` as the ultimate image of the unity of Life in
 
 **→ Key question 6:** The remnant of `Civ[earth]` survives in fortress cities, while the vanished `Civ[alien]` is represented by energetic traces; these traces restore neither its carriers nor a shared `U`.
 
-**→ Key question 7:** Earth relies on `Basis[biological,technological]`, while the alien civilization's spiritual foundation remains `UNKNOWN`; survival requires understanding the consequences of energy, not merely large-scale weapons.
+**→ Key question 7:** `W/P[earth]/Basis[planet_earth,biological_earth,field]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Two Hills — utopia and mutual recognition of people
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 After a biological catastrophe, isolated cities build security through matriarchy, human breeding, and AI control, while men outside the system are declared “primates.” The contact of Rada and Hera reveals the inconsistency of the order requiring the depreciation of the other group.
 
@@ -34,8 +34,7 @@ H[gera] <> S(D)[mental_prison] -> ~H[gera].U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !A[larisa] -> ~Civ[city]
 H[city] <> H[external] -> MAY?(+Civ[joint])
-Civ[city]/Basis[biological,technological]
-(Civ[city]/Basis[biological,spiritual]) = UNKNOWN
+Civ[city]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -61,7 +60,13 @@ Civ[city]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[city]` the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[city]`.** The cities exist on Earth and have `planet_earth`. Women, men, and children grown through artificial reproduction justify `biological_earth`, while artificial insemination, protective fields, Larisa, and Lyudmila justify `technological`; social rituals and solidarity do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[city]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -77,7 +82,7 @@ Civ[city]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[city]` depends on urban infrastructure, while wintering together may create a new network; cooperation changes continuity without erasing differences in `H.U`.
 
-**→ Key question 7:** humans and control systems combine `Basis[biological,technological]`, while a sustainable spiritual path for the new network remains `UNKNOWN`; temporary solidarity does not yet determine a civilization's future.
+**→ Key question 7:** `Civ[city]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

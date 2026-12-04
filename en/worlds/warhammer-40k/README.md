@@ -1,6 +1,6 @@
 # Warhammer 40,000 — Galactic host and warp war
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Human Empire, alien civilizations, and Chaos forces are connected by technology, psychic influence, and warp. Nearly every side declares alien existence a threat, and religious attribution of events prevents objective access to or understanding of the gods.
 
@@ -36,12 +36,12 @@ N → 1[E[tyranid],E[hive_mind]]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
 Civ[tyranid][N → 1]
 C(E[1..n]) -> !Civ[1..n]
-Civ[imperium]/Basis[biological,technological,spiritual]
-Civ[eldar]/Basis[biological,technological,spiritual]
-Civ[ork]/Basis[biological,technological]
-Civ[tau]/Basis[biological,technological]
-Civ[necron]/Basis[technological]
-Civ[tyranid]/Basis[biological]
+Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]
+Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]
+Civ[ork]/Basis[planet,biological_ork,technological_ork,field]
+Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]
+Civ[necron]/Basis[planet,technological_necron]
+Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 ```
 
 ## Ontology applicability check
@@ -69,7 +69,23 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[imperium]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[eldar]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[ork]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[tau]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[necron]` requires `Basis[technological]`. `Civ[tyranid]` has biological participants and therefore necessarily contains `Basis[biological]`. The biological basis is mandatory for humans of the Imperium, eldar, orks, and tau; the machine nature of necrons establishes the technological basis, and that of tyranids establishes the biological basis.
+**Natural language.**
+
+- **`Civ[imperium]`.** The Imperium originates from Earth and retains `planet_earth`. Humans and Space Marines justify `biological_earth`, while the fleet, servitors, and the Mechanicum justify `technological_imperium`; transforming worlds does not create `cosmic`, and using the Warp as navigational infrastructure does not create `field`.
+- **`Civ[eldar]`.** The Eldar have a planetary origin without needing to specify the planet, so `planet` is used. Their biology justifies `biological_eldar`, while ships and craftworlds justify `technological_eldar`; the Warp, soul stones, and protection from Slaanesh necessarily support the bearers' and network's existence, justifying `field`.
+- **`Civ[ork]`.** Orks have a planetary origin without an established home planet, so `planet` is used. Their biology and spore reproduction justify `biological_ork`, while weapons and ships justify `technological_ork`; the collective Waaagh! field necessarily organizes hierarchy and mass campaigns, justifying `field`.
+- **`Civ[tau]`.** The planet Tau is the network's original environment, so `planet_tau` is assigned. Tau and allied species justify `biological_tau`, while battlesuits, drones, and the fleet justify `technological_tau`; the Greater Good does not create `field`.
+- **`Civ[necron]`.** The Necrons have a planetary origin without needing to specify the planet, so `planet` is used. Technological bodies, dynasties, tombs, and infrastructure justify `technological_necron`; Necrontyr biology is not automatically transferred, and interstellar activity does not create `cosmic`.
+- **`Civ[tyranid]`.** Tyranids exist as swarms in an intergalactic cosmic environment and therefore have `cosmic` without a planetary foundation. Biological forms justify `biological_tyranid`, while the necessary synaptic connection to the Hive Mind justifies `field`.
+
+**Ontology terms.**
+
+- `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`
+- `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`
+- `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`
+- `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`
+- `Civ[necron]/Basis[planet,technological_necron]`
+- `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`
 
 ## Answers to key questions
 
@@ -85,7 +101,7 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 
 **→ Key question 6:** the Imperium, Eldar, Orks, Tau, Necrons, and Tyranids reproduce themselves in different ways; exterminatus connects `!V` with `!Civ`, while the Hive Mind is not identified with the entire civilization network.
 
-**→ Key question 7:** biological races necessarily have `biological`, while the machine Necrons have `technological`; the spiritual practices of the Imperium and the Eldar do not guarantee progress amid constant mutual destruction.
+**→ Key question 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`; `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`; `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`; `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`; `Civ[necron]/Basis[planet,technological_necron]`; `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

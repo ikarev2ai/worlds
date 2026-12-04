@@ -1,6 +1,6 @@
 # The Lord of the Rings — trace subjecting carriers
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The artifact preserves the will of the creator and changes the carriers. The destruction of the trace becomes a condition for the liberation of the world without the destruction of its life.
 
@@ -25,9 +25,9 @@ H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
 E[valar] <> M[carriers,traces]
 Civ[gondor] <> Civ[rohan]
 !E[sauron] -> ~Civ[middle_earth]
-Civ[gondor]/Basis[biological,technological]
-Civ[rohan]/Basis[biological,technological]
-Civ[elf]/Basis[biological,technological,spiritual]
+Civ[gondor]/Basis[planet_arda,biological_arda,technological]
+Civ[rohan]/Basis[planet_arda,biological_arda,technological]
+Civ[elf]/Basis[planet_arda,biological_arda,technological]
 ```
 
 ## Ontology applicability check
@@ -53,7 +53,17 @@ The Iluvatar era is described as the one Creator and ultimate foundation of the 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[gondor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[rohan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[elf]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[gondor]`.** Gondor exists in the world of Arda and therefore has `planet_arda`. Humans justify `biological_arda`, while stone construction, weapons, writing, and military infrastructure justify `technological`.
+- **`Civ[rohan]`.** Rohan has the shared original environment `planet_arda`. The Rohirrim justify `biological_arda`, while mounted transport, forges, and fortresses justify `technological`; oaths and funeral songs do not create `field`.
+- **`Civ[elf]`.** The elven network originally exists in Arda and has `planet_arda`. Long-lived biological beings justify `biological_arda`, while crafts, ships, and artifacts justify `technological`; the connection with Valinor does not prove a necessary `field`.
+
+**Ontology terms.**
+
+- `Civ[gondor]/Basis[planet_arda,biological_arda,technological]`
+- `Civ[rohan]/Basis[planet_arda,biological_arda,technological]`
+- `Civ[elf]/Basis[planet_arda,biological_arda,technological]`
 
 ## Answers to key questions
 
@@ -69,7 +79,7 @@ The Iluvatar era is described as the one Creator and ultimate foundation of the 
 
 **→ Key question 6:** `Civ[gondor]`, `Civ[rohan]`, and elven societies differ in memory and institutions; the elves' departure ends their previous contour in Middle-earth without necessarily destroying every carrier and trace.
 
-**→ Key question 7:** Biological peoples retain `Basis[biological,technological]`, while elves add spiritual practices; the change of epoch demonstrates continuity through memory without shared `U`.
+**→ Key question 7:** `Civ[gondor]/Basis[planet_arda,biological_arda,technological]`; `Civ[rohan]/Basis[planet_arda,biological_arda,technological]`; `Civ[elf]/Basis[planet_arda,biological_arda,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

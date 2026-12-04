@@ -1,6 +1,6 @@
 # John Carter — double-planet
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The medallion creates for John Carter an active outline on Barsoum, while his earthly body remains in the cave. Travel between planets does not prove copying or transferring `U`.
 
@@ -40,8 +40,8 @@ W/O[funeral_trace] -> E[thern] <> H[carter]
 H[carter] <> W/O[medallion] -> H[carter][barsoom]@W/P[barsoom]
 E[thern] -> ~Civ[barsoom][1..n]
 Civ[helium] <> Civ[zodanga]
-Civ[barsoom]/Basis[biological,technological,spiritual]
-Civ[thern]/Basis[biological,technological,cosmic,spiritual]
+Civ[barsoom]/Basis[planet_barsoom,biological_barsoom,technological]
+Civ[thern]/Basis[planet_barsoom,biological_barsoom,technological]
 ```
 
 ## Ontology applicability check
@@ -66,7 +66,15 @@ Issi — `G[issa]` as a religious limit in the understanding of the inhabitants 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[barsoom]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[thern]` has biological participants and reproduces teachings and practices associated with Issa, and therefore contains `Basis[biological,spiritual]`. Using faith for control proves neither the religion's truth nor the Therns' moral development.
+**Natural language.**
+
+- **`Civ[barsoom]`.** Barsoom is the original planet of the red and green Martians, so `planet_barsoom` is assigned. Their biology justifies `biological_barsoom`, while Helium, Zodanga, the fleet, and the ninth ray justify `technological`; pilgrimage to Issa does not create `field`.
+- **`Civ[thern]`.** The Therns also have the original environment `planet_barsoom`. Their biology justifies `biological_barsoom`, while medallions, shapeshifting, and the ninth ray justify `technological`; interplanetary interventions do not add `cosmic`, and Issa's institutions do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[barsoom]/Basis[planet_barsoom,biological_barsoom,technological]`
+- `Civ[thern]/Basis[planet_barsoom,biological_barsoom,technological]`
 
 ## Answers to key questions
 
@@ -82,7 +90,7 @@ Issi — `G[issa]` as a religious limit in the understanding of the inhabitants 
 
 **→ Key question 6:** Helium, Zodanga, the Green Martians, and the Therns form different societies within `Civ[barsoom]`; Carter's alliance changes network boundaries without merging understandings or automatically eliminating previous institutions.
 
-**→ Key question 7:** Barsoom's biological peoples have `Basis[biological,technological]`, while the Therns' reproducible teachings and practices add `Basis[spiritual]`; covert manipulation of religion proves neither the faith's truth nor moral development.
+**→ Key question 7:** `Civ[barsoom]/Basis[planet_barsoom,biological_barsoom,technological]`; `Civ[thern]/Basis[planet_barsoom,biological_barsoom,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Natural world — Basic Contours of Interaction in W
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Fundamental contours of interaction in the natural world: without digital environment D and other worlds M (thing-portal — single touch M).
 
@@ -34,7 +34,7 @@ H[1].U -> +O[gesture] -> H[2] <> O -> ~H[2].U
 H[n]@t[k] <> W/O -> ~H[n].U
 Civ[earth] = {H[1..n],O[1..m],τ[1..k]}
 Civ[earth] -> +D + ~W
-Civ[earth]/Basis[biological,technological,cosmic,planet,spiritual]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -79,7 +79,14 @@ General outline: `+W/O[scripture,temple,icon,rite] -> H <> O -> H <> G` (within 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, technological forms or infrastructure add `Basis[technological]`, and reproducible religious and contemplative teachings and practices add `Basis[spiritual]`. The technological and spiritual paths do not cancel the biological nature of humans; all three bases can be reproduced simultaneously. Humanity's spiritual basis requires neither shared faith nor proof of the existence of `An` or `G`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humanity and other species, so `planet_earth` is assigned. Biological Life justifies `biological_earth`, while machines, books, computational environments, and urban infrastructure justify `technological`; satellites, stations, agriculture, and climate management create no additional foundations.
+- **Spiritual practices.** Prayer, meditation, rites, and monastic disciplines are transmitted through texts, teaching, and institutions. Without a necessary immaterial environment or connection, they do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -95,7 +102,7 @@ General outline: `+W/O[scripture,temple,icon,rite] -> H <> O -> H <> G` (within 
 
 **→ Key question 6:** `Civ[earth]` reproduces itself through education, institutions, and objects as carriers change; shared traces provide continuity without `Civ.U` and without merging understandings.
 
-**→ Key question 7:** Humanity combines `Basis[biological,technological,spiritual]`; the development of `D` and `A` expands capabilities, but sustainability requires preserving Life, carrier autonomy, and the conditions of worlds.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # WALL-E — Synthetic Carriers and the Return of Man to Life
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Human-made robots gain their own understanding through contact with the traces of a vanished civilization, and then help people get out of controlled isolation and return to Earth.
 
@@ -31,8 +31,8 @@ D/O[AUTO] + D/O[A113] -> ~W[axiom]
 H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + +W/V
 W/O[plant] -> ~Civ[axiom]
 (Civ[axiom] <> W/P[earth]) -> MAY?(+Civ[earth][returned])
-Civ[earth]/Basis[biological,technological]
-Civ[axiom]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -56,7 +56,15 @@ Civ[axiom]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[axiom]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the biosphere, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while cleaning robots, probes, and ships justify `technological`; the mass departure and global cleanup program create no additional foundations.
+- **`Civ[axiom]`.** The passengers and their new network originate from Earth and therefore retain `planet_earth`. Humans justify `biological_earth`, while the ship, chairs, screens, AUTO, and robots justify `technological`; the ship's artificial environment does not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -72,7 +80,7 @@ Civ[axiom]/Basis[biological,technological]
 
 **→ Key question 6:** the former `Civ[earth]` interrupts its self-reproduction, while `Civ[axiom]` persists through automated infrastructure; the return changes the network without automatically forming a separate robot civilization.
 
-**→ Key question 7:** humans and robots combine `Basis[biological,technological]`; the future requires restoring Life and the active participation of bearers, not merely automating life support.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`; the future requires restoring Life and the active participation of bearers.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Sliders — Contact with Alternative Earths
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 A group of travelers travel between parallel Earths, where the same people and cities have a different history. Doubles are not copies of understanding, and sliding technology can support both saving and conquering worlds.
 
@@ -29,13 +29,14 @@ H[traveler]@W/Uni[i] -> H[traveler]@W/Uni[j]
 H[traveler] <> H[double][i][L,joint,actions] -> ~H.U
 TRANSMIT?(H[double][i].U,H[traveler].U) = FALSE
 C(E[kromagg]) -> W/O[sliding] -> ~W/Uni[i]/P[earth] + !V
-H[traveler] <> E[kromagg] -> MATCH?(H[traveler]) = FALSE + ~H.U + ~E.U
+H[traveler] <> E[kromagg] -> MISMATCH?(H[traveler].U,H[traveler] <> E[kromagg]) = TRUE + ~H.U + ~E.U
+(~H[traveler].U) = TRUE
 ~W/O[timer] -> ~H[traveler]
 (!H[traveler]) = UNKNOWN
 Civ[kromagg] <> Civ[earth][1..n] -> ~Civ[earth][1..n]
 (Civ[earth][1] = Civ[earth][2]) = FALSE
-Civ[earth]/Basis[biological,technological]
-Civ[kromagg]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]
 ```
 
 ## Ontology applicability check
@@ -59,7 +60,15 @@ Civ[kromagg]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[kromagg]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** People from parallel Earths have the original foundation `planet_earth`. Their biology justifies `biological_earth`, while the timer, records, transport, and weapons justify `technological`; sliding between `Uni` does not create `cosmic`.
+- **`Civ[kromagg]`.** The Kromaggs originate from a parallel Earth and have `planet_earth`. Their biology justifies `biological_kromagg`, while sliding devices, fleets, and suppression systems justify `technological`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]`
 
 ## Answers to key questions
 
@@ -75,7 +84,7 @@ Civ[kromagg]/Basis[biological,technological]
 
 **→ Key question 6:** Parallel Earths contain variants of `Civ[earth]` with different institutions and traces; shared origin does not establish identity, while `Civ[kromagg]` expansion changes boundaries through war.
 
-**→ Key question 7:** Humans and Kromaggs retain `Basis[biological,technological]`; sliding multiplies possible trajectories but guarantees neither sustainable contact nor merged understanding between doubles.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]`; sliding multiplies possible trajectories but guarantees neither sustainable contact nor merged understanding between doubles.
 
 ## Open questions
 

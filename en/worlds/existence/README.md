@@ -1,6 +1,6 @@
 # Existence (David Brin) — Invitation through an Alien Trail
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humanity receives an invitation from alien artifacts to “Join Us” and must verify its consequences without knowing the intentions of the senders or having access to their understanding.
 
@@ -28,8 +28,8 @@ H[povlov] <> H[posse][infosphere,L] -> ~H.U + ~W
 E[alien] <> H[artifacts,messages]
 (Civ[alien]) = UNKNOWN
 W/O[crystal] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
-(Civ[alien]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -55,13 +55,13 @@ Alien sources may receive statuses `G` or demons in human descriptions because o
 
 **Natural language.**
 
-- **`Civ[earth]`.** Humans and dolphins are biological participants in the research network. Gerald's orbital work, the infosphere, and distributed technical means of verification establish `technological` and `cosmic`. Promises of almost divine power remain messages from the artifact, not an earthly spiritual practice.
-- **Possible `Civ[alien]`.** The crystal and cache prove the existence of alien traces but do not show the senders' nature, mode of reproduction, means of travel, or teachings. Assigning their possible civilization biological, technological, cosmic, and spiritual bases therefore remains `UNKNOWN`; the human names “gods” and “demons” prove nothing here.
+- **`Civ[earth]`.** Earth is the original environment of humans and dolphins, so `planet_earth` is assigned. Biological participants justify `biological_earth`, while Gerald's orbital work, the infosphere, and distributed technical means justify `technological`; orbital work does not create `cosmic`.
+- **Possible `Civ[alien]`.** The traces reveal neither original bearers, their planet, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `(Civ[alien]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -77,7 +77,7 @@ Alien sources may receive statuses `G` or demons in human descriptions because o
 
 **→ Key question 6:** `Civ[earth]` may change or disappear after adopting foreign instructions, while the existence of `Civ[alien]` is inferred only from artifacts and remains `UNKNOWN`; traces do not prove continuity between the parties.
 
-**→ Key question 7:** Earth's `Basis[biological,technological]` can be restructured through foreign technology, but without testing the consequences this may destroy civilization; the source's foundations remain `UNKNOWN`.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; adopting alien technology without testing it can destroy a civilization.
 
 ## Open questions
 

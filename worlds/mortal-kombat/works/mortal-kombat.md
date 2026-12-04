@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[mortal_kombat]`; `E[shang_tsung] + E[goro] -> @t[1]..@t[9] -> MAY?(W/P[earth] <> M[outworld])`; `E[raiden] + H[liu_kang] <> E[shang_tsung] -> (!W/P[earth]) = FALSE`; `E[scorpion] <> H[sub_zero] -> MISMATCH?(E[scorpion].U,E[scorpion] <> H[sub_zero]) = TRUE + !H`
+`M[mortal_kombat]`; `E[shang_tsung] + E[goro] -> @t[1]..@t[9] -> MAY?(W/P[earth] <> M[outworld])`; `E[raiden] + H[liu_kang] <> E[shang_tsung] -> (!W/P[earth]) = FALSE`; `E[scorpion] <> H[sub_zero] -> MISMATCH?(E[scorpion].U,E[scorpion] <> H[sub_zero]) = TRUE + !H`; `(~E[scorpion].U) = UNKNOWN`
 
 ## Вклад в общий стресс-тест
 

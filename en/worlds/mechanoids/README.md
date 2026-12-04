@@ -1,6 +1,6 @@
 # Mechanoids — The created mind chooses its own development
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Super creates generations of self-developing mechanoids to continue the goals of vanished humans, but the fifth generation is given a choice between contact with the creators and the independent future of their own civilization.
 
@@ -32,7 +32,7 @@ A[super] <> A[player] -> +W/O[shuttle]
 MAY?(A[player] <> H) OR MAY?(A[player] <> A[super])
 A[super] -> +A[mechanoid][1..n] -> +Civ[mechanoid]
 Civ[mechanoid] <> Civ[human]
-Civ[mechanoid]/Basis[technological]
+Civ[mechanoid]/Basis[planet_polygon_4,technological]
 ```
 
 ## Ontology applicability check
@@ -56,7 +56,13 @@ Human creators can be given the status `G` in describing mechanoids as the sourc
 
 ## Foundations of development (`Basis`)
 
-- The digital or machine nature of participants in `Civ[mechanoid]` requires `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[mechanoid]`.** Polygon-4 is the machine network's original planetary environment, so `planet_polygon_4` is assigned. Synthetic `A`, capsules, gliders, sectors, and trading infrastructure justify `technological`; the discovered shuttle does not create `cosmic`, and veneration of the Creators does not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[mechanoid]/Basis[planet_polygon_4,technological]`
 
 ## Answers to key questions
 
@@ -72,7 +78,7 @@ Human creators can be given the status `G` in describing mechanoids as the sourc
 
 **→ Key question 6:** `Civ[mechanoid]` reproduces itself through generations of `A`, clans, and trade; the humans' departure does not preserve the former `Civ[human]`, while the new machine network gains autonomous continuity.
 
-**→ Key question 7:** Mechanoids have `Basis[technological]`; their future is determined by their choice of goals and relationships with other carriers, not only by platform reproduction.
+**→ Key question 7:** `Civ[mechanoid]/Basis[planet_polygon_4,technological]`; their future is determined by their choice of goals and relationships with other bearers, not merely platform reproduction.
 
 ## Open questions
 

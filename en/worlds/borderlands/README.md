@@ -1,6 +1,6 @@
 # Borderlands (1–3) — Eridian footprints and Warehouse fight
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Corporations, sirens, Warehouse seekers and machines battle for the ancient footprints of Pandora. Access to foreign power does not reveal its purpose and does not justify the submission of the carriers.
 
@@ -8,9 +8,9 @@ Corporations, sirens, Warehouse seekers and machines battle for the ancient foot
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.25 | First Storage, Angel and Destroyer |
-| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.25 | Handsome Jack, Angel and Warrior |
-| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.25 | Twins of Calypso and the Great Warehouse |
+| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.26 | First Storage, Angel and Destroyer |
+| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.26 | Handsome Jack, Angel and Warrior |
+| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.26 | Twins of Calypso and the Great Warehouse |
 
 ## Main part
 
@@ -33,9 +33,9 @@ H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
-Civ[eridian]/Basis[biological,technological,cosmic]
-Civ[corporate]/Basis[biological,technological,cosmic]
-Civ[pandora]/Basis[biological,technological,cosmic]
+Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]
+Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]
 ```
 
 ## Ontology applicability check
@@ -61,15 +61,15 @@ Calypso and other carriers of `C` can receive the status `G` in the cults of fol
 
 **Natural language.**
 
-- **`Civ[eridian]`.** The Eridians were living bearers who created technological Vaults on multiple planets. The scale and location of these traces establish `biological`, `technological`, and `cosmic`, although their spiritual teachings cannot be established from artifacts alone.
-- **`Civ[corporate]`.** The corporations consist primarily of humans and use mass robotics, weapons, and interplanetary logistics. Hyperion and the Vault expeditions establish all three bases: `biological`, `technological`, `cosmic`.
-- **`Civ[pandora]`.** Local communities consist of humans and other Life, reproduce settlements, weapons, transport, and communications, and their history depends on interplanetary expeditions and trade. The Calypso cult demonstrates religious worship but is not distinguished in the description as a reproducible practice of Pandora's entire network, so `spiritual` is not assigned to it.
+- **`Civ[eridian]`.** The Eridians have a planetary origin, but their home planet is not established in the description, so `planet` is used. Their biological nature justifies `biological_eridian`, while the technological Vaults justify `technological_eridian`.
+- **`Civ[corporate]`.** Earth is the original planet of the corporations and their humans, so `planet_earth` is assigned. Humans justify `biological_earth`, while robotics, weapons, and Hyperion's logistics justify `technological_earth`; interplanetary expeditions do not add `cosmic`.
+- **`Civ[pandora]`.** The local network formed on Pandora and has `planet_pandora`. Humans and other Life justify `biological_earth` and `biological_pandora`, while settlements, weapons, transport, and communications justify `technological_earth`.
 
 **Ontology terms.**
 
-- `Civ[eridian]/Basis[biological,technological,cosmic]`
-- `Civ[corporate]/Basis[biological,technological,cosmic]`
-- `Civ[pandora]/Basis[biological,technological,cosmic]`
+- `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`
+- `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`
 
 ## Answers to key questions
 
@@ -85,7 +85,7 @@ Calypso and other carriers of `C` can receive the status `G` in the cults of fol
 
 **→ Key question 6:** Ancient `Civ[eridian]` survives only in traces, while Pandora's corporations and societies form new networks; using others' artifacts restores neither the previous civilization nor its creators' understandings.
 
-**→ Key question 7:** All major societies have `Basis[biological,technological]`; the future is determined not by the scale of ancient technology, but by whether new carriers prevent the cycle of war and destruction from repeating.
+**→ Key question 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`; the future depends on preventing a repetition of war, not on the scale of ancient technology.
 
 ## Open questions
 

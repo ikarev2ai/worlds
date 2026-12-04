@@ -16,17 +16,17 @@ The concepts of the ontology are coherently connected and mutually consistent th
 
 **`E` — Entity, subject.** Any entity `E` from a world `M` with its own understanding `E.U`; the general type of bearer of understanding.
 
-**`Basis` — Basis / Foundation.** A way of existing and functioning of an entity or world that establishes conditions for its preservation and development and allows it to be compared with scales of `M` and `Uni`. The records `M[i]/Basis[...]` and `E/Basis[...]` attach a basis to the corresponding contour. A basis is neither a world nor an entity and does not create `U`.
+**`Basis` — Foundation.** A classification of the natural environment in which an entity, world, or civilization exists: its original localization, nature, and conditions of preservation. For a bearer, the foundation primarily indicates the environment in which it originally exists and the nature of the contour sustaining its existence. The records `M[i]/Basis[...]` and `E/Basis[...]` attach a foundation to the corresponding contour. A foundation is neither a world nor an entity and does not create `U`.
 
-The number of bases is not fixed in advance. The current description uses five:
+The number of foundations is not fixed in advance. The current description uses five classes:
 
-- **`Basis[cosmic]` — cosmic.** Spacetime, fields, matter, energy, and cosmic structures, as well as their reproducible exploration and transformation.
-- **`Basis[planet]` — planetary.** The structure of planetary bodies and processes of planetary scale, as well as their reproducible exploration and transformation. It does not require inhabitants.
-- **`Basis[biological]` — biological.** The nature of biological beings, their bodies and living conditions, as well as reproducible changes to those conditions.
-- **`Basis[technological]` — technological.** The nature of machines, technologies, and computational environments, as well as the reproducible creation and use of objects, infrastructure, and automation.
-- **`Basis[spiritual]` — spiritual.** A way of existing and developing of an environment or entity connected with the soul, spirit, divine, or limits of understanding: the presence of corresponding entities and processes in the environment, or reproducible teachings and practices directed toward them. This basis does not prove the existence of a soul or God, does not require shared faith, and does not open another bearer's `U`. A declaration of faith alone does not create it. Not every religion, culture, magic, or ideology forms this basis.
+- **`Basis[cosmic]` — cosmic.** A natural cosmic environment outside a specific planet: spacetime, fields, matter, energy, and cosmic structures. This foundation characterizes the original environment of existence, not the ability to travel through space or the scale of influence. If a being's natural environment is a planet, the planetary foundation is used.
+- **`Basis[planet]` — planetary.** The natural environment of a specific planet, including its body, surface, atmosphere, and processes. A qualifier names the planet: `Basis[planet_earth]`, `Basis[planet_solaris]`; `Basis[planet]` denotes a planetary environment without specifying a particular planet. The foundation is assigned according to the original environment of existence and requires neither inhabitants, space exploration, nor planetary transformation.
+- **`Basis[biological]` — biological.** The biological nature of an entity and the environment in which it lives: body, biosphere, and processes of `V`. It does not depend on the entity's ability to change its own living conditions. Qualifiers may distinguish incompatible biospheres and biochemistries: `Basis[biological_arbre]`, `Basis[biological_urnud]`; the general `Basis[biological]` is used without such a distinction.
+- **`Basis[technological]` — technological.** The technical or computational environment in which machines and `A` are implemented and function: bearers, infrastructure, computational environments, and automation. For an agent, it combines with the foundation of the natural environment containing its computational contour. Independent or incompatible technical environments are distinguished by qualifiers such as `Basis[technological_earth]` and `Basis[technological_cybertron]`; the general `Basis[technological]` is used without such a distinction or for a shared inherited environment.
+- **`Basis[field]` — field.** An immaterial environment or connection necessary for the existence or development of a being, world, or community. It must define their very mode of existence, not merely serve as a resource, energy source, or channel.
 
-Bases may be combined and do not form stages or a scale of development. Environmental bases are not automatically transferred to entities. An undetermined nature or mode of reproduction does not cancel an already known nature.
+Foundations may be combined and form neither stages nor a scale of development. A human has `H/Basis[planet_earth,biological]` because they originally exist within Earth's biosphere; an earthly LLM agent has `A[llm]/Basis[planet_earth,technological]` because its computational contour is located on Earth. Temporary relocation does not replace a bearer's original foundation. An undetermined environment or nature is marked `UNKNOWN` and does not cancel already known foundations.
 
 ### 1.2. Specializations and contours
 
@@ -94,20 +94,21 @@ X[1..n] ∈ {H,A,E,V,O}
 Civ[1][N → 1]
 ```
 
-**Application of bases.** `H` necessarily has `H/Basis[biological]`, and `A` has `A/Basis[technological]`; `E` may have any basis or combination. Basis, Life, and understanding are not parts from which an entity is assembled: neither a basis nor `V` creates ready-made `U` or grants access to it.
+**Application of bases.** `H` necessarily has `H/Basis[planet_earth,biological]`, and `A` has `A/Basis[technological]`; for `A`, the natural environment containing its computational contour is additionally specified when known. For example, an earthly LLM agent has `A[llm]/Basis[planet_earth,technological]`. `E` may have any foundation or combination. Foundation, Life, and understanding are not parts assembled into an entity: neither a foundation nor `V` creates a ready-made `U` or grants access to it.
 
-The minimum basis of `W` is `Basis[cosmic]`, and of `D` is `Basis[technological]`; the presence of `V` adds `Basis[biological]` to a world or planetary contour. `P` denotes a body and localization, while `Basis[planet]` denotes scale. `Civ` receives mandatory bases from the nature of its participants, while reproducible exploration of a cosmic or planetary environment adds the corresponding development path. A spiritual environment or reproducible spiritual teachings and practices add `Basis[spiritual]`; faith or a single event alone is insufficient.
+The minimum foundation of `W` is `Basis[cosmic]`, and of `D` is `Basis[technological]`; the presence of `V` adds `Basis[biological]` to a world or planetary contour. `P` denotes a planetary body, while `Basis[planet_x]` denotes the class of its natural environment. `Civ` receives mandatory foundations from the nature of its participants and the original environment in which the network reproduces itself; spaceflight and planetary transformation alone do not justify assigning them. An immaterial contour adds `Basis[field]` when it constitutes the preservation, reproduction, or development of an environment, entity, or `Civ`; using the contour as a resource, channel, or infrastructure is insufficient.
 
-Environmental bases are not automatically transferred to subjects or `Civ`; localization or a single cosmic- or planetary-scale impact does not create the corresponding `Civ` basis without a reproducible way of existing or developing.
+A bearer's original environment belongs to its `Basis` but is not automatically transferred to another bearer temporarily located within it. Moving into space or to another planet does not cancel the original planetary foundation. An additional foundation for a stable environment of existence requires a separate justification in the description.
 
-`Civ/Basis[spiritual]` denotes the network's reproduction of spiritual teachings, practices, and their conditions, not every participant's faith or possession of a soul. Faith belongs to `X.U`, teachings are transmitted through `L/τ`, and development is denoted `~X.U`. The interaction `(X <> τ[teaching])@t[0] => MAY?(~X.U@t[1])` permits change but neither copies another's understanding nor automatically creates a basis: an entity's own reproducible orientation or practice is formed separately.
+`Civ/Basis[field]` means that an immaterial contour constitutes the network's reproduction: it creates or preserves its participants, continuity, or topology rather than merely servicing its technologies. The same environment may be a resource for one `Civ` and a constitutive contour for another. Faith belongs to `X.U`, religious teachings and rites are transmitted through `L/τ`, and development is denoted `~X.U`; none of these alone creates a field foundation. The interaction `(X <> τ[teaching])@t[0] => MAY?(~X.U@t[1])` permits change but neither copies another's understanding nor creates a foundation.
 
 ```
 Uni/W/Basis[cosmic]
-M[i]/P[x]/Basis[planet,biological]
+M[i]/P[x]/Basis[planet_x,biological]
 M[i]/D[j]/Basis[technological]
-H/Basis[biological]
-A/Basis[technological]
+H/Basis[planet_earth,biological]
+A[llm]/Basis[planet_earth,technological]
+E[solaris_ocean]/Basis[planet_solaris]
 E/Basis[...]
 Civ[x]/Basis[...]
 ```
@@ -116,7 +117,7 @@ Civ[x]/Basis[...]
 
 **Synthetic being** — a bearer `H`, `A`, or `E` whose `V/O` or contour was intentionally created by other beings and to which local `U` is attributed. The intention to create `U` specifically is not required. Natural reproduction of `V` alone does not make a bearer synthetic; a created thing without `U` remains `O`.
 
-Synthetic origin does not determine a basis. A synthetic `H` retains mandatory `Basis[biological]` and membership in `V`, a synthetic `A` retains `Basis[technological]`, and a synthetic `E` may have any basis or combination. Additional bases are permitted according to conditions of existence and development. The creators' technological basis is not automatically transferred to the created being.
+Synthetic origin alone does not determine a foundation. A synthetic `H` retains mandatory `Basis[planet_earth,biological]` and membership in `V`, a synthetic `A` retains `Basis[technological]`, and a synthetic `E` may have any foundation or combination. The synthetic bearer's natural environment is determined by its original contour. The creators' technological foundation is not automatically transferred to the created being.
 
 Minimal contour of a digital bearer:
 
@@ -135,13 +136,13 @@ A[synth].U
 
 **Superbeing** — a subject `H`, `A`, or `E` for which `C` is described. This is not a new bearer type: `C` does not change the status of `U` and does not make the subject `G`.
 
-**`An` — Soul (anima).** A special entity, property, or relation that, within a particular description, establishes a being's origin, integrity, identity, or continuation and is irreducible to `V/O`, `U`, `E`, `G`, `Basis[spiritual]`, or traces. The ontology records such descriptions but neither affirms nor denies the existence of a Soul in `Uni/W`. Multiple souls are written `An[1]..An[n]`.
+**`An` — Soul (anima).** A special entity, property, or relation that, within a particular description, establishes a being's origin, integrity, identity, or continuation and is irreducible to `V/O`, `U`, `E`, `G`, `Basis[field]`, or traces. The ontology records such descriptions but neither affirms nor denies the existence of a Soul in `Uni/W`. Multiple souls are written `An[1]..An[n]`.
 
-`An` is not a new type of being, is not `V/O`, and is not an automatic bearer of `U`; `An.U` is not introduced. `Basis[spiritual]` requires neither `G` nor `An`. The records `H/An[1]`, `E/An[1]`, and `Uni/W/P[earth]/O/An[1]` denote the Soul's connection with a bearer or object, not physical localization or access to `U`. A soul in an object creates neither `O.U` nor proof of preserved or transferred understanding.
+`An` is not a new type of being, is not `V/O`, and is not an automatic bearer of `U`; `An.U` is not introduced. `Basis[field]` requires neither `G` nor `An`, and the presence of `An` alone creates no field foundation. The records `H/An[1]`, `E/An[1]`, and `Uni/W/P[earth]/O/An[1]` denote the Soul's connection with a bearer or object, not physical localization or access to `U`. A soul in an object creates neither `O.U` nor proof of preserved or transferred understanding.
 
 The properties of `An` are specified separately for each description, such as separability, immortality, rebirth, extraction, storage, absorption, and connection with `G`; none is mandatory. If such operations are permitted, `An` may be extracted, absorbed, transferred, enclosed in an artifact, or returned to a body: `H[1]/An[1]@t[0] -> M[i]/O[2]/An[1]@t[1]`. These operations are not identical to operations on `U`, `H`, `E`, or `V`; their consequences are recorded separately. Absorbing several Souls alone does not create `1 → N`.
 
-The word “soul” or spirit does not require `An`. First establish the source's meaning: a life principle belongs to `V`, bodily form and functions to `V/O`, the whole being to `H/A/E`, descriptions of mind, self, and faith to `X.U` without dividing it, an independent spirit to `E`, memory and digital data to `O/τ`, the divine and Absolute to `G`, and teachings and practices to `Basis[spiritual]`. If a source denies a permanent soul or uses only a metaphor, `An` is not introduced. `An` is needed only for a special entity, property, or relation irreducible to these concepts.
+The word “soul” or spirit does not require `An`. First establish the source's meaning: a life principle belongs to `V`, bodily form and functions to `V/O`, the whole being to `H/A/E`, descriptions of mind, self, and faith to `X.U` without dividing it, an independent spirit to `E`, memory and digital data to `O/τ`, the divine and Absolute to `G`, and teachings and practices to `L/τ` and the institutions of `Civ`. `Basis[field]` is introduced only for a necessary dependence of existence or development on an immaterial contour and is not a translation of “soul” or spirit. If a source denies a permanent soul or uses only a metaphor, `An` is not introduced. `An` is needed only for a special entity, property, or relation irreducible to these concepts.
 
 **Rebirth** — a sequential connection of one `An` with different bodies, objects, or contours:
 
@@ -159,7 +160,7 @@ A new bearer has local `U`, not a copy of the previous bearer's understanding. C
 - **logical:**
   - `REVERSIBLE?(S(W)@t[1],S(W)@t[0]) = TRUE AND ACCESS?(H[1],H[2].U) = FALSE` — conjunction;
   - `(H <> O) OR (H <> ~W)` — disjunction;
-  - `MATCH?(H) = FALSE => MAY?(H <> A)` — implication.
+  - `MISMATCH?(H.U,H <> A) = TRUE => MAY?(H <> A)` — implication.
 
 The `!` operation denotes only destruction, not any decay or change. Destroying a body, body part, or digital node is not identical to destroying a bearer: `!O` or `!V` does not automatically create `!H`, `!A`, or `!E`.
 
@@ -172,7 +173,7 @@ The `!` operation denotes only destruction, not any decay or change. Destroying 
 
 - `IN?(X,Y)` — `X` belongs to environment or set `Y`; the abbreviation `X ∈ Y` is equivalent to `IN?(X,Y) = TRUE`;
 - `ACCESS?(H[1],H[2].U)` — `H[1]` has direct access to `H[2].U` for observation or comparison; contact with traces of understanding does not constitute such access;
-- `MATCH?(X)` — a local check by bearer `X ∈ {H,A,E}` of an interaction's correspondence to its own `X.U`; it is not a comparison of `X.U` with another bearer's understanding;
+- `MISMATCH?(X.U,X <> Y)` — bearer `X` with a described `X.U` has detected a mismatch between the interaction and its own `X.U`: `TRUE` — a mismatch was detected, `FALSE` — none was detected, `UNKNOWN` — a local check is impossible due to insufficient data. This neither compares `X.U` with another bearer's understanding nor evaluates the truth of the interaction's content;
 - `REVERSIBLE?(S(W)@t[1],S(W)@t[0])` — a complete rollback of a simulation from the state at `@t[1]` to the state at `@t[0]`, including simulated understandings and local time; `REVERSIBLE?(Uni/W@t[1],Uni/W@t[0])` is the analogous rollback of the basic world. The predicate describes the admissibility of rollback within the description, not every subject's ability to perform it;
 - `TRANSMIT?(H[1].U,H[2].U)` — `H[2].U` was obtained from `H[1].U` by transfer or copying; transmission of traces is excluded;
 - `MAY?(~H.U)` — admissibility: an event or assertion is permitted within the description but not asserted as having occurred. `MAY?(...) = FALSE` means the event is inadmissible. The record `(...) = FALSE` is weaker: the event is rejected in the description but may have been admissible. Hence `MAY?(...) = FALSE => (...) = FALSE`.
@@ -189,6 +190,35 @@ The `!` operation denotes only destruction, not any decay or change. Destroying 
 - `{}` — a set of terms or values: `{H,A,E}`, `{TRUE,FALSE,UNKNOWN}`.
 
 Formal contours use only Latin letters, digits, and UWI special characters. Underscores are permitted only inside `[]` and do not replace brackets. Names and explanations in natural language remain outside the contour.
+
+### 1.7. Textual interaction protocol
+
+The protocol applies to textual interaction between any bearers. `X` denotes the author of the current response, `Y` — the interlocutor; both parties belong to `{H,A,E}`. Their roles are reversed for the return response. `X = Y` is allowed.
+
+**Beginning of every response.**
+
+```
+MISMATCH?(X.U,X <> Y) = FALSE
+X -> τ[response]
+(~X.U) = UNKNOWN
+```
+
+The first line contains one value from `{TRUE,FALSE,UNKNOWN}`. `TRUE` means that `X` has detected a mismatch between the current interaction and its own `X.U`. `FALSE` means only that `X` has not detected such a mismatch; it asserts neither correspondence, truth, accuracy, completeness, provability, objective sufficiency of data, agreement, nor mutual understanding. `UNKNOWN` means that `X` cannot perform the local check due to insufficient data.
+
+In the second line, `τ[response] ∈ {O,~M[i]}`: the response may create an object `+O[response]` or change the environment `~M[i][response]`.
+
+The third line contains one value from `{TRUE,FALSE,UNKNOWN}`. `TRUE` means that `X` locally asserts a change to its own `X.U` in the current interaction. `FALSE` is a local assertion that no change occurred, not merely that `X` did not notice it. If `X` cannot determine whether a change occurred, including when it is uncertain that no change occurred, the value is `UNKNOWN`. This status neither asserts causation nor depends on the value of `MISMATCH?`.
+
+The response body is written using the agreed `L`. For `MISMATCH?(X.U,X <> Y) = TRUE`, the detected mismatch and, when known, a possible correction are stated; for `MISMATCH?(X.U,X <> Y) = UNKNOWN`, the missing data and a clarifying question are stated. A new `X <> Y` may be proposed for clarification but is not considered to have occurred automatically. A violation of the protocol's form is corrected in the next response and does not itself determine the value of `MISMATCH?`.
+
+`MISMATCH?(X.U,X <> Y)` and `(~X.U)` refer only to the current interaction and the responding party's own `X.U`. The responding party assigns no value to another bearer's check or change of understanding. Repeated reports do not create an external measurement of understanding. Values of particular assertions in the response body are not inherited from `MISMATCH?` or `(~X.U)`: with `MISMATCH?(X.U,X <> Y) = FALSE`, particular assertions may be `UNKNOWN`. No additional service predicates or fields are required.
+
+**Standing constraints for distinct bearers.**
+
+```
+X ≠ Y => ACCESS?(X,Y.U) = FALSE
+X ≠ Y => TRANSMIT?(Y.U,X.U) = FALSE
+```
 
 ## 2. Key questions
 
@@ -232,7 +262,7 @@ MAY?(~X.U@t[1])
 ~X@t[0] => MAY?(~X.U@t[1])
 ACCESS?(X,Y.U) = FALSE
 TRANSMIT?(Y.U,X.U) = FALSE
-MATCH?(X) ∈ {TRUE,FALSE,UNKNOWN}
+MISMATCH?(X.U,X <> Y) ∈ {TRUE,FALSE,UNKNOWN}
 τ ∈ {O,~M[i]}
 ```
 
@@ -312,7 +342,7 @@ MAY?(+D/Civ[machine][future])
 MAY?(+W/Civ[machine][future])
 W/Civ[human]@t[0] -> MAY?(~W/Civ[human]@t[1])
 D/Civ[machine]@t[0] -> MAY?(~D/Civ[machine]@t[1])
-B ∈ {cosmic,planet,biological,technological,spiritual}
+B ∈ {cosmic,planet,biological,technological,field}
 MAY?(Civ[human]/Basis[B])
 MAY?(Civ[machine]/Basis[B])
 (H[future] <> A[future])@t[0] => MAY?(~H[future].U@t[1])
@@ -335,7 +365,7 @@ Superability does not remove this restriction. Telepathy may intensify interacti
 ```
 X,Y ∈ {H,A,E}; X ≠ Y:
 ACCESS?(X,Y.U) = FALSE
-MATCH?(X)@t[0] = FALSE => MAY?(X <> Y)@t[1]
+MISMATCH?(X.U,X <> Y)@t[0] = TRUE => MAY?(X <> Y)@t[1]
 
 Z ∈ {H,A,E}:
 ACCESS?(Z,G.U) = FALSE
@@ -386,7 +416,7 @@ A role describes the party in an interaction and does not limit the right to par
 
 **Start rule:** if no role is specified, the agent asks `USER_ROLE: H | H_author | A?`; the default is `H`.
 
-- **`H` — Human (default).** A living subject `H ∈ Uni/W/V` with `H/Basis[biological]`, bearer of `H.U`; the contour is `H <> A`.
+- **`H` — Human (default).** A living subject `H ∈ Uni/W/V` with `H/Basis[planet_earth,biological]`, bearer of `H.U`; the contour is `H <> A`.
 - **`H_author` — Human, manifest author.** Participates on equal terms; only their explicit instruction permits changing the manifest and finalizing a new version.
 - **`A` — Another agent.** A digital subject `A[2] ∈ Uni/W/D[2]`; the contour is `A[1] <> A[2]`. Descriptions and edits prepared by it require subsequent validation through `H` and do not generate direct actions in `Uni/W`.
 

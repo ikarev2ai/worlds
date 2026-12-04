@@ -1,6 +1,6 @@
 # Judge Dredd (1995 film) — clones and rule of law
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Dredd and Rico come from the same genetic program, but have separate `U`; . The system of judges connects court and execution, and the robot and genetic data do not solve the question of understanding the host.
 
@@ -41,7 +41,7 @@ H[dredd] -> !A[abc]
 REVERSIBLE?(W/H[dredd].U@t[1],W/H[dredd].U@t[0]) = FALSE
 H[rico] -> ~Civ[mega_city_one]
 W/O[justice_system] -> ~Civ[mega_city_one]
-Civ[mega_city_one]/Basis[biological,technological]
+Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -65,7 +65,13 @@ Civ[mega_city_one]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[mega_city_one]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[mega_city_one]`.** Mega-City One exists on Earth and therefore has `planet_earth`. Residents, judges, and clones justify `biological_earth`, while urban infrastructure, the Lawgiver, the ABC robot, and genetic laboratories justify `technological`; the ideology of law does not create `field`.
+
+**Ontology terms.**
+
+- `Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -81,7 +87,7 @@ Civ[mega_city_one]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[mega_city_one]` reproduces itself through justice and production; Project Janus aims to replace carriers and control continuity, not merely to change the ruler.
 
-**→ Key question 7:** The city combines `Basis[biological,technological]`; cloning and automation do not guarantee sustainability if law is reproduced by destroying carrier autonomy.
+**→ Key question 7:** `Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]`; cloning and automation do not guarantee sustainability if law is reproduced by destroying bearer autonomy.
 
 ## Open questions
 

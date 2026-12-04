@@ -1,6 +1,6 @@
 # District 9 — alienation
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Vicus changes biological form and position in society through contact with alien technology, and Christopher Johnson tries to preserve his people. The identity of Vikus after transformation remains an admission of description.
 
@@ -39,8 +39,8 @@ W/O[metal_rose] -> ~H[wikus].U
 REVERSIBLE?(W/H[wikus].U@t[1],W/H[wikus].U@t[0]) = FALSE
 Civ[earth] <> Civ[prawn]
 E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
-Civ[earth]/Basis[biological,technological]
-Civ[prawn]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]
 ```
 
 ## Ontology applicability check
@@ -66,13 +66,13 @@ Civ[prawn]/Basis[biological,technological,cosmic]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Humans and the biological processes of Wikus's transformation establish `biological`, while MNU, weapons, laboratories, and urban infrastructure establish `technological`. Using an alien ship does not prove Earth's own cosmic exploration.
-- **`Civ[prawn]`.** The aliens are another form of biological Life, while their biologically restricted weapons, command module, and ship form a technological environment. Their arrival on Earth and Christopher's ability to organize a return voyage establish `cosmic`. No spiritual teachings or practices of the aliens are established in the description.
+- **`Civ[earth]`.** Earth is the original environment of the earthly network, so `planet_earth` is assigned. Humans and Wikus's transformation justify `biological_earth`, while MNU, weapons, and laboratories justify `technological_earth`; using an alien ship does not create `cosmic`.
+- **`Civ[prawn]`.** The aliens have a planetary origin, but their home planet is not named in the description, so `planet` is used. Their biology justifies `biological_prawn`, while the command module, ship, and weapons justify `technological_prawn`; the return flight does not add `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[prawn]/Basis[biological,technological,cosmic]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`
 
 ## Answers to key questions
 
@@ -88,7 +88,7 @@ Civ[prawn]/Basis[biological,technological,cosmic]
 
 **→ Key question 6:** `Civ[earth]` and the remnant of `Civ[prawn]` differ in institutions and reproduction; isolating the District does not mean complete `!Civ[prawn]`, while Christopher's return may change both networks.
 
-**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; sustainable contact depends on ending exploitation and recognizing carriers, not on military or technical superiority.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`; sustainable contact depends on ending exploitation, not on technical superiority.
 
 ## Open questions
 

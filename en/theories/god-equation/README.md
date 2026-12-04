@@ -4,7 +4,7 @@
 
 **Type:** Popular-science synthesis of theoretical physics and a research program for unifying fundamental interactions
 
-**Description version:** UWI v1.25
+**Description version:** UWI v1.26
 
 ## Original theory
 

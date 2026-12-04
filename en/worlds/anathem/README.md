@@ -1,6 +1,6 @@
 # Anathem — Contact of worlds through formal knowledge
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Isolated communities retain knowledge for thousands of years, and contact with aliens from parallel realities requires a common language of mathematics and a revision of the boundaries of the world.
 
@@ -26,8 +26,12 @@ E[geometer]@M[i] -> E[geometer]@M[j]
 O@M[i] -> O@M[j]
 Civ[avout] ∈ Civ[arbre]
 Civ[arbre] <> Civ[geometer] -> ~Civ[arbre]
-Civ[arbre]/Basis[biological,technological,cosmic]
-Civ[avout]/Basis[biological,spiritual]
+Civ[arbre]/Basis[planet_arbre,biological_arbre,technological_arbre]
+Civ[avout]/Basis[planet_arbre,biological_arbre]
+E[geometer_urnud]/Basis[planet_urnud,biological_urnud,technological_urnud]
+E[geometer_tro]/Basis[planet_tro,biological_tro,technological_tro]
+E[geometer_laterre]/Basis[planet_laterre,biological_laterre,technological_laterre]
+E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]
 ```
 
 ## Ontology applicability check
@@ -53,13 +57,18 @@ Civ[avout]/Basis[biological,spiritual]
 
 **Natural language.**
 
-- **`Civ[arbre]`.** Arbre's population is biological, and secular societies reproduce transport, computing devices, and technical infrastructure. The Geometers' ship and the organized expedition beyond the planet demonstrate a cosmic development path, not merely events located in space.
-- **`Civ[avout]`.** The avout are biological humans preserving knowledge in maths and concents. Their rules, auts, gate-opening rites, and prolonged contemplative disciplines address the limits of inquiry and are reproduced across generations, thereby establishing `spiritual`; mathematics alone without such practice would not create this basis.
+- **`Civ[arbre]`.** Arbre is this society's original planet, so `planet_arbre` is assigned. Its population shares Arbre's biosphere and has `biological_arbre`, while transport, computing devices, and infrastructure justify `technological_arbre`; the expedition beyond the planet does not add `cosmic`.
+- **`Civ[avout]`.** The avout originally live on Arbre and have `planet_arbre`. Their biochemistry, shared with the rest of the population, justifies `biological_arbre`; maths, concents, rules, and contemplative disciplines transmit knowledge without a mandatory immaterial foundation.
+- **Geometers.** Urnud, Tro, Laterre, and Fthos are different original planets, so their representatives receive `planet_urnud`, `planet_tro`, `planet_laterre`, and `planet_fthos` respectively. Biological incompatibility of bodies and food is distinguished through `biological_urnud`, `biological_tro`, `biological_laterre`, and `biological_fthos`; each group's ship and technical devices justify `technological_urnud`, `technological_tro`, `technological_laterre`, and `technological_fthos`.
 
 **Ontology terms.**
 
-- `Civ[arbre]/Basis[biological,technological,cosmic]`
-- `Civ[avout]/Basis[biological,spiritual]`
+- `Civ[arbre]/Basis[planet_arbre,biological_arbre,technological_arbre]`
+- `Civ[avout]/Basis[planet_arbre,biological_arbre]`
+- `E[geometer_urnud]/Basis[planet_urnud,biological_urnud,technological_urnud]`
+- `E[geometer_tro]/Basis[planet_tro,biological_tro,technological_tro]`
+- `E[geometer_laterre]/Basis[planet_laterre,biological_laterre,technological_laterre]`
+- `E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]`
 
 ## Answers to key questions
 
@@ -75,8 +84,8 @@ Civ[avout]/Basis[biological,spiritual]
 
 **→ Key question 6:** `Civ[avout]` maintains continuity through rituals and texts across generations, while secular societies and contact with the Geometers change the boundaries of `Civ[arbre]` without creating a shared `Civ.U`.
 
-**→ Key question 7:** The secular world's `Basis[technological]` and the avout's `Basis[biological,spiritual]` can be combined; sustainable development requires preserving practices of understanding and cannot be reduced to technical superiority.
+**→ Key question 7:** `Civ[arbre]/Basis[planet_arbre,biological_arbre,technological_arbre]`; `Civ[avout]/Basis[planet_arbre,biological_arbre]`; `E[geometer_urnud]/Basis[planet_urnud,biological_urnud,technological_urnud]`; `E[geometer_tro]/Basis[planet_tro,biological_tro,technological_tro]`; `E[geometer_laterre]/Basis[planet_laterre,biological_laterre,technological_laterre]`; `E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]`; sustainable development requires preserving bearers and cannot be reduced to technical superiority.
 
 ## Open questions
 
-The transition of media and traces between parallel narratives, alternative outcomes, and the identity of reality branches load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open questions" section.
+The transition of media and traces between parallel narratives, alternative outcomes, and the identity of reality branches load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section.

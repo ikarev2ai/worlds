@@ -1,6 +1,6 @@
 # Tenet — inversion and meeting the carrier with himself
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Inversion allows carriers and objects to move toward base time, creates multiple simultaneous personal states of one subject, and connects the salvation of the world with the demise of the Nile.
 
@@ -46,8 +46,8 @@ H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
 Civ[future] <> Civ[present]
 W/O[algorithm] -> MAY?(!Civ[present])
-Civ[present]/Basis[biological,technological]
-Civ[future]/Basis[biological,technological]
+Civ[present]/Basis[planet_earth,biological_earth,technological]
+Civ[future]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -72,7 +72,15 @@ Civ[future]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[present]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[present]`.** The present-day network exists on Earth and has `planet_earth`. Humans justify `biological_earth`, while turnstiles, protective suits, capsules, and military logistics justify `technological`.
+- **`Civ[future]`.** Future humanity retains the original foundation `planet_earth`. Humans justify `biological_earth`, while the Algorithm and means of reverse causality justify `technological`.
+
+**Ontology terms.**
+
+- `Civ[present]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[future]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -88,8 +96,8 @@ Civ[future]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[present]` and `Civ[future]` are connected through inverted objects and covert operations; shared causality proves neither identity between civilizations at different points along `W@t` nor their shared understanding.
 
-**→ Key question 7:** Humans in both temporal directions retain `Basis[biological,technological]`; inversion expands technical capabilities, but the Algorithm makes the future destructive without a prohibition on mass `!Civ`.
+**→ Key question 7:** `Civ[present]/Basis[planet_earth,biological_earth,technological]`; `Civ[future]/Basis[planet_earth,biological_earth,technological]`; inversion expands technical capabilities, but the Algorithm makes the future destructive without a prohibition on mass `!Civ`.
 
 ## Open questions
 
-The film clarifies the gap in the coexistence of personal sequences in one `W@t`: several states of one medium are permissible. The defended battle of the protagonist takes place with himself. But direct contact between the normal and inverted body leads to annihilation. There is no general criterion that distinguishes safe from destructive interaction. Loop, In which the future Protagonist creates "The Argument" and recruits Neal, as well as uncertainty about the survival of the future after running the algorithm refer to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open Questions" section; A new separate question is not required.
+The film clarifies the gap in the coexistence of personal sequences in one `W@t`: several states of one medium are permissible. The defended battle of the protagonist takes place with himself. But direct contact between the normal and inverted body leads to annihilation. There is no general criterion that distinguishes safe from destructive interaction. Loop, In which the future Protagonist creates "The Argument" and recruits Neal, as well as uncertainty about the survival of the future after running the algorithm refer to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; A new separate question is not required.

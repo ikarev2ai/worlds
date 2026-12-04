@@ -1,6 +1,6 @@
 # The Fifth Element — contact as a condition for saving life
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Recreated in biological traces Lilu has the power to save the world, but the decisive action becomes possible only after interaction with man and a new shift in her understanding.
 
@@ -29,14 +29,15 @@ H -> +W/O[body] + D/O[data] -> +E[leeloo_synth]
 E[leeloo_synth].U
 E[leeloo] <> H[korben] + H[cornelius][L,actions] -> ~E[leeloo].U + ~H[korben].U
 E[leeloo] <> D/O[war,records] -> ~E[leeloo].U
-MATCH?(E[leeloo]) = FALSE
+MISMATCH?(E[leeloo].U,E[leeloo] <> D/O[war,records]) = TRUE
+(~E[leeloo].U) = TRUE
 H[korben] <> E[leeloo] -> ~E[leeloo].U
 C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
 Civ[earth] <> Civ[mondoshawan]
 O[elements] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-Civ[mondoshawan]/Basis[biological,technological,spiritual]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 ```
 
 ## Ontology applicability check
@@ -60,7 +61,15 @@ Lilu is called a "supreme being" and can receive the status `G` in the descripti
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mondoshawan]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while the laboratory recreating Leeloo, transport, and the space resort justify `technological_earth`; the resort does not create `cosmic`, and Vito Cornelius's order does not prove `field` for the entire network.
+- **`Civ[mondoshawan]`.** The Mondoshawans have a planetary origin without a named home planet, so `planet` is used. Their biology justifies `biological_mondoshawan`, while ships, sarcophagi, and stones justify `technological_mondoshawan`; expeditions and temple rites create neither `cosmic` nor `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`
 
 ## Answers to key questions
 
@@ -76,7 +85,7 @@ Lilu is called a "supreme being" and can receive the status `G` in the descripti
 
 **→ Key question 6:** `Civ[earth]` and `Civ[mondoshawan]` preserve defense across generations through language and artifacts; restoring Leeloo restores neither previous civilizations nor another's `U`.
 
-**→ Key question 7:** Biological civilizations have `Basis[biological,technological]`, while the Mondoshawans add spiritual practices of responsibility for Life; sustainability depends on choosing to preserve the world.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

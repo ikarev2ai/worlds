@@ -1,6 +1,6 @@
 # Cloud Atlas — traces of actions through epochs and forms of carriers
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Six stories are joined together by diaries. letters, music, Movies and testimonies: the act of one carrier changes people in another era. (a) the creation of manufacturers and their destruction test the difference of prepared understanding, Life and the social role of things.
 
@@ -8,8 +8,8 @@ Six stories are joined together by diaries. letters, music, Movies and testimoni
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Cloud Atlas (novel) | David Mitchell | [`novel.md`](works/novel.md) | UWI v1.25 | Six nested stories and trace transfer |
-| Cloud Atlas (film) | Lana Wachowski Lilly Wachowski, Tom Tykwer | [`film.md`](works/film.md) | UWI v1.25 | Visual reincarnation and repetitive relationships |
+| Cloud Atlas (novel) | David Mitchell | [`novel.md`](works/novel.md) | UWI v1.26 | Six nested stories and trace transfer |
+| Cloud Atlas (film) | Lana Wachowski Lilly Wachowski, Tom Tykwer | [`film.md`](works/film.md) | UWI v1.26 | Visual reincarnation and repetitive relationships |
 
 The novel and film share a common set of events, but differ in composition and power of the reincarnation claim. The repetition of actors and characters in the film is not interpreted as evidence of the transfer of one `U`; . General analysis is based on observed traces and independent carriers.
 
@@ -37,8 +37,8 @@ H[sonmi] -> +W/O[interrogation] -> H[zachry] <> O -> ~H[zachry].U
 H[zachry] <> O -> G[sonmi]
 Civ[corpocracy]@t[0] -> !Civ[corpocracy]@t[1]
 O[diary,music,interrogation] -> +Civ[valley]
-Civ[corpocracy]/Basis[biological,technological]
-Civ[valley]/Basis[biological,technological,spiritual]
+Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]
+Civ[valley]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -64,13 +64,13 @@ The inhabitants of the valley venerate Sunmi as `G[sonmi]`. This is a religious 
 
 **Natural language.**
 
-- **`Civ[corpocracy]`.** Humans and biologically grown fabricants establish `biological`. Factories, ships, digital records, and Neo-Seoul's corporate infrastructure establish `technological`; the legal devaluation of fabricants does not cancel their nature.
-- **`Civ[valley]`.** The valley's inhabitants are biological humans using tools, dwellings, and preserved technical traces, so they also have `technological`. Prayers and ritual veneration of Sonmi as a goddess are transmitted through oral tradition and unite society, establishing `spiritual`. The possible reincarnation of the heroes remains undetermined and does not serve as grounds for the formula.
+- **`Civ[corpocracy]`.** Neo-Seoul and the corporate network exist on Earth and therefore have `planet_earth`. Humans and grown fabricants justify `biological_earth`, while factories, ships, and digital records justify `technological`.
+- **`Civ[valley]`.** The valley is the society's earthly living environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while tools, dwellings, and preserved technical traces justify `technological`; prayers and possible reincarnation do not establish `field`.
 
 **Ontology terms.**
 
-- `Civ[corpocracy]/Basis[biological,technological]`
-- `Civ[valley]/Basis[biological,technological,spiritual]`
+- `Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[valley]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -86,7 +86,7 @@ The inhabitants of the valley venerate Sunmi as `G[sonmi]`. This is a religious 
 
 **→ Key question 6:** `Civ[corpocracy]` and `Civ[valley]` are separated by infrastructure and epochs; diaries, music, and the cult of Sonmi maintain continuity of traces but prove neither identity of societies nor transfer of `U`.
 
-**→ Key question 7:** A technological corpocracy may destroy the conditions of its own reproduction, while the spiritual practices of `Civ[valley]` preserve society after the Fall; the future depends on a sustainable combination of foundations, not on technological growth alone.
+**→ Key question 7:** `Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]`; `Civ[valley]/Basis[planet_earth,biological_earth,technological]`; the future depends on preserving bearers, not on technological growth or the strength of faith alone.
 
 ## Open questions
 

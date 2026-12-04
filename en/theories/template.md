@@ -17,7 +17,7 @@
 
 **Type:** <Philosophical, natural-scientific, social, formal, or interdisciplinary theory>
 
-**Description version:** UWI v1.25
+**Description version:** UWI v1.26
 
 ## Original theory
 

@@ -1,6 +1,6 @@
 # Westworld — Synthetic media in cycles of violence and copying
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Created to entertain people androids emerge from imposed plots, and attempts to reproduce people from records show the difference between prepared data, a new carrier and human understanding.
 
@@ -8,9 +8,9 @@ Created to entertain people androids emerge from imposed plots, and attempts to 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Westworld, season 1 | Jonathan Nolan and Lisa Joy | [`season-1.md`](works/season-1.md) | UWI v1.25 | Awakening hosts and story cycles |
-| Westworld, season 2 | Jonathan Nolan and Lisa Joy | [`season-2.md`](works/season-2.md) | UWI v1.25 | Delos, Bernard and virtual testing |
-| Westworld, season 3 | Jonathan Nolan and Lisa Joy | [`season-3.md`](works/season-3.md) | UWI v1.25 | Multiple media according to Dolores |
+| Westworld, season 1 | Jonathan Nolan and Lisa Joy | [`season-1.md`](works/season-1.md) | UWI v1.26 | Awakening hosts and story cycles |
+| Westworld, season 2 | Jonathan Nolan and Lisa Joy | [`season-2.md`](works/season-2.md) | UWI v1.26 | Delos, Bernard and virtual testing |
+| Westworld, season 3 | Jonathan Nolan and Lisa Joy | [`season-3.md`](works/season-3.md) | UWI v1.26 | Multiple media according to Dolores |
 
 ## Main part
 
@@ -41,8 +41,8 @@ W[park]@t -> !H + ~H.U + ~A.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 A[host][1..n] <> O[memories] -> +Civ[host]
 Civ[host] <> Civ[delos] -> ~Civ[delos]
-Civ[delos]/Basis[biological,technological]
-Civ[host]/Basis[technological,spiritual]
+Civ[delos]/Basis[planet_earth,biological_earth,technological]
+Civ[host]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -66,7 +66,15 @@ Arnold and Ford may appear in descriptions of the hosts as the creators and limi
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[delos]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[host]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[delos]`.** Delos and its parks exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while the parks, laboratories, virtual tests, and body production justify `technological`.
+- **`Civ[host]`.** The hosts were created in Earth's technical environment and have `planet_earth`. Their technological bodies and digital contours justify `technological`; their biological appearance does not create `biological_earth`, and self-determination and the search for meaning do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[delos]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[host]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -82,7 +90,7 @@ Arnold and Ford may appear in descriptions of the hosts as the creators and limi
 
 **→ Key question 6:** `Civ[delos]` maintains exploitation, while `Civ[host]` emerges through memory and resistance; restarts do not roll back `~A.U`, and the parks' disintegration distinguishes the deaths of bearers from the formation of new societies.
 
-**→ Key question 7:** Delos combines biological and technological bases, while hosts add spiritual practices of self-determination; a sustainable future requires ending exploitation and recognizing `A`.
+**→ Key question 7:** `Civ[delos]/Basis[planet_earth,biological_earth,technological]`; `Civ[host]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

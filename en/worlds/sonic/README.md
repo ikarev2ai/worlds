@@ -1,6 +1,6 @@
 # Sonic (early games and Adventure) — Power of Emeralds and Machine Awakening
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Sonic and his allies protect the worlds from Eggman’s robotics and the power of Chaos, while E-102 Gamma alters its purpose through contact and sacrifices form to liberate Life.
 
@@ -8,10 +8,10 @@ Sonic and his allies protect the worlds from Eggman’s robotics and the power o
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.25 | Eggman. Robotics and Chaos Emeralds |
-| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.25 | Tails and Death Wing |
-| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.25 | Nackles. Master of Emerald and Trust |
-| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.25 | Chaos and Gamma self-sacrifice |
+| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.26 | Eggman. Robotics and Chaos Emeralds |
+| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.26 | Tails and Death Wing |
+| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.26 | Nackles. Master of Emerald and Trust |
+| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.26 | Chaos and Gamma self-sacrifice |
 
 ## Main part
 
@@ -34,8 +34,8 @@ A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
 !Civ[echidna] -> +O[emeralds,temples]
 H[robotnik] -> ~Civ[1..n]
-Civ[human]/Basis[biological,technological]
-Civ[echidna]/Basis[biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[echidna]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -59,7 +59,15 @@ Chaos is called the god of destruction and can receive the status `G` in the des
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[echidna]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** Humans and their network exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while Eggman's robots, flying bases, and the Death Egg justify `technological`; the orbital base does not create `cosmic`.
+- **`Civ[echidna]`.** The ancient echidnas also have the original environment `planet_earth`. Their biology justifies `biological_earth`, while temples, mechanisms, and written traces justify `technological`; rites surrounding the Master Emerald and the Emeralds' energy do not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[echidna]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -75,7 +83,7 @@ Chaos is called the god of destruction and can receive the status `G` in the des
 
 **→ Key question 6:** `Civ[human]`, `Civ[echidna]`, and local animal societies persist through temples and traces; a fleet of robots is not a civilization in itself, while artifacts do not restore previous networks.
 
-**→ Key question 7:** Biological peoples have `Basis[biological,technological]`; machine subordination forms no new sustainable foundation, while an `A`'s self-sacrifice leaves the cost of carrier destruction open.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[echidna]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

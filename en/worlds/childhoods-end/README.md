@@ -1,6 +1,6 @@
 # Childhood's End (novel) — Managed World and the End of Individual Humanity
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Overlords end wars and create a safe civilization, but serve to transfer children to the Superintelligence. The preservation of life and order does not coincide with the preservation of independent carriers. `U`.
 
@@ -42,7 +42,8 @@ H[child][1..n][transformed] -> !W/P[earth] + !W/V + !H[jan]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1]
 !Civ[human] -> +O[overlord_records]
-Civ[human]/Basis[biological,technological]
+M/E[transformed]/Basis[field]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -69,12 +70,13 @@ Superintelligence is denoted `G[overmind]` as the limit of understanding of men 
 
 **Natural language.**
 
-- **`Civ[human]`.** Humanity retains its biological nature, while its cities, science, and infrastructure in the Overlords' era establish `technological`. Jan travels on the Overlords' ship, so this single voyage does not create humanity's own cosmic basis.
-- **Overmind.** The children's transformation and merger with `G[overmind]` are not described as a self-reproducing network of participants, objects, and traces. Therefore neither the formula `Civ[overmind]` nor its spiritual basis is asserted: going beyond human understanding alone proves neither a civilization nor a reproducible spiritual practice.
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while cities, science, and infrastructure in the Overlords' era justify `technological`; Jan's flight does not create `cosmic`.
+- **Transformed children.** Their new mode of existence and collective development necessarily depend on merging with the Overmind as an immaterial environment. This justifies `M/E[transformed]/Basis[field]` but proves neither a new `Civ` nor the preservation of individual `U`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[biological,technological]`
+- `M/E[transformed]/Basis[field]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -90,7 +92,7 @@ Superintelligence is denoted `G[overmind]` as the limit of understanding of men 
 
 **→ Key question 6:** `Civ[human]` ceases to exist as an independent network when the children make their transition, despite the preserved Overlord records; merging with the Overmind proves neither continuation of human civilization nor of individual `U`.
 
-**→ Key question 7:** Humanity's technological development gives way to a spiritual transformation of carriers, but no new self-reproducing human `Civ` appears; a sustainable future cannot be equated with the disappearance of the former carriers.
+**→ Key question 7:** `M/E[transformed]/Basis[field]`; `Civ[human]/Basis[planet_earth,biological_earth,technological]`; neither a new `Civ` nor the preservation of individual `U` is asserted.
 
 ## Open questions
 

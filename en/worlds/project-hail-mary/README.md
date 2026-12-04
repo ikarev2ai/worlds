@@ -1,6 +1,6 @@
 # Project Hail Mary — Collaboration to save someone else's life
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Ryland Grace and Eridian Rocky do not share a common biology, sensuality and language, but through joint science, they save their civilizations and take risks for each other.
 
@@ -32,8 +32,10 @@ MAY?(!H[grace])
 H[grace] <> E[rocky]
 (!Civ[earth]) = FALSE
 (!Civ[erid]) = FALSE
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[erid]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]
+W/V[astrophage]/Basis[biological_astrophage,cosmic]
+W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 ```
 
 ## Ontology applicability check
@@ -57,7 +59,18 @@ Civ[erid]/Basis[biological,technological,cosmic]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[erid]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and ecosystems, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while scientific institutions, the Hail Mary, and probes justify `technological_earth`; the expedition to Tau Ceti does not create `cosmic` for humanity.
+- **`Civ[erid]`.** Erid is the Eridians' original planet, so `planet_erid` is assigned. Their biology justifies `biological_erid`, while materials, engineering schools, and the ship justify `technological_erid`; flying to Tau Ceti does not add `cosmic`.
+- **Astrophage and taumoeba.** Their natural environment is space without a necessary planetary connection, so both forms of Life have `cosmic`. The biological processes of astrophage and taumoeba also justify `biological_astrophage` and `biological_taumoeba`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`
+- `W/V[astrophage]/Basis[biological_astrophage,cosmic]`
+- `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`
 
 ## Answers to key questions
 
@@ -73,7 +86,7 @@ Civ[erid]/Basis[biological,technological,cosmic]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[erid]` persist through different languages and institutions; joint work creates shared traces and preserves the conditions of both networks without merging understandings.
 
-**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; the future arises from scientific cooperation between different biological forms, not from replacing one with the other.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`; `W/V[astrophage]/Basis[biological_astrophage,cosmic]`; `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`; the future arises from scientific cooperation between different biological forms, not from replacing one with the other.
 
 ## Open questions
 

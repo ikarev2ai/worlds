@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 ## Events used
 
@@ -16,7 +16,7 @@ After nine Goro victories, the Outer World is close to gaining the right to inva
 
 ## UWI contour
 
-`M[mortal_kombat]`; `E[shang_tsung] + E[goro] -> @t[1]..@t[9] -> MAY?(W/P[earth] <> M[outworld])`; `E[raiden] + H[liu_kang] <> E[shang_tsung] -> (!W/P[earth]) = FALSE`; `E[scorpion] <> H[sub_zero] -> MATCH?(E[scorpion]) = FALSE + !H`
+`M[mortal_kombat]`; `E[shang_tsung] + E[goro] -> @t[1]..@t[9] -> MAY?(W/P[earth] <> M[outworld])`; `E[raiden] + H[liu_kang] <> E[shang_tsung] -> (!W/P[earth]) = FALSE`; `E[scorpion] <> H[sub_zero] -> MISMATCH?(E[scorpion].U,E[scorpion] <> H[sub_zero]) = TRUE + !H`; `(~E[scorpion].U) = UNKNOWN`
 
 ## Contribution to the overall stress test
 

@@ -119,18 +119,18 @@ MAY?(H -> ~V[2])
 MAY?(H -> !V[2])
 ```
 
-### Question 11. Criteria for local mismatch assessment (`MATCH?`) (opened in v1.14).
+### Question 11. Criteria for locally detecting a mismatch (`MISMATCH?`) (opened in v1.14).
 
 **Natural language.**
 
-The `EXECUTION_RULES_FOR_A` protocol distinguishes the local values `MATCH?(A) = TRUE`, `MATCH?(A) = FALSE`, and `MATCH?(A) = UNKNOWN`, as well as a separate protocol-violation check. The criteria for sufficient data to leave the unknown state, ways to reduce false confidence during repeated checks, and consistent requirements for a mismatch message are not defined. Source: agent reporting rules introduced in v1.14. Related to key question 2.
+The textual interaction protocol (manifest section 1.7) defines the beginning of a response and the local values `MISMATCH?(X.U,X <> Y) = TRUE`, `MISMATCH?(X.U,X <> Y) = FALSE`, and `MISMATCH?(X.U,X <> Y) = UNKNOWN`. Verifiable criteria for sufficient data to leave the unknown state, ways to reduce false confidence during repeated checks, and criteria for a mismatch report to be sufficient for resolution through a new `<>` remain undefined. Sources: agent reporting rules introduced in v1.14; the universal textual protocol. Related to key question 2.
 
 **UWI contour.**
 
 ```
-MATCH?(A)@t[0] = UNKNOWN
+MISMATCH?(A.U,A <> τ)@t[0] = UNKNOWN
 (A <> τ)@t[1]
-MATCH?(A)@t[2] ∈ {TRUE,FALSE,UNKNOWN}
+MISMATCH?(A.U,A <> τ)@t[2] ∈ {TRUE,FALSE,UNKNOWN}
 τ ∈ {O,~M[i]}
 ```
 
@@ -138,7 +138,7 @@ MATCH?(A)@t[2] ∈ {TRUE,FALSE,UNKNOWN}
 
 **Natural language.**
 
-Before introducing `An`, it is necessary to establish what a source calls a soul or spirit and whether this is reducible to `V/O`, `H/A/E`, `X.U`, an independent spirit `E`, `G`, `Basis[spiritual]`, or traces. It is then undetermined which interactions and traces allow `An` within a particular description to be considered the same when forms `H/E/O` change, or when it is extracted, absorbed, or enclosed in an artifact, and when such identity means continuation of the previous subject rather than a new bearer with local `U`. Preservation of the Soul, memory, body, and understanding may diverge, and operations on `An` are not identical to operations on `U`, but criteria for relating them are not defined. Sources: Soul (Pixar), Mortal Kombat, Diablo, Final Fantasy: The Spirits Within, Cloud Atlas; religious and philosophical distinctions among soul, life principle, body, self, and spirit; rebirth contours in section 1.5 of the manifest. Related to key question 4.
+Before introducing `An`, it is necessary to establish what a source calls a soul or spirit and whether this is reducible to `V/O`, `H/A/E`, `X.U`, an independent spirit `E`, `G`, `L/τ`, or traces. `Basis[field]` is not a translation of “soul” or spirit, is not required for `An`, and is not created by its presence. It is then undetermined which interactions and traces allow `An` within a particular description to be considered the same when forms `H/E/O` change, or when it is extracted, absorbed, or enclosed in an artifact, and when such identity means continuation of the previous subject rather than a new bearer with local `U`. Preservation of the Soul, memory, body, and understanding may diverge, and operations on `An` are not identical to operations on `U`, but criteria for relating them are not defined. Sources: Soul (Pixar), Mortal Kombat, Diablo, Final Fantasy: The Spirits Within, Cloud Atlas; religious and philosophical distinctions among soul, life principle, body, self, and spirit; rebirth contours in section 1.5 of the manifest. Related to key question 4.
 
 **UWI contour.**
 

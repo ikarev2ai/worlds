@@ -1,6 +1,6 @@
 # Predestination — closed biography of one carrier
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The Temporary Bureau closes the birth, recruitment and crimes of one person: Jane, John, the agent and the Bomber are states of the same carrier, coexisting in different parts of his personal sequence.
 
@@ -52,7 +52,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 REVERSIBLE?(W/H[doe].U@t[1],W/H[doe].U@t[0]) = FALSE
 W/O[time_agency] -> ~Civ[earth]
 Civ[earth]@t[0] -> Civ[earth]@t[1]
-Civ[earth]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -77,7 +77,13 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the Temporal Bureau, so `planet_earth` is assigned. Humans, including the single Jane–John–agent bearer, justify `biological_earth`, while field kits, hospitals, and urban infrastructure justify `technological`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -93,8 +99,8 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` reproduces itself through institutions and the Temporal Bureau, which maintains its own history through interventions; one carrier's closed cycle does not form a separate civilization.
 
-**→ Key question 7:** Humanity retains `Basis[biological,technological]`; controlling time can reproduce institutions at the cost of carrier autonomy, so sustainability cannot be equated with preserving a contour at any cost.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; controlling time can reproduce institutions at the cost of bearer autonomy, so sustainability cannot be equated with preserving a contour at any cost.
 
 ## Open questions
 
-The film loads the criterion of coexistence of personal sequences of the same medium: Jane and John interact and have physical contact. The burned agent gets help from his future condition. (a) the agent kills the Subversive without his earlier condition disappearing. The personal coordinate of the carrier is not separately expressed, causal origin of the body and biography in a loop without an external first event and the status of choice, proposed as a break in the cycle, but does not receive the continuation shown. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) section "Open questions"; A new separate question is not required.
+The film loads the criterion of coexistence of personal sequences of the same medium: Jane and John interact and have physical contact. The burned agent gets help from his future condition. (a) the agent kills the Subversive without his earlier condition disappearing. The personal coordinate of the carrier is not separately expressed, causal origin of the body and biography in a loop without an external first event and the status of choice, proposed as a break in the cycle, but does not receive the continuation shown. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions"; A new separate question is not required.

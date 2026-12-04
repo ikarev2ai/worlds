@@ -1,6 +1,6 @@
 # A Fire Upon the Deep — collective carrier
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The understanding of one subject is distributed over a flock of organisms — the death of an individual changes the understanding itself.
 
@@ -22,8 +22,8 @@ V[1..n] -> E[tines].U
 !V[1] -> ~E[tines].U
 Civ[human] <> Civ[tines][N → 1]
 C(E[blight]) -> !Civ[1..n]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[tines]/Basis[biological,technological]
+Civ[human]/Basis[planet,biological_human,technological_human]
+Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]
 ```
 
 ## Ontology applicability check
@@ -47,7 +47,15 @@ Civ[tines]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[tines]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** The described human societies have planetary origins without a single original planet, so `planet` is used. Humans justify `biological_human`, while ships, archives, and computing systems justify `technological_human`; spreading through the Zones does not create `cosmic`.
+- **`Civ[tines]`.** The Tines originally live on their own planet, designated `planet_tines_world`. Their biological organisms and `N → 1` bearers justify `biological_tines`, while settlements, tools, and written traces justify `technological_tines`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet,biological_human,technological_human]`
+- `Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]`
 
 ## Answers to key questions
 
@@ -63,7 +71,7 @@ Civ[tines]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[human]` and `Civ[tines]` preserve traces through different forms and topologies; a pack's composition may change without the civilization disappearing, while the saved archive affects future networks without transferring former `U`.
 
-**→ Key question 7:** Humans and Tines combine `Basis[biological,technological]`; development depends on the conditions of the Zones and preservation of carrier contours, not computational power alone.
+**→ Key question 7:** `Civ[human]/Basis[planet,biological_human,technological_human]`; `Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]`; development depends on the Zones' conditions and preservation of bearer contours.
 
 ## Open questions
 

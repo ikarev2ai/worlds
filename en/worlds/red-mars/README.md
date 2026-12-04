@@ -1,6 +1,6 @@
 # Red Mars — irreversible transformation of the planet and the rights of its inhabitants
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The First Hundred colonizes Mars and diverges between preserving the planet and terraforming it. The technical ability to create the conditions of Life intensifies political conflict, but does not give anyone an objective criterion for the right future world.
 
@@ -32,8 +32,8 @@ C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
 H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
 Civ[earth] <> Civ[mars]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[mars]/Basis[biological,technological,cosmic,planet,spiritual]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[mars]/Basis[planet_mars,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -59,7 +59,15 @@ Hiroko's areophany and other practices may describe Mars as `G[mars]` — the ul
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earthly states and corporations have the original environment `planet_earth`. Humans justify `biological_earth`, while technical infrastructure justifies `technological`; regular communication with Mars does not create `cosmic`.
+- **`Civ[mars]`.** The Martian network forms on Mars and has `planet_mars`. Colonists and new generations justify `biological_earth`, while settlements, ships, and technical systems justify `technological`; transforming the planet creates no additional foundation, and Hiroko's areophany does not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mars]/Basis[planet_mars,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -75,7 +83,7 @@ Hiroko's areophany and other practices may describe Mars as `G[mars]` — the ul
 
 **→ Key question 6:** Permanent settlements and new generations gradually form `Civ[mars]` within the original terrestrial network; revolution changes boundaries without a moment of emergence defined by population size.
 
-**→ Key question 7:** `Civ[mars]` combines `Basis[biological,technological]`; the future depends on reproducing conditions for Life and autonomous institutions, not only on terrestrial technology.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

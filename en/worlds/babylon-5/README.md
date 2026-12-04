@@ -1,6 +1,6 @@
 # Babylon 5 — Station as an open node
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The neutral station as a contour of peaceful interaction of civilizations against the background of the war of ancient races with understandings inaccessible to direct comparison.
 
@@ -27,8 +27,8 @@ W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[biological,technological,cosmic,spiritual]
-Civ[vorlon]/Basis[biological,technological,cosmic]
+Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
+Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 ```
 
 ## Ontology applicability check
@@ -54,13 +54,13 @@ Civ[vorlon]/Basis[biological,technological,cosmic]
 
 **Natural language.**
 
-- **`Civ[younger_races]`.** Humans, Minbari, Narns, and Centauri are biological peoples whose ships and stations support continual interstellar connections. This establishes `biological`, `technological`, and `cosmic`. Minbari religious rites, Valen's legacy, and reproducible cults of the younger races address the sacred and limits of understanding, so their shared network also has `spiritual`.
-- **`Civ[vorlon]`.** The Vorlons are an ancient living form using encounter suits, ships, and interstellar intervention; hence `biological`, `technological`, and `cosmic`. Their question “Who are you?” and angelic imagery influence other religions but alone do not prove a reproducible spiritual practice of the Vorlons themselves.
+- **`Civ[younger_races]`.** This network unites peoples from different original planets, so the generalized `planet` is used. Humans, Minbari, Narns, and Centauri justify `biological_earth`, `biological_minbari`, `biological_narn`, and `biological_centauri`, while ships and stations justify `technological_younger_races`; travel between worlds does not add `cosmic`.
+- **`Civ[vorlon]`.** The Vorlons have a planetary origin without needing to specify the planet, so `planet` is used. Their living form justifies `biological_vorlon`, while encounter suits and ships justify `technological_vorlon`.
 
 **Ontology terms.**
 
-- `Civ[younger_races]/Basis[biological,technological,cosmic,spiritual]`
-- `Civ[vorlon]/Basis[biological,technological,cosmic]`
+- `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
+- `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`
 
 ## Answers to key questions
 
@@ -76,8 +76,8 @@ Civ[vorlon]/Basis[biological,technological,cosmic]
 
 **→ Key question 6:** Humans, Minbari, Narn, and Centauri maintain distinct `Civ` through institutions and shared traces; diplomacy creates intersecting networks, while ancient races change trajectories without merging `U`.
 
-**→ Key question 7:** The younger races develop through `Basis[biological,technological]`, while the Vorlons add spiritual practices; an imposed direction of development cannot replace a civilization's own understanding and may destroy coexistence.
+**→ Key question 7:** `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Base Time Loop (Babylon-4 → Valenum): moving the object and carrier back along `W@t`, a trail preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt)).
+Base Time Loop (Babylon-4 → Valenum): moving the object and carrier back along `W@t`, a trail preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).

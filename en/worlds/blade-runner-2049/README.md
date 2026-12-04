@@ -1,6 +1,6 @@
 # Blade Runner 2049 — artificial memory and carrier identity
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Replicant K and digital Joy form their own relationships and actions through implanted memories, products, and footprints, but neither body origin nor copy of the program measure `U`.
 
@@ -43,8 +43,8 @@ H[deckard] <> H[ana]
 MAY?(!H[k])
 H[replicant][1..n] <> O[underground] -> MAY?(+Civ[replicant])
 Civ[earth] -> +H[replicant][1..n]
-Civ[earth]/Basis[biological,technological]
-Civ[replicant]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[replicant]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -70,13 +70,13 @@ Civ[replicant]/Basis[biological,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Humans and biologically created replicants participate in producing and reproducing society, establishing `biological`. The Wallace Corporation, implanted memories, police systems, and digital Joi support `technological`. K's synthetic origin does not make him `A`.
-- **`Civ[replicant]`.** The underground network consists of biological replicants and uses preserved traces, covert communications, and technical means, combining the same two bases. Shared memories and the search for origins are not a spiritual teaching.
+- **`Civ[earth]`.** Earth is the original environment of humans and replicants, so `planet_earth` is assigned. Their biological origin justifies `biological_earth`, while the Wallace Corporation, implanted memories, and digital Joi justify `technological`.
+- **`Civ[replicant]`.** The underground network arose on Earth and has `planet_earth`. Biological replicants justify `biological_earth`, while covert communications and technical means justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `Civ[replicant]/Basis[biological,technological]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[replicant]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -92,7 +92,7 @@ Civ[replicant]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` reproduces itself through replicant production, while their underground network may become `Civ[replicant]`; shared memories prove neither shared `U` nor the identity of two civilizations.
 
-**→ Key question 7:** Both networks combine `Basis[biological,technological]`; the future depends on recognizing replicant autonomy and ending their use as replaceable forms, not merely on increasing production.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[replicant]/Basis[planet_earth,biological_earth,technological]`; the future depends on recognizing replicant autonomy and ending their use as replaceable forms, not merely on increasing production.
 
 ## Open questions
 

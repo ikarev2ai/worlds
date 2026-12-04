@@ -28,6 +28,7 @@ H[sechenov] -> +D/O[collective] + W/O[robots]
 D/O[combat_mode] <> W/O -> !H
 H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
 A[charles] <> H[p3][messages] -> MISMATCH?(H[p3].U,A[charles] <> H[p3][messages]) = UNKNOWN
+(~H[p3].U) = TRUE
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
 H[sechenov] -> +D[collective] -> ~Civ[soviet]

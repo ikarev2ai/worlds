@@ -1,6 +1,6 @@
 # Valerian and the City of a Thousand Planets — Coexistence after the hidden destruction of the world
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Alpha unites thousands of civilizations through common tracks and infrastructure, but its leadership hides the destruction of the planet Mule. Survivors recover the possibility of their own world without copying lost understandings.
 
@@ -30,8 +30,8 @@ H[valerian] + H[laureline] <> E[pearl] -> ~H.U + ~E.U
 Civ[alpha] = {Civ[1..n],O[1..m],τ[1..k]}
 !W/P[mul] -> !Civ[mul]
 E[pearl_survivor] <> O[records,technology] -> MAY?(+Civ[mul][new])
-Civ[alpha]/Basis[biological,technological]
-Civ[mul]/Basis[biological,spiritual]
+Civ[alpha]/Basis[planet,biological_alpha,technological_alpha]
+Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]
 ```
 
 ## Ontology applicability check
@@ -55,7 +55,15 @@ Civ[mul]/Basis[biological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[alpha]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mul]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[alpha]`.** Alpha unites species from different original planets, so `planet` is used. Biological species justify `biological_alpha`, while robots, ships, and institutions justify `technological_alpha`; the station's artificial environment does not create `cosmic`.
+- **`Civ[mul]`.** Mül is the Pearls' original planet, so `planet_mul` is assigned. Their biology justifies `biological_mul`, while records, energy pearls, and converters justify `technological_mul`; restoring the ecosystem and memory rites create no additional foundations.
+
+**Ontology terms.**
+
+- `Civ[alpha]/Basis[planet,biological_alpha,technological_alpha]`
+- `Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]`
 
 ## Answers to key questions
 
@@ -71,7 +79,7 @@ Civ[mul]/Basis[biological,spiritual]
 
 **→ Key question 6:** `Civ[alpha]` contains nested societies, while the survivors of `!Civ[mul]` create a new network from preserved traces; this is continuity without copying lost understandings.
 
-**→ Key question 7:** Alpha has a mixed `Basis[biological,technological]`, while Mül combined the biological and the spiritual; the future depends on preserving the survivors and their practices, not merely on restoring objects.
+**→ Key question 7:** `Civ[alpha]/Basis[planet,biological_alpha,technological_alpha]`; `Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

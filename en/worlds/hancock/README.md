@@ -1,6 +1,6 @@
 # Hancock — closeness
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Hancock and Mary retain superpowers only away from each other, so care requires separation. Loss of memory and change of power do not reveal them `U` They don't cancel the relationship.
 
@@ -40,9 +40,9 @@ E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
-E[hancock]/Basis[biological]
-E[mary]/Basis[biological]
-Civ[earth]/Basis[biological,technological]
+E[hancock]/Basis[planet_earth,biological_earth]
+E[mary]/Basis[planet_earth,biological_earth]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -66,7 +66,16 @@ Hancock and Mary were formerly called gods and angels, but in the actual outline
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while urban technology, transport, communications, and medicine justify `technological`.
+- **Hancock and Mary.** Earth is their original environment, so both have `planet_earth`. Bleeding, healing, and mortality when close together justify `biological_earth`; longevity and superpowers alone do not create `field`.
+
+**Ontology terms.**
+
+- `E[hancock]/Basis[planet_earth,biological_earth]`
+- `E[mary]/Basis[planet_earth,biological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -82,7 +91,7 @@ Hancock and Mary were formerly called gods and angels, but in the actual outline
 
 **→ Key question 6:** `Civ[earth]` remains the only established civilization, while Hancock and Mary do not form `Civ[superhuman]`; individual carriers and their stories do not create a self-reproducing network.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`; the abilities of individual beings define no new path for humanity, while sustainability depends on their responsible inclusion in society.
+**→ Key question 7:** `E[hancock]/Basis[planet_earth,biological_earth]`; `E[mary]/Basis[planet_earth,biological_earth]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; individual beings' abilities define no new path for humanity, while sustainability depends on their responsible inclusion in society.
 
 ## Open questions
 

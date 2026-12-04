@@ -1,6 +1,6 @@
 # Independence Day — Planetary defense and traces of alien technology
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 People respond to the destruction of cities by combined interaction and the use of someone else's signal. Victory saves part of `W/V`, but does not restore the dead and does not prove access to `E.U`.
 
@@ -38,8 +38,8 @@ H[1..n] -> !W/O[mothership] + !E[harvester][1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> Civ[harvester]
 !E[queen] -> !W/O[harvester_fleet]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[harvester]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 ```
 
 ## Ontology applicability check
@@ -63,7 +63,15 @@ Civ[harvester]/Basis[biological,technological,cosmic,planet]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[harvester]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the biosphere, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while satellites, aviation, Area 51, and the computer virus justify `technological_earth`; flying to the mothership does not create `cosmic`.
+- **`Civ[harvester]`.** The aliens have a planetary origin without a named home planet, so `planet` is used. Their bodies justify `biological_harvester`, while the fleet and technical systems justify `technological_harvester`; successive extermination of worlds does not create `cosmic`, and the telepathic contour does not prove a necessary `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`
 
 ## Answers to key questions
 
@@ -79,7 +87,7 @@ Civ[harvester]/Basis[biological,technological,cosmic,planet]
 
 **→ Key question 6:** `Civ[earth]` coordinates survival through shared traces and institutions, while `Civ[harvester]` does so through the fleet and queen; the expedition's destruction does not prove the disappearance of the entire alien civilization.
 
-**→ Key question 7:** Both sides combine `Basis[biological,technological]`; a sustainable future requires ending resource-driven destruction, not merely the capacity for a large-scale counterstrike.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`; a sustainable future requires ending resource-driven destruction.
 
 ## Open questions
 

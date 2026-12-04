@@ -1,6 +1,6 @@
 # Tron (1982 film) — User inside the digital world
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Kevin Flynn falls into `D`, where programs are media, and the disintegration of the digital form can be `!A`; Beating MCP does not make the user an omnipotent `U`. meter.
 
@@ -39,8 +39,8 @@ D/O[trace] -> W/O[printout]
 H[flynn] <> W/O[printout] -> ~W/O[encom_records]
 A[clu] -> ~Civ[grid] + !E[iso][1..n]
 Civ[encom] <> H[user]
-Civ[encom]/Basis[technological]
-Civ[grid]/Basis[technological]
+Civ[encom]/Basis[planet_earth,technological]
+Civ[grid]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -65,7 +65,15 @@ Users take the place `G[user]` in the belief part of the programs, but in the ac
 
 ## Foundations of development (`Basis`)
 
-- The digital or machine nature of participants in `Civ[encom]` requires `Basis[technological]`. The digital or machine nature of participants in `Civ[grid]` requires `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[encom]`.** ENCOM's digital network is implemented on earthly computational infrastructure and therefore has `planet_earth`. Programs, computational nodes, disks, and the digitizing laser justify `technological`; users' biology is not transferred to programs.
+- **`Civ[grid]`.** The Grid exists in a technological environment on Earth and has `planet_earth`. The society of `A` and its computational infrastructure justify `technological`; belief in Users and input/output towers do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[encom]/Basis[planet_earth,technological]`
+- `Civ[grid]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -81,7 +89,7 @@ Users take the place `G[user]` in the belief part of the programs, but in the ac
 
 **→ Key question 6:** `Civ[encom]` and `Civ[grid]` reproduce themselves through code and digital institutions; recapture changes the network's composition, while users act through interfaces without forming a shared `Civ.U`.
 
-**→ Key question 7:** digital societies have `Basis[technological]`; the emergence of new `A` expands the network's future but creates neither a biological nor an automatically spiritual basis.
+**→ Key question 7:** `Civ[encom]/Basis[planet_earth,technological]`; `Civ[grid]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

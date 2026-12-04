@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 ## Events used
 
@@ -16,7 +16,7 @@ Lilith returns to Sanctuary and, through visions, cults and blood, induces peopl
 
 ## UWI contour
 
-`M[diablo]`; `C(E[lilith])[blood,cults] -> ~H.U + !V`; `E[inarius] <> E[lilith] -> MATCH?(E[inarius]) = FALSE`; `H[wanderer] + H[allies] -> !E[lilith]`; `H[neyrelle] <> M/O[mephisto_stone] -> MAY?(!V)`
+`M[diablo]`; `C(E[lilith])[blood,cults] -> ~H.U + !V`; `E[inarius] <> E[lilith] -> MISMATCH?(E[inarius].U,E[inarius] <> E[lilith]) = TRUE`; `(~E[inarius].U) = UNKNOWN`; `H[wanderer] + H[allies] -> !E[lilith]`; `H[neyrelle] <> M/O[mephisto_stone] -> MAY?(!V)`
 
 ## Contribution to the overall stress test
 

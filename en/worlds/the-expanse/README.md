@@ -1,6 +1,6 @@
 # The Expanse (TV series) — Alien Footprint and Survival Politics
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The protomolecule connects humans to a vanished civilization through destructive transformations and a network of gates, and Earth, Mars and the Belt must choose between using the trail as a weapon and preserving the possibility of contact.
 
@@ -32,10 +32,10 @@ C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
 O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
 !Civ[ring_builders]
-Civ[earth]/Basis[biological,technological]
-Civ[mars]/Basis[biological,technological]
-Civ[belt]/Basis[biological,technological]
-Civ[ring_builders]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]
+Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]
 ```
 
 ## Ontology applicability check
@@ -61,7 +61,19 @@ The creators of the gates and the forces that destroyed them can have the status
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[belt]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[ring_builders]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the Earthlings' original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while the fleet, technical infrastructure, and planetary systems justify `technological_earth`; settlements beyond Earth do not create `cosmic`.
+- **`Civ[mars]`.** The Martian network formed on Mars and has `planet_mars`. Humans justify `biological_earth`, while ships, domes, and the terraforming program justify `technological_earth`; terraforming creates no additional foundation.
+- **`Civ[belt]`.** Belters originate from Earth and retain `planet_earth`. Humans justify `biological_earth`, while stations, ships, and life-support systems justify `technological_earth`; artificial settlements and adaptation to low gravity do not create `cosmic`.
+- **`Civ[ring_builders]`.** The ring builders have a planetary origin without an established home planet, so `planet` is used. Their biology justifies `biological_ring_builders`, while the protomolecule, gates, and technical infrastructure justify `technological_ring_builders`; transforming other planets does not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]`
+- `Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`
 
 ## Answers to key questions
 
@@ -77,7 +89,7 @@ The creators of the gates and the forces that destroyed them can have the status
 
 **→ Key question 6:** `Civ[earth]`, `Civ[mars]`, and `Civ[belt]` differ in environment and institutions; traces of `Civ[ring_builders]` change all three networks, while the creators' disappearance does not stop their objects from operating.
 
-**→ Key question 7:** Human societies have `Basis[biological,technological]`, while the ancient creators add biological engineering; the future depends on overcoming mutual destruction, not only on the gates.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]`; `Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`; the future depends on overcoming mutual destruction, not only on the gates.
 
 ## Open questions
 

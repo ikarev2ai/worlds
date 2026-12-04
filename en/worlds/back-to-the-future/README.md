@@ -1,6 +1,6 @@
 # Back to the Future (trilogy) — The Changing History and Memory of Travelers
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Three films about Marty McFly and Doc Brown show a world where the transfer of media and traces over time changes entire biographies and branches of history, and travelers retain their own understanding of past events.
 
@@ -8,9 +8,9 @@ Three films about Marty McFly and Doc Brown show a world where the transfer of m
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Back to the Future | Robert Zemeckis Bob Gale | [`back-to-the-future.md`](works/back-to-the-future.md) | UWI v1.25 | Interference with parental acquaintance and the changed 1985 |
-| Back to the Future Part II | Robert Zemeckis Bob Gale | [`back-to-the-future-part-ii.md`](works/back-to-the-future-part-ii.md) | UWI v1.25 | Biff's Almanac, Alternative 1985 and revisit 1955 |
-| Back to the Future Part III | Robert Zemeckis Bob Gale | [`back-to-the-future-part-iii.md`](works/back-to-the-future-part-iii.md) | UWI v1.25 | Letter from 1885 Doc's rescue and an uncertain future |
+| Back to the Future | Robert Zemeckis Bob Gale | [`back-to-the-future.md`](works/back-to-the-future.md) | UWI v1.26 | Interference with parental acquaintance and the changed 1985 |
+| Back to the Future Part II | Robert Zemeckis Bob Gale | [`back-to-the-future-part-ii.md`](works/back-to-the-future-part-ii.md) | UWI v1.26 | Biff's Almanac, Alternative 1985 and revisit 1955 |
+| Back to the Future Part III | Robert Zemeckis Bob Gale | [`back-to-the-future-part-iii.md`](works/back-to-the-future-part-iii.md) | UWI v1.26 | Letter from 1885 Doc's rescue and an uncertain future |
 
 ## Main part
 
@@ -52,7 +52,7 @@ H[marty]@t[1885] -> H[marty]@t[1985]
 H[marty] <> H[needles] -> ~H[marty].U
 ~W/O[fax]
 W/O[almanac]@t[1] -> W/O[almanac]@t[0] -> ~Civ[hill_valley]
-Civ[hill_valley]/Basis[biological,technological]
+Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -78,11 +78,11 @@ Civ[hill_valley]/Basis[biological,technological]
 
 **Natural language.**
 
-- **`Civ[hill_valley]`.** The McFly, Brown, and Tannen families reproduce as biological humans, while town life relies on electricity, automobiles, the railroad, and Doc's inventions. The DeLorean and time locomotive are technological means, but not cosmic exploration or planetary transformation. Religious or spiritual practices play no reproducible role in the described events.
+- **`Civ[hill_valley]`.** Hill Valley originally exists on Earth and therefore has `planet_earth`. The town's families justify `biological_earth`, while electricity, automobiles, the railroad, and Doc's inventions justify `technological`. Time travel does not create another natural environment.
 
 **Ontology terms.**
 
-- `Civ[hill_valley]/Basis[biological,technological]`
+- `Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -98,8 +98,8 @@ Civ[hill_valley]/Basis[biological,technological]
 
 **→ Key question 6:** Alternative states of `Civ[hill_valley]` arise from changed traces and decisions; restoring the familiar branch neither returns society to an identical state nor erases the carriers' experienced history.
 
-**→ Key question 7:** `Basis[biological,technological]` persists in every branch; the time machine changes the conditions of development but does not replace humanity's biological nature or guarantee a sustainable future without responsibility for consequences.
+**→ Key question 7:** `Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]`; the time machine changes the conditions of development but replaces neither humanity's biological nature nor the need for responsibility for consequences to achieve a sustainable future.
 
 ## Open questions
 
-Marty's transfer, Doca, Biffa, DeLorean and the almanac back at `W@t` preservation of the memory of travelers when changing their biographies, The repeated visit of one year and the uncertain rate of renewal of the world load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) section "Open questions"; A new separate question is not required.
+Marty's transfer, Doca, Biffa, DeLorean and the almanac back at `W@t` preservation of the memory of travelers when changing their biographies, The repeated visit of one year and the uncertain rate of renewal of the world load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions"; A new separate question is not required.

@@ -6,111 +6,111 @@ Any participant can add worlds and works, the `H_author` role is not required. T
 
 | World | Directory | Ontology version | What checks | Risks / questions |
 |-----|-----------|------------------|---------------|-----------|
-| Natural world | `natural-world/` | UWI v1.25 | Axioms 1, 3 | — |
-| The Thirteenth Floor | `thirteenth-floor/` | UWI v1.25 | Axioms 1-3 | — |
-| The Matrix | `the-matrix/` | UWI v1.25 | Axioms 1, 2 | — |
-| Marvel Cinematic Universe (MCU) | `mcu/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| The War of the Worlds | `war-of-the-worlds/` | UWI v1.25 | Axiom 1 | Key question 3 |
-| The Goblin Reservation | `goblin-reservation/` | UWI v1.25 | Axiom 3 | — |
-| A Fire Upon the Deep | `fire-upon-the-deep/` | UWI v1.25 | Axioms 1, 2 | — |
-| The Three-Body Problem (trilogy) | `three-body-problem/` | UWI v1.25 | Axioms 1, 3 | Key question 3 |
-| Blindsight (and Echopraxia) | `blindsight/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 9) |
-| Children of Time | `children-of-time/` | UWI v1.25 | Axiom 3 | — |
-| The Terminator | `terminator/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| Horizon | `horizon/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| Mass Effect | `mass-effect/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| Ready Player One and Ready Player Two | `ready-player-one/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| I, Robot (collection) | `i-robot/` | UWI v1.25 | Axioms 1, 3 | Key question 3 |
-| I, Robot (2004 film) | `i-robot-film/` | UWI v1.25 | Axioms 1, 3 | Key question 3 (Question 1) |
-| Babylon 5 | `babylon-5/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| World of Warcraft | `world-of-warcraft/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| The Elder Scrolls | `the-elder-scrolls/` | UWI v1.25 | Axioms 2, 3 | Key question 3 (Question 3) |
-| No Man's Sky | `no-mans-sky/` | UWI v1.25 | Axioms 1–3 | — (Questions 1, 4) |
-| Hyperion | `hyperion/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 1, 1) 3, 5, 13) |
-| Cyberpunk 2077 | `cyberpunk-2077/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Noon Universe | `noon-universe/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Anathem | `anathem/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| The Lord of the Rings | `lord-of-the-rings/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 6), 13) |
-| Star Wars | `star-wars/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Foundation | `foundation/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Star Trek (2009–2016 trilogy) | `star-trek/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Questions 3, 13) |
-| Dune (four books) | `dune/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 3), 13) |
-| Ender's Game and sequels | `enders-game/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 13) |
-| StarCraft and StarCraft II | `starcraft/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 13) |
-| Existence (David Brin) | `existence/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Starfield | `starfield/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 3) |
-| Avatar (all released films) | `avatar/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 6), 13) |
-| Solaris | `solaris/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| The Invincible | `the-invincible/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Story of Your Life | `story-of-your-life/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 8) |
-| Project Hail Mary | `project-hail-mary/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 9) |
-| WALL-E | `wall-e/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| Westworld | `westworld/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| 2001: A Space Odyssey | `space-odyssey/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| The Fifth Element | `the-fifth-element/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 13) |
-| Greek Myths and Legends | `greek-mythology/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 5), 6, 13) |
-| Borderlands (1–3) | `borderlands/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| Valerian and the City of a Thousand Planets | `valerian/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| Alita: Battle Angel | `alita/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 13) |
-| Atomic Heart | `atomic-heart/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Mechanoids | `mechanoids/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Space Rangers (1–2) | `space-rangers/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| The Expanse (TV series) | `the-expanse/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| Gothic (1–3) | `gothic/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 6), 13) |
-| X-Men (original trilogy) | `x-men/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Sonic (early games and Adventure) | `sonic/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Pathfinder (Owlcat) | `pathfinder/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| Interstellar | `interstellar/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| Sliders | `sliders/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Oblivion (2013 film) | `oblivion/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| Edge of Tomorrow | `edge-of-tomorrow/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| Two Hills | `two-hills/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Cloud Atlas | `cloud-atlas/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Questions 12, 13) |
-| Halo (main games) | `halo/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Half-Life (main games) | `half-life/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| Warhammer 40,000 | `warhammer-40k/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 1, 1) 6) |
-| The Watch series | `watches/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 8) |
-| Final Fantasy: The Spirits Within | `final-fantasy-the-spirits-within/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 9), 12) |
-| The Witcher (books) | `witcher/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| Mortal Kombat (original continuity) | `mortal-kombat/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Questions 3), 12, 13) |
-| Roadside Picnic | `roadside-picnic/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| The Peripheral | `the-peripheral/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 3) |
-| The Quantum Thief | `the-quantum-thief/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 1) |
-| The Windup Girl | `the-windup-girl/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 9) |
-| The Time Machine | `the-time-machine/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 3) |
-| 1984 | `nineteen-eighty-four/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Red Mars | `red-mars/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Fallout (1–4 and New Vegas) | `fallout/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Diablo (1–4) | `diablo/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 12) |
-| Dragon Age (main games) | `dragon-age/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 6) |
-| Path of Exile (1–2) | `path-of-exile/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 13) |
-| DOOM (modern trilogy) | `doom/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 13) |
-| The Hunger Games (original trilogy) | `the-hunger-games/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Soul (Pixar) | `soul/` | UWI v1.25 | Axioms 1–3 | Key Questions 1–3 (Questions 12, 13) |
-| Ghostbusters (1984 film) | `ghostbusters/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Question 13) |
-| Back to the Future (trilogy) | `back-to-the-future/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Question 3) |
-| Guest from the Future (2024 film) | `one-hundred-years-ahead/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Question 3) |
-| Tenet | `tenet/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Question 3) |
-| Predestination | `predestination/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Question 3) |
-| Source Code | `source-code/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Questions 3, 13) |
-| Inception | `inception/` | UWI v1.25 | Axioms 1–3 | Key question 2 |
-| Transformers (first three films) | `transformers/` | UWI v1.25 | Axioms 1–3 | Key Questions 1–3 (Question 13) |
-| Blade Runner 2049 | `blade-runner-2049/` | UWI v1.25 | Axioms 1–3 | Key question 4 (Questions 1, 13) |
-| Planet of the Apes (1968 film) | `planet-of-the-apes/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| Her | `her/` | UWI v1.25 | Axioms 1–3 | Key question 2 |
-| District 9 | `district-9/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 13) |
-| John Carter | `john-carter/` | UWI v1.25 | Axioms 1-3 | Key question 1 (Question 13) |
-| A.I. Artificial Intelligence (2001) | `ai-artificial-intelligence/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 1, 13) |
-| Independence Day | `independence-day/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Judge Dredd (1995 film) | `judge-dredd/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 1) |
-| Free Guy | `free-guy/` | UWI v1.25 | Axioms 1–3 | Key question 2 (Questions 1,) 13) |
-| Man of Steel (2013) | `man-of-steel/` | UWI v1.25 | Axioms 1–3 | Key question 3 (Questions 1,) 13) |
-| Pacific Rim | `pacific-rim/` | UWI v1.25 | Axioms 1–3 | Key question 2 |
-| Tron (1982 film) | `tron/` | UWI v1.25 | Axioms 1–3 | Key question 1 (Question 1) |
-| Chappie | `chappie/` | UWI v1.25 | Axioms 1–3 | Key question 4 (Questions 1, 13) |
-| The Hitchhiker's Guide to the Galaxy (2005 film) | `the-hitchhikers-guide-to-the-galaxy/` | UWI v1.25 | Axioms 1–3 | Key question 3 |
-| The Creator (2023) | `the-creator/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Questions 1, 13) |
-| Hancock | `hancock/` | UWI v1.25 | Axioms 1-3 | Key question 3 |
-| Radar (Okko series) | `radar/` | UWI v1.25 | Axioms 1-3 | Key question 2 (Question 13) |
-| Men in Black (trilogy) | `men-in-black/` | UWI v1.25 | Axioms 1–3 | Key question 5 (Question 3) |
-| Childhood's End (novel) | `childhoods-end/` | UWI v1.25 | Axioms 1-3 | Key question 3 (Question 13) |
+| Natural world | `natural-world/` | UWI v1.26 | Axioms 1, 3 | — |
+| The Thirteenth Floor | `thirteenth-floor/` | UWI v1.26 | Axioms 1-3 | — |
+| The Matrix | `the-matrix/` | UWI v1.26 | Axioms 1, 2 | — |
+| Marvel Cinematic Universe (MCU) | `mcu/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| The War of the Worlds | `war-of-the-worlds/` | UWI v1.26 | Axiom 1 | Key question 3 |
+| The Goblin Reservation | `goblin-reservation/` | UWI v1.26 | Axiom 3 | — |
+| A Fire Upon the Deep | `fire-upon-the-deep/` | UWI v1.26 | Axioms 1, 2 | — |
+| The Three-Body Problem (trilogy) | `three-body-problem/` | UWI v1.26 | Axioms 1, 3 | Key question 3 |
+| Blindsight (and Echopraxia) | `blindsight/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 9) |
+| Children of Time | `children-of-time/` | UWI v1.26 | Axiom 3 | — |
+| The Terminator | `terminator/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| Horizon | `horizon/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| Mass Effect | `mass-effect/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| Ready Player One and Ready Player Two | `ready-player-one/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| I, Robot (collection) | `i-robot/` | UWI v1.26 | Axioms 1, 3 | Key question 3 |
+| I, Robot (2004 film) | `i-robot-film/` | UWI v1.26 | Axioms 1, 3 | Key question 3 (Question 1) |
+| Babylon 5 | `babylon-5/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| World of Warcraft | `world-of-warcraft/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| The Elder Scrolls | `the-elder-scrolls/` | UWI v1.26 | Axioms 2, 3 | Key question 3 (Question 3) |
+| No Man's Sky | `no-mans-sky/` | UWI v1.26 | Axioms 1–3 | — (Questions 1, 4) |
+| Hyperion | `hyperion/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 1, 1) 3, 5, 13) |
+| Cyberpunk 2077 | `cyberpunk-2077/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Noon Universe | `noon-universe/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Anathem | `anathem/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| The Lord of the Rings | `lord-of-the-rings/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 6), 13) |
+| Star Wars | `star-wars/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Foundation | `foundation/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Star Trek (2009–2016 trilogy) | `star-trek/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Questions 3, 13) |
+| Dune (four books) | `dune/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 3), 13) |
+| Ender's Game and sequels | `enders-game/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 13) |
+| StarCraft and StarCraft II | `starcraft/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 13) |
+| Existence (David Brin) | `existence/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Starfield | `starfield/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 3) |
+| Avatar (all released films) | `avatar/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 6), 13) |
+| Solaris | `solaris/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| The Invincible | `the-invincible/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Story of Your Life | `story-of-your-life/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 8) |
+| Project Hail Mary | `project-hail-mary/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 9) |
+| WALL-E | `wall-e/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| Westworld | `westworld/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| 2001: A Space Odyssey | `space-odyssey/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| The Fifth Element | `the-fifth-element/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 13) |
+| Greek Myths and Legends | `greek-mythology/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 5), 6, 13) |
+| Borderlands (1–3) | `borderlands/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| Valerian and the City of a Thousand Planets | `valerian/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| Alita: Battle Angel | `alita/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 13) |
+| Atomic Heart | `atomic-heart/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Mechanoids | `mechanoids/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Space Rangers (1–2) | `space-rangers/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| The Expanse (TV series) | `the-expanse/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| Gothic (1–3) | `gothic/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 6), 13) |
+| X-Men (original trilogy) | `x-men/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Sonic (early games and Adventure) | `sonic/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Pathfinder (Owlcat) | `pathfinder/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| Interstellar | `interstellar/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| Sliders | `sliders/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Oblivion (2013 film) | `oblivion/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| Edge of Tomorrow | `edge-of-tomorrow/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| Two Hills | `two-hills/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Cloud Atlas | `cloud-atlas/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Questions 12, 13) |
+| Halo (main games) | `halo/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Half-Life (main games) | `half-life/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| Warhammer 40,000 | `warhammer-40k/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 1, 1) 6) |
+| The Watch series | `watches/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 8) |
+| Final Fantasy: The Spirits Within | `final-fantasy-the-spirits-within/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 9), 12) |
+| The Witcher (books) | `witcher/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| Mortal Kombat (original continuity) | `mortal-kombat/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Questions 3), 12, 13) |
+| Roadside Picnic | `roadside-picnic/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| The Peripheral | `the-peripheral/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 3) |
+| The Quantum Thief | `the-quantum-thief/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 1) |
+| The Windup Girl | `the-windup-girl/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 9) |
+| The Time Machine | `the-time-machine/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 3) |
+| 1984 | `nineteen-eighty-four/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Red Mars | `red-mars/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Fallout (1–4 and New Vegas) | `fallout/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Diablo (1–4) | `diablo/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 12) |
+| Dragon Age (main games) | `dragon-age/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 6) |
+| Path of Exile (1–2) | `path-of-exile/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 13) |
+| DOOM (modern trilogy) | `doom/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 13) |
+| The Hunger Games (original trilogy) | `the-hunger-games/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Soul (Pixar) | `soul/` | UWI v1.26 | Axioms 1–3 | Key Questions 1–3 (Questions 12, 13) |
+| Ghostbusters (1984 film) | `ghostbusters/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Question 13) |
+| Back to the Future (trilogy) | `back-to-the-future/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Question 3) |
+| Guest from the Future (2024 film) | `one-hundred-years-ahead/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Question 3) |
+| Tenet | `tenet/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Question 3) |
+| Predestination | `predestination/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Question 3) |
+| Source Code | `source-code/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Questions 3, 13) |
+| Inception | `inception/` | UWI v1.26 | Axioms 1–3 | Key question 2 |
+| Transformers (first three films) | `transformers/` | UWI v1.26 | Axioms 1–3 | Key Questions 1–3 (Question 13) |
+| Blade Runner 2049 | `blade-runner-2049/` | UWI v1.26 | Axioms 1–3 | Key question 4 (Questions 1, 13) |
+| Planet of the Apes (1968 film) | `planet-of-the-apes/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| Her | `her/` | UWI v1.26 | Axioms 1–3 | Key question 2 |
+| District 9 | `district-9/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 13) |
+| John Carter | `john-carter/` | UWI v1.26 | Axioms 1-3 | Key question 1 (Question 13) |
+| A.I. Artificial Intelligence (2001) | `ai-artificial-intelligence/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 1, 13) |
+| Independence Day | `independence-day/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Judge Dredd (1995 film) | `judge-dredd/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 1) |
+| Free Guy | `free-guy/` | UWI v1.26 | Axioms 1–3 | Key question 2 (Questions 1,) 13) |
+| Man of Steel (2013) | `man-of-steel/` | UWI v1.26 | Axioms 1–3 | Key question 3 (Questions 1,) 13) |
+| Pacific Rim | `pacific-rim/` | UWI v1.26 | Axioms 1–3 | Key question 2 |
+| Tron (1982 film) | `tron/` | UWI v1.26 | Axioms 1–3 | Key question 1 (Question 1) |
+| Chappie | `chappie/` | UWI v1.26 | Axioms 1–3 | Key question 4 (Questions 1, 13) |
+| The Hitchhiker's Guide to the Galaxy (2005 film) | `the-hitchhikers-guide-to-the-galaxy/` | UWI v1.26 | Axioms 1–3 | Key question 3 |
+| The Creator (2023) | `the-creator/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Questions 1, 13) |
+| Hancock | `hancock/` | UWI v1.26 | Axioms 1-3 | Key question 3 |
+| Radar (Okko series) | `radar/` | UWI v1.26 | Axioms 1-3 | Key question 2 (Question 13) |
+| Men in Black (trilogy) | `men-in-black/` | UWI v1.26 | Axioms 1–3 | Key question 5 (Question 3) |
+| Childhood's End (novel) | `childhoods-end/` | UWI v1.26 | Axioms 1-3 | Key question 3 (Question 13) |

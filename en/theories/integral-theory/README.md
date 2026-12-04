@@ -4,7 +4,7 @@
 
 **Type:** Interdisciplinary philosophical metatheory
 
-**Description version:** UWI v1.25
+**Description version:** UWI v1.26
 
 ## Original theory
 
@@ -22,7 +22,7 @@ AQAL formulations developed across Wilber's works. The five-element version is u
 
 | Theory concept or thesis | UWI expression | Correspondence status | Explanation |
 |--------------------------|-----------------|----------------------|-----------|
-| Individual interior | `H.U`, `MATCH?(H)` | Partial | UWI records integral understanding and local checking but does not reveal inner experience or divide it into components |
+| Individual interior | `H.U`, `MISMATCH?(H.U,H <> τ)` | Partial | UWI records integral understanding and local mismatch detection but does not reveal inner experience or divide it into components |
 | Individual exterior | `H ∈ Uni/W/V`, `V/O`, behavioral traces | Partial | Body, actions, and their traces are distinguished; the presence of body or behavior alone does not open `H.U` |
 | Collective interior | `H[i] <> H[j]`, `H[i] <> τ` | Partial | Shared meanings are accessible to UWI only through participants' interactions and traces; no collective `Civ.U` is introduced |
 | Collective exterior | `Civ`, participants, `O`, `τ`, `<>` | Partial | UWI describes organized networks and infrastructure but does not reproduce AQAL's sociological categories |
@@ -32,8 +32,8 @@ AQAL formulations developed across Wilber's works. The five-element version is u
 | Types | No separate term is introduced | Absent | UWI does not classify bearers by psychological types |
 | Body | `V/O` and the bearer's contour | Partial | The biological body is expressible through UWI; subtle and causal bodies require separate assumptions |
 | Mind | Manifestations of `H.U` in interaction | Partial | Mind becomes neither a separate bearer nor a part of `H.U`; the psychological model of mind remains external |
-| Soul | Manifestations of `H.U`, possible `Basis[spiritual]`; not automatically `An` | Partial | AQAL's soul does not become a part of `H.U`; `An` applies only when an irreducible entity, property, or relation is described |
-| Spirit | `Basis[spiritual]`, `H <> τ` | Partial | Spiritual practices are expressible through interactions and traces; spirit is not automatically identified with `G` or `An` |
+| Soul | Manifestations of `H.U`, possible `An` | Partial | AQAL's soul does not become a part of `H.U`; `An` applies only when an irreducible entity, property, or relation is described, while `Basis[field]` applies only to a demonstrated necessary dependence on an immaterial contour |
+| Spirit | `H <> τ`, `L/τ`, `~H.U` | Partial | Spiritual practices are expressible through interactions, language, and traces; they do not create `Basis[field]` by themselves, and spirit is not automatically identified with `G` or `An` |
 | Shadow | No separate term is introduced | Partial | Shadow is neither an independent `E` nor a region within `H.U`; UWI does not express the mechanism of dissociation |
 | Understanding | `H.U` | Partial | AQAL offers a map of perspectives and experience but provides no external access to another person's integral understanding |
 | Integration and practice | `(H <> τ)@t[0] => MAY?(~H.U@t[1])` | Partial | UWI permits local change through practice but does not confirm integration or transition to another level |
@@ -43,7 +43,6 @@ AQAL formulations developed across Wilber's works. The five-element version is u
 ```
 H[1..n] ∈ Uni/W/V
 H[i]/Basis[biological]
-MAY?(H[i]/Basis[biological,spiritual])
 H[1..n] ∈ Civ[human]
 i ≠ j
 τ ∈ {O,~M[i]}
@@ -51,7 +50,7 @@ i ≠ j
 (H[i] <> H[j])@t[0] => MAY?(~H[i].U@t[1])
 ACCESS?(H[j],H[i].U) = FALSE
 TRANSMIT?(H[j].U,H[i].U) = FALSE
-MATCH?(H[i]) ∈ {TRUE,FALSE,UNKNOWN}
+MISMATCH?(H[i].U,H[i] <> H[j]) ∈ {TRUE,FALSE,UNKNOWN}
 ```
 
 ## Ontology applicability check
@@ -60,7 +59,7 @@ MATCH?(H[i]) ∈ {TRUE,FALSE,UNKNOWN}
 - **Axiom 1** — the mapping is compatible with a qualification: first-person description, second-person interpretation, and third-person observation are traces and interactions, not direct access to another's `U`. Participants' agreement does not make their understandings objectively comparable.
 - **Axiom 2** — AQAL does not establish a general distinction between reversible simulations and irreversible events. UWI adds its own restriction for basic `Uni/W`; a change of state or development does not mean a rollback of experienced `~H.U`.
 - **Axiom 3** — development through practices and relationships permits `~H.U` without transferring ready-made understanding. UWI does not permit assigning a person mandatory movement through levels or identical results from a practice.
-- **Translation assumptions** — quadrants are treated as a way to check different aspects of a description, not as parts of a world. Soul and spirit receive no automatic ontological status, Shadow is not isolated within `H.U`, and local `MATCH?(H)` does not measure development.
+- **Translation assumptions** — quadrants are treated as a way to check different aspects of a description, not as parts of a world. Soul and spirit receive no automatic ontological status, Shadow is not isolated within `H.U`, and local `MISMATCH?(H[i].U,H[i] <> H[j])` does not measure development.
 
 ## UWI key questions
 

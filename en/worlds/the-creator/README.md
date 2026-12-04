@@ -1,6 +1,6 @@
 # The Creator (2023) — war with synthetic media
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Joshua discovers that Alfie's weapon is a child and carrier, and Maya, restored from memory, does not prove the return of the former. `U`; The destruction of NOMAD ends the war, but it does not abolish the loss of life. `A`.
 
@@ -39,9 +39,9 @@ H[joshua] + A[alphie] -> !W/O[nomad]
 A[alphie] -> A[nirmata][new]
 Civ[western] -> MAY?(!Civ[simulant])
 Civ[new_asia] <> Civ[simulant]
-Civ[western]/Basis[biological,technological]
-Civ[new_asia]/Basis[biological,technological]
-Civ[simulant]/Basis[technological]
+Civ[western]/Basis[planet_earth,biological_earth,technological]
+Civ[new_asia]/Basis[planet_earth,biological_earth,technological]
+Civ[simulant]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -65,7 +65,17 @@ Nirmatha plays the role of creator and ultimate image for some carriers, but May
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[western]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[new_asia]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[simulant]` requires `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[western]`.** The Western states exist on Earth and have `planet_earth`. Humans justify `biological_earth`, while robotics, ships, and orbital NOMAD justify `technological`; the orbital system does not create `cosmic`.
+- **`Civ[new_asia]`.** New Asia has the original environment `planet_earth`. Humans justify `biological_earth`, while simulants, cities, and infrastructure justify `technological`; monasteries and veneration of Nirmata do not create `field`.
+- **`Civ[simulant]`.** Simulants arose in Earth's technical environment and have `planet_earth`. Their bearers, settlements, and digital memory justify `technological`; religious services create neither `field` nor `biological_earth`.
+
+**Ontology terms.**
+
+- `Civ[western]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[simulant]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -81,7 +91,7 @@ Nirmatha plays the role of creator and ultimate image for some carriers, but May
 
 **→ Key question 6:** `Civ[western]`, `Civ[new_asia]`, and `Civ[simulant]` differ in their treatment of `A` and infrastructure; Nirmata and Maya's recordings maintain continuity without copying `U`.
 
-**→ Key question 7:** Humans and mixed societies have `Basis[biological,technological]`, while simulants have a technological foundation; the future depends on ending the war and recognizing machine carriers.
+**→ Key question 7:** `Civ[western]/Basis[planet_earth,biological_earth,technological]`; `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

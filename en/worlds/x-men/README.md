@@ -1,6 +1,6 @@
 # X-Men (original trilogy) — contact at the threat of mutual destruction
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humans and mutants remain carriers. `H.U`But fear of the abilities of another group breeds registration, weapons of mass change, and destruction projects. Telepathy does not replace trust.
 
@@ -8,9 +8,9 @@ Humans and mutants remain carriers. `H.U`But fear of the abilities of another gr
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| X-Men | Marvel / 20th Century Fox | [`x-men.md`](works/x-men.md) | UWI v1.25 | Magneto, registration and mutation machine |
-| X2 | Marvel / 20th Century Fox | [`x2.md`](works/x2.md) | UWI v1.25 | Stryker and Cerebro as weapons |
-| X-Men: The Last Stand | Marvel / 20th Century Fox | [`the-last-stand.md`](works/the-last-stand.md) | UWI v1.25 | The cure, Phoenix and the selection price |
+| X-Men | Marvel / 20th Century Fox | [`x-men.md`](works/x-men.md) | UWI v1.26 | Magneto, registration and mutation machine |
+| X2 | Marvel / 20th Century Fox | [`x2.md`](works/x2.md) | UWI v1.26 | Stryker and Cerebro as weapons |
+| X-Men: The Last Stand | Marvel / 20th Century Fox | [`the-last-stand.md`](works/the-last-stand.md) | UWI v1.26 | The cure, Phoenix and the selection price |
 
 ## Main part
 
@@ -35,8 +35,8 @@ C(H[phoenix]) -> !V + ~W
 W/O[cure] -> ~H[mutant]
 MAY?(H[1] ∈ Civ[human] AND H[1] ∈ Civ[mutant])
 C(H[magneto]) -> ~Civ[human]
-Civ[human]/Basis[biological,technological]
-Civ[mutant]/Basis[biological,technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[mutant]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,15 @@ Civ[mutant]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mutant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** Earth is the original environment of humans and mutants, so `planet_earth` is assigned. Their biology justifies `biological_earth`, while Cerebro, Magneto's machine, Stryker's laboratories, and the cure justify `technological`.
+- **`Civ[mutant]`.** Xavier's school and Magneto's networks exist on Earth and have `planet_earth`. Inherited abilities justify `biological_earth`, while means of training, communication, and protection justify `technological`; Phoenix's abilities do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mutant]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -76,7 +84,7 @@ Civ[mutant]/Basis[biological,technological]
 
 **→ Key question 6:** humans and mutants form overlapping `Civ[human]` and `Civ[mutant]`; registration, schools, and Genosha change the boundaries of participation without access to another's `U` and without two necessarily isolated societies.
 
-**→ Key question 7:** humans and mutants have `Basis[biological,technological]`, while inherited mutations strengthen the biological basis; a sustainable future requires recognizing bearers, not destroying them or forcibly registering them.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[mutant]/Basis[planet_earth,biological_earth,technological]`; a sustainable future requires recognizing bearers, not destroying them or forcibly registering them.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # A.I. Artificial Intelligence (2001) — Programmed love and an irretrievable person
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 David receives form and an immutable contour of affection from people, but his subsequent choices are his, and the one-day return of Monica is a created track, not a proven restoration of her. `U`.
 
@@ -41,8 +41,8 @@ A[david] <> S(W)/O[monica] -> ~A[david].U
 !S(W)/O[monica]
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[machine]@t[2]
 O[memory_traces] -> ~Civ[machine]
-Civ[human]/Basis[biological,technological]
-Civ[machine]/Basis[technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[machine]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -68,13 +68,13 @@ The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a
 
 **Natural language.**
 
-- **`Civ[human]`.** Humans are born, become ill, and sustain life in cryosleep, so their network is biological. The production of David and Joe, the city of Rouge, and the technology for Monica's temporary reconstruction demonstrate a reproducible technological basis. David's faith in the Blue Fairy remains his own fairy-tale image and does not create a spiritual basis for human civilization.
-- **`Civ[machine]`.** After humanity disappears, advanced mecha restore David, read traces, and create a model of his home; their self-reproducing network consists of artificial bearers and infrastructure and therefore has a technological basis.
+- **`Civ[human]`.** Earth is humanity's original environment, so the network has `planet_earth`. Birth, illness, and cryosleep justify `biological_earth`, while the production of David and Joe, the city of Rouge, and Monica's reconstruction justify `technological`.
+- **`Civ[machine]`.** Advanced mecha originate from the machine environment created on Earth and therefore have `planet_earth`. Their artificial bearers, infrastructure, and restoration of David justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[biological,technological]`
-- `Civ[machine]/Basis[technological]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[machine]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -90,7 +90,7 @@ The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a
 
 **→ Key question 6:** The disappearance of `Civ[human]` and emergence of `Civ[machine]` do not create continuity of carriers: the new network reproduces itself technologically even when it uses human traces.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`, while mecha have `Basis[technological]`; a machine future is possible without humans, but reconstructing the past does not restore destroyed civilizations or `U`.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; a machine future is possible without humans, but reconstructing the past restores neither destroyed civilizations nor `U`.
 
 ## Open questions
 

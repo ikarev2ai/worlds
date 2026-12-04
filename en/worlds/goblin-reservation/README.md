@@ -1,6 +1,6 @@
 # The Goblin Reservation — open node
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The planet becomes an open node of peaceful interaction between people and other entities.
 
@@ -21,8 +21,8 @@ M[goblin_reservation]
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]
-Civ[human]/Basis[biological,technological]
-(Civ[reservation]/Basis[spiritual]) = UNKNOWN
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -45,7 +45,15 @@ Civ[human]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[magical]` the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[human]`.** Humans and the reservation organization exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while research institutions, books, and instruments justify `technological`; the aliens' arrival does not create `cosmic`.
+- **Communities of `Civ[reservation]`.** The reservation is located on Earth, but neither a self-reproducing network of inhabitants nor its necessary immaterial connection is established. Therefore `planet_earth` and `field` in the possible civilization's formula remain `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -61,7 +69,7 @@ Civ[human]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[human]` and the reservation communities maintain separate contours through books and institutions; sustainable contact changes them without creating a shared `Civ.U`.
 
-**→ Key question 7:** Humans have `Basis[biological,technological]`, while the spiritual foundation of other communities remains `UNKNOWN`; development through interaction is possible without reducing every being to one nature.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`; development through interaction is possible without reducing beings to a single nature.
 
 ## Open questions
 

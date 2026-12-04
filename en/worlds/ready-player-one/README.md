@@ -1,6 +1,6 @@
 # Ready Player One and Ready Player Two — Simulation, Neurocontact and Digital Media
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humanity closes the sensory circuit to OASIS, and the legacy of Halliday first transfers control of the world through Easter, then creates a neural interface and independent digital media; Recorded experiences and neural data do not make someone else’s understanding directly accessible or copyable.
 
@@ -8,8 +8,8 @@ Humanity closes the sensory circuit to OASIS, and the legacy of Halliday first t
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Ready Player One | Ernest Kline | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.25 | Easter Halliday and control of OASIS |
-| Ready Player Two | Ernest Kline | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.25 | ONI. Anornak, Levkosy and digital copies |
+| Ready Player One | Ernest Kline | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.26 | Easter Halliday and control of OASIS |
+| Ready Player Two | Ernest Kline | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.26 | ONI. Anornak, Levkosy and digital copies |
 
 The description refers to the book continuity of Ernest Klein; The film is not used.
 
@@ -26,8 +26,6 @@ In the sequel, Wade discovers the ONI neural interface, which transmits sensatio
 Anorak is an intelligent and corrupted digital form of Halliday's avatar, described as synthetic `A[anorak]`, not a continuation of `H[halliday].U`. It seizes ONI and holds about half a billion users, threatening to exceed the safe connection limit. The reversibility of the virtual avatar is separated from the irreversible threat to the body.
 
 The Seven Shards of the Siren's Soul contain traces of Kira Morrow's memory and are denoted `D/O`, not `An`: the name does not turn digital data into a special Soul. Joining them creates Leucosia, a new synthetic `A[leucosia]`, rather than a proven return of the deceased Kira. Ogden Morrow's victory over Anorak frees the hostages, but Og himself dies of wounds in `W`.
-
-The Seven Siren Soul Shards contain traces of Kira Morrow's memory. Their unification creates Leukosia — a new synthetic `A[leucosia]`, rather than a proven return of the deceased Kira. Ogden Morrow's victory over Anornac frees the hostages, but Og himself dies of wounds in `W`.
 
 Leukosia transmits the Resurrection Wand to Wade, capable of creating digital media from the neural data of ONI users. Wade secretly creates copies of himself, friends and other people and sends them along with the autonomous ARC@DIA on the ship Fonnegat to Proxima Centauri. These `A[copy]` are self-sufficient and not identical with the people remaining on Earth. One original person and its digital media continue different circuits without separating one `U`.
 
@@ -48,8 +46,8 @@ H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
 Civ[earth] <> Civ[oasis]
 !D[oasis] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[oasis]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[oasis]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -76,7 +74,15 @@ Halliday can derive the features `G` as the creator of OASIS, and Anornac has al
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[oasis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the technical network, so `planet_earth` is assigned. Humans justify `biological_earth`, while OASIS, ONI, robots, and the Fonnegat justify `technological`; the ARC@DIA mission does not create `cosmic`.
+- **`Civ[oasis]`.** OASIS is implemented on earthly computational infrastructure and therefore has `planet_earth`. Biological users justify `biological_earth`, while technological `A`, servers, avatars, the school, and the economy justify `technological`; the names “Soul Shards” and “Wand of Resurrection” do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[oasis]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -92,7 +98,7 @@ Halliday can derive the features `G` as the creator of OASIS, and Anornac has al
 
 **→ Key question 6:** `Civ[earth]` and `Civ[oasis]` overlap through the economy, school, and culture; Halliday's legacy controls the infrastructure, while new `A` guarantee no continuity of previous humans or their `U`.
 
-**→ Key question 7:** Humans and digital carriers combine `Basis[biological,technological]`; OASIS expands society, but sustainability depends on human conditions and the autonomy of new `A`, not on ownership of the simulation.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[oasis]/Basis[planet_earth,biological_earth,technological]`; sustainability depends on human conditions and the autonomy of new `A`, not on ownership of the simulation.
 
 ## Open questions
 

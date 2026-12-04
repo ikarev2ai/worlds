@@ -1,6 +1,6 @@
 # AGENTS.md
 
-The project **Understanding of World's Interaction** is a formalism of interworld interactions, the evolution of understanding, and engagement with other Life. The core of the project is the **UWI (Understanding of World's Interaction)** language; the current version is **UWI v1.25**.
+The project **Understanding of World's Interaction** is a formalism of interworld interactions, the evolution of understanding, and engagement with other Life. The core of the project is the **UWI (Understanding of World's Interaction)** language; the current version is **UWI v1.26**.
 
 ## Sources of truth
 
@@ -14,11 +14,11 @@ The project **Understanding of World's Interaction** is a formalism of interworl
 
 ## Mandatory interaction protocol
 
-At the beginning of any work session, the agent **must apply the system prompt from `ontology/system-prompt.md`** (SYSTEM_PROTOCOL: UWI v1.25, Interworld Compressed Mode). This includes:
+At the beginning of any work session, the agent **must apply the system prompt from `ontology/system-prompt.md`** (SYSTEM_PROTOCOL: UWI v1.26, Interworld Compressed Mode). This includes:
 
 - **clarifying the user's role at the start** (`USER_ROLE: H | H_author | A?`, default `H` — an ordinary human) using the presets in `ontology/manifest.md` (section 4); the role describes the dialogue party and does not limit the right to make changes;
 - the role model: the user follows a preset from section 4 of the manifest, and the agent is an interaction participant (`A ∈ D`, `<>`);
-- output format **in agent-to-human responses (A → H)**: first line `[CHK: MATCH? = TRUE | MATCH? = FALSE: <essence> | MATCH? = UNKNOWN: <what is missing>]`, followed by 3–5 short bullets (up to 120 words); `MATCH? = TRUE` is only a local report, not proof of mutual understanding; violation of an explicit protocol rule, including Axiom 1, is marked `[CHK: PROTOCOL_VIOLATION: <violated rule>]`;
+- **textual interaction protocol** — mandatory according to `ontology/manifest.md` (section 1.7) and `ontology/system-prompt.md`;
 - no speculation about the internal structure of `H.U` (human understanding is an indivisible “black box”).
 
 The agent takes complete ontology definitions from `ontology/manifest.md` and question statuses from `ontology/questions.md`, without retelling them from memory.

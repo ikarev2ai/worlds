@@ -1,6 +1,6 @@
 # Half-Life (main games) — Interworld Invasion and Media Rate Management
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The Black Mesa incident links Earth to the Xen and paves the way for the Alliance. Resistance of humans and vortigonts is built through joint actions, while G-Man is able to remove carriers from the usual time and change the outcomes already shown.
 
@@ -8,11 +8,11 @@ The Black Mesa incident links Earth to the Xen and paves the way for the Allianc
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.25 | Cascade resonance, Zen and Nihilanth |
-| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.25 | Occupation of the Earth and Rebellion in the City 17 |
-| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.25 | Evacuation and destruction of the Citadel |
-| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.25 | White Grove, Rocket and Eli's death |
-| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.25 | Release of G-Man and change of outcome |
+| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.26 | Cascade resonance, Zen and Nihilanth |
+| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.26 | Occupation of the Earth and Rebellion in the City 17 |
+| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.26 | Evacuation and destruction of the Citadel |
+| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.26 | White Grove, Rocket and Eli's death |
+| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.26 | Release of G-Man and change of outcome |
 
 The description is limited to the five major Valve games. Subscriptions and Portal are not used.
 
@@ -44,8 +44,8 @@ H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
-Civ[earth]/Basis[biological,technological]
-Civ[combine]/Basis[biological,technological,cosmic,planet]
+Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]
+Civ[combine]/Basis[planet,biological_combine,technological_combine]
 ```
 
 ## Ontology applicability check
@@ -72,7 +72,15 @@ G-Man and its employers may be the limit of human description due to an unknown 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[combine]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the earthly network, so `planet_earth` is assigned. Humans and vortigaunts justify `biological_earth` and `biological_vortigaunt`, while Black Mesa laboratories, weapons, and Resistance communications justify `technological_earth`; launching a rocket does not create `cosmic`.
+- **`Civ[combine]`.** The Combine unites species from different planets, so the generalized `planet` is used. Biological and synthetically modified forms justify `biological_combine`, while portals, armies, and machine infrastructure justify `technological_combine`; subjugating worlds and draining resources do not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]`
+- `Civ[combine]/Basis[planet,biological_combine,technological_combine]`
 
 ## Answers to key questions
 
@@ -88,8 +96,8 @@ G-Man and its employers may be the limit of human description due to an unknown 
 
 **→ Key question 6:** `Civ[combine]` reproduces itself through assimilation, while Earth's `Civ[earth]` does so through occupation and resistance networks; changing participants' forms creates no shared `Civ.U`.
 
-**→ Key question 7:** Humans and the Combine combine `Basis[biological,technological]`; technological assimilation without preserving carriers destroys civilization, while resistance preserves the possibility of a different future.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; assimilation without preserving bearers destroys civilization.
 
 ## Open questions
 
-G-Man shows Alix the future death of Eli and then allows him to change the already known outcome. This is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open Questions" section on base time loops and branching; No new question is required.
+G-Man shows Alix the future death of Eli and then allows him to change the already known outcome. This is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section on base time loops and branching; No new question is required.

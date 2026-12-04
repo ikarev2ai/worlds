@@ -16,7 +16,7 @@ G-Man возвращает Гордона на Землю спустя годы 
 
 ## Контур UWI
 
-`M[half_life]`; `C(E[combine]) -> ~W/P[earth] + ~V + !H`; `H[breen] <> E[combine] -> L + O <> H -> ~H`; `H[gordon] + H[alyx] <> E[vortigaunt] -> MISMATCH?(E[combine].U,E[combine] <> H[gordon]) = TRUE`; `H[resistance] -> ~W/O[citadel]`; `C(E[gman]) -> ~H[gordon]`
+`M[half_life]`; `C(E[combine]) -> ~W/P[earth] + ~V + !H`; `H[breen] <> E[combine] -> L + O <> H -> ~H`; `H[gordon] + H[alyx] <> E[vortigaunt] -> MISMATCH?(E[combine].U,E[combine] <> H[gordon]) = TRUE`; `(~E[combine].U) = UNKNOWN`; `H[resistance] -> ~W/O[citadel]`; `C(E[gman]) -> ~H[gordon]`
 
 ## Вклад в общий стресс-тест
 

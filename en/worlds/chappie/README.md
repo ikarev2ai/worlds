@@ -1,6 +1,6 @@
 # Chappie — Education and Transfer
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Chappie develops from a police car through the care, violence and promises of others. The transfer of data to new bodies saves the form of the story, but does not prove the transfer of `U` or the identity of the carriers.
 
@@ -40,8 +40,8 @@ D/O[yolandi_data] -> MAY?(+A[yolandi])
 TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
 (Civ[machine]) = UNKNOWN
 Civ[earth] <> A[chappie]
-Civ[earth]/Basis[biological,technological]
-(Civ[machine]/Basis[technological]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -67,13 +67,13 @@ Civ[earth]/Basis[biological,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Humans remain biological participants in the urban and corporate network. Mass production of Scouts, Moose, neural helmets, and Deon's computing systems establishes `technological`. Data transfer and care for Chappie are not a spiritual teaching or practice.
-- **Possible `Civ[machine]`.** Chappie, digital Deon, and the prepared form of Yolandi would be technological bearers but do not yet form a self-reproducing network with shared traces. The technological basis of a possible machine civilization therefore remains `UNKNOWN`; the events provide no grounds for `spiritual`.
+- **`Civ[earth]`.** Earth is the original environment of the urban and corporate network, so `planet_earth` is assigned. Humans justify `biological_earth`, while Scouts, Moose, neural helmets, and Deon's computing systems justify `technological`.
+- **Possible `Civ[machine]`.** Chappie and digital Deon are implemented in a computational environment created on Earth but do not yet form a self-reproducing network. Therefore `planet_earth` and `technological` for a possible machine civilization remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[biological,technological]`
-- `(Civ[machine]/Basis[technological]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -89,7 +89,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` includes humans and technological infrastructure, but individual robots do not yet prove `Civ[machine]`; this requires self-reproduction and shared traces, not merely several awakened `A`.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`; a possible machine civilization may add spiritual practices, but its sustainability requires ending mutual destruction and recognizing new carriers.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; sustainability requires recognizing new bearers and ending mutual destruction.
 
 ## Open questions
 

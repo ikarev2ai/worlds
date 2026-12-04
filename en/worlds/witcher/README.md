@@ -1,6 +1,6 @@
 # The Witcher (books) — Spheres conjugation and independence of carriers
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Humans, older races, witches and monsters share a world shaped by the convergence of different spheres. The Elder Blood of Ciri opens the way between the worlds, but purpose, magic and alien origin do not reveal understanding and do not justify mutual destruction.
 
@@ -8,15 +8,15 @@ Humans, older races, witches and monsters share a world shaped by the convergenc
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.25 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
-| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.25 | Ciri, Broquilon and Purpose |
-| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.25 | Teaching and hunting Ciri |
-| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.25 | Transverse on Tanedda and separation of media |
-| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.25 | Geralt and Ciri's squad among the Rats |
-| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.25 | Bonart, Highness and Swallow Tower |
-| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.25 | World Aen Elle, War and Rivia |
-| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.25 | Young Geralt and Magical Experiments |
-| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.25 | The Formation of Geralt and Preston Holt |
+| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.26 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
+| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.26 | Ciri, Broquilon and Purpose |
+| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.26 | Teaching and hunting Ciri |
+| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.26 | Transverse on Tanedda and separation of media |
+| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.26 | Geralt and Ciri's squad among the Rats |
+| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.26 | Bonart, Highness and Swallow Tower |
+| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.26 | World Aen Elle, War and Rivia |
+| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.26 | Young Geralt and Magical Experiments |
+| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.26 | The Formation of Geralt and Preston Holt |
 
 It covers nine books of major literary history, including both standalone prequels. Games, series and adaptations are not used as sources.
 
@@ -47,10 +47,10 @@ C(H[vilgefortz]) + H[lodge] <> H[ciri] -> ~H[ciri]
 H[geralt] + H[yennefer] + H[companion] <> H[ciri] -> ~H.U + ~E.U
 Civ[nilfgaard] <> Civ[northern_kingdoms] -> ~Civ[1..n]
 Civ[northern_kingdoms] <> E[elder][1..n]
-Civ[northern_kingdoms]/Basis[biological,technological]
-Civ[nilfgaard]/Basis[biological,technological]
-Civ[elder_races]/Basis[biological]
-(Civ[elder_races]/Basis[spiritual]) = UNKNOWN
+Civ[northern_kingdoms]/Basis[planet,biological_witcher,technological]
+Civ[nilfgaard]/Basis[planet,biological_witcher,technological]
+Civ[elder_races]/Basis[planet,biological_witcher,technological]
+(Civ[elder_races]/Basis[planet,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -76,7 +76,18 @@ The cults of Melitele, Eternal Fire, the Great Sun and other religions offer dif
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[northern_kingdoms]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[nilfgaard]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[elder_races]` has biological participants and therefore necessarily contains `Basis[biological]`. For `Civ[elder_races]` the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[northern_kingdoms]`.** The Northern Kingdoms exist on a planet without an established name, so `planet` is used. Humans and the Elder Races justify `biological_witcher`, while forges, castles, weapons, and laboratories justify `technological`; temples and rites do not prove `field`.
+- **`Civ[nilfgaard]`.** Nilfgaard has the shared planetary environment `planet`. Its peoples justify `biological_witcher`, while technical infrastructure justifies `technological`; the cult of the Great Sun does not create `field`.
+- **`Civ[elder_races]`.** Elves, dwarves, and gnomes have the original environment `planet`. Their biology justifies `biological_witcher`, while cities, weapons, and crafts justify `technological`. No necessary immaterial connection is revealed, so an additional formula with `field` remains `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[northern_kingdoms]/Basis[planet,biological_witcher,technological]`
+- `Civ[nilfgaard]/Basis[planet,biological_witcher,technological]`
+- `Civ[elder_races]/Basis[planet,biological_witcher,technological]`
+- `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -92,7 +103,7 @@ The cults of Melitele, Eternal Fire, the Great Sun and other religions offer dif
 
 **→ Key question 6:** `Civ[northern_kingdoms]`, `Civ[nilfgaard]`, and the societies of the Elder Races persist through war, trade, and written traces; a bearer's origin or craft does not automatically determine membership.
 
-**→ Key question 7:** the biological peoples have `Basis[biological,technological]`, while the Elder Races' spiritual path remains `UNKNOWN`; magic and mutations do not determine a single future for their civilizations.
+**→ Key question 7:** `Civ[northern_kingdoms]/Basis[planet,biological_witcher,technological]`; `Civ[nilfgaard]/Basis[planet,biological_witcher,technological]`; `Civ[elder_races]/Basis[planet,biological_witcher,technological]`; `(Civ[elder_races]/Basis[planet,field]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

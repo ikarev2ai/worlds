@@ -1,6 +1,6 @@
 # One Hundred Years Ahead (2024 film) — Meeting of Two Glot States
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The cosmion carries carriers for exactly a hundred years, allows you to rewrite the outcome of space war and leads to a meeting of the past and future states of the Glot, which destroys its contour.
 
@@ -45,7 +45,7 @@ H[professor] <> W/O[letter] -> MAY?(!H[professor]@t[2124][saved]) = FALSE
 W/O[tree_drawing]@t[2024] -> W/O[tree_drawing]@t[2124]
 Civ[earth]@t[0] -> Civ[earth]@t[1][changed]
 W/O[signal] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -70,7 +70,13 @@ The Glot associates the cosmion with an undiscovered cosmic force and speaks of 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while the cosmion, communications, ships, and future institutions justify `technological`; joining the Cosmic Federation does not create `cosmic`, and Glot's rhetoric does not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -86,8 +92,8 @@ The Glot associates the cosmion with an undiscovered cosmic force and speaks of 
 
 **→ Key question 6:** States of `Civ[earth]` depend on possession of the cosmion and alien signals; the new branch changes institutions and conditions without identity among all states of society and without rolling back experienced consequences.
 
-**→ Key question 7:** Humanity retains `Basis[biological,technological]`; the cosmion opens new trajectories, but sustainability depends on choosing contact and preventing destruction, not on the artifact itself.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; the cosmion opens new trajectories, but sustainability depends on choosing contact, not on the artifact itself.
 
 ## Open questions
 
-The film directly loads the criterion for the coexistence of personal sequences of one carrier in one `W@t`: two Glot states may be in 2024, but their direct contact causes `!E[glot]`. The general conditions for such a ban and the difference between self-contact and safe revisiting of the era are not defined. Also, the branching mechanism after the signal interception and the restoration of the Federation branch have not been formalized. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) section "Open questions"; A new separate question is not required.
+The film directly loads the criterion for the coexistence of personal sequences of one carrier in one `W@t`: two Glot states may be in 2024, but their direct contact causes `!E[glot]`. The general conditions for such a ban and the difference between self-contact and safe revisiting of the era are not defined. Also, the branching mechanism after the signal interception and the restoration of the Federation branch have not been formalized. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions"; A new separate question is not required.

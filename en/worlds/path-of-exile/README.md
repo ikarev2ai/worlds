@@ -1,6 +1,6 @@
 # Path of Exile (1–2) — spoilage, gods and worlds of the Atlas
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Reclass and Oriath use ancient artifacts, gods and spoilage as a source of power. Exiles gain strength through the stones and traces of previous civilizations, but playful repetition does not make the death of worlds reversible.
 
@@ -8,8 +8,8 @@ Reclass and Oriath use ancient artifacts, gods and spoilage as a source of power
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Path of Exile | Grinding Gear Games | [`path-of-exile.md`](works/path-of-exile.md) | UWI v1.25 | Reclass Kitawa and Atlas |
-| Path of Exile 2 | Grinding Gear Games | [`path-of-exile-2.md`](works/path-of-exile-2.md) | UWI v1.25 | Consequences of the death of Kitawa and the restoration of society |
+| Path of Exile | Grinding Gear Games | [`path-of-exile.md`](works/path-of-exile.md) | UWI v1.26 | Reclass Kitawa and Atlas |
+| Path of Exile 2 | Grinding Gear Games | [`path-of-exile-2.md`](works/path-of-exile-2.md) | UWI v1.26 | Consequences of the death of Kitawa and the restoration of society |
 
 The description of the first game takes into account the campaign and the main outline of the Atlas. The second is limited to published early access content. Announced but not yet issued acts are not used.
 
@@ -38,7 +38,7 @@ C(E[elder]) + C(E[maven]) -> ~M + ~H/E
 H[exile][2] <> M/O[traces]@t[1] -> ~H.U
 !Civ[vaal] -> +O[gems,temples]
 O[gems,temples] -> ~Civ[oriath]
-Civ[oriath]/Basis[biological,technological,spiritual]
+Civ[oriath]/Basis[planet,biological_path_of_exile,technological]
 ```
 
 ## Ontology applicability check
@@ -64,7 +64,13 @@ The Gods of Reclass and Oriata receive the status `G` in cults, but act as `E` w
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[oriath]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Cults, temples, and prophecies reproduce spiritual teachings and practices, adding `Basis[spiritual]` without proving shared faith or `G.U`.
+**Natural language.**
+
+- **`Civ[oriath]`.** Oriath and Wraeclast exist on a planet whose name is not established in the description, so `planet` is used. Humans justify `biological_path_of_exile`, while weapons, Vaal devices, skill gems, and temples justify `technological`; cults, prophecies, and corruption do not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[oriath]/Basis[planet,biological_path_of_exile,technological]`
 
 ## Answers to key questions
 
@@ -80,7 +86,7 @@ The Gods of Reclass and Oriata receive the status `G` in cults, but act as `E` w
 
 **→ Key question 6:** `Civ[oriath]` and ancient societies persist through stones, temples, and ruins; new exiles use traces under different conditions without automatically restoring previous networks.
 
-**→ Key question 7:** The people of Wraeclast have `Basis[biological,technological]`, while cults, temples, and prophecies add `Basis[spiritual]`; the power of artifacts does not guarantee development without repeated civilizational catastrophes.
+**→ Key question 7:** `Civ[oriath]/Basis[planet,biological_path_of_exile,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

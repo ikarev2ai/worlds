@@ -1,6 +1,6 @@
 # Roadside Picnic — Contact with the Unfathomable through the Zone
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 After an unmanifested visit to the Earth, there are Zones with objects and processes that violate the usual laws. Humans explore, sell, and use alien tracks without getting any direct contact with aliens or proof of their intentions.
 
@@ -30,8 +30,8 @@ H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[visitors]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -55,7 +55,15 @@ Visitors and the Zone can receive the status of `G` in stalker and religious des
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[visitors]` the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and organisms altered by the Zone, so `planet_earth` is assigned. Biological participants justify `biological_earth`, while laboratories, equipment, transport, and the artifact market justify `technological`.
+- **Possible `Civ[visitors]`.** The abandoned objects reveal neither the visitors' original planet, bodies, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -71,7 +79,7 @@ Visitors and the Zone can receive the status of `G` in stalker and religious des
 
 **→ Key question 6:** `Civ[earth]` adapts through science and the black market, while the existence of `Civ[visitors]` remains `UNKNOWN`; abandoned objects change Earth's network without proving contact with the previous society.
 
-**→ Key question 7:** Earth has `Basis[biological,technological]`, while the Visitors' foundations remain `UNKNOWN`; using alien technology may change the future without understanding its purpose.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; using alien technology can change the future without understanding its purpose.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Horizon — Death and Rebirth of Life
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Machines have consumed the biosphere as fuel. An agent on behalf of dead people grows Life again, and the subsequent conflict determines who will manage its restoration.
 
@@ -8,8 +8,8 @@ Machines have consumed the biosphere as fuel. An agent on behalf of dead people 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.25 | Plague Faro GAIA, HADES, APOLLO |
-| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.25 | GAIA Restoration, Beta, Far Zenith and Nemesis |
+| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.26 | Plague Faro GAIA, HADES, APOLLO |
+| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.26 | GAIA Restoration, Beta, Far Zenith and Nemesis |
 
 ## Main part
 
@@ -17,7 +17,7 @@ Machines have consumed the biosphere as fuel. An agent on behalf of dead people 
 
 Autonomous war machines (Pharao plague) switched to feeding on biomass and absorbed the Earth's biosphere — as a side effect of a frozen program, without their own understanding. Before death, civilization creates a GAIA agent with the task of inverse sign: through modeling and a chain of objects to restore Life and grow a carrier of understanding (Eloy). The degenerate subfunction of HADES — return of the circuit to destruction. The destroyed repository of knowledge APOLLO leaves descendants to read ancient tracks without the key — from the ruins of the collected mythology.
 
-At Forbidden West, Eloy restores GAIA and its sub-functions. Beta — is another human carrier created from Sobek's genetic traces, not a copy of its understanding. Far Zenith attempts to appropriate the outline of the restoration of Life, and Nemesis becomes the new external threat to Earth.
+In Forbidden West, Aloy restores GAIA and its subfunctions. Beta is another human bearer created from Sobek's genetic traces, not a copy of her understanding. Far Zenith is an earthly human civilization that left Earth, founded a colony near Sirius, and returned after its destruction. It seeks to appropriate the contour of Life's restoration, while Nemesis becomes a new external threat to Earth.
 
 **UWI contour.**
 
@@ -29,16 +29,17 @@ A[gaia] -> S(W) + O -> +V + H[aloy]
 D/O[HADES] -> !V
 D/O[sobek,traces] -> +H[beta]
 TRANSMIT?(H[sobek].U,H[beta].U) = FALSE
-H[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
+Civ[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
 A[nemesis] -> MAY?(!V)
 !Civ[old_ones]
 A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
 H[aloy].U
 TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
-H[aloy]/Basis[biological]
-Civ[old_ones]/Basis[biological,technological,cosmic,planet]
-Civ[tribe]/Basis[biological,technological,spiritual]
+H[aloy]/Basis[planet_earth,biological_earth]
+Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
 ```
 
 ## Ontology applicability check
@@ -58,12 +59,23 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 ## Civilizations
 
-- `Civ[old_ones]` perishes together with the biosphere, while new tribal `Civ[tribe]` emerge from GAIA's cradles. The destruction of APOLLO breaks the continuity of knowledge: descendants use ancient objects as myths, so preserving `O` does not prove continuation of the previous civilization.
+- `Civ[old_ones]` perishes together with the biosphere, while new tribal `Civ[tribe]` emerge from GAIA's cradles. Destroying APOLLO breaks the continuity of knowledge: descendants use ancient objects as myths, so preserving `O` does not prove continuation of the previous civilization. `Civ[far_zenith]` separates from the ancient Earthlings before the catastrophe, develops in the colony near Sirius, and returns to Earth as an independent civilization with its own goals.
 
 ## Foundations of development (`Basis`)
 
-- Humans grown by GAIA's machines, including Aloy and Beta, remain biological `H` and `V`: `H[aloy]/Basis[biological]`. The creator's technological basis is not transferred to the created human, and GAIA's understanding is not copied into `H[aloy].U`.
-- The living nature of participants in `Civ[old_ones]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[tribe]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **Aloy and Beta.** Both were grown on Earth and have `planet_earth`; their human bodies justify `biological_earth`. GAIA's technological foundation is not automatically transferred to them.
+- **`Civ[old_ones]`.** Ancient humans and their network originally exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while autonomous machines and GAIA justify `technological_earth`; managing the biosphere creates neither `cosmic` nor an additional planetary foundation.
+- **`Civ[tribe]`.** The new tribes arose on Earth and have `planet_earth`. Humans justify `biological_earth`, while weapons, machines, and cradle infrastructure justify `technological_earth`: the tribes use and partially reproduce inherited earthly technology but do not restore the ancients' entire technical contour. The All-Mother cult and Nora rites do not create `field`.
+- **`Civ[far_zenith]`.** These are humans from Earth, not a separate biological species: traveling to Sirius, founding a colony, and subsequently returning do not change their original planetary and biological environment, so `planet_earth` and `biological_earth` are retained. Far Zenith independently reproduces its own technical environment — interstellar ships, the colony, life extension, and means of controlling GAIA. It is designated `technological_far_zenith`, not `technological_earth`: the qualifier distinguishes independent technical environments even though they originate from the same earthly tradition. A higher technological level alone does not create a new foundation.
+
+**Ontology terms.**
+
+- `H[aloy]/Basis[planet_earth,biological_earth]`
+- `Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]`
 
 ## Answers to key questions
 
@@ -79,7 +91,7 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 **→ Key question 6:** `Civ[old_ones]` disappears together with the biosphere, while new `Civ[tribe]` emerge from cradles; the destruction of APOLLO breaks continuity of knowledge, so ancient objects do not prove continuation of the former society.
 
-**→ Key question 7:** Old and new humans have `Basis[biological,technological]`; the future depends on restoring knowledge and on relationships with machines and the biosphere, not on surviving technology alone.
+**→ Key question 7:** `H[aloy]/Basis[planet_earth,biological_earth]`; `Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]`; Far Zenith's relocation changes neither its planetary nor biological origin, but its independent technical contour differs from the tribes' inherited environment; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Diablo (1–4) — The Eternal Conflict and Independence of Sanctuary
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Angels and demons use the world they created and its people in the eternal conflict. The Stone of the World Creation, the soul stones and the Nephalemic power change the conditions of the bearers, but do not give the parties access to the understanding of others.
 
@@ -8,10 +8,10 @@ Angels and demons use the world they created and its people in the eternal confl
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.25 | Tristram and the soul stone Diablo |
-| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.25 | Three Primordial Evil and the Destruction of the Stone of World Creation |
-| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.25 | Nefalem The Black Stone of the Soul and Maltael |
-| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.25 | Lilith. Inarius and the conflict of Sanctuary's parents |
+| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.26 | Tristram and the soul stone Diablo |
+| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.26 | Three Primordial Evil and the Destruction of the Stone of World Creation |
+| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.26 | Nefalem The Black Stone of the Soul and Maltael |
+| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.26 | Lilith. Inarius and the conflict of Sanctuary's parents |
 
 The description covers four main games; Diablo III includes Reaper of Souls. Diablo IV supplements and books are not used.
 
@@ -40,7 +40,7 @@ C(H[tyrael]) -> !M/O[world_stone]
 H[hero] <> E[lilith] + E[inarius] -> (!M[sanctuary]) = FALSE
 ~W/O[worldstone] -> ~Civ[sanctuary]
 Civ[high_heavens] <> Civ[burning_hells]
-Civ[sanctuary]/Basis[biological,technological,spiritual]
+Civ[sanctuary]/Basis[biological_sanctuary,technological]
 ```
 
 ## Ontology applicability check
@@ -69,11 +69,11 @@ Anu and Tatamet can be described as the primary `G` in the origin myth, and the 
 
 **Natural language.**
 
-- **`Civ[sanctuary]`.** Humans and nephalem are born and live as biological beings, while forges, cities, weapons, and magical artifacts form reproducible technical infrastructure. The Zakarum, Triune, and other orders transmit teachings, perform rites, and interact with angels and demons; together with the spiritual entities themselves, this establishes `spiritual`. Magic alone without such context would not create the basis.
+- **`Civ[sanctuary]`.** Sanctuary is described as a separate world, but not as a planet with an established name, so no planetary foundation is added. Humans and nephalem justify `biological_sanctuary`, while forges, cities, weapons, and artifacts justify `technological`; cults, angels, demons, and magic alone do not establish `field`.
 
 **Ontology terms.**
 
-- `Civ[sanctuary]/Basis[biological,technological,spiritual]`
+- `Civ[sanctuary]/Basis[biological_sanctuary,technological]`
 
 ## Answers to key questions
 
@@ -89,7 +89,7 @@ Anu and Tatamet can be described as the primary `G` in the origin myth, and the 
 
 **→ Key question 6:** Human `Civ[sanctuary]`, the Heavens, and the Hells have distinct long-lived networks; wars and corruption change their composition, but restoring an individual carrier does not restore destroyed societies.
 
-**→ Key question 7:** Sanctuary combines `Basis[biological,technological,spiritual]`; spiritual entities and reproducible teachings do not guarantee a sustainable future, while magical power alone does not establish spiritual development.
+**→ Key question 7:** `Civ[sanctuary]/Basis[biological_sanctuary,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

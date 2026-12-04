@@ -1,6 +1,6 @@
 # Fallout (1–4 and New Vegas) — Survival after mass destruction and created media
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 After the Great War, humans, altered beings, and synthetic carriers rebuild society among experimental shelters and warring factions. The preservation of civilization does not coincide with the management of the inhabitants as a resource.
 
@@ -8,11 +8,11 @@ After the Great War, humans, altered beings, and synthetic carriers rebuild soci
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.25 | Output, Creator and water chip |
-| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.25 | Favorites, Enclave and G.E.C.K. |
-| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.25 | Lonely Traveler and Water Purifier |
-| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.25 | Courier Factions and Independent New Vegas |
-| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.25 | Institute, synths and consent of carriers |
+| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.26 | Output, Creator and water chip |
+| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.26 | Favorites, Enclave and G.E.C.K. |
+| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.26 | Lonely Traveler and Water Purifier |
+| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.26 | Courier Factions and Independent New Vegas |
+| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.26 | Institute, synths and consent of carriers |
 
 The description is limited to five major singles of total continuity. Fallout 76, the TV series and add-ons are not used as independent sources. Options of endings are seen as possible solutions, not as a binding only outcome.
 
@@ -41,8 +41,8 @@ H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
 !W/V -> !Civ[prewar]
 H[survivor] + O[prewar_traces] -> +Civ[1..n]
-Civ[postwar]/Basis[biological,technological,spiritual]
-Civ[institute]/Basis[biological,technological]
+Civ[postwar]/Basis[planet_earth,biological_earth,technological]
+Civ[institute]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -71,13 +71,13 @@ Wasteland religions and faction cultures may describe atoms, technologies, or le
 
 **Natural language.**
 
-- **`Civ[postwar]`.** Humans, ghouls, and super mutants retain their biological nature, while vaults, water systems, robots, and weapons establish `technological`. The Church of Atom in Megaton and other stable religious communities transmit teachings and perform rites around the sacred, adding `spiritual`; a faction's ideology without such practices does not create it. G.E.C.K. changes local ecosystems but does not prove reproducible transformation of an entire planet.
-- **`Civ[institute]`.** Institute scientists are biological humans, while synth production, teleportation, and automated underground infrastructure establish `technological`. Their scientific control and genetic engineering do not form a spiritual teaching.
+- **`Civ[postwar]`.** Postwar societies exist on Earth and have `planet_earth`. Humans, ghouls, and super mutants justify `biological_earth`, while vaults, water systems, robots, and weapons justify `technological`; religious communities do not create a necessary immaterial connection.
+- **`Civ[institute]`.** The Institute arose and operates on Earth and therefore has `planet_earth`. Its scientists justify `biological_earth`, while synth production, teleportation, and underground infrastructure justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[postwar]/Basis[biological,technological,spiritual]`
-- `Civ[institute]/Basis[biological,technological]`
+- `Civ[postwar]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[institute]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -93,7 +93,7 @@ Wasteland religions and faction cultures may describe atoms, technologies, or le
 
 **→ Key question 6:** The Great War produces `!Civ[prewar]`, after which factions create new intersecting networks; preserving people and technology does not automatically restore the previous society.
 
-**→ Key question 7:** Postwar societies retain `Basis[biological,technological]`, while the Institute develops biological engineering; sustainability depends not on treating people as experiments, but on preserving their conditions and choices.
+**→ Key question 7:** `Civ[postwar]/Basis[planet_earth,biological_earth,technological]`; `Civ[institute]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

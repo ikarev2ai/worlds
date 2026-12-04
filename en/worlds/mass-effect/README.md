@@ -1,6 +1,6 @@
 # Mass Effect — Destruction cycles and synthetic status
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The agent of an ancient civilization "preserves" Life through the periodic harvest of civilizations; Synthetics ask about their status.
 
@@ -8,9 +8,9 @@ The agent of an ancient civilization "preserves" Life through the periodic harve
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.25 | Relays The Citadel and the First Contour of Getes |
-| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.25 | Legion and consensus of getas |
-| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.25 | Catalyst Harvest and finale "Destruction" |
+| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.26 | Relays The Citadel and the First Contour of Getes |
+| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.26 | Legion and consensus of getas |
+| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.26 | Catalyst Harvest and finale "Destruction" |
 
 ## Main part
 
@@ -29,9 +29,9 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
-Civ[galactic]/Basis[biological,technological,cosmic]
-Civ[geth]/Basis[technological,cosmic]
-Civ[reaper]/Basis[biological,technological,cosmic]
+Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
+Civ[geth]/Basis[planet_rannoch,technological_geth]
+Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 ```
 
 ## Ontology applicability check
@@ -56,7 +56,17 @@ Civ[reaper]/Basis[biological,technological,cosmic]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[geth]` requires `Basis[technological]`. The living nature of participants in `Civ[reaper]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[galactic]`.** The galactic network unites peoples from different original planets, so `planet` is used. Organic peoples justify `biological_galactic`, while the Citadel, relays, ships, and communications justify `technological_galactic`; intersystem activity does not create `cosmic`.
+- **`Civ[geth]`.** The geth arose in Rannoch's computational environment and therefore have `planet_rannoch`. Programs and platforms justify `technological_geth`; the fleet does not add `cosmic`, and quarian biology is not transferred to them.
+- **`Civ[reaper]`.** Reapers exist as synthetic beings in the open cosmic environment and therefore have `cosmic`. Processed biological Life justifies `biological_reaper`, while synthetic bodies and relays justify `technological_reaper`.
+
+**Ontology terms.**
+
+- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
+- `Civ[geth]/Basis[planet_rannoch,technological_geth]`
+- `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`
 
 ## Answers to key questions
 
@@ -72,7 +82,7 @@ Civ[reaper]/Basis[biological,technological,cosmic]
 
 **→ Key question 6:** The Reapers successively produce `!Civ[prothean]` and destroy later societies, while the relays direct new networks; `Civ[geth]` may have `N → 1` but is identical neither to a platform nor to a shared `A.U`.
 
-**→ Key question 7:** Organic civilizations and the Reapers combine biological and technological foundations, while the geth have a technological one; breaking the cycle requires ending the imposed trajectory of destruction.
+**→ Key question 7:** `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; `Civ[geth]/Basis[planet_rannoch,technological_geth]`; `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`; breaking the cycle requires ending the imposed destruction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Interstellar — Salvation of Life through Traces in Closed Time
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The Earth is losing a suitable biosphere for mankind, and an expedition through a wormhole must choose between saving living people and continuing the species on another planet. Critical knowledge comes through gravitational traces, the source of which belongs to the future.
 
@@ -34,9 +34,9 @@ H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
 !V[crops] -> ~Civ[earth]
 H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
-Civ[earth]/Basis[biological,technological,cosmic]
-Civ[cooper_station]/Basis[biological,technological,cosmic]
-Civ[edmundo]/Basis[biological,technological,cosmic]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]
+Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,17 @@ Future creators of the wormhole and tesseract may be perceived by humans as `G`,
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[cooper_station]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[edmundo]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the disappearing cultures, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while NASA, TARS, CASE, and the ships justify `technological`; traveling through the wormhole does not create `cosmic`.
+- **`Civ[cooper_station]`.** Humans and the new network originate from Earth and therefore retain `planet_earth`. Biological humans justify `biological_earth`, while technical reproduction of living conditions in orbit justifies `technological`; the artificial station does not create `cosmic`.
+- **`Civ[edmundo]`.** The colony forms a new network on Edmunds's planet and therefore has `planet_edmunds`. Humans and embryos justify `biological_earth`, while ship equipment and the permanent settlement justify `technological`; landing alone does not add `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -76,8 +86,8 @@ Future creators of the wormhole and tesseract may be perceived by humans as `G`,
 
 **→ Key question 6:** `Civ[earth]` disintegrates as its conditions of reproduction deteriorate, while Cooper Station and Edmunds's colony form new contours; saving some humans does not prove that the future civilization is identical to the previous one.
 
-**→ Key question 7:** Every human contour retains `Basis[biological,technological]`; the future depends on reproducing the conditions of `V` and using knowledge responsibly, not merely on overcoming gravity.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]`; `Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]`; the future depends on preserving the conditions of Life, not merely overcoming gravity.
 
 ## Open questions
 
-NASA's coordinates and quantum data are getting a source in the future that is itself made possible by these tracks. This is attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open questions" section on base time loops; No new question is required.
+NASA's coordinates and quantum data are getting a source in the future that is itself made possible by these tracks. This is attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section on base time loops; No new question is required.

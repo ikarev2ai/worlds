@@ -1,6 +1,6 @@
 # Gothic (1–3) — The choice of carrier in the war of gods and people
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The unnamed hero goes from the prisoner of the magical Barrier to the participant of the war Innos, Adanos and Beliar; God’s purposes are available to him only through followers, artifacts, and the consequences of choice.
 
@@ -8,9 +8,9 @@ The unnamed hero goes from the prisoner of the magical Barrier to the participan
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.25 | Barrier, Camps and Sleeping |
-| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.25 | Xardas Eye of Innos and Dragons |
-| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.25 | War of the Gods and Three Outcomes |
+| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.26 | Barrier, Camps and Sleeping |
+| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.26 | Xardas Eye of Innos and Dragons |
+| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.26 | War of the Gods and Three Outcomes |
 
 ## Main part
 
@@ -34,7 +34,7 @@ G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V
 H[hero] -> ~M + ~H
 W/O[barrier] -> +Civ[colony]
 Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
-Civ[myrtana]/Basis[biological,technological,spiritual]
+Civ[myrtana]/Basis[planet,biological_gothic,technological]
 ```
 
 ## Ontology applicability check
@@ -58,7 +58,13 @@ Innos, Adanos, and Beliar form `G[1..3]` with different descriptions of order, b
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[myrtana]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The cults of Innos, Beliar, Adanos, and the Sleeper reproduce teachings and practices, adding `Basis[spiritual]` without proving shared faith or divine understanding.
+**Natural language.**
+
+- **`Civ[myrtana]`.** Myrtana exists on a planet whose name is not established in the description, so `planet` is used. Humans and orcs justify `biological_gothic`, while forges, weapons, runes, and urban infrastructure justify `technological`; cults and magical practices do not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[myrtana]/Basis[planet,biological_gothic,technological]`
 
 ## Answers to key questions
 
@@ -74,7 +80,7 @@ Innos, Adanos, and Beliar form `G[1..3]` with different descriptions of order, b
 
 **→ Key question 6:** `Civ[myrtana]`, the colony beneath the Barrier, and orc societies reproduce themselves through different institutions; the Hero's victory changes conditions but does not guarantee preservation of previous networks.
 
-**→ Key question 7:** Living peoples have `Basis[biological,technological]`, while reproducible cults add `Basis[spiritual]`; shared faith and magical power do not replace sustainable conditions of coexistence.
+**→ Key question 7:** `Civ[myrtana]/Basis[planet,biological_gothic,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

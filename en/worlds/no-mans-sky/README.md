@@ -1,6 +1,6 @@
 # No Man's Sky — Universe as Simulation of Atlas
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The agent simulates the universe many times to understand his own demise. Travelers are aware of themselves inside the simulation, and players leave footprints on each other.
 
@@ -22,14 +22,15 @@ Players share one simulation and exchange footprints without direct contact: the
 M[no_mans_sky]
 A[atlas] ∈ D -> +S(M/Uni[atlas])
 REVERSIBLE?(S(M/Uni[atlas])@t[n],S(M/Uni[atlas])@t[0])
-E[traveller] ∈ S(M/Uni[atlas]); MATCH?(E[traveller]) = FALSE -> E[traveller] <> A[atlas]
+E[traveller] ∈ S(M/Uni[atlas]); MISMATCH?(E[traveller].U,E[traveller] <> S(M/Uni[atlas])) = TRUE -> E[traveller] <> A[atlas]
+(~E[traveller].U) = UNKNOWN
 H <> S(M/Uni[atlas])
 H[1] -> +D/O[planet,name,base] -> H[2] <> O -> ~H[2].U
 !S(M/Uni[atlas])/O[avatar]
 MAY?(H[player] -> (S(M/Uni[atlas])@t[1] -> S(M/Uni[atlas])@t[0])) = FALSE
 !S(M/Uni[atlas]) -> !Civ[simulated]
 (Civ[simulated][restored]) = UNKNOWN
-Civ[simulated]/Basis[biological,technological,cosmic]
+Civ[simulated]/Basis[planet,biological_simulated,technological]
 ```
 
 ## Ontology applicability check
@@ -54,7 +55,13 @@ The Atlas can receive the status of `G` in the understanding of travelers as the
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[simulated]`.** The simulated races originally exist on planets within the Atlas and therefore have the generalized `planet`. Their biological forms justify `biological_simulated`, while the Atlas's technological environment, ships, bases, and trading stations justify `technological`; interstellar travel does not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[simulated]/Basis[planet,biological_simulated,technological]`
 
 ## Answers to key questions
 
@@ -70,7 +77,7 @@ The Atlas can receive the status of `G` in the understanding of travelers as the
 
 **→ Key question 6:** `Civ[simulated]` reproduces itself through languages, trade, and traces within the Atlas; a restart may destroy the network's conditions, but neither makes carriers copies of one `U` nor erases the external player's experience.
 
-**→ Key question 7:** Simulated living races have `Basis[biological,technological]` within a technological environment; development depends on preserving their contours, not on the Atlas's ability to restart the simulation indefinitely.
+**→ Key question 7:** `Civ[simulated]/Basis[planet,biological_simulated,technological]`; development depends on preserving their contours, not on the Atlas's endless restarts.
 
 ## Open questions
 

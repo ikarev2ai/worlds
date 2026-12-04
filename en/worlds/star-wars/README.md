@@ -1,6 +1,6 @@
 # Star Wars — Power and Price of Dominance
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Galactic civilizations are connected by technology and force. Power allows you to save or destroy worlds, but does not provide an objective measure of good and other people's understanding.
 
@@ -8,9 +8,9 @@ Galactic civilizations are connected by technology and force. Power allows you t
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Star Wars: Episode IV — A New Hope | George Lucas | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.25 | Alderaan, droids and the beginning of Luke's learning |
-| Star Wars: Episode V — The Empire Strikes Back | George Lucas | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.25 | Yoda, Vader and changing Luke's understanding |
-| Star Wars: Episode VI — Return of the Jedi | George Lucas | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.25 | The Change of Anakin and the Irreversibility of the Victim |
+| Star Wars: Episode IV — A New Hope | George Lucas | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.26 | Alderaan, droids and the beginning of Luke's learning |
+| Star Wars: Episode V — The Empire Strikes Back | George Lucas | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.26 | Yoda, Vader and changing Luke's understanding |
+| Star Wars: Episode VI — Return of the Jedi | George Lucas | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.26 | The Change of Anakin and the Irreversibility of the Victim |
 
 ## Main part
 
@@ -31,9 +31,9 @@ H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
 Civ[republic]@t[0] -> Civ[empire]@t[1]
 !W/P[alderaan] -> ~Civ[1..n]
-Civ[republic]/Basis[biological,technological]
-Civ[empire]/Basis[biological,technological]
-Civ[jedi]/Basis[biological,technological,spiritual]
+Civ[republic]/Basis[planet,biological_galactic,technological]
+Civ[empire]/Basis[planet,biological_galactic,technological]
+Civ[jedi]/Basis[planet,biological_galactic,technological,field]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,17 @@ Force can be understood as an impersonal ultimate foundation binding Life, — `
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[republic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[jedi]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[republic]`.** The Republic unites species from many original planets, so `planet` is used. Biological species justify `biological_galactic`, while droids, ships, and institutions justify `technological`; interstellar scale does not create `cosmic`.
+- **`Civ[empire]`.** The Empire inherits the multiplanetary environment `planet`. Biological participants justify `biological_galactic`, while ships, technology, and the Death Star justify `technological`.
+- **`Civ[jedi]`.** The order unites bearers from different planets and has the generalized `planet`. Their biology justifies `biological_galactic`, while swords, ships, and technology justify `technological`; the Force necessarily determines abilities, mentorship, and preservation of the order, justifying `field`.
+
+**Ontology terms.**
+
+- `Civ[republic]/Basis[planet,biological_galactic,technological]`
+- `Civ[empire]/Basis[planet,biological_galactic,technological]`
+- `Civ[jedi]/Basis[planet,biological_galactic,technological,field]`
 
 ## Answers to key questions
 
@@ -76,7 +86,7 @@ Force can be understood as an impersonal ultimate foundation binding Life, — `
 
 **→ Key question 6:** `Civ[republic]` is transformed into `Civ[empire]`, while the rebels maintain alternative continuity; the change of order transforms the network without shared `Civ.U` and without necessarily killing every local society.
 
-**→ Key question 7:** Biological peoples and droids combine `Basis[biological,technological]`, while Jedi add spiritual practices; the Force does not guarantee sustainability amid political destruction.
+**→ Key question 7:** `Civ[republic]/Basis[planet,biological_galactic,technological]`; `Civ[empire]/Basis[planet,biological_galactic,technological]`; `Civ[jedi]/Basis[planet,biological_galactic,technological,field]`; the Force alone does not guarantee sustainability amid political destruction.
 
 ## Open questions
 

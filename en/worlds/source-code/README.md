@@ -1,6 +1,6 @@
 # Source Code — repeatable simulation and new branch
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Colter Stevens repeatedly enters the reconstructed eight minutes of a train passenger's life, but discovers within the repeatable circuit a distinct branch of the world, not just a record of the past.
 
@@ -35,8 +35,8 @@ H[stevens][fentress]@W[alternate]
 W/O[message]@W[alternate] -> ~H[goodwin][alternate].U
 REVERSIBLE?(W[alternate]@t[1],W@t[0]) = FALSE
 S(W)[source_code]@t[0] -> +W[source_branch]@t[1] -> +Civ[source_branch]
-Civ[earth]/Basis[biological,technological]
-Civ[source_branch]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[source_branch]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,15 @@ Civ[source_branch]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[source_branch]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and the laboratory, so `planet_earth` is assigned. Humans justify `biological_earth`, while Rutledge's laboratory, Stevens's life support, and the memory-reconstruction program justify `technological`.
+- **`Civ[source_branch]`.** The alternative branch reproduces the earthly environment and has `planet_earth`. Biological passengers justify `biological_earth`, while the train's and communications' technical means justify `technological`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[source_branch]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -76,8 +84,8 @@ Civ[source_branch]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` uses the program to prevent a terrorist attack, while a stable alternative branch may develop `Civ[source_branch]`; the repeatable train reconstructions are not a civilization in themselves.
 
-**→ Key question 7:** Both human branches retain `Basis[biological,technological]`; technical repetition of the scenario expands the possibilities for rescue but undoes neither the original world's irreversibility nor Stevens's experienced history.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[source_branch]/Basis[planet_earth,biological_earth,technological]`; technically repeating the scenario expands the possibility of rescue but undoes neither the original world's irreversibility nor Stevens's experienced history.
 
 ## Open questions
 
-The session loop, the `~H[stevens].U` saving and the final extension of the independent branch refer to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt). Using Fentress's body and memory without transferring it `U` — to [Question 13 "Change of Understanding When a Body Changes"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+The session loop, the `~H[stevens].U` saving and the final extension of the independent branch refer to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt). Using Fentress's body and memory without transferring it `U` — to [Question 13 "Change of Understanding When a Body Changes"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.

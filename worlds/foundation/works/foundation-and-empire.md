@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[foundation]`; `C(H[mule]) -> ~H.U[mass_influence] -> ~W`; `S(W)[seldon_plan] -> +D/O[forecast]`; `MISMATCH?(H[seldon].U,H[seldon] <> D/O[forecast]) = TRUE`
+`M[foundation]`; `C(H[mule]) -> ~H.U[mass_influence] -> ~W`; `S(W)[seldon_plan] -> +D/O[forecast]`; `MISMATCH?(H[seldon].U,H[seldon] <> D/O[forecast]) = TRUE`; `(~H[seldon].U) = UNKNOWN`
 
 ## Вклад в общий стресс-тест
 

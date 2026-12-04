@@ -1,6 +1,6 @@
 # World of Warcraft — Simulation of the world and traces beyond it
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Millions of people live as avatars in a simulation of another world. Simulation events leave irreversible traces in the natural world.
 
@@ -8,8 +8,8 @@ Millions of people live as avatars in a simulation of another world. Simulation 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.25 | Avatars, Corrupted Blood and Social Traces |
-| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.25 | Sargeras and the threat of the destruction of Life |
+| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.26 | Avatars, Corrupted Blood and Social Traces |
+| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.26 | Sargeras and the threat of the destruction of Life |
 
 ## Main part
 
@@ -32,8 +32,8 @@ S(M) -> !O[avatars] -> ~S(M)[patch] -> +D/O[event] -> H[epidemiologist] <> O -> 
 E[sargeras] -> !M/Uni[great_dark]/V
 Civ[alliance] <> Civ[horde]
 E[lich_king] -> ~Civ[1..n]
-Civ[alliance]/Basis[biological,technological]
-Civ[horde]/Basis[biological,technological,spiritual]
+Civ[alliance]/Basis[planet_azeroth,biological_azeroth,technological]
+Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_draenor,technological]
 ```
 
 ## Ontology applicability check
@@ -57,7 +57,15 @@ Titans and other powerful entities of Azeroth can receive the status `G` in the 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[alliance]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[horde]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[alliance]`.** The Alliance formed on Azeroth and has `planet_azeroth`. Biological peoples justify `biological_azeroth`, while technology and infrastructure justify `technological`; interworld expeditions and religious practices create neither `cosmic` nor `field` for the entire network.
+- **`Civ[horde]`.** The Horde connects peoples with the original environments of Azeroth and Draenor and therefore has `planet_azeroth` and `planet_draenor`. Biological peoples justify `biological_azeroth` and `biological_draenor`, while technology and infrastructure justify `technological`; campaigns, shamanism, and veneration of the loa create neither `cosmic` nor `field` for the entire Horde.
+
+**Ontology terms.**
+
+- `Civ[alliance]/Basis[planet_azeroth,biological_azeroth,technological]`
+- `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_draenor,technological]`
 
 ## Answers to key questions
 
@@ -73,7 +81,7 @@ Titans and other powerful entities of Azeroth can receive the status `G` in the 
 
 **→ Key question 6:** `Civ[alliance]`, `Civ[horde]`, and other peoples have overlapping membership and institutions; wars change boundaries, but a change of ruler or a people's form does not prove the disappearance of a civilization.
 
-**→ Key question 7:** biological peoples have `Basis[biological,technological]`, while the Horde's shamanic practices add the spiritual; changes of form and power do not replace sustainable conditions of coexistence.
+**→ Key question 7:** `Civ[alliance]/Basis[planet_azeroth,biological_azeroth,technological]`; `Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_draenor,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Inception — Introduced Dreams and Changes in Understanding
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Cobb and his team create nested dreams to change Fisher’s decision. Human projections and reality checks do not give access to someone else's `U`.
 
@@ -39,7 +39,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN
 (Civ[dream_team]) = FALSE
 Civ[earth] <> S(D)[shared_dream]
-Civ[earth]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -63,7 +63,13 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans and their technical network, so `planet_earth` is assigned. Humans justify `biological_earth`, while shared-dream equipment, Yusuf's sedatives, communications, and transport justify `technological`; a shared dream creates neither `field` nor a shared `U`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -79,7 +85,7 @@ Civ[earth]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` includes corporations and the dream market, but the temporary team does not satisfy the criteria for `Civ[dream_team]`; projections and brief cooperation do not form a self-reproducing society.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`; shared-dream technology changes understanding through experienced traces but creates neither shared `U` nor an independent spiritual path for civilization.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

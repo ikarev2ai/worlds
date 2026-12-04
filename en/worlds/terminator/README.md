@@ -1,6 +1,6 @@
 # The Terminator — time loop and machine without U
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The machine of the future is sent into the past to destroy man. The trail of this machine gives birth to its own creator.
 
@@ -8,8 +8,8 @@ The machine of the future is sent into the past to destroy man. The trail of thi
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Terminator | James Cameron | [`the-terminator.md`](works/the-terminator.md) | UWI v1.25 | T-800 without the mandatory `U`, origin of John |
-| Terminator 2: Judgment Day | James Cameron | [`terminator-2-judgment-day.md`](works/terminator-2-judgment-day.md) | UWI v1.25 | Chip as a Trace, pre-Skynet |
+| The Terminator | James Cameron | [`the-terminator.md`](works/the-terminator.md) | UWI v1.26 | T-800 without the mandatory `U`, origin of John |
+| Terminator 2: Judgment Day | James Cameron | [`terminator-2-judgment-day.md`](works/terminator-2-judgment-day.md) | UWI v1.26 | Chip as a Trace, pre-Skynet |
 
 ## Main part
 
@@ -28,8 +28,8 @@ H[reese] <> H[sarah] -> +H[john]
 +W/O[chip] -> +D/A[skynet]
 Civ[human] <> Civ[machine]
 A[skynet] -> !V + ~Civ[human]
-Civ[human]/Basis[biological,technological]
-Civ[machine]/Basis[technological]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[machine]/Basis[planet_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -53,7 +53,15 @@ Civ[machine]/Basis[technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[machine]` requires `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while production, weapons, computer networks, and cybernetic bodies justify `technological`.
+- **`Civ[machine]`.** Skynet and its production network arose on Earth and therefore have `planet_earth`. Computational and production contours justify `technological`; the T-800's biological shell does not make the entire network biological.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[machine]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
 
@@ -69,8 +77,8 @@ Civ[machine]/Basis[technological]
 
 **→ Key question 6:** `Civ[human]` experiences Judgment Day as infrastructural collapse, while Skynet forms a machine network only through reproducing contours; temporal interventions change trajectories without rolling back experienced losses.
 
-**→ Key question 7:** Humans combine `Basis[biological,technological]`, while machines have a technological foundation; a sustainable future is impossible amid mutual destruction of carriers, regardless of computational power.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; a sustainable future is impossible amid mutual destruction of bearers regardless of computational power.
 
 ## Open questions
 
-Base Time Loops: Axiom 2 declares `W@t` irreversible, but does not cover backward movement of media and traces preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt)).
+Base Time Loops: Axiom 2 declares `W@t` irreversible, but does not cover backward movement of media and traces preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).

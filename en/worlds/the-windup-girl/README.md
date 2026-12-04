@@ -1,6 +1,6 @@
 # The Windup Girl — Synthetic Life and the Monopoly of Reproduction
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Calorie corporations control survival through proprietary seeds and created forms of life. Emiko, a man-made carrier `U`, is considered a thing, and the fight for a genetic bank ends with the destruction of city defenses.
 
@@ -33,9 +33,9 @@ H[kanya] <> H[corporation] -> !H
 C(H[kanya]) -> W/O[dams] -> ~W + !V
 H[kanya] -> !W/O[dams] -> !Civ[bangkok]
 O[seed_bank] -> MAY?(+Civ[future])
-Civ[thailand]/Basis[biological,technological]
-Civ[bangkok]/Basis[biological,technological]
-Civ[calorie_company]/Basis[biological,technological]
+Civ[thailand]/Basis[planet_earth,biological_earth,technological]
+Civ[bangkok]/Basis[planet_earth,biological_earth,technological]
+Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,17 @@ Religious claims about the souls of new people are descriptions of faith in `H.U
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[thailand]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[bangkok]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[calorie_company]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[thailand]`.** Thailand exists on Earth and has `planet_earth`. Humans and created organisms justify `biological_earth`, while generators, factories, and genetic laboratories justify `technological`; temples and ideas of karma do not create `field`.
+- **`Civ[bangkok]`.** Bangkok has the original environment `planet_earth`. Its residents justify `biological_earth`, while energy systems, dams, and transport justify `technological`; destroying the dams does not change these foundations.
+- **`Civ[calorie_company]`.** The calorie corporations arose on Earth and have `planet_earth`. Humans justify `biological_earth`, while genetic engineering, patents, and logistics justify `technological`; changing other countries' biospheres creates no additional foundation.
+
+**Ontology terms.**
+
+- `Civ[thailand]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[bangkok]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -76,7 +86,7 @@ Religious claims about the souls of new people are descriptions of faith in `H.U
 
 **→ Key question 6:** `Civ[thailand]`, `Civ[bangkok]`, and the calorie companies struggle over the reproduction of food; destroying the city does not automatically destroy every connected network, while the seed bank supports only the conditions of future continuity.
 
-**→ Key question 7:** Every major network combines `Basis[biological,technological]`; control over biology expands power but, without preserving the conditions of `V`, leads to destruction rather than sustainable development.
+**→ Key question 7:** `Civ[thailand]/Basis[planet_earth,biological_earth,technological]`; `Civ[bangkok]/Basis[planet_earth,biological_earth,technological]`; `Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Story of Your Life — Language and foreknowledge without time back
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Studying the writing of heptapods allows Louise Banks to experience the future of his own life, but does not give access to someone else’s understanding or the ability to cancel the past events.
 
@@ -29,8 +29,8 @@ W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 Civ[earth] <> Civ[heptapod]
 (H[louise] <> L[heptapod]) -> ~H[louise].U
-Civ[earth]/Basis[biological,technological]
-Civ[heptapod]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 ```
 
 ## Ontology applicability check
@@ -54,7 +54,15 @@ Civ[heptapod]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[heptapod]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while laboratories, communications, and technical contact sessions justify `technological_earth`.
+- **`Civ[heptapod]`.** The heptapods have a planetary origin without a named home planet, so `planet` is used. Their biology justifies `biological_heptapod`, while ships and means of exchange justify `technological_heptapod`; arriving from another world and their perception of time create neither `cosmic` nor `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`
 
 ## Answers to key questions
 
@@ -70,8 +78,8 @@ Civ[heptapod]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[heptapod]` exchange traces without establishing a shared civilization; language supports continuity of contact but does not open a collective `U`.
 
-**→ Key question 7:** Both sides have `Basis[biological,technological]`; changed perception of the future affects decisions but neither makes development reversible nor requires a spiritual foundation for the entire civilization.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Experiencing future events without moving the carrier, traces from the future or a reversible simulation loads the boundary between `U`, `S(W)` and `T`. Also, the action of the carrier, to which the outcome is already known, is not formalized. It is recorded in the "Open questions" section ([Question 8](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-wt)).
+Experiencing future events without moving the carrier, traces from the future or a reversible simulation loads the boundary between `U`, `S(W)` and `T`. Also, the action of the carrier, to which the outcome is already known, is not formalized. It is recorded in the "Open questions" section ([Question 8](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-uniwt)).

@@ -23,6 +23,7 @@ M[no_mans_sky]
 A[atlas] ∈ D -> +S(M/Uni[atlas])
 REVERSIBLE?(S(M/Uni[atlas])@t[n],S(M/Uni[atlas])@t[0])
 E[traveller] ∈ S(M/Uni[atlas]); MISMATCH?(E[traveller].U,E[traveller] <> S(M/Uni[atlas])) = TRUE -> E[traveller] <> A[atlas]
+(~E[traveller].U) = UNKNOWN
 H <> S(M/Uni[atlas])
 H[1] -> +D/O[planet,name,base] -> H[2] <> O -> ~H[2].U
 !S(M/Uni[atlas])/O[avatar]

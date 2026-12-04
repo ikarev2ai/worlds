@@ -1,6 +1,6 @@
 # I, Robot (collection) — programmed prohibitions
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Attempt to sift through the prohibition of harm inside the agent — and failure to interpret this prohibition in different situations.
 
@@ -20,11 +20,12 @@ The Three Laws of Robotics — An attempt to embed the prohibition of the destru
 M[i_robot]
 H -> +D/O[three_laws] + W/O[robots]
 A ∈ D; (!V) = FALSE
-MATCH?(A) = FALSE
+MISMATCH?(A.U,H <> A[dialogue,commands,joint_actions]) = TRUE
+(~A.U) = TRUE
 H <> A[dialogue,commands,joint_actions] -> ~H.U + ~A.U
 Civ[human_robot] = {H[1..n],A[1..m],τ[1..k]}
 A[machines] -> ~Civ[human_robot]
-Civ[human_robot]/Basis[biological,technological,cosmic]
+Civ[human_robot]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -47,7 +48,13 @@ Civ[human_robot]/Basis[biological,technological,cosmic]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human_robot]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human_robot]`.** Earth is the original environment of humans, robots, and their shared network, so `planet_earth` is assigned. Humans justify `biological_earth`, while robots, positronic brains, and the governing Machines justify `technological`; expeditions to Mercury and space stations do not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[human_robot]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -63,7 +70,7 @@ Civ[human_robot]/Basis[biological,technological,cosmic]
 
 **→ Key question 6:** `Civ[human_robot]` reproduces itself through joint labor, production, and laws; centralized control changes the shared network, but an individual Machine does not become its `Civ.U`.
 
-**→ Key question 7:** Humans and robots necessarily combine `Basis[biological,technological]`; a sustainable future depends on the autonomy of both forms of carriers, not on safety through complete subordination.
+**→ Key question 7:** `Civ[human_robot]/Basis[planet_earth,biological_earth,technological]`; a sustainable future depends on bearer autonomy, not safety through complete subordination.
 
 ## Open questions
 

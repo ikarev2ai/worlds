@@ -1,6 +1,6 @@
 # Atomic Heart — Managed Network and Interpretation Conflict
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Collective 2.0 promises the liberation of humans by combining with machines, but hidden combat functions and competing media turn the aid infrastructure into a contour of mass control and destruction.
 
@@ -27,11 +27,12 @@ M[atomic_heart]
 H[sechenov] -> +D/O[collective] + W/O[robots]
 D/O[combat_mode] <> W/O -> !H
 H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
-A[charles] <> H[p3][messages] -> MATCH?(H[p3]) = UNKNOWN
+A[charles] <> H[p3][messages] -> MISMATCH?(H[p3].U,A[charles] <> H[p3][messages]) = UNKNOWN
+(~H[p3].U) = TRUE
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
 H[sechenov] -> +D[collective] -> ~Civ[soviet]
-Civ[soviet]/Basis[biological,technological]
+Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -58,11 +59,11 @@ Civ[soviet]/Basis[biological,technological]
 
 **Natural language.**
 
-- **`Civ[soviet]`.** The people of Facility 3826 live and die as biological beings. Robots, polymer interfaces, the KHRAZ glove, and the Collective network are mass-produced and connect institutions, making the technological basis certain. Limb visions and KHRAZ's goals are not a reproducible spiritual teaching or practice and do not add `spiritual`.
+- **`Civ[soviet]`.** Facility 3826 and its people originally exist on Earth, so the network has `planet_earth`. Humans justify `biological_earth`, while robots, polymer interfaces, the KhRAZ glove, and the Collective justify `technological`. Limb's visions do not prove an immaterial environment necessary for `field`.
 
 **Ontology terms.**
 
-- `Civ[soviet]/Basis[biological,technological]`
+- `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -78,7 +79,7 @@ Civ[soviet]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[soviet]` depends on a shared network and robotics; a failure or change of control changes the civilization but proves neither its complete disappearance nor the emergence of a collective `Civ.U`.
 
-**→ Key question 7:** Biological humans, neural interfaces, and machines define `Basis[biological,technological]`; centralized automation expands capabilities but, without preserving carrier autonomy, leads to destructive dependence.
+**→ Key question 7:** `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`; centralized automation expands capabilities but, without preserving bearer autonomy, leads to destructive dependence.
 
 ## Open questions
 

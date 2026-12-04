@@ -1,6 +1,6 @@
 # 2001: A Space Odyssey — trace that changes media
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Monoliths guide the development of mankind through unknown traces, and the man-made HAL 9000 becomes an independent participant in the conflict. Bowman's final transformation does not give an external answer as to the identity of his understanding.
 
@@ -33,8 +33,8 @@ H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
 W/O[monolith] -> ~Civ[earth]
 (Civ[monolith_creators]) = UNKNOWN
-Civ[earth]/Basis[biological,technological]
-(Civ[monolith_creators]/Basis[biological,technological,spiritual]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -58,7 +58,15 @@ The creators of monoliths and the Star Child can be given the status `G` in huma
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[monolith_creators]` the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original environment of humans from early hominids to the Discovery One crew, so `planet_earth` is assigned. Humans justify `biological_earth`, while tools, the lunar base, the ship, and HAL justify `technological`; lunar and interplanetary operations do not create `cosmic`.
+- **Possible `Civ[monolith_creators]`.** The monoliths and Star Gates reveal neither the source's original planet, bearers, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -74,7 +82,7 @@ The creators of monoliths and the Star Child can be given the status `G` in huma
 
 **→ Key question 6:** `Civ[earth]` develops under the monoliths' influence, while `Civ[monolith_creators]` remains `UNKNOWN`; artifacts direct continuity but neither describe the creators' society nor transfer their `U`.
 
-**→ Key question 7:** Humanity combines `Basis[biological,technological]`, while the monolith creators' foundations are unknown; an individual carrier's transition does not automatically define the entire civilization's future.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`; one bearer's transition does not define the entire civilization's future.
 
 ## Open questions
 

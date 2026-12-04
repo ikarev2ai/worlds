@@ -1,6 +1,6 @@
 # The Three-Body Problem (trilogy) — closed by H.U.
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Civilization with open thought transmission faces closed understanding of people — And space becomes a dark forest.
 
@@ -8,9 +8,9 @@ Civilization with open thought transmission faces closed understanding of people
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Three-Body Problem | Liu Cixin | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.25 | First contact and open thoughts of Trisolarians |
-| The Dark Forest | Liu Cixin | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.25 | Preventive Destruction and Deterrence |
-| Death's End | Liu Cixin | [`deaths-end.md`](works/deaths-end.md) | UWI v1.25 | Two-dimensional impact, Mini universes and the cost of survival |
+| The Three-Body Problem | Liu Cixin | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.26 | First contact and open thoughts of Trisolarians |
+| The Dark Forest | Liu Cixin | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.26 | Preventive Destruction and Deterrence |
+| Death's End | Liu Cixin | [`deaths-end.md`](works/deaths-end.md) | UWI v1.26 | Two-dimensional impact, Mini universes and the cost of survival |
 
 ## Main part
 
@@ -36,8 +36,8 @@ H <> M/Uni[mini][i] -> ((!H) = FALSE OR ~W/Uni[main])
 M/Uni[mini][i] -> +W/Uni[main][mass]
 Civ[earth] <> Civ[trisolaris]
 +W/O[coordinates] -> !Civ[1]
-Civ[earth]/Basis[biological,technological]
-Civ[trisolaris]/Basis[biological,technological]
+Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]
 ```
 
 ## Ontology applicability check
@@ -60,7 +60,15 @@ Civ[trisolaris]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[trisolaris]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original planet of humans and earthly Life, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while sophons, the fleet, deterrence systems, and mini-universes justify `technological_earth`; cosmic settlements do not create `cosmic`.
+- **`Civ[trisolaris]`.** Trisolaris is the Trisolarans' original planet, so `planet_trisolaris` is assigned. Their biology justifies `biological_trisolaris`, while sophons and the fleet justify `technological_trisolaris`; interstellar operations and open transmission of thoughts create neither `cosmic` nor `field`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`
 
 ## Answers to key questions
 
@@ -76,7 +84,7 @@ Civ[trisolaris]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[earth]`, `Civ[trisolaris]`, and cosmic societies reproduce themselves under dark forest conditions; the coordinate signal can destroy a network without direct access to another's `U`.
 
-**→ Key question 7:** Both civilizations have `Basis[biological,technological]`; technological development without trust leads to mutual destruction, while mini-universes do not guarantee continuity of the great Universe.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`; development without trust leads to mutual destruction, while mini-universes do not guarantee continuity of the greater Universe.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Pathfinder (Owlcat) — The vehicle between power, myth and gods
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The ruler of the Stolen Lands and the Commander of the Crusade are empowered to change entire nations, but their decisions remain local choices of the bearers, not direct fulfillment of the available will of the gods.
 
@@ -8,8 +8,8 @@ The ruler of the Stolen Lands and the Commander of the Crusade are empowered to 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.25 | Baronship Nirissa and the Lantern King |
-| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.25 | World Ulcer, Mythical Paths and Areel |
+| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.26 | Baronship Nirissa and the Lantern King |
+| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.26 | World Ulcer, Mythical Paths and Areel |
 
 ## Main part
 
@@ -35,7 +35,7 @@ REVERSIBLE?(S(M)@t[1],S(M)@t[0])
 REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
-Civ[stolen_lands]/Basis[biological,technological,spiritual]
+Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]
 ```
 
 ## Ontology applicability check
@@ -59,7 +59,13 @@ Desna, Jomedea, Farasma and other gods form `G[1..n]`; The lantern king may act 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[stolen_lands]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Religious institutions, teachings, and practices add `Basis[spiritual]`, but create neither shared faith nor a predetermined moral outcome of rule.
+**Natural language.**
+
+- **`Civ[stolen_lands]`.** Golarion is the barony's original planet, so `planet_golarion` is assigned. Humans and other beings justify `biological_golarion`, while settlements, forges, roads, and artifacts justify `technological`; temples and the ruler's mythic path do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]`
 
 ## Answers to key questions
 
@@ -75,7 +81,7 @@ Desna, Jomedea, Farasma and other gods form `G[1..n]`; The lantern king may act 
 
 **→ Key question 6:** `Civ[stolen_lands]` emerges from settlements, laws, and alliances; the ruler's disappearance does not necessarily destroy the network if institutions and traces continue to reproduce.
 
-**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while religious institutions and practices add `Basis[spiritual]`; the barony's sustainability depends on reproducible institutions, not only the ruler's power or shared faith.
+**→ Key question 7:** `Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 ## Events used
 
@@ -16,7 +16,7 @@ A series of vampire attacks add up to a message to Anton, and his daughter Nadez
 
 ## UWI contour
 
-`M[watches]`; `G[dual] -> ~H[other] + MAY?(!H[other]) + MAY?(!H[humanity])`; `H[anton] + H[nadya] <> G[dual] -> +O[messages]`; `MATCH?(G[dual]) = FALSE`; `H[light] + H[dark] + H[vampire] + H[witch][N → N]`; `C(H[nadya]) + W/O -> ((!H) = FALSE AND (!V) = FALSE)`
+`M[watches]`; `G[dual] -> ~H[other] + MAY?(!H[other]) + MAY?(!H[humanity])`; `H[anton] + H[nadya] <> G[dual] -> +O[messages]`; `MISMATCH?(G[dual].U,H[anton] + H[nadya] <> G[dual]) = TRUE`; `(~G[dual].U) = UNKNOWN`; `H[light] + H[dark] + H[vampire] + H[witch][N → N]`; `C(H[nadya]) + W/O -> ((!H) = FALSE AND (!V) = FALSE)`
 
 ## Contribution to the overall stress test
 

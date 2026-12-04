@@ -25,7 +25,7 @@
 
 # <World name> — <one-sentence summary>
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 ## Works
 
@@ -33,7 +33,7 @@
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| <Title> | <Author or “— unknown”> | [`work-slug.md`](works/work-slug.md) | UWI v1.25 | <What the work adds> |
+| <Title> | <Author or “— unknown”> | [`work-slug.md`](works/work-slug.md) | UWI v1.26 | <What the work adds> |
 
 ## Main part
 

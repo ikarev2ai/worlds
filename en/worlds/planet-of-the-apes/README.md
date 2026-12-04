@@ -1,6 +1,6 @@
 # Planet of the Apes (1968 film) — Earth after the change of civilizations
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Taylor takes advanced apes for an alien civilization, but discovers traces of a lost human world on his own Earth. The change of forms of life and domination does not make others `U` observable.
 
@@ -37,8 +37,8 @@ REVERSIBLE?(W@t[future],W@t[past]) = FALSE
 REVERSIBLE?(W/H[taylor].U@t[1],W/H[taylor].U@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
 O[forbidden_zone] -> ~Civ[ape]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[ape]/Basis[biological,technological,spiritual]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[ape]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -62,7 +62,15 @@ The religious teaching of orangutans contains `G` as a limit to the description 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[ape]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** Ancient humanity originates from Earth and has `planet_earth`. Humans justify `biological_earth`, while ships, hibernation, and recovered technical artifacts justify `technological`; Taylor's flight does not create `cosmic`.
+- **`Civ[ape]`.** Ape society arose on Earth and has `planet_earth`. Evolved apes justify `biological_earth`, while weapons, clothing, writing, and urban infrastructure justify `technological`; the religious caste and rites do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[ape]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -78,7 +86,7 @@ The religious teaching of orangutans contains `G` as a limit to the description 
 
 **→ Key question 6:** The former `Civ[human]` disappears as the dominant network, while `Civ[ape]` reproduces itself through castes and laws; ancient artifacts connect epochs but restore neither previous societies nor understandings.
 
-**→ Key question 7:** Humans and apes have `Basis[biological,technological]`; a biological succession of species does not eliminate technology or guarantee sustainability amid concealment of traces and violence.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[ape]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

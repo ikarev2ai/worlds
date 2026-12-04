@@ -1,6 +1,6 @@
 # Dune (four books) — Foresight and price of the Golden Way
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Spices bind worlds and strengthen carriers, and religious traces turn the leader into a god. Foresight does not negate irreversible sacrifices and the inability to measure the understanding of others.
 
@@ -8,10 +8,10 @@ Spices bind worlds and strengthen carriers, and religious traces turn the leader
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Dune | Frank Herbert | [`dune.md`](works/dune.md) | UWI v1.25 | Spice, Mouad'Dib and Missionaria Protectiva |
-| Dune Messiah | Frank Herbert | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.25 | Jihad and the independence of the religious trail |
-| Children of Dune | Frank Herbert | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.25 | Alia, ancestral identity and the beginning of the Golden Way |
-| God Emperor of Dune | Frank Herbert | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.25 | Golden Way and Long-Term Force |
+| Dune | Frank Herbert | [`dune.md`](works/dune.md) | UWI v1.26 | Spice, Mouad'Dib and Missionaria Protectiva |
+| Dune Messiah | Frank Herbert | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.26 | Jihad and the independence of the religious trail |
+| Children of Dune | Frank Herbert | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.26 | Alia, ancestral identity and the beginning of the Golden Way |
+| God Emperor of Dune | Frank Herbert | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.26 | Golden Way and Long-Term Force |
 
 ## Main part
 
@@ -34,9 +34,9 @@ H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[biological,technological,cosmic,spiritual]
-Civ[fremen]/Basis[biological,technological,cosmic,planet,spiritual]
-Civ[bene_gesserit]/Basis[biological,technological,cosmic,spiritual]
+Civ[imperium]/Basis[planet_earth,biological_earth,technological]
+Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]
+Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -64,15 +64,15 @@ Paul and Summer II receive status `G` religious descriptions of the Freemen and 
 
 **Natural language.**
 
-- **`Civ[imperium]`.** The human Houses are biological, use ships, weapons, and infrastructure, and reproduce their political order across multiple worlds, establishing `cosmic`. The cult of Muad'Dib, the religious institutions of jihad, and Leto II's rule create reproducible rites and teachings, adding `spiritual`.
-- **`Civ[fremen]`.** The Fremen are biological communities using stillsuits, weapons, and water infrastructure. Their prayers, water rites, veneration of Muad'Dib, and participation in interstellar jihad establish `spiritual` and `cosmic`. The long-term project to transform Arrakis's climate and hydrosphere also provides `planet`.
-- **`Civ[bene_gesserit]`.** The order consists of biological humans and uses technical means alongside bodily discipline. Its interplanetary network of schools and Missionaria Protectiva establishes `cosmic`, while reproducible rituals and work with myths, memory, and the limits of human capability establish `spiritual`. Bodily training alone without this teaching would not be sufficient.
+- **`Civ[imperium]`.** The human empire originates from Earth and retains `planet_earth` as it spreads to other worlds. Humans justify `biological_earth`, while ships, weapons, and the Houses' infrastructure justify `technological`; numerous colonies do not add `cosmic`.
+- **`Civ[fremen]`.** The Fremen network formed on Arrakis and therefore has `planet_arrakis`. Humans justify `biological_earth`, while stillsuits and water infrastructure justify `technological`; transforming the planet and participating in interstellar events create no additional foundations.
+- **`Civ[bene_gesserit]`.** The order has earthly human origins, so `planet_earth` is used. Its members justify `biological_earth`, while technical means and schools justify `technological`; bodily discipline and Missionaria Protectiva do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[imperium]/Basis[biological,technological,cosmic,spiritual]`
-- `Civ[fremen]/Basis[biological,technological,cosmic,planet,spiritual]`
-- `Civ[bene_gesserit]/Basis[biological,technological,cosmic,spiritual]`
+- `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`
+- `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -88,10 +88,10 @@ Paul and Summer II receive status `G` religious descriptions of the Freemen and 
 
 **→ Key question 6:** `Civ[imperium]`, `Civ[fremen]`, and the Bene Gesserit reproduce themselves through spice, selection, and practices; the Scattering creates new societies whose continuity with the Imperium does not follow from origin alone.
 
-**→ Key question 7:** Combining biological, technological, and spiritual foundations demonstrates development without thinking machines; however, selection and spiritual discipline do not guarantee sustainability amid jihad and coercion.
+**→ Key question 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Anticipating alternative outcomes and choosing one branch loads the time model. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt)).
+Anticipating alternative outcomes and choosing one branch loads the time model. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).
 
 The transformation of the body of Summer II does not outwardly prove the preservation of the former `H[leto2].U`. The identity of the carrier when changing the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) of the "Open questions" section.

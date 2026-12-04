@@ -28,6 +28,7 @@ H[traveller] <> W/O[machine] -> W@t[0] -> W@t[future]
 H[traveller] <> H[eloi] + H[morlock] -> ~H.U
 MISMATCH?(H[traveller].U,H[traveller] <> H[eloi]) = TRUE
 MISMATCH?(H[traveller].U,H[traveller] <> H[morlock]) = TRUE
+(~H[traveller].U) = TRUE
 H[traveller] <> H[weena] -> ~H.U
 !H[weena]
 W/O[machine] -> H[traveller]@t[future] -> H[traveller]@t[0]

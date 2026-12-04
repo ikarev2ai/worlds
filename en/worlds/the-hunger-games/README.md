@@ -1,6 +1,6 @@
 # The Hunger Games (original trilogy) — Real death as a controlled spectacle
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The Capitol turns the extermination of children into a broadcast ritual of power, and the rebellion uses Katniss as the opposite symbol. Neither the regime nor the revolution has the right to sacrifice the bearers for the sake of a controlled picture of the world.
 
@@ -8,9 +8,9 @@ The Capitol turns the extermination of children into a broadcast ritual of power
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Hunger Games | Susan Collins | [`the-hunger-games.md`](works/the-hunger-games.md) | UWI v1.25 | Voluntary replacement Prim and double victory |
-| Catching Fire | Susan Collins | [`catching-fire.md`](works/catching-fire.md) | UWI v1.25 | Quarter-century games and arena destruction |
-| Mockingjay | Susan Collins | [`mockingjay.md`](works/mockingjay.md) | UWI v1.25 | War, Propaganda and rejection of new games |
+| The Hunger Games | Susan Collins | [`the-hunger-games.md`](works/the-hunger-games.md) | UWI v1.26 | Voluntary replacement Prim and double victory |
+| Catching Fire | Susan Collins | [`catching-fire.md`](works/catching-fire.md) | UWI v1.26 | Quarter-century games and arena destruction |
+| Mockingjay | Susan Collins | [`mockingjay.md`](works/mockingjay.md) | UWI v1.26 | War, Propaganda and rejection of new games |
 
 The description is limited to the original book trilogy. Prequels and movies are not used.
 
@@ -39,7 +39,7 @@ C(H[coin]) -> +D/O[propaganda] -> !V
 H[katniss] -> !H[coin] -> MAY?(H -> +S(M)[new,games]) = FALSE
 W/O[hunger_games] -> ~Civ[panem]
 Civ[district_13] <> Civ[panem] -> ~Civ[panem]
-Civ[panem]/Basis[biological,technological]
+Civ[panem]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -65,7 +65,13 @@ Civ[panem]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[panem]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[panem]`.** Panem exists on Earth and has `planet_earth`. Humans in the Capitol and districts justify `biological_earth`, while controlled arenas, force fields, trains, and broadcasts justify `technological`; political rituals and media symbols do not create `field`.
+
+**Ontology terms.**
+
+- `Civ[panem]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -81,7 +87,7 @@ Civ[panem]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[panem]` unites the Capitol and districts through coercion, while District 13 maintains a separate network; the uprising changes continuity, but a change of ruler alone does not create a sustainable society.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`; repeated spectacle sustains power, but the future requires ending the destruction of carriers, not managing the Games more efficiently.
+**→ Key question 7:** `Civ[panem]/Basis[planet_earth,biological_earth,technological]`; repeated spectacle sustains power, but the future requires ending the destruction of bearers, not managing the Games more efficiently.
 
 ## Open questions
 

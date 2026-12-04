@@ -38,7 +38,7 @@ jobs:
       - name: Install HTML dependencies
         run: python -m pip install -r web/requirements.txt
       - name: Build static site
-        run: python web/build.py --languages ru
+        run: python web/build.py
       - name: Disable Jekyll processing
         run: touch dist/html/.nojekyll
       - name: Configure Pages

@@ -1,6 +1,6 @@
 # Children of Time — synthesis instead of destruction
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Another Intelligent Life avoids war with humans through direct contact. — The interconnection of the two branches of life.
 
@@ -23,9 +23,9 @@ E[portia] <> H[biological,trace] -> ~H.U
 (!V) = FALSE
 Civ[human] <> Civ[portia]
 (Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
-Civ[portia]/Basis[biological,technological,cosmic]
-Civ[human]/Basis[biological,technological,cosmic]
-Civ[joint]/Basis[biological,technological,cosmic]
+Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]
+Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]
 ```
 
 ## Ontology applicability check
@@ -51,15 +51,15 @@ Kern can receive the status `G` in the description of spiders as the creator and
 
 **Natural language.**
 
-- **`Civ[portia]`.** Spiders are a biological species with inherited memory; their vibrational tools, buildings, and technological development establish `biological` and `technological`. Reaching the orbital environment and contacting the arriving ship demonstrate a reproducible cosmic path.
-- **`Civ[human]`.** Surviving humans retain their biological nature, use archives and ship infrastructure, and travel interstellar to the terraformed planet, establishing `cosmic`. Merely living on the transformed planet does not give them `planet`.
-- **`Civ[joint]`.** A possible shared network inherits the biological nature of humans and spiders, both sides' technical knowledge, and their cosmic capabilities. The spiders' treatment of Kern as a goddess does not replace evidence of a reproducible spiritual practice of the joint civilization.
+- **`Civ[portia]`.** Portia is the spiders' original planet, so `planet_portia` is assigned. Their biology and inherited memory justify `biological_portia`, while vibrational tools and buildings justify `technological_portia`; reaching orbit does not add `cosmic`.
+- **`Civ[human]`.** The surviving humans originate from Earth and retain `planet_earth` despite relocation. Their nature justifies `biological_earth`, while archives and ship infrastructure justify `technological_earth`.
+- **`Civ[joint]`.** The shared network connects the original environments of humans and spiders and therefore has `planet_earth` and `planet_portia`. Biological participants on both sides justify `biological_earth` and `biological_portia`, while their shared technical knowledge justifies `technological_earth` and `technological_portia`.
 
 **Ontology terms.**
 
-- `Civ[portia]/Basis[biological,technological,cosmic]`
-- `Civ[human]/Basis[biological,technological,cosmic]`
-- `Civ[joint]/Basis[biological,technological,cosmic]`
+- `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]`
 
 ## Answers to key questions
 
@@ -75,7 +75,7 @@ Kern can receive the status `G` in the description of spiders as the creator and
 
 **→ Key question 6:** `Civ[portia]` reproduces itself through inherited memory and technology, while `Civ[human]` does so through archives and survivors; their contact may create `Civ[joint]` with new continuity rather than a simple merging of previous understandings.
 
-**→ Key question 7:** Combining `Basis[biological,technological]` in humans and spiders permits shared development through symbiosis and science; sustainability arises from recognizing another form of Life, not from destroying or assimilating it.
+**→ Key question 7:** `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`; `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]`; sustainability arises from recognizing other Life, not from assimilation or destruction.
 
 ## Open questions
 

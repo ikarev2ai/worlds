@@ -1,6 +1,6 @@
 # Edge of Tomorrow — Repeating the day at an irreversible rate
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The war of people with facial expressions receives a mechanism of returning to its former tact: William Cage retains the experience of repetition and learns through death, but restoring the environment does not turn what happened to the host into a reversible simulation.
 
@@ -33,8 +33,8 @@ REVERSIBLE?(W/H[cage].U@t[1],W/H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
 Civ[human] <> Civ[mimic][N → 1]
 REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN
-Civ[human]/Basis[biological,technological]
-Civ[mimic]/Basis[biological,cosmic]
+Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[mimic]/Basis[planet,biological_mimic]
 ```
 
 ## Ontology applicability check
@@ -61,13 +61,13 @@ Civ[mimic]/Basis[biological,cosmic]
 
 **Natural language.**
 
-- **`Civ[human]`.** Humans retain their biological nature, while unified defense relies on exoskeletons, aviation, communications, and military infrastructure. This establishes `biological` and `technological`; repetitions of the day add no separate basis.
-- **`Civ[mimic]`.** Alphas, Omega, and subordinate forms form a biological network, while their invasion of Earth from space establishes `cosmic`. Their ability to alter time is connected with organisms and blood, not demonstrated technology or spiritual practice, so `technological` and `spiritual` are not assigned.
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while exoskeletons, aviation, communications, and military infrastructure justify `technological`; repetitions of the day do not create a new environment.
+- **`Civ[mimic]`.** Mimics have a planetary origin without a named home planet, so `planet` is used. Alphas, Omega, and subordinate forms justify `biological_mimic`; invading from space does not add `cosmic`, and the ability to alter time is connected to their organisms.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[biological,technological]`
-- `Civ[mimic]/Basis[biological,cosmic]`
+- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mimic]/Basis[planet,biological_mimic]`
 
 ## Answers to key questions
 
@@ -83,8 +83,8 @@ Civ[mimic]/Basis[biological,cosmic]
 
 **→ Key question 6:** `Civ[human]` and `Civ[mimic]` maintain different contours of reproduction; time resets change their states, but Cage's preserved experience makes neither one shared history nor shared `U` of the two civilizations.
 
-**→ Key question 7:** Humans combine `Basis[biological,technological]`, while mimics rely on a biological foundation; victory requires ending the contour of destruction, not merely technical superiority.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[mimic]/Basis[planet,biological_mimic]`; victory requires ending the contour of destruction, not merely technical superiority.
 
 ## Open questions
 
-Reset base time restores peace, but retains `~H[cage].U` The final reset after the destruction of the Omega is also not explained by the simulation rule. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open Questions" section; No new question is required.
+Reset base time restores peace, but retains `~H[cage].U` The final reset after the destruction of the Omega is also not explained by the simulation rule. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; No new question is required.

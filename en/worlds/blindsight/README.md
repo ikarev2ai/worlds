@@ -1,6 +1,6 @@
 # Blindsight (and Echopraxia) — mind without consciousness and carrier limits
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Two Rain of Fire novels explore the unconscious mind: language. Learning and complex purposeful behavior can occur without understanding. While modified humans and vampires do not lose their carrier status. `U` It's because of their unusual way of thinking.
 
@@ -8,8 +8,8 @@ Two Rain of Fire novels explore the unconscious mind: language. Learning and com
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Blindsight | Peter Watts | [`blindsight.md`](works/blindsight.md) | UWI v1.25 | Mind and language without `U` James' personalities, destruction of scramblers |
-| Echopraxia | Peter Watts | [`echopraxia.md`](works/echopraxia.md) | UWI v1.25 | Bicamerals, Valerie, Portia, religious description `G` |
+| Blindsight | Peter Watts | [`blindsight.md`](works/blindsight.md) | UWI v1.26 | Mind and language without `U` James' personalities, destruction of scramblers |
+| Echopraxia | Peter Watts | [`echopraxia.md`](works/echopraxia.md) | UWI v1.26 | Bicamerals, Valerie, Portia, religious description `G` |
 
 ## Main part
 
@@ -34,8 +34,8 @@ H <> S(M)[heaven] -> ~H.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> W/O[rorschach]
 (Civ[scrambler]) = UNKNOWN
-Civ[earth]/Basis[biological,technological,cosmic]
-(Civ[scrambler]/Basis[biological,technological,cosmic]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
+(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -61,13 +61,13 @@ Bicamerals describe scientific revelation through religious imagery and allow th
 
 **Natural language.**
 
-- **`Civ[earth]`.** Humans, vampires, and bicamerals retain their biological nature even after radical neuro modifications. The Theseus and Crown of Thorns expeditions, the Icarus station, and digital Heavens establish `technological`, while regular work beyond Earth establishes `cosmic`. The bicamerals' religious language describes their understanding of science but does not form a separate spiritual basis without a reproducible practice of addressing the transcendent.
-- **Possible `Civ[scrambler]`.** Scramblers are described as Life, and Rorschach demonstrates complex technology in space. Their self-reproducing network and accumulation of shared traces are not established, so assigning a civilization biological, technological, and cosmic bases remains `UNKNOWN`.
+- **`Civ[earth]`.** Earth remains the original environment of humans, vampires, and bicamerals, so `planet_earth` is assigned. Their nature justifies `biological_earth`, while Theseus, the Crown of Thorns, the Icarus station, and digital Heavens justify `technological`; work beyond Earth does not create `cosmic`.
+- **Possible `Civ[scrambler]`.** Scramblers are described as Life, and Rorschach demonstrates technology, but their self-reproducing network and original planet are not established. Therefore `planet`, `biological`, and `technological` for a possible civilization remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[biological,technological,cosmic]`
-- `(Civ[scrambler]/Basis[biological,technological,cosmic]) = UNKNOWN`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -83,7 +83,7 @@ Bicamerals describe scientific revelation through religious imagery and allow th
 
 **→ Key question 6:** `Civ[earth]` includes biological and digital participants, while the status of `Civ[scrambler]` remains `UNKNOWN`: technical and linguistic abilities without demonstrated reproduction of shared traces are insufficient.
 
-**→ Key question 7:** `Basis[biological,technological]` permits digital and bodily transformations, but development without preserving the conditions of `U` may destroy subjectivity; contact with another form of Life requires investigation rather than assigning it a human model.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`; development without preserving the conditions of `U` may destroy subjectivity.
 
 ## Open questions
 

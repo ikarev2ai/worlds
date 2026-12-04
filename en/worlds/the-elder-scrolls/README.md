@@ -1,6 +1,6 @@
 # The Elder Scrolls — Sleeper's Sleep and Reversible Errors
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 World, which is a dream (simulation): its inhabitants can realize it from the inside, the player on the outside makes reversible mistakes for the sake of irreversible understanding, and Numidium branches time itself.
 
@@ -8,8 +8,8 @@ World, which is a dream (simulation): its inhabitants can realize it from the in
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.25 | Numidium and the Dragon Rupture |
-| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.25 | CHIM, Lorhan's heart and player kickbacks |
+| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.26 | Numidium and the Dragon Rupture |
+| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.26 | CHIM, Lorhan's heart and player kickbacks |
 
 ## Main part
 
@@ -33,8 +33,8 @@ E <> M/O[heart] -> C(E) + ~E.U
 M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
 Civ[empire]@t[0] -> Civ[empire]@t[1][a]
 Civ[empire]@t[0] -> Civ[empire]@t[1][b]
-Civ[empire]/Basis[biological,technological]
-Civ[empire]/Basis[biological,spiritual]
+Civ[empire]/Basis[planet_nirn,biological_nirn,technological_nirn]
+Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]
 ```
 
 ## Ontology applicability check
@@ -57,11 +57,19 @@ The dead Lorhan and the inhabitants of the Tribunal are given the status `G` in 
 
 ## Civilizations
 
-- `Civ[empire]`, provincial societies, and the Aldmeri Dominion are connected by religion, magic, and written traces. The Dragon Break permits incompatible histories of `Civ` within one event; the identity of their previous and subsequent states remains a matter for the description.
+- `Civ[empire]`, provincial societies, and the Aldmeri Dominion are connected by religion, magic, and written traces. The vanished `Civ[dwemer]` survives only in ruins, automatons, and Numidium, without continuation of its bearers. The Dragon Break permits incompatible histories of `Civ` within one event; the identity of their previous and subsequent states remains a matter for the description.
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Reproducible religious teachings and practices add `Basis[spiritual]`; magic alone does not create this basis and does not require shared faith.
+**Natural language.**
+
+- **`Civ[empire]`.** Nirn is the Empire's original planet, so `planet_nirn` is assigned. Humans, mer, and beastfolk justify `biological_nirn`, while cities, forges, and ordinary mechanisms justify `technological_nirn`; temples, CHIM, and awareness of the simulation do not prove `field`.
+- **Vanished `Civ[dwemer]`.** The Dwemer shared the planetary environment `planet_nirn` and the biological nature of other peoples, but their ruins, automatons, the Heart of Lorkhan, and Numidium form an independent technical tradition `technological_dwemer`. Other peoples use their preserved objects, but this does not erase the difference in origin.
+
+**Ontology terms.**
+
+- `Civ[empire]/Basis[planet_nirn,biological_nirn,technological_nirn]`
+- `Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]`
 
 ## Answers to key questions
 
@@ -77,8 +85,8 @@ The dead Lorhan and the inhabitants of the Tribunal are given the status `G` in 
 
 **→ Key question 6:** `Civ[empire]` and provincial societies persist through religion, magic, and written traces; the Dragon Break permits incompatible histories without automatically identifying previous and subsequent states.
 
-**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while reproducible religious teachings and practices add `Basis[spiritual]`; magical complexity does not establish a sustainable future without preserving bearers.
+**→ Key question 7:** `Civ[empire]/Basis[planet_nirn,biological_nirn,technological_nirn]`; `Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Branching of base time (Dragon Rupture): Several contradictory outcomes of a single bar `W@t` — are related to time loops, but without moving media. Attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open questions" section as an extension of the case.
+Branching of base time (Dragon Rupture): Several contradictory outcomes of a single bar `W@t` — are related to time loops, but without moving media. Attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section as an extension of the case.

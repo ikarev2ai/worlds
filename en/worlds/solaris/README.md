@@ -1,6 +1,6 @@
 # Solaris — contact without comprehension
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The ocean of the planet creates people from human memories, but the scale of the impact does not reveal its understanding and does not prove the identity of created carriers to dead people.
 
@@ -27,8 +27,8 @@ H[scientist] <> W/P[solaris]/V[experiments]
 MAY?(H[scientist] <> W/P[solaris]/V[dialogue]) = FALSE
 Civ[earth] -> +W/O[station,archives]
 (Civ[solaris]) = FALSE
-W/P[solaris]/Basis[planet,biological]
-Civ[earth]/Basis[biological,technological,cosmic]
+W/P[solaris]/Basis[planet_solaris,biological_solaris]
+Civ[earth]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -52,7 +52,15 @@ The ocean can be given the status of `G` as the limit of researchers’ understa
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[solaris]` the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is the original planet of humans and the research network, so `planet_earth` is assigned. Humans justify `biological_earth`, while the orbital station, instruments, and archives justify `technological`; working in orbit does not create `cosmic`.
+- **Planet Solaris.** Solaris is the Ocean's original planetary environment, so `planet_solaris` is assigned. The Ocean as a form of Life justifies `biological_solaris`; its incomprehensibility and creation of Hari do not prove `field`, and the Ocean itself does not form `Civ[solaris]`.
+
+**Ontology terms.**
+
+- `W/P[solaris]/Basis[planet_solaris,biological_solaris]`
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -68,7 +76,7 @@ The ocean can be given the status of `G` as the limit of researchers’ understa
 
 **→ Key question 6:** `Civ[earth]` acts through the station and archives, while the Ocean does not automatically form `Civ[solaris]`; scale and the creation of a form are no substitute for a network of participants and shared traces.
 
-**→ Key question 7:** Humans have `Basis[biological,technological]`, while the foundations of a possible Ocean civilization remain `UNKNOWN`; scientific development does not guarantee understanding of another Life.
+**→ Key question 7:** `W/P[solaris]/Basis[planet_solaris,biological_solaris]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; scientific development does not guarantee understanding of other Life.
 
 ## Open questions
 

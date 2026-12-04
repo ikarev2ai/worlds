@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[space_rangers]`; `H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MISMATCH?(E[klissan].U,H[ranger] <> E[klissan]) = TRUE`; `H/E <> H/E -> ~H.U + ~E.U`
+`M[space_rangers]`; `H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MISMATCH?(E[klissan].U,H[ranger] <> E[klissan]) = TRUE`; `(~E[klissan].U) = UNKNOWN`; `H/E <> H/E -> ~H.U + ~E.U`
 
 ## Вклад в общий стресс-тест
 

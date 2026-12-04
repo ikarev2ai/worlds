@@ -1,6 +1,6 @@
 # Soul (Pixar) — Soul, body and willingness to live
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Joe Gardner gets a chance at a new life after an accident, and the soul 22 first communicates with Earth. The movement of souls between bodies does not negate the differences in local understandings and the irreversibility of the experience.
 
@@ -26,16 +26,13 @@ The lost soul 22 shows a mismatch between its self-description and its experienc
 M[soul]
 W/P[earth]/H[joe]/An[joe]@t[0] -> M/E[joe]/An[joe]@t[1]
 M/E[joe]/An[joe] <> M/E[22]/An[22] -> ~E[joe].U + ~E[22].U
-M/E[joe]/Basis[spiritual]
-M/E[22]/Basis[spiritual]
 W/P[earth]/V[joe]/An[22]@t[2]; E[22].U
 W/P[earth]/V[cat]/An[joe]@t[2]; E[joe].U
 M/E[22]/An[22] -> W/P[earth]/H[new]/An[22] (+H[new].U)
 An[joe] <> W/P[earth]/V[joe] -> H[joe]/An[joe]@t[3] -> ~H[joe].U
 Civ[earth] -> +O[culture,education]
 (Civ[great_before]) = UNKNOWN
-Civ[earth]/Basis[biological,technological]
-(Civ[great_before]/Basis[spiritual]) = UNKNOWN
+Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
 ```
 
 ## Ontology applicability check
@@ -59,7 +56,15 @@ Jerry and Terry control the Great Before processes, but their abilities do not a
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Joe's and 22's souls, as independent spiritual entities, have `Basis[spiritual]`. For `Civ[great_before]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`, since the civilization itself is not established; mentorship requires neither shared faith nor copying of `U`.
+**Natural language.**
+
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while the school, hospital, tools, and urban infrastructure justify `technological`. The necessary preparation and transition of souls through the Great Before at birth justify `field`.
+- **Joe and 22.** Outside earthly bodies they are described as `E` connected to separable `An`; no separate foundations are assigned to them. Mentorship changes their understanding through interaction, not by copying `U`.
+- **Possible `Civ[great_before]`.** Mentors and the preparation of souls form an organized contour, but a self-reproducing society is not established, so no foundations are listed for the possible civilization.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`
 
 ## Answers to key questions
 
@@ -75,7 +80,7 @@ Jerry and Terry control the Great Before processes, but their abilities do not a
 
 **→ Key question 6:** `Civ[earth]` is sustained by families, schools, and culture, while the status of `Civ[great_before]` is not established: organized mentorship does not yet prove a self-reproducing society.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`, while the spiritual foundation of the mentor contour remains `UNKNOWN`; personal transformation does not automatically define a civilization's path.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

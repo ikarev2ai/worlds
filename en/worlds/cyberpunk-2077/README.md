@@ -1,6 +1,6 @@
 # Cyberpunk 2077 — Digital footprint and body
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The digital copy of the personality changes the living person, and the death of the body does not give an external answer about the identity of the carrier of understanding.
 
@@ -26,7 +26,7 @@ H[alt] -> +D/A[alt]
 +D/O[data,implants] -> ~W + ~H.U
 Civ[night_city] ∈ Civ[earth]
 H[corporation] -> ~Civ[night_city]
-Civ[night_city]/Basis[biological,technological]
+Civ[night_city]/Basis[planet_earth,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -52,11 +52,11 @@ Civ[night_city]/Basis[biological,technological]
 
 **Natural language.**
 
-- **`Civ[night_city]`.** Humans and bodies modified by implants retain a biological basis. Corporate networks, Relic, Soulkiller, engrams, and digital Alt are reproduced as technological infrastructure. The name “Soulkiller” proves neither the existence of `An` nor spiritual practices: in this description it is a program acting on bearers and data.
+- **`Civ[night_city]`.** Night City originally exists on Earth and therefore has `planet_earth`. Humans and bodies modified by implants justify `biological_earth`, while corporate networks, Relic, Soulkiller, engrams, and digital Alt justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[night_city]/Basis[biological,technological]`
+- `Civ[night_city]/Basis[planet_earth,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -72,7 +72,7 @@ Civ[night_city]/Basis[biological,technological]
 
 **→ Key question 6:** `Civ[night_city]` is nested within `Civ[earth]` and depends on corporate infrastructure; engrams change carriers, but destruction of the network is identical neither to the death of every resident nor to the emergence of `Civ.U`.
 
-**→ Key question 7:** `Basis[biological,technological]` inseparably connects the development of machines with knowledge of the body; a sustainable future requires distinguishing data preservation, Life, and the carrier `U`, rather than equating them.
+**→ Key question 7:** `Civ[night_city]/Basis[planet_earth,biological_earth,technological]`; a sustainable future requires distinguishing data preservation, Life, and the bearer `U`, rather than equating them.
 
 ## Open questions
 

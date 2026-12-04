@@ -1,6 +1,6 @@
 # Foundation — model of history without access to U
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Harry Seldon leaves after his death a plan and records that guide civilizations. Statistical predictability of masses does not reveal an understanding of the individual carrier.
 
@@ -8,9 +8,9 @@ Harry Seldon leaves after his death a plan and records that guide civilizations.
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Foundation | Isaac Asimov | [`foundation.md`](works/foundation.md) | UWI v1.25 | Seldon Plan and Posthumous Records |
-| Foundation and Empire | Isaac Asimov | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.25 | Mule and the limit of psychohistory |
-| Second Foundation | Isaac Asimov | [`second-foundation.md`](works/second-foundation.md) | UWI v1.25 | Hidden history correction |
+| Foundation | Isaac Asimov | [`foundation.md`](works/foundation.md) | UWI v1.26 | Seldon Plan and Posthumous Records |
+| Foundation and Empire | Isaac Asimov | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.26 | Mule and the limit of psychohistory |
+| Second Foundation | Isaac Asimov | [`second-foundation.md`](works/second-foundation.md) | UWI v1.26 | Hidden history correction |
 
 ## Main part
 
@@ -31,9 +31,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
-Civ[empire]/Basis[biological,technological,cosmic]
-Civ[foundation]/Basis[biological,technological,cosmic,spiritual]
-Civ[second_foundation]/Basis[biological,technological,cosmic]
+Civ[empire]/Basis[planet_trantor,biological_earth,technological]
+Civ[foundation]/Basis[planet_terminus,biological_earth,technological]
+Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
 ```
 
 ## Ontology applicability check
@@ -58,7 +58,17 @@ Seldon may acquire prophetic status or `G` in later cultural descriptions of the
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[foundation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[second_foundation]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[empire]`.** Trantor is the original center from which the imperial network formed, so `planet_trantor` is used. Humans justify `biological_earth`, while technical infrastructure and governance justify `technological`; interstellar scale does not add `cosmic`.
+- **`Civ[foundation]`.** The First Foundation was originally established on Terminus and has `planet_terminus`. Its specialists justify `biological_earth`, while nuclear technology and trade justify `technological`; tech-priests and missionary temples do not create `field`.
+- **`Civ[second_foundation]`.** The Second Foundation links its origin and covert network to Trantor and therefore has `planet_trantor`. Humans justify `biological_earth`, while galactic communication and technology justify `technological`; mental training does not establish `field`.
+
+**Ontology terms.**
+
+- `Civ[empire]/Basis[planet_trantor,biological_earth,technological]`
+- `Civ[foundation]/Basis[planet_terminus,biological_earth,technological]`
+- `Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]`
 
 ## Answers to key questions
 
@@ -74,7 +84,7 @@ Seldon may acquire prophetic status or `G` in later cultural descriptions of the
 
 **→ Key question 6:** `Civ[empire]` disintegrates, while the two Foundations create distinct networks of continuity through knowledge and practices; fulfilling the Plan does not guarantee that the future civilization will be identical to the original Empire.
 
-**→ Key question 7:** `Basis[biological,technological]` is complemented by the Second Foundation's spiritual disciplines; a sustainable future depends on preserving carrier autonomy, not only on a managed forecast.
+**→ Key question 7:** `Civ[empire]/Basis[planet_trantor,biological_earth,technological]`; `Civ[foundation]/Basis[planet_terminus,biological_earth,technological]`; `Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]`; sustainability depends on bearer autonomy, not only on the forecast.
 
 ## Open questions
 

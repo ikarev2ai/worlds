@@ -1,6 +1,6 @@
 # Mortal Kombat (original continuity) — Worlds Tournament and Armageddon
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 The tournament should limit the capture of some worlds by others, but Shang Zong, Shao Kang, Shinnok, Onaga and other media use its rules, souls and artifacts to submit; The build-up of power leads to Armageddon and Raiden's trail into the past.
 
@@ -8,13 +8,13 @@ The tournament should limit the capture of some worlds by others, but Shang Zong
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.25 | Tenth tournament and victory of Liu Kang |
-| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.25 | Outer World Tournament and Shao Kahn |
-| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.25 | Sindel. fusion of worlds and invasion |
-| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.25 | Shinnock. Kuan Chi and Edenia |
-| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.25 | The death of Liu Kang and Onaga's army |
-| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.25 | Shujinko Kamidogu and the return of Onaga |
-| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.25 | Blaze, Taven and Raiden's message |
+| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.26 | Tenth tournament and victory of Liu Kang |
+| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.26 | Outer World Tournament and Shao Kahn |
+| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.26 | Sindel. fusion of worlds and invasion |
+| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.26 | Shinnock. Kuan Chi and Edenia |
+| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.26 | The death of Liu Kang and Onaga's army |
+| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.26 | Shujinko Kamidogu and the return of Onaga |
+| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.26 | Blaze, Taven and Raiden's message |
 
 The description covers the original game continuity from the first tournament to Armageddon. Subsequent restarts, movies and standalone offshoots are not included; The post-Rayden story is another continuity.
 
@@ -47,9 +47,9 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
-Civ[earthrealm]/Basis[biological,technological,spiritual]
-Civ[outworld]/Basis[biological,technological,spiritual]
-Civ[netherrealm]/Basis[biological,technological,spiritual]
+Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]
+Civ[outworld]/Basis[biological_outworld,technological]
+Civ[netherrealm]/Basis[biological_netherrealm,technological]
 ```
 
 ## Ontology applicability check
@@ -77,7 +77,17 @@ The One Being can be described as the source of worlds without obligatory subjec
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[earthrealm]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[outworld]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[netherrealm]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[earthrealm]`.** Earthrealm has the original environment `planet_earth`. Humans and other peoples justify `biological_earth`, while the Lin Kuei, weapons, and technology justify `technological`; practices and operations on souls do not prove a necessary `field`.
+- **`Civ[outworld]`.** Outworld is described as a separate realm, but not as an established planet, so no planetary foundation is added. Shokans, Tarkatans, and Edenians justify `biological_outworld`, while weapons, fortresses, and artifacts justify `technological`.
+- **`Civ[netherrealm]`.** The Netherrealm likewise receives no planetary foundation without a described planet. Its inhabitants justify `biological_netherrealm`, while weapons and artifacts justify `technological`; portals do not create `cosmic`, and cults do not prove `field`.
+
+**Ontology terms.**
+
+- `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[outworld]/Basis[biological_outworld,technological]`
+- `Civ[netherrealm]/Basis[biological_netherrealm,technological]`
 
 ## Answers to key questions
 
@@ -93,11 +103,11 @@ The One Being can be described as the source of worlds without obligatory subjec
 
 **→ Key question 6:** `Civ[earthrealm]`, `Civ[outworld]`, and `Civ[netherrealm]` persist through rulers, relics, and tournaments; the merging of worlds changes network boundaries, while resurrecting warriors restores neither destroyed societies nor shared `U`.
 
-**→ Key question 7:** Earthrealm combines biological, technological, and spiritual foundations; other worlds have mixed participant natures, but magical power alone does not ensure sustainable development.
+**→ Key question 7:** `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`; `Civ[outworld]/Basis[biological_outworld,technological]`; `Civ[netherrealm]/Basis[biological_netherrealm,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The Raiden message creates a trace that precedes its source and connects the original line to a different continuity. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-wt) of the "Open Questions" section; No new question is required.
+The Raiden message creates a trace that precedes its source and connects the original line to a different continuity. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; No new question is required.
 
 Resurrections and Undead: Restoring the Bodies of Sindel, Scorpio, Nuba Saibot and the Dragon King's Army Does Not Prove Preservation `U`; A new carrier is possible in the restored form. Attached to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
 

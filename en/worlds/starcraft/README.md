@@ -1,6 +1,6 @@
 # StarCraft and StarCraft II — Collective Life and Freedom
 
-**Ontology version:** UWI v1.25
+**Ontology version:** UWI v1.26
 
 Terrans, Protoss and Zergs interact through war, telepathy and artifacts. The collective management of Zergs raises the question of localization of understanding and liberation of carriers.
 
@@ -8,10 +8,10 @@ Terrans, Protoss and Zergs interact through war, telepathy and artifacts. The co
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.25 | Kerrigan Supermind and Infection |
-| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.25 | Kel-Morian artifact |
-| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.25 | Kerrigan and swarm control |
-| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.25 | Amon Zel'naga and the union of species |
+| StarCraft | Blizzard Entertainment | [`starcraft.md`](works/starcraft.md) | UWI v1.26 | Kerrigan Supermind and Infection |
+| Wings of Liberty | Blizzard Entertainment | [`wings-of-liberty.md`](works/wings-of-liberty.md) | UWI v1.26 | Kel-Morian artifact |
+| Heart of the Swarm | Blizzard Entertainment | [`heart-of-the-swarm.md`](works/heart-of-the-swarm.md) | UWI v1.26 | Kerrigan and swarm control |
+| Legacy of the Void | Blizzard Entertainment | [`legacy-of-the-void.md`](works/legacy-of-the-void.md) | UWI v1.26 | Amon Zel'naga and the union of species |
 
 ## Main part
 
@@ -34,9 +34,9 @@ E[amon] -> !V[hybrids,swarms]
 +M/O[kel_morian_artifact] -> ~E[kerrigan]
 Civ[zerg][N → 1]
 Civ[terran] <> Civ[protoss] <> Civ[zerg]
-Civ[terran]/Basis[biological,technological]
-Civ[protoss]/Basis[biological,technological,spiritual]
-Civ[zerg]/Basis[biological]
+Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]
+Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]
+Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 ```
 
 ## Ontology applicability check
@@ -63,7 +63,17 @@ Zel'nagas can be given the status `G` in descriptions of protoss and other speci
 
 ## Foundations of development (`Basis`)
 
-- The living nature of participants in `Civ[terran]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[protoss]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. `Civ[zerg]` has biological participants and therefore necessarily contains `Basis[biological]`. Terrans and protoss remain biological even with advanced technology; zerg retain the biological basis of swarm reproduction.
+**Natural language.**
+
+- **`Civ[terran]`.** Terrans are descendants of earthly expeditions and retain `planet_earth`. Their biology justifies `biological_earth`, while ships, weapons, and colonies justify `technological_terran`; settlement does not create `cosmic`.
+- **`Civ[protoss]`.** Aiur is the protoss' original planet, so `planet_aiur` is assigned. Their biology justifies `biological_aiur`, while technology and the fleet justify `technological_protoss`; the Khala and the Void necessarily support community, training, and the branches' development, justifying `field`.
+- **`Civ[zerg]`.** Zerus is the zerg's original planet, so `planet_zerus` is assigned. Their biological swarm forms justify `biological_zerus`; the psionic connection of the Overmind, cerebrates, or Kerrigan necessarily determines the controlled swarm, justifying `field`, while interstellar spread does not create `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]`
+- `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`
+- `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`
 
 ## Answers to key questions
 
@@ -79,7 +89,7 @@ Zel'nagas can be given the status `G` in descriptions of protoss and other speci
 
 **→ Key question 6:** `Civ[terran]`, `Civ[protoss]`, and `Civ[zerg]` persist through states, clans, and swarm contours; assimilation and alliance change boundaries differently without identifying the entire network with one `U`.
 
-**→ Key question 7:** Terrans combine biological and technological foundations, protoss add spiritual ones, and zerg rely on a biological foundation; combining paths does not guarantee peace without liberation from swarm control.
+**→ Key question 7:** `Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]`; `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`; `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
