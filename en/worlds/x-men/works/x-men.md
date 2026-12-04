@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Xavier and his school confront the mutant registration requirements and Magneto'
 
 ## UWI contour
 
-`H[mutant] <> H[human] -> MATCH?(H[mutant]) = FALSE + +W/O[registration]`; `C(H[magneto]) + W/O[machine] + H[rogue] -> ~H`; `H[wolverine] <> H[rogue] -> ~H.U`
+`M[x_men]`; `H[mutant] <> H[human] -> MATCH?(H[mutant]) = FALSE + +W/O[registration]`; `C(H[magneto]) + W/O[machine] + H[rogue] -> ~H`; `H[wolverine] <> H[rogue] -> ~H.U`
 
 ## Contribution to the overall stress test
 

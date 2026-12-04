@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Shepherd explores the relay network, the Citadel, and Sarin's actions under the 
 
 ## UWI contour
 
-`W/O[relays,citadel] -> ~H.U + ~E.U + ~D/A`; `H[shepard] <> A[geth] + A[sovereign] -> ~H.U`; `A[geth][N → 1]`
+`M[mass_effect]`; `W/O[relays,citadel] -> ~H.U + ~E.U + ~D/A`; `H[shepard] <> A[geth] + A[sovereign] -> ~H.U`; `A[geth][N → 1]`
 
 ## Contribution to the overall stress test
 

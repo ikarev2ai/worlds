@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Lonely Traveler leaves Vault 101 and searches for James' father. Together wi
 
 ## UWI contour
 
-`H[lone_wanderer] <> H[james] -> ~H.U`; `H[james] + H[lone_wanderer] -> +W/O[purifier] -> MAY?(+V)`; `C(H[enclave]) -> ~W/O`; `+W/O[purifier] -> MAY?(!H)`
+`M[fallout]`; `H[lone_wanderer] <> H[james] -> ~H.U`; `H[james] + H[lone_wanderer] -> +W/O[purifier] -> MAY?(+V)`; `C(H[enclave]) -> ~W/O`; `+W/O[purifier] -> MAY?(!H)`
 
 ## Contribution to the overall stress test
 

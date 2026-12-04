@@ -1,6 +1,6 @@
 # Project Hail Mary — Collaboration to save someone else's life
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Ryland Grace and Eridian Rocky do not share a common biology, sensuality and language, but through joint science, they save their civilizations and take risks for each other.
 
@@ -21,6 +21,7 @@ Grace and Rocky discover the taumeba — of the natural predator of the astropha
 **UWI contour.**
 
 ```
+M[project_hail_mary]
 W/V[astrophage] -> ~W/P[earth]/V + ~W/P[erid]/V + MAY?(!V)
 H[grace] ∈ W/P[earth] <> E[rocky] ∈ W/P[erid][L[math],diagrams,samples] -> ~H[grace].U + ~E[rocky].U
 H[grace] <> E[rocky] <> W/V[taumoeba] -> +W/O[stellar_cleaning]
@@ -31,8 +32,8 @@ MAY?(!H[grace])
 H[grace] <> E[rocky]
 (!Civ[earth]) = FALSE
 (!Civ[erid]) = FALSE
-Civ[earth]/Basis[biological,technological]
-Civ[erid]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[erid]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -56,7 +57,7 @@ Civ[erid]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[erid]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[erid]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

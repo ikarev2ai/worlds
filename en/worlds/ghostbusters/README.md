@@ -1,6 +1,6 @@
 # Ghostbusters (1984 film) — Technological contact with ghosts
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Scientists are creating technology to detect and retain ghosts, but devices only record traces of their presence. Obsession, capture and closure of the Goser crossing do not provide an external dimension of the understanding or identity of the carriers.
 
@@ -25,6 +25,7 @@ Capturing and placing in storage change the ghost conditions, but are not identi
 **UWI contour.**
 
 ```
+M[ghostbusters]
 H[egon] + H[ray] + H[peter] + H[winston] <> W/O[sensors] -> ~H.U
 M/E[ghost] <> W -> ~W
 H[team] <> M/E[ghost][proton_packs] -> +W/O[containment]
@@ -39,8 +40,8 @@ H[team] -> !W/O[gate]
 (!G[gozer]) = UNKNOWN
 Civ[earth] <> E[ghost][1..n]
 (Civ[ghost]) = UNKNOWN
-Civ[earth]/Basis[biological,technological]
-(Civ[ghost]/Basis[spiritual]) = UNKNOWN
+M/E[ghost]/Basis[spiritual]
+Civ[earth]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -64,7 +65,7 @@ Goser is described as subjective `G[gozer]`: he is worshipped, he enters into co
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[ghost]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Independent spirits `E[ghost]` have `Basis[spiritual]`, but this proves neither the presence of `An` nor continuation of the former `H.U`. For `Civ[ghost]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`, since the civilization itself is not established.
 
 ## Answers to key questions
 

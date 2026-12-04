@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Earth explorers face traces of possible Wanderers impact and the appearance of l
 
 ## UWI contour
 
-`E[wanderers] -> +O[traces] -> H <> O -> ~H.U`; `H <> E[luden]`; `ACCESS?(H,E[luden].U) = FALSE`
+`M[noon_universe]`; `E[wanderers] -> +O[traces] -> H <> O -> ~H.U`; `H <> E[luden]`; `ACCESS?(H,E[luden].U) = FALSE`
 
 ## Contribution to the overall stress test
 

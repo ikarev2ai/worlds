@@ -1,6 +1,6 @@
 # Valerian and the City of a Thousand Planets — Coexistence after the hidden destruction of the world
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Alpha unites thousands of civilizations through common tracks and infrastructure, but its leadership hides the destruction of the planet Mule. Survivors recover the possibility of their own world without copying lost understandings.
 
@@ -21,6 +21,7 @@ Valerian and Laureline discover survivors and a mismatch in the official story. 
 **UWI contour.**
 
 ```
+M[valerian]
 H + E[1..n] <> W/O[alpha] -> +L + +O + ~H.U + ~E.U
 C(H[filitt]) <> W/O[weapon] -> !W/P[mul] + !V
 E[pearl_survivor] <> W/O[records,technology] -> +W/P[mul]/V
@@ -54,7 +55,7 @@ Civ[mul]/Basis[biological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[alpha]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[mul]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[alpha]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mul]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

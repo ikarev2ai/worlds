@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Ciri finds herself in the world of the Aen Elle elves, where Auberon, Eredin and
 
 ## UWI contour
 
-`E[auberon] + E[eredin] -> ~H[ciri]`; `C(H[ciri]) -> M[aen_elle] <> W`; `(!H[ciri]) = FALSE`; `H[geralt] + H[yennefer] + H[ciri][N → N]`; `H[pogrom] -> !H/E + !V`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[witcher]`; `E[auberon] + E[eredin] -> ~H[ciri]`; `C(H[ciri]) -> M[aen_elle] <> W`; `(!H[ciri]) = FALSE`; `H[geralt] + H[yennefer] + H[ciri][N → N]`; `H[pogrom] -> !H/E + !V`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

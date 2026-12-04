@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Galactic Empire destroys Alderaan with the Death Star as a show of dominance
 
 ## UWI contour
 
-`H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V`; `H[luke] <> A[droid] + H[obiwan] -> ~H[luke].U`
+`M[star_wars]`; `H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V`; `H[luke] <> A[droid] + H[obiwan] -> ~H[luke].U`
 
 ## Contribution to the overall stress test
 

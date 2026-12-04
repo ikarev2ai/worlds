@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Created from Lich’s abilities, the “cure” suppresses mutations and divides
 
 ## UWI contour
 
-`W/O[cure] -> ~H[mutant]`; `C(H[phoenix]) -> !H[xavier] + !V`; `H[wolverine] -> !H[jean] -> !<>(H[phoenix],W)`
+`M[x_men]`; `W/O[cure] -> ~H[mutant]`; `C(H[phoenix]) -> !H[xavier] + !V`; `H[wolverine] -> !H[jean] -> !<>(H[phoenix],W)`
 
 ## Contribution to the overall stress test
 

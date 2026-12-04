@@ -6,7 +6,7 @@
 
 **Type:** Supplement to the game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ A flaming Legion invades Azeroth, and Sargeras becomes an immediate threat to th
 
 ## UWI contour
 
-`E[sargeras] -> E[legion] -> !V[azeroth_and_other_worlds]`; `H[player] <> S(M/P[azeroth])[legion_events] -> ~H.U`; `C(E[sargeras]) -> ~M/P`
+`M[world_of_warcraft]`; `E[sargeras] -> E[legion] -> !V[azeroth_and_other_worlds]`; `H[player] <> S(M/P[azeroth])[legion_events] -> ~H.U`; `C(E[sargeras]) -> ~M/P`
 
 ## Contribution to the overall stress test
 

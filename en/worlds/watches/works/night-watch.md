@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Anton Gorodetsky works in the Night's Watch and interferes in the vampire hunt f
 
 ## UWI contour
 
-`H[anton] <> H[egor] + H[vampire] -> (!H[egor]) = FALSE + ~H.U`; `H[svetlana] <> M[twilight] -> MAY?(!V)`; `C(H[gesar]) + C(H[zabulon]) -> +D/O[covert_operations]`
+`M[watches]`; `H[anton] <> H[egor] + H[vampire] -> (!H[egor]) = FALSE + ~H.U`; `H[svetlana] <> M[twilight] -> MAY?(!V)`; `C(H[gesar]) + C(H[zabulon]) -> +D/O[covert_operations]`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # Story of Your Life — Language and foreknowledge without time back
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Studying the writing of heptapods allows Louise Banks to experience the future of his own life, but does not give access to someone else’s understanding or the ability to cancel the past events.
 
@@ -21,6 +21,7 @@ Anticipation does not become a tool for rewriting events. Louise lives a life kn
 **UWI contour.**
 
 ```
+M[story_of_your_life]
 E[heptapod] ∈ W/P[x] <> H[louise] ∈ W/P[earth][L[heptapod][A]/B,semagrams] -> ~H[louise].U[W@t[0..n]]
 H[louise] <> H[gary] -> ~H[louise].U + ~H[gary].U
 W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
@@ -53,7 +54,7 @@ Civ[heptapod]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[heptapod]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[heptapod]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

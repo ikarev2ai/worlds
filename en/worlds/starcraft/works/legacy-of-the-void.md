@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Amun uses zergs, hybrids, and other media to destroy creation. The prophecies of
 
 ## UWI contour
 
-`E[amon] -> !V[hybrids,swarms]`; `H[terran] <> E[protoss] + E[zerg] -> !<>(E[amon],H/E)`; `M/O[prophecies] -> ~H.U + ~E.U`
+`M[starcraft]`; `E[amon] -> !V[hybrids,swarms]`; `H[terran] <> E[protoss] + E[zerg] -> !<>(E[amon],H/E)`; `M/O[prophecies] -> ~H.U + ~E.U`
 
 ## Contribution to the overall stress test
 

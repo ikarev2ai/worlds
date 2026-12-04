@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The hero arrives in the orc-occupied Worldtana and participates in the struggle 
 
 ## UWI contour
 
-`G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V`; `H[hero] <> H[xardas] + H/E[factions] -> ~M`; `C(H[hero]) -> ~H`
+`M[gothic]`; `G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V`; `H[hero] <> H[xardas] + H/E[factions] -> ~M`; `C(H[hero]) -> ~H`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # The Time Machine — travel through base time and the collapse of the world
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The traveler observes the possible future of mankind, divided into Eloi and Morlocks. The machine allows you to cross `W@t`, but does not turn evolution, death and experienced changes into a reversible simulation.
 
@@ -23,6 +23,7 @@ The traveler visits a more distant future with a fading Life, after which he ret
 **UWI contour.**
 
 ```
+M[the_time_machine]
 H[traveller] <> W/O[machine] -> W@t[0] -> W@t[future]
 H[traveller] <> H[eloi] + H[morlock] -> ~H.U + MATCH?(H[traveller]) = FALSE
 H[traveller] <> H[weena] -> ~H.U
@@ -58,7 +59,7 @@ Civ[morlock]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[eloi]` has biological participants and therefore necessarily includes `Basis[biological]`. The living nature of the participants in `Civ[morlock]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[eloi]` has biological participants and therefore necessarily contains `Basis[biological]`. The living nature of participants in `Civ[morlock]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

@@ -1,6 +1,6 @@
 # The Goblin Reservation — open node
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The planet becomes an open node of peaceful interaction between people and other entities.
 
@@ -17,11 +17,12 @@ The Earth is turning into a reserve — An open node where people, entities from
 **UWI contour.**
 
 ```
+M[goblin_reservation]
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]
 Civ[human]/Basis[biological,technological]
-(Civ[magical]/Basis[spiritual]) = UNKNOWN
+(Civ[reservation]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -44,7 +45,7 @@ Civ[human]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[magical]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[magical]` the assertion of `Basis[spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

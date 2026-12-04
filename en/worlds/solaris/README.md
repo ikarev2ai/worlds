@@ -1,6 +1,6 @@
 # Solaris — contact without comprehension
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The ocean of the planet creates people from human memories, but the scale of the impact does not reveal its understanding and does not prove the identity of created carriers to dead people.
 
@@ -19,6 +19,7 @@ Attempts to explore the ocean as an object do not lead to sustained dialogue. Ha
 **UWI contour.**
 
 ```
+M[solaris]
 H[kelvin] <> W/P[solaris]/V[ocean] -> +E[hari][memory_traces]
 H[kelvin] <> E[hari] -> ~H[kelvin].U + ~E[hari].U
 (E[hari].U) = UNKNOWN
@@ -26,8 +27,8 @@ H[scientist] <> W/P[solaris]/V[experiments]
 MAY?(H[scientist] <> W/P[solaris]/V[dialogue]) = FALSE
 Civ[earth] -> +W/O[station,archives]
 (Civ[solaris]) = FALSE
-Civ[earth]/Basis[biological,technological]
-(Civ[solaris]/Basis[biological,spiritual]) = UNKNOWN
+W/P[solaris]/Basis[planet,biological]
+Civ[earth]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -51,7 +52,7 @@ The ocean can be given the status of `G` as the limit of researchers’ understa
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[solaris]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[solaris]` the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

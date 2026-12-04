@@ -1,6 +1,6 @@
 # Independence Day — Planetary defense and traces of alien technology
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 People respond to the destruction of cities by combined interaction and the use of someone else's signal. Victory saves part of `W/V`, but does not restore the dead and does not prove access to `E.U`.
 
@@ -23,6 +23,7 @@ Liberating the Earth does not negate mass death and destruction. It arises from 
 **UWI contour.**
 
 ```
+M[independence_day]
 E[harvester][1..n]@W/P[earth]
 E[harvester] -> !H[1..n] + !V + ~W/P[earth]
 H[david] <> W/O[satellite_signal] -> ~H[david].U
@@ -37,8 +38,8 @@ H[1..n] -> !W/O[mothership] + !E[harvester][1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> Civ[harvester]
 !E[queen] -> !W/O[harvester_fleet]
-Civ[earth]/Basis[biological,technological]
-Civ[harvester]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[harvester]/Basis[biological,technological,cosmic,planet]
 ```
 
 ## Ontology applicability check
@@ -62,7 +63,7 @@ Civ[harvester]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[harvester]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[harvester]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

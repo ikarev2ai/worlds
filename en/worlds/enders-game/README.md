@@ -1,6 +1,6 @@
 # Ender's Game and sequels — contact after xenocide
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The commander destroys an alien civilization, mistaking reality for a simulation. The following books look for ways to understand and preserve other forms of life, digital media, and the very possibility of contact.
 
@@ -8,10 +8,10 @@ The commander destroys an alien civilization, mistaking reality for a simulation
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Ender's Game | Orson Scott Card | [`enders-game.md`](works/enders-game.md) | UWI v1.22 | Hidden Simulation Rate and Xenocide |
-| Speaker for the Dead | Orson Scott Card | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.22 | Stories, Pekeninos and Jane |
-| Xenocide | Orson Scott Card | [`xenocide.md`](works/xenocide.md) | UWI v1.22 | Descolate and the conflict of life forms |
-| Children of the Mind | Orson Scott Card | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.22 | `aiua`, Outside and media forms |
+| Ender's Game | Orson Scott Card | [`enders-game.md`](works/enders-game.md) | UWI v1.25 | Hidden Simulation Rate and Xenocide |
+| Speaker for the Dead | Orson Scott Card | [`speaker-for-the-dead.md`](works/speaker-for-the-dead.md) | UWI v1.25 | Stories, Pekeninos and Jane |
+| Xenocide | Orson Scott Card | [`xenocide.md`](works/xenocide.md) | UWI v1.25 | Descolate and the conflict of life forms |
+| Children of the Mind | Orson Scott Card | [`children-of-the-mind.md`](works/children-of-the-mind.md) | UWI v1.25 | `aiua`, Outside and media forms |
 
 ## Main part
 
@@ -26,6 +26,7 @@ Phylotic connections describe the instantaneous interaction of worlds and carrie
 **UWI contour.**
 
 ```
+M[enders_game]
 H[ender] <> S(W)[training] -> !W/P[formic] + !V
 H[ender] <> E[formic] + E[pequenino][L,stories,philotic_traces] -> ~H.U + ~E.U
 A[jane] ∈ D[ansible] -> C(A[jane])
@@ -33,9 +34,9 @@ V[descolada] -> ~V + !V
 aiua -> X; X.U; (aiua = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[biological,technological]
-Civ[formic]/Basis[biological,technological]
-Civ[pequenino]/Basis[biological,spiritual]
+Civ[human]/Basis[biological,technological,cosmic]
+Civ[formic]/Basis[biological,technological,cosmic]
+Civ[pequenino]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -61,7 +62,17 @@ Civ[pequenino]/Basis[biological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[formic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[pequenino]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[human]`.** Humans remain biological bearers, while battle schools, ansibles, ships, and Jane's computing networks establish `technological`. Interstellar colonization and fleet command make `cosmic` a reproducible path for humanity.
+- **`Civ[formic]`.** Formics are a biological network of collective bearers with queens, technical constructions, and a space fleet. Hence `biological`, `technological`, `cosmic`; philotic connection alone is not a spiritual teaching.
+- **`Civ[pequenino]`.** Pequeninos pass through biological stages of Life and use tools and buildings. Their rites of transition to arboreal form, veneration of fathers, and special ceremonies involving human participants reproduce a sacred relation to death and continuation, establishing `spiritual`. Remaining on Lusitania does not automatically give them `cosmic`.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[biological,technological,cosmic]`
+- `Civ[formic]/Basis[biological,technological,cosmic]`
+- `Civ[pequenino]/Basis[biological,technological,spiritual]`
 
 ## Answers to key questions
 

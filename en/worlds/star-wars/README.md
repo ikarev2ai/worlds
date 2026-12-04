@@ -1,6 +1,6 @@
 # Star Wars — Power and Price of Dominance
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Galactic civilizations are connected by technology and force. Power allows you to save or destroy worlds, but does not provide an objective measure of good and other people's understanding.
 
@@ -8,9 +8,9 @@ Galactic civilizations are connected by technology and force. Power allows you t
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Star Wars: Episode IV — A New Hope | George Lucas | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.22 | Alderaan, droids and the beginning of Luke's learning |
-| Star Wars: Episode V — The Empire Strikes Back | George Lucas | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.22 | Yoda, Vader and changing Luke's understanding |
-| Star Wars: Episode VI — Return of the Jedi | George Lucas | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.22 | The Change of Anakin and the Irreversibility of the Victim |
+| Star Wars: Episode IV — A New Hope | George Lucas | [`episode-iv-a-new-hope.md`](works/episode-iv-a-new-hope.md) | UWI v1.25 | Alderaan, droids and the beginning of Luke's learning |
+| Star Wars: Episode V — The Empire Strikes Back | George Lucas | [`episode-v-the-empire-strikes-back.md`](works/episode-v-the-empire-strikes-back.md) | UWI v1.25 | Yoda, Vader and changing Luke's understanding |
+| Star Wars: Episode VI — Return of the Jedi | George Lucas | [`episode-vi-return-of-the-jedi.md`](works/episode-vi-return-of-the-jedi.md) | UWI v1.25 | The Change of Anakin and the Irreversibility of the Victim |
 
 ## Main part
 
@@ -23,6 +23,7 @@ The Galactic Empire turns technology into a contour of domination: The Death Sta
 **UWI contour.**
 
 ```
+M[star_wars]
 H/E <> A[droid][L,joint,actions]
 H[jedi] <> W[force] -> ~W + ~H.U
 H[tarkin] <> W/O[death_star] -> !W/P[alderaan] + !V
@@ -59,7 +60,7 @@ Force can be understood as an impersonal ultimate foundation binding Life, — `
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[republic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[jedi]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[republic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[jedi]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

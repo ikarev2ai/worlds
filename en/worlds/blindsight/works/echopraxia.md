@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ In parallel with the mission “Theseus”, Daniel Brukes finds himself on the s
 
 ## UWI contour
 
-`H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]`; `(N → 1) = UNKNOWN`; `E[valerie] <> H[bruks]`; `W/V[portia] -> ~W/O[icarus] + ~H[bruks] -> ~H[bruks].U`
+`M[blindsight]`; `H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]`; `(N → 1) = UNKNOWN`; `E[valerie] <> H[bruks]`; `W/V[portia] -> ~W/O[icarus] + ~H[bruks] -> ~H[bruks].U`
 
 ## Contribution to the overall stress test
 

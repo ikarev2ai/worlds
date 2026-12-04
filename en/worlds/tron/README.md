@@ -1,6 +1,6 @@
 # Tron (1982 film) — User inside the digital world
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Kevin Flynn falls into `D`, where programs are media, and the disintegration of the digital form can be `!A`; Beating MCP does not make the user an omnipotent `U`. meter.
 
@@ -21,6 +21,7 @@ The belief of programs in Users is the ultimate explanation of their origin and 
 **UWI contour.**
 
 ```
+M[tron]
 H[dillinger] <> A[mcp] -> ~H[dillinger].U
 H[flynn] + H[alan] + H[lora] <> D/O[terminal]
 H[flynn]@W -> H[flynn]@D
@@ -64,7 +65,7 @@ Users take the place `G[user]` in the belief part of the programs, but in the ac
 
 ## Foundations of development (`Basis`)
 
-- The digital or machine nature of the participants in `Civ[encom]` requires `Basis[technological]`. The digital or machine nature of the participants in `Civ[grid]` requires `Basis[technological]`.
+- The digital or machine nature of participants in `Civ[encom]` requires `Basis[technological]`. The digital or machine nature of participants in `Civ[grid]` requires `Basis[technological]`.
 
 ## Answers to key questions
 

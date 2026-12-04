@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Wounded Geralt recovers from the Dryads and goes in search of Ciri. Around him f
 
 ## UWI contour
 
-`H[geralt] + H[dandelion] + H[milva] + E[regis] + H[cahir] + E[zoltan][N → N]`; `H[ciri] <> H[rats] -> ~H[ciri].U + !H`; `H[states] <> H[states] -> !V`
+`M[witcher]`; `H[geralt] + H[dandelion] + H[milva] + E[regis] + H[cahir] + E[zoltan][N → N]`; `H[ciri] <> H[rats] -> ~H[ciri].U + !H`; `H[states] <> H[states] -> !V`
 
 ## Contribution to the overall stress test
 

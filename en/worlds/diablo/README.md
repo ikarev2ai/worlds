@@ -1,6 +1,6 @@
 # Diablo (1–4) — The Eternal Conflict and Independence of Sanctuary
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Angels and demons use the world they created and its people in the eternal conflict. The Stone of the World Creation, the soul stones and the Nephalemic power change the conditions of the bearers, but do not give the parties access to the understanding of others.
 
@@ -8,10 +8,10 @@ Angels and demons use the world they created and its people in the eternal confl
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.22 | Tristram and the soul stone Diablo |
-| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.22 | Three Primordial Evil and the Destruction of the Stone of World Creation |
-| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.22 | Nefalem The Black Stone of the Soul and Maltael |
-| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.22 | Lilith. Inarius and the conflict of Sanctuary's parents |
+| Diablo | Blizzard North | [`diablo.md`](works/diablo.md) | UWI v1.25 | Tristram and the soul stone Diablo |
+| Diablo II | Blizzard North | [`diablo-2.md`](works/diablo-2.md) | UWI v1.25 | Three Primordial Evil and the Destruction of the Stone of World Creation |
+| Diablo III | Blizzard Entertainment | [`diablo-3.md`](works/diablo-3.md) | UWI v1.25 | Nefalem The Black Stone of the Soul and Maltael |
+| Diablo IV | Blizzard Entertainment | [`diablo-4.md`](works/diablo-4.md) | UWI v1.25 | Lilith. Inarius and the conflict of Sanctuary's parents |
 
 The description covers four main games; Diablo III includes Reaper of Souls. Diablo IV supplements and books are not used.
 
@@ -23,13 +23,14 @@ The Higher Heavens and the Burning Underworlds are waging an Eternal Conflict fo
 
 Sanctuary people are designated `H`, angels and demons — `E`. The powers of the Nephalems can give individuals `C`, but descent from Lilith and Inarius does not give them an understanding of their ancestors. Religions and prophecies describe the world through incompatible traces, not through objective access to divine design.
 
-Soul stones hold back `An` demons and associate them with bodies. The return of Diablo through the Black Stone and Leia's body allows for the description as the binding of the same `An` to the new form, but does not prove the preservation of the former `U` or the identity of the carrier. Form capture, infestation, and body destruction are different: the return of the demon does not roll back the death of a person. The Stone of World Creation limits the power of humanity, and its destruction irreversibly changes the whole world.
+Soulstones hold demons' `An` and connect them with bodies. Storage in an artifact and binding to a new form are local properties of `An` in this world, not necessary capabilities of a soul in general. Diablo's return through the Black Soulstone and Leah's body permits a description in which the same `An` is linked to a new form, but proves neither preservation of the former `U` nor bearer identity. Seizure of a form, possession, and destruction of a body are distinguished: the demon's return does not roll back the human's death. The Worldstone limits humanity's power, and its destruction irreversibly changes the whole world.
 
 In the games, the heroes consistently confront Diablo, Baal, Mephisto, a united Evil and Maltael. Victories do not end the Eternal Conflict, as the structures of Heaven, Hell and the struggle for Sanctuary resources are preserved. Lilith and Inarius in Diablo IV once again offer salvation through their own incompatible projects, using people as followers and means.
 
 **UWI contour.**
 
 ```
+M[diablo]
 E[inarius] + E[lilith] + M/O[world_stone] -> +M[sanctuary]
 E[angel] <> E[demon][eternal_conflict] -> !V + ~M
 H[nephalem] -> C(H[nephalem]); TRANSMIT?(E.U,H[nephalem].U) = FALSE
@@ -39,8 +40,7 @@ C(H[tyrael]) -> !M/O[world_stone]
 H[hero] <> E[lilith] + E[inarius] -> (!M[sanctuary]) = FALSE
 ~W/O[worldstone] -> ~Civ[sanctuary]
 Civ[high_heavens] <> Civ[burning_hells]
-Civ[sanctuary]/Basis[biological,technological]
-(Civ[sanctuary]/Basis[biological,spiritual]) = UNKNOWN
+Civ[sanctuary]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -67,7 +67,13 @@ Anu and Tatamet can be described as the primary `G` in the origin myth, and the 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[sanctuary]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[sanctuary]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[sanctuary]`.** Humans and nephalem are born and live as biological beings, while forges, cities, weapons, and magical artifacts form reproducible technical infrastructure. The Zakarum, Triune, and other orders transmit teachings, perform rites, and interact with angels and demons; together with the spiritual entities themselves, this establishes `spiritual`. Magic alone without such context would not create the basis.
+
+**Ontology terms.**
+
+- `Civ[sanctuary]/Basis[biological,technological,spiritual]`
 
 ## Answers to key questions
 
@@ -83,7 +89,7 @@ Anu and Tatamet can be described as the primary `G` in the origin myth, and the 
 
 **→ Key question 6:** Human `Civ[sanctuary]`, the Heavens, and the Hells have distinct long-lived networks; wars and corruption change their composition, but restoring an individual carrier does not restore destroyed societies.
 
-**→ Key question 7:** Sanctuary's `Basis[biological,technological]` is combined with possible spiritual practices whose status is `UNKNOWN`; magical power alone defines neither a sustainable nor a spiritual future.
+**→ Key question 7:** Sanctuary combines `Basis[biological,technological,spiritual]`; spiritual entities and reproducible teachings do not guarantee a sustainable future, while magical power alone does not establish spiritual development.
 
 ## Open questions
 

@@ -1,6 +1,6 @@
 # Transformers (first three films) — Autonomous media and the war for resources
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Autobots and Decepticons bring Cybertron’s war to Earth, and humans become allies and targets. Allspark, Matrix, and Body Reconstruction provide no external proof of creation or identity. `U`.
 
@@ -8,9 +8,9 @@ Autobots and Decepticons bring Cybertron’s war to Earth, and humans become all
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Transformers | Michael Bay | [`transformers.md`](works/transformers.md) | UWI v1.22 | Contact with Autobots, Allspark and Megatron Destruction |
-| Transformers: Revenge of the Fallen | Michael Bay | [`revenge-of-the-fallen.md`](works/revenge-of-the-fallen.md) | UWI v1.22 | Resurrection of Optimus, Matrix and Fallen |
-| Transformers: Dark of the Moon | Michael Bay | [`dark-of-the-moon.md`](works/dark-of-the-moon.md) | UWI v1.22 | Space Bridge, Sentinel's betrayal and the death of Cybertron |
+| Transformers | Michael Bay | [`transformers.md`](works/transformers.md) | UWI v1.25 | Contact with Autobots, Allspark and Megatron Destruction |
+| Transformers: Revenge of the Fallen | Michael Bay | [`revenge-of-the-fallen.md`](works/revenge-of-the-fallen.md) | UWI v1.25 | Resurrection of Optimus, Matrix and Fallen |
+| Transformers: Dark of the Moon | Michael Bay | [`dark-of-the-moon.md`](works/dark-of-the-moon.md) | UWI v1.25 | Space Bridge, Sentinel's betrayal and the death of Cybertron |
 
 ## Main part
 
@@ -29,6 +29,7 @@ The trilogy continually juxtaposes form restoration and carrier preservation. Th
 **UWI contour.**
 
 ```
+M[transformers]
 E[autobot][1..n]@W/P[earth]
 E[decepticon][1..n]@W/P[earth]
 W/O[allspark] -> +E[transformer][1..n]
@@ -76,7 +77,7 @@ Allspark serves as the source of forms and ultimate myth of cybertrons, but in e
 
 ## Foundations of development (`Basis`)
 
-- The digital or machine nature of the participants in `Civ[cybertron]` requires `Basis[technological]`. The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The digital or machine nature of participants in `Civ[cybertron]` requires `Basis[technological]`. The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

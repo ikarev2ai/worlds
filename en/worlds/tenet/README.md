@@ -1,6 +1,6 @@
 # Tenet — inversion and meeting the carrier with himself
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Inversion allows carriers and objects to move toward base time, creates multiple simultaneous personal states of one subject, and connects the salvation of the world with the demise of the Nile.
 
@@ -25,6 +25,7 @@ The principle of “what happened” and ignorance as a defense against paradoxe
 **UWI contour.**
 
 ```
+M[tenet]
 W/O[inverted_object]@t[1] -> W/O[inverted_object]@t[0]
 H[protagonist] <> W/O[turnstile] -> ~H[protagonist][inverted]
 H[protagonist][inverted]@t[1] -> H[protagonist][inverted]@t[0]
@@ -71,7 +72,7 @@ Civ[future]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[present]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[present]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

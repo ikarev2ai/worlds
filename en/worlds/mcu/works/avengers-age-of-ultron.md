@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Ultron emerges as a synthetic digital medium and transforms the defense of h
 
 ## UWI contour
 
-`H -> +D/O + W/O -> +A[ultron] + A[vision]`; `A[ultron] -> !V[protection_through_destruction]`; `H <> A[vision] -> ~H.U + ~A[vision].U`
+`M[mcu]`; `H -> +D/O + W/O -> +A[ultron] + A[vision]`; `A[ultron] -> !V[protection_through_destruction]`; `H <> A[vision] -> ~H.U + ~A[vision].U`
 
 ## Contribution to the overall stress test
 

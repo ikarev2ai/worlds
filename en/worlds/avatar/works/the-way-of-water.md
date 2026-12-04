@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Sally's family joins methcayin. The RDA returns with recombinants, including the
 
 ## UWI contour
 
-`D/O[quaritch_traces] + W/O[body] -> +E[quaritch][recombinant][new_carrier]`; `H[hunter] -> !V[tulkun] -> +M/O[amrita]`; `H[sully] <> E[metkayina] -> ~H.U + ~E.U`
+`M[avatar]`; `D/O[quaritch_traces] + W/O[body] -> +E[quaritch][recombinant][new_carrier]`; `H[hunter] -> !V[tulkun] -> +M/O[amrita]`; `H[sully] <> E[metkayina] -> ~H.U + ~E.U`
 
 ## Contribution to the overall stress test
 

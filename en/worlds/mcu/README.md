@@ -1,6 +1,6 @@
 # Marvel Cinematic Universe (MCU) — Interaction of Worlds and Super Beings
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 A single network of interconnected films: Earth, other planets, cosmic civilizations, divine descriptions and alternate realities influence each other through subjects, artifacts and time travel.
 
@@ -8,16 +8,16 @@ A single network of interconnected films: Earth, other planets, cosmic civilizat
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Avengers | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.22 | Tesseract and Worldwide Portal |
-| Avengers: Age of Ultron | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.22 | Ultron and Vision |
-| Doctor Strange | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.22 | Time Stone and Dormammu |
-| Guardians of the Galaxy Vol. 2 | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.22 | Ego and planetary `C` |
-| Avengers: Infinity War | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.22 | Destroying half of Life |
-| Avengers: Endgame | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.22 | Time and branch travel |
-| Eternals | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.22 | Celestials and the cost of creating Life |
-| WandaVision | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.22 | Local reality and loss |
-| Doctor Strange in the Multiverse of Madness | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.22 | Alternative media and worlds |
-| Thor: Love and Thunder | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.22 | Pantheon and Cultural Status `G` |
+| The Avengers | Marvel Studios | [`the-avengers.md`](works/the-avengers.md) | UWI v1.25 | Tesseract and Worldwide Portal |
+| Avengers: Age of Ultron | Marvel Studios | [`avengers-age-of-ultron.md`](works/avengers-age-of-ultron.md) | UWI v1.25 | Ultron and Vision |
+| Doctor Strange | Marvel Studios | [`doctor-strange.md`](works/doctor-strange.md) | UWI v1.25 | Time Stone and Dormammu |
+| Guardians of the Galaxy Vol. 2 | Marvel Studios | [`guardians-of-the-galaxy-vol-2.md`](works/guardians-of-the-galaxy-vol-2.md) | UWI v1.25 | Ego and planetary `C` |
+| Avengers: Infinity War | Marvel Studios | [`avengers-infinity-war.md`](works/avengers-infinity-war.md) | UWI v1.25 | Destroying half of Life |
+| Avengers: Endgame | Marvel Studios | [`avengers-endgame.md`](works/avengers-endgame.md) | UWI v1.25 | Time and branch travel |
+| Eternals | Marvel Studios | [`eternals.md`](works/eternals.md) | UWI v1.25 | Celestials and the cost of creating Life |
+| WandaVision | Marvel Studios | [`wandavision.md`](works/wandavision.md) | UWI v1.25 | Local reality and loss |
+| Doctor Strange in the Multiverse of Madness | Marvel Studios | [`doctor-strange-multiverse-of-madness.md`](works/doctor-strange-multiverse-of-madness.md) | UWI v1.25 | Alternative media and worlds |
+| Thor: Love and Thunder | Marvel Studios | [`thor-love-and-thunder.md`](works/thor-love-and-thunder.md) | UWI v1.25 | Pantheon and Cultural Status `G` |
 
 ## Main part
 
@@ -32,6 +32,7 @@ Time travel and the reversal of the Time Stone create a different type of load: 
 **UWI contour.**
 
 ```
+M[mcu]
 M/Uni[1..n]: [M/Uni[i]/P[earth],M/Uni[i]/P[asgard],M/Uni[i]/P[x]]
 H <> [A[jarvis],A[ultron],A[vision]]
 H <> [E[asgardian],E[thanos],E[celestial]]
@@ -41,9 +42,9 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
-Civ[earth]/Basis[biological,technological]
-Civ[asgard]/Basis[biological,technological]
-Civ[kree]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic,spiritual]
+Civ[asgard]/Basis[biological,technological,cosmic,spiritual]
+Civ[kree]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -71,7 +72,7 @@ Asgardians and the inhabitants of the universal pantheon can receive the status 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[asgard]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[kree]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[asgard]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[kree]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

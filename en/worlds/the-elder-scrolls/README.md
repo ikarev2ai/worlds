@@ -1,6 +1,6 @@
 # The Elder Scrolls — Sleeper's Sleep and Reversible Errors
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 World, which is a dream (simulation): its inhabitants can realize it from the inside, the player on the outside makes reversible mistakes for the sake of irreversible understanding, and Numidium branches time itself.
 
@@ -8,8 +8,8 @@ World, which is a dream (simulation): its inhabitants can realize it from the in
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.22 | Numidium and the Dragon Rupture |
-| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.22 | CHIM, Lorhan's heart and player kickbacks |
+| The Elder Scrolls II: Daggerfall | Bethesda Game Studios | [`daggerfall.md`](works/daggerfall.md) | UWI v1.25 | Numidium and the Dragon Rupture |
+| The Elder Scrolls III: Morrowind | Bethesda Game Studios | [`morrowind.md`](works/morrowind.md) | UWI v1.25 | CHIM, Lorhan's heart and player kickbacks |
 
 ## Main part
 
@@ -24,16 +24,17 @@ Lore adds destruction: the Tribunal's power is based on the murder of Nerevar an
 **UWI contour.**
 
 ```
+M[the_elder_scrolls]
 E[vivec] <> S(M); E[vivec].U
 H[player] <> S(M); !S(M)[error] -> S(M)@t[0]
 REVERSIBLE?(S(M)@t[1],S(M)@t[0])
-REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 E <> M/O[heart] -> C(E) + ~E.U
 M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]
 Civ[empire]@t[0] -> Civ[empire]@t[1][a]
 Civ[empire]@t[0] -> Civ[empire]@t[1][b]
 Civ[empire]/Basis[biological,technological]
-(Civ[empire]/Basis[biological,spiritual]) = UNKNOWN
+Civ[empire]/Basis[biological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -60,7 +61,7 @@ The dead Lorhan and the inhabitants of the Tribunal are given the status `G` in 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[empire]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Reproducible religious teachings and practices add `Basis[spiritual]`; magic alone does not create this basis and does not require shared faith.
 
 ## Answers to key questions
 
@@ -76,7 +77,7 @@ The dead Lorhan and the inhabitants of the Tribunal are given the status `G` in 
 
 **→ Key question 6:** `Civ[empire]` and provincial societies persist through religion, magic, and written traces; the Dragon Break permits incompatible histories without automatically identifying previous and subsequent states.
 
-**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while a single spiritual path remains `UNKNOWN`; magical complexity defines no sustainable future without preserving carriers.
+**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while reproducible religious teachings and practices add `Basis[spiritual]`; magical complexity does not establish a sustainable future without preserving bearers.
 
 ## Open questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Novella
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -23,6 +23,7 @@ Ces Ambre, preserved by Aenea's nanotechnology but not considering herself Aenea
 ## UWI contour
 
 ```
+M[hyperion]
 A[ai][1..5] <> H[helix_crew]
 H[ouster] -> ~V[space_adaptation,electromagnetic_wings,stellar_energy]
 W/O[harvester] -> !H[ouster] + ~W/O[orbital_forest]

@@ -6,7 +6,7 @@
 
 **Type:** Season of the series
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Guests use the hosts in repetitive plots, after which the bodies are repaired an
 
 ## UWI contour
 
-`H[guest] <> A[host] -> ~H.U + ~A.U`; `H[ford] -> ~D/O[plots,updates] -> ~A[host].U`; `~D/O[memory_erasure] REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[westworld]`; `H[guest] <> A[host] -> ~H.U + ~A.U`; `H[ford] -> ~D/O[plots,updates] -> ~A[host].U`; `~D/O[memory_erasure] REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

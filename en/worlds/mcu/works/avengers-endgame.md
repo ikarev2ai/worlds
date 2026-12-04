@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Avengers travel to the past behind the Stones and create alternate outcomes 
 
 ## UWI contour
 
-`H/E: W@t[now] -> W@t[past] -> +O[trace_in_M[i]]`; `M[i][original_history] <> M[j][alternative]`; `REVERSIBLE?(~H.U@t[1],H.U@t[0]) = FALSE`
+`M[mcu]`; `H/E: W@t[now] -> W@t[past] -> +O[trace_in_M[i]]`; `M[i][original_history] <> M[j][alternative]`; `REVERSIBLE?(W/H.U@t[1],W/H.U@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

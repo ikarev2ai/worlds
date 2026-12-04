@@ -1,6 +1,6 @@
 # Mass Effect — Destruction cycles and synthetic status
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The agent of an ancient civilization "preserves" Life through the periodic harvest of civilizations; Synthetics ask about their status.
 
@@ -8,9 +8,9 @@ The agent of an ancient civilization "preserves" Life through the periodic harve
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.22 | Relays The Citadel and the First Contour of Getes |
-| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.22 | Legion and consensus of getas |
-| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.22 | Catalyst Harvest and finale "Destruction" |
+| Mass Effect | BioWare | [`mass-effect-1.md`](works/mass-effect-1.md) | UWI v1.25 | Relays The Citadel and the First Contour of Getes |
+| Mass Effect 2 | BioWare | [`mass-effect-2.md`](works/mass-effect-2.md) | UWI v1.25 | Legion and consensus of getas |
+| Mass Effect 3 | BioWare | [`mass-effect-3.md`](works/mass-effect-3.md) | UWI v1.25 | Catalyst Harvest and finale "Destruction" |
 
 ## Main part
 
@@ -21,6 +21,7 @@ The catalyst — an agent created by an ancient civilization "save Life", — de
 **UWI contour.**
 
 ```
+M[mass_effect]
 A[catalyst] ∈ D -> @t[0] -> !V -> @t[1] -> !V
 W/O[relays,citadel] -> ~H.U + ~E.U + ~D/A
 A[geth][N → 1] <> H[quarian]
@@ -28,9 +29,9 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
-Civ[galactic]/Basis[biological,technological]
-Civ[geth]/Basis[technological]
-Civ[reaper]/Basis[biological,technological]
+Civ[galactic]/Basis[biological,technological,cosmic]
+Civ[geth]/Basis[technological,cosmic]
+Civ[reaper]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -55,7 +56,7 @@ Civ[reaper]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[geth]` requires `Basis[technological]`. The living nature of the participants in `Civ[reaper]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[geth]` requires `Basis[technological]`. The living nature of participants in `Civ[reaper]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

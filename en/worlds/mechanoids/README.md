@@ -1,6 +1,6 @@
 # Mechanoids — The created mind chooses its own development
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Super creates generations of self-developing mechanoids to continue the goals of vanished humans, but the fifth generation is given a choice between contact with the creators and the independent future of their own civilization.
 
@@ -23,6 +23,7 @@ Super selects the fifth generation to go beyond the polygon and search for a hum
 **UWI contour.**
 
 ```
+M[mechanoids]
 H -> +D/O + W/O[polygon_4] -> +A[super]
 A[super] -> +A[mechanoid][1..n][1 → 1]
 A[player] <> A[clan][L,trade,quests,combat] -> ~A.U
@@ -55,7 +56,7 @@ Human creators can be given the status `G` in describing mechanoids as the sourc
 
 ## Foundations of development (`Basis`)
 
-- The digital or machine nature of the participants in `Civ[mechanoid]` requires `Basis[technological]`.
+- The digital or machine nature of participants in `Civ[mechanoid]` requires `Basis[technological]`.
 
 ## Answers to key questions
 

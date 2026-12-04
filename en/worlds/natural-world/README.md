@@ -1,6 +1,6 @@
 # Natural world — Basic Contours of Interaction in W
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Fundamental contours of interaction in the natural world: without digital environment D and other worlds M (thing-portal — single touch M).
 
@@ -17,6 +17,7 @@ Interactions in the natural world change understanding through dialogue, books, 
 **UWI contour.**
 
 ```
+M[natural_world]
 H[1]@t[1] <> H[2]@t[1][L[nat]] -> ~H[2].U@t[2]
 H[2]@t[2] <> H[1]@t[2][L[nat]] -> ~H[1].U@t[3]
 H[1] <> W@t[0] -> ~H[1].U@t[1]
@@ -33,7 +34,7 @@ H[1].U -> +O[gesture] -> H[2] <> O -> ~H[2].U
 H[n]@t[k] <> W/O -> ~H[n].U
 Civ[earth] = {H[1..n],O[1..m],τ[1..k]}
 Civ[earth] -> +D + ~W
-Civ[earth]/Basis[biological,technological,spiritual]
+Civ[earth]/Basis[biological,technological,cosmic,planet,spiritual]
 ```
 
 ## Ontology applicability check
@@ -58,6 +59,10 @@ Religious traditions offer different understandings `G`. These are descriptions 
 - **Buddhism** — The existence of a creator god is not a necessary foundation of teaching. Buddha is not identified with `G`, and deities can be described as limited beings rather than as ultimate foundations.
 - **Taoism** — Tao is described as the impersonal source and order of existence. This `G` does not require subjectivity and its own `G.U`.
 
+The concept of a soul has no single translation across traditions. A life principle and the whole living human are described through `V` and `H`, bodily form and functions through `V/O`, mind, self, and faith through indivisible `H.U`, an independent spirit through `E`, memory and data through `O/τ`, and the Absolute through `G`. `An` is introduced only for an irreducible entity, property, or relation, such as a special continuation after death or reincarnation. The Buddhist denial of a permanent soul does not require `An`.
+
+In Jewish descriptions, nefesh may refer to a living being and Life, while other names and levels of the soul require separate translation without dividing `H.U`. The Christian soul after death may be described through `An` if it establishes a special continuation of the bearer. In Hindu traditions, atman may be mapped to `G` when described as identical to Brahman, and individual jiva to `An[jiva]` when it establishes an irreducible continuation through reincarnation. These are examples of local translation, not assertions of a single doctrine for an entire religion.
+
 The connection with UWI operations is fixed within a specific religious description: `G[brahma] -> +W +V` denotes the creation of the world and Life. `G[vishnu] -> ~W ~V` — Preservation and maintenance of their conditions of existence; `G[shiva] -> !W !V` — destruction of the world and living forms, and `G[shiva] -> ~W ~V` — their transformation. When Shiva or Devi is described as the supreme reality, all three operations on `W` and `V`, can be attributed to them, not just one Trimurti function. For Devi/Shakti, the contours `+W +V`, `~W ~V` and `!W !V` express respectively the generation, maintenance, and destruction of forms within the Shakti description.
 
 These records do not claim the actual execution of operations and do not attribute `C`: to deities: scale refers to the description `G`. Creation after destruction (`!W -> +W`, `!V -> +V`) signifies the emergence of a new world or new forms of Life, not the rollback of `W@t` or the return of destroyed media. Save via `~W/V` does not guarantee the preservation of each `U`. media.
@@ -74,7 +79,7 @@ General outline: `+W/O[scripture,temple,icon,rite] -> H <> O -> H <> G` (within 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. Technological and spiritual paths do not cancel humanity's biological nature; all three foundations can be reproduced simultaneously.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, technological forms or infrastructure add `Basis[technological]`, and reproducible religious and contemplative teachings and practices add `Basis[spiritual]`. The technological and spiritual paths do not cancel the biological nature of humans; all three bases can be reproduced simultaneously. Humanity's spiritual basis requires neither shared faith nor proof of the existence of `An` or `G`.
 
 ## Answers to key questions
 

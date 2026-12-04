@@ -1,6 +1,6 @@
 # Space Rangers (1–2) — Coalition and Reasonable Dominators
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Five civilizations cooperate against machine civilizations that are at war with each other. Victory requires differentiation of threat destruction, contact with carriers `A` and preserving the autonomy of the worlds.
 
@@ -8,8 +8,8 @@ Five civilizations cooperate against machine civilizations that are at war with 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Space Rangers | Elemental Games | [`space-rangers.md`](works/space-rangers.md) | UWI v1.22 | Coalition, Klyssans and the role of the ranger |
-| Space Rangers 2: Dominators | Elemental Games | [`space-rangers-2.md`](works/space-rangers-2.md) | UWI v1.22 | Three Dominators and Intercivilizational War |
+| Space Rangers | Elemental Games | [`space-rangers.md`](works/space-rangers.md) | UWI v1.25 | Coalition, Klyssans and the role of the ranger |
+| Space Rangers 2: Dominators | Elemental Games | [`space-rangers-2.md`](works/space-rangers-2.md) | UWI v1.25 | Three Dominators and Intercivilizational War |
 
 ## Main part
 
@@ -24,6 +24,7 @@ The destruction of the dominant centers stops certain contours, but does not pro
 **UWI contour.**
 
 ```
+M[space_rangers]
 H/E[coalition] <> W/O[stations,markets] -> +W/O[trade] + ~H.U + ~E.U
 E[klissan] <> H/E[coalition] -> MATCH?(E[klissan]) = FALSE + ~H.U
 A[blazer] + A[keller] + A[terron] -> !V
@@ -57,7 +58,7 @@ Civ[dominator]/Basis[technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[coalition]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[dominator]` requires `Basis[technological]`.
+- The living nature of participants in `Civ[coalition]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[dominator]` requires `Basis[technological]`.
 
 ## Answers to key questions
 

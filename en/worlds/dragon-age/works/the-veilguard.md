@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Rook and Warrick attempt to stop Solas' ritual, but the intervention releases El
 
 ## UWI contour
 
-`H[rook] <> E[solas][ritual] -> +E[evanuris]`; `C(E[elgarnan]) + C(E[ghilannain]) -> ~M + !V`; `H[rook] + H[veilguard][N → N]`; `H[rook] <> E[solas] -> (!M[thedas]) = FALSE + ~M/O[veil]`
+`M[dragon_age]`; `H[rook] <> E[solas][ritual] -> +E[evanuris]`; `C(E[elgarnan]) + C(E[ghilannain]) -> ~M + !V`; `H[rook] + H[veilguard][N → N]`; `H[rook] <> E[solas] -> (!M[thedas]) = FALSE + ~M/O[veil]`
 
 ## Contribution to the overall stress test
 

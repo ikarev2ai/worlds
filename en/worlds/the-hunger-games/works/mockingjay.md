@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Katniss becomes a symbol of District 13's rebellion, and the Capitol uses captur
 
 ## UWI contour
 
-`C(H[coin]) + C(H[snow]) -> +D/O[propaganda] + !V`; `H[katniss] <> H[peeta] -> ~H.U`; `H[coin] -> MAY?(H -> +S(M)[new,games])`; `H[katniss] -> !H[coin] -> (!V) = FALSE`
+`M[the_hunger_games]`; `C(H[coin]) + C(H[snow]) -> +D/O[propaganda] + !V`; `H[katniss] <> H[peeta] -> ~H.U`; `H[coin] -> MAY?(H -> +S(M)[new,games])`; `H[katniss] -> !H[coin] -> (!V) = FALSE`
 
 ## Contribution to the overall stress test
 

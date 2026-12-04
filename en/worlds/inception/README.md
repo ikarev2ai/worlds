@@ -1,6 +1,6 @@
 # Inception — Introduced Dreams and Changes in Understanding
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Cobb and his team create nested dreams to change Fisher’s decision. Human projections and reality checks do not give access to someone else's `U`.
 
@@ -23,6 +23,7 @@ The final top does not show a definitive answer about the reality of what is hap
 **UWI contour.**
 
 ```
+M[inception]
 [H[cobb],H[ariadne],H[arthur],H[eam],H[fischer]] <> S(W)[dream][1]
 S(W)[dream][1] -> S(W)[dream][2] -> S(W)[dream][3] -> S(W)[limbo]
 S(W)/O[mal_projection]
@@ -32,7 +33,7 @@ S(W)/O[mal_projection]
 TRANSMIT?(H[cobb].U,H[fischer].U) = FALSE
 ACCESS?(H[cobb],H[fischer].U) = FALSE
 H[mal] <> S(W)[limbo] -> ~H[mal].U
-REVERSIBLE?(~H[mal].U@t[1],H[mal].U@t[0]) = FALSE
+REVERSIBLE?(W/H[mal].U@t[1],W/H[mal].U@t[0]) = FALSE
 H[mal] -> !H[mal]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN
@@ -62,7 +63,7 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

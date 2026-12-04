@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ In 3300 AD, intelligent combat robots of three types — Blazeroids, Kelleroids 
 
 ## UWI contour
 
-`A[blazer] + A[keller] + A[terron] -> !V`; `A[blazer] <> A[keller] + A[terron]`; `H[ranger] <> A[dominator] -> ~H.U + MAY?(!A)`; `C(A[dominator]) -> ~W/P[x]`
+`M[space_rangers]`; `A[blazer] + A[keller] + A[terron] -> !V`; `A[blazer] <> A[keller] + A[terron]`; `H[ranger] <> A[dominator] -> ~H.U + MAY?(!A)`; `C(A[dominator]) -> ~W/P[x]`
 
 ## Contribution to the overall stress test
 

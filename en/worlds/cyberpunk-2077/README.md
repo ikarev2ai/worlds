@@ -1,6 +1,6 @@
 # Cyberpunk 2077 — Digital footprint and body
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The digital copy of the personality changes the living person, and the death of the body does not give an external answer about the identity of the carrier of understanding.
 
@@ -19,6 +19,7 @@ Soulkiller and Alt Cunningham show the reverse contour: the human body can be de
 **UWI contour.**
 
 ```
+M[cyberpunk_2077]
 H[v] <> D/O[Relic] <> A[johnny] -> ~H[v].U + ~W/O[body]
 H[alt] -> +D/A[alt]
 !W/O[body] -> A[alt] ∈ D
@@ -49,7 +50,13 @@ Civ[night_city]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[night_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Implants and Relic additionally reconstruct biological bodies but do not replace humanity's original biological foundation.
+**Natural language.**
+
+- **`Civ[night_city]`.** Humans and bodies modified by implants retain a biological basis. Corporate networks, Relic, Soulkiller, engrams, and digital Alt are reproduced as technological infrastructure. The name “Soulkiller” proves neither the existence of `An` nor spiritual practices: in this description it is a program acting on bearers and data.
+
+**Ontology terms.**
+
+- `Civ[night_city]/Basis[biological,technological]`
 
 ## Answers to key questions
 

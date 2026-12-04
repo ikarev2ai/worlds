@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -19,6 +19,7 @@ Captain Father Federico de Soya pursues fugitives on a ship whose passage requir
 ## UWI contour
 
 ```
+M[hyperion]
 H[raul] <> H[aenea] -> ~H[raul].U
 [H[raul],H[aenea],A[bettik]] <> D[farcasters]
 [H[raul],H[aenea],A[bettik]] <> W/P[1..n]

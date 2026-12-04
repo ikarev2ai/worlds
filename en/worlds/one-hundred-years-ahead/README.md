@@ -1,6 +1,6 @@
 # One Hundred Years Ahead (2024 film) — Meeting of Two Glot States
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The cosmion carries carriers for exactly a hundred years, allows you to rewrite the outcome of space war and leads to a meeting of the past and future states of the Glot, which destroys its contour.
 
@@ -23,6 +23,7 @@ Alice and Kira find themselves in 2124, while Kolya and his friends remain in 20
 **UWI contour.**
 
 ```
+M[one_hundred_years_ahead]
 H[kira]@t[2124] -> H[kira]@t[2024]
 W/O[cosmion]@t[2124] -> W/O[cosmion]@t[2024]
 H[kolya]@t[2024] -> H[kolya]@t[2124]
@@ -44,7 +45,7 @@ H[professor] <> W/O[letter] -> MAY?(!H[professor]@t[2124][saved]) = FALSE
 W/O[tree_drawing]@t[2024] -> W/O[tree_drawing]@t[2124]
 Civ[earth]@t[0] -> Civ[earth]@t[1][changed]
 W/O[signal] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -69,7 +70,7 @@ The Glot associates the cosmion with an undiscovered cosmic force and speaks of 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Summer II realizes the Golden Way through long reign, changing one’s own body 
 
 ## UWI contour
 
-`H[leto2] -> ~H[leto2] + C(H[leto2])`; `C(H[leto2]) -> ~W + ~H[golden_path]`; `(!V) = FALSE`
+`M[dune]`; `H[leto2] -> ~H[leto2] + C(H[leto2])`; `C(H[leto2]) -> ~W + ~H[golden_path]`; `(!V) = FALSE`
 
 ## Contribution to the overall stress test
 

@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Hell invades Earth with the support of the Maykras and priests. The executioner 
 
 ## UWI contour
 
-`C(E[khan_maykr]) + E[hell_priest] -> !V[W/P[earth]]`; `H[slayer] -> !E[priest] + !E[khan_maykr]`; `E[khan_maykr] -> +E[icon_of_sin]`; `H[slayer] -> !E[icon_of_sin]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[doom]`; `C(E[khan_maykr]) + E[hell_priest] -> !V[W/P[earth]]`; `H[slayer] -> !E[priest] + !E[khan_maykr]`; `E[khan_maykr] -> +E[icon_of_sin]`; `H[slayer] -> !E[icon_of_sin]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

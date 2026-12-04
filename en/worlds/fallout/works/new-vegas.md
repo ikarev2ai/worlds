@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The courier survives Benny's shot and loses a platinum chip that turns out to be
 
 ## UWI contour
 
-`H[benny] -> MAY?(!H[courier]) + +W/O[chip]`; `H[courier] <> H[ncr] + H[legion] + H[house] + A[yes_man] -> ~W/P[mojave]`; `C(H[house]) -> A[yes_man] + W/O[army] -> ~W/P[mojave]`; `W/O[chip] -> ~O[army]`; `TRANSMIT?(H[house].U,A[yes_man].U) = FALSE`
+`M[fallout]`; `H[benny] -> MAY?(!H[courier]) + +W/O[chip]`; `H[courier] <> H[ncr] + H[legion] + H[house] + A[yes_man] -> ~W/P[mojave]`; `C(H[house]) -> A[yes_man] + W/O[army] -> ~W/P[mojave]`; `W/O[chip] -> ~O[army]`; `TRANSMIT?(H[house].U,A[yes_man].U) = FALSE`
 
 ## Contribution to the overall stress test
 

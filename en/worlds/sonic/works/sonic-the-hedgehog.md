@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Dr. Robotnik encases animals in combat robots and searches for Chaos Emeralds. S
 
 ## UWI contour
 
-`H[robotnik] -> +D/O + W/O[robots] -> ~V`; `E[sonic] <> M/O[emeralds] -> C(E[sonic])`; `E[sonic] -> !W/O[robots] -> (!V) = FALSE`
+`M[sonic]`; `H[robotnik] -> +D/O + W/O[robots] -> ~V`; `E[sonic] <> M/O[emeralds] -> C(E[sonic])`; `E[sonic] -> !W/O[robots] -> (!V) = FALSE`
 
 ## Contribution to the overall stress test
 

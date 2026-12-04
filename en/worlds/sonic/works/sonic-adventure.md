@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Eggman liberates Chaos and amplifies it with Chaos Emeralds, intent on destroyin
 
 ## UWI contour
 
-`H[eggman] + M/O[emeralds] -> C(E[chaos])`; `A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U`; `!A[gamma] -> (!V[bird]) = FALSE`; `C(E[sonic]) -> (!V) = FALSE`
+`M[sonic]`; `H[eggman] + M/O[emeralds] -> C(E[chaos])`; `A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U`; `!A[gamma] -> (!V[bird]) = FALSE`; `C(E[sonic]) -> (!V) = FALSE`
 
 ## Contribution to the overall stress test
 

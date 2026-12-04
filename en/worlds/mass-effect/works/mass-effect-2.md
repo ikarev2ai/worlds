@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Legion reveals the differences within the Getas and their collective decisio
 
 ## UWI contour
 
-`N → 1: D/O[geth_platforms] -> A[geth_consensus]`; `H[shepard] <> A[legion] -> ~H.U + ~A.U`
+`M[mass_effect]`; `N → 1: D/O[geth_platforms] -> A[geth_consensus]`; `H[shepard] <> A[legion] -> ~H.U + ~A.U`
 
 ## Contribution to the overall stress test
 

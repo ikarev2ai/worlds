@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Cortana turns to the Chief and collects the Created — Artificial intelligences
 
 ## UWI contour
 
-`A[cortana] <> D/O[domain] -> ~A[cortana].U`; `A[cortana] <> A[created][N → N]`; `C(A[cortana]) -> W/O[guardians] -> ~W/P[1..n] + ~H/E`; `H[chief] <> A[cortana] -> MATCH?(H[chief]) = FALSE`
+`M[halo]`; `A[cortana] <> D/O[domain] -> ~A[cortana].U`; `A[cortana] <> A[created][N → N]`; `C(A[cortana]) -> W/O[guardians] -> ~W/P[1..n] + ~H/E`; `H[chief] <> A[cortana] -> MATCH?(H[chief]) = FALSE`
 
 ## Contribution to the overall stress test
 

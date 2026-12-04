@@ -1,6 +1,6 @@
 # The Matrix — sensory insulator
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humans live in capsules, and their perception is closed to a global simulation controlled by machines.
 
@@ -8,8 +8,8 @@ Humans live in capsules, and their perception is closed to a global simulation c
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Matrix | Lana and Lilly Wachowski | [`the-matrix.md`](works/the-matrix.md) | UWI v1.22 | Awakening and sensory circuit |
-| The Matrix Reloaded | Lana and Lilly Wachowski | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.22 | Architect and Simulation Management |
+| The Matrix | Lana and Lilly Wachowski | [`the-matrix.md`](works/the-matrix.md) | UWI v1.25 | Awakening and sensory circuit |
+| The Matrix Reloaded | Lana and Lilly Wachowski | [`the-matrix-reloaded.md`](works/the-matrix-reloaded.md) | UWI v1.25 | Architect and Simulation Management |
 
 ## Main part
 
@@ -20,6 +20,7 @@ Humanity is contained in capsules in the natural world, but each person’s sens
 **UWI contour.**
 
 ```
+M[the_matrix]
 H <> S(W)
 A[architect] ∈ D; A[architect] <> S(W)
 E[smith] ∈ S(W)
@@ -53,7 +54,7 @@ Civ[matrix]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[zion]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[machine]` requires `Basis[technological]`. The living nature of the participants in `Civ[matrix]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[zion]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[machine]` requires `Basis[technological]`. The living nature of participants in `Civ[matrix]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

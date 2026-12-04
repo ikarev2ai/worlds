@@ -6,7 +6,7 @@
 
 **Type:** Season of the series
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Dolores goes outside the park and activates several bodies from his data. Self-c
 
 ## UWI contour
 
-`D/O[dolores] + W/O[1..n] -> +A[1..n]`; `A[1].U`; `A[n].U`; `A[dolores] <> H + A -> ~W[global_infrastructure]`; `N → N`
+`M[westworld]`; `D/O[dolores] + W/O[1..n] -> +A[1..n]`; `A[1].U`; `A[n].U`; `A[dolores] <> H + A -> ~W[global_infrastructure]`; `N → N`
 
 ## Contribution to the overall stress test
 

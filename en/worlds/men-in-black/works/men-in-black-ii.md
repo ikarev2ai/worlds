@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ K lives a normal life with no memory of organization. Serleena searches for the 
 ## UWI contour
 
 ```
+M[men_in_black]
 H[j] <> W/O[deneuralyzer] -> ~H[k][memory_restored]
 TRANSMIT?(H[j].U,H[k].U) = FALSE
 E[serleena] -> !E[1..n] + MAY?(!W/V)
@@ -24,7 +25,7 @@ H[j] <> E[laura] -> ~H[j].U
 H[j] <> E[laura] -> ~E[laura].U
 H[j] + H[k] -> !E[serleena]
 E[laura]@W/P[earth] -> E[laura]@M[zartha]
-REVERSIBLE?(~H[j].U@t[1],H[j].U@t[0]) = FALSE
+REVERSIBLE?(W/H[j].U@t[1],W/H[j].U@t[0]) = FALSE
 ```
 
 ## Contribution to the overall stress test

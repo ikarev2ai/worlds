@@ -1,6 +1,6 @@
 # A.I. Artificial Intelligence (2001) — Programmed love and an irretrievable person
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 David receives form and an immutable contour of affection from people, but his subsequent choices are his, and the one-day return of Monica is a created track, not a proven restoration of her. `U`.
 
@@ -21,10 +21,11 @@ David and Teddy remain underwater at the Blue Fairy statue in flooded Coney Isla
 **UWI contour.**
 
 ```
+M[ai_artificial_intelligence]
 H[hobby] -> +A[david]
 H[hobby] -> +A[teddy]
 H[monica] <> A[david] -> ~A[david].U
-REVERSIBLE?(~A[david].U@t[1],A[david].U@t[0]) = FALSE
+REVERSIBLE?(W/A[david].U@t[1],W/A[david].U@t[0]) = FALSE
 ACCESS?(H[monica],A[david].U) = FALSE
 H[monica] -> A[david][abandoned]
 H[1..n] -> !A[1..n]
@@ -65,7 +66,15 @@ The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[machine]` requires `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[human]`.** Humans are born, become ill, and sustain life in cryosleep, so their network is biological. The production of David and Joe, the city of Rouge, and the technology for Monica's temporary reconstruction demonstrate a reproducible technological basis. David's faith in the Blue Fairy remains his own fairy-tale image and does not create a spiritual basis for human civilization.
+- **`Civ[machine]`.** After humanity disappears, advanced mecha restore David, read traces, and create a model of his home; their self-reproducing network consists of artificial bearers and infrastructure and therefore has a technological basis.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[biological,technological]`
+- `Civ[machine]/Basis[technological]`
 
 ## Answers to key questions
 

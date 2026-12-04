@@ -1,6 +1,6 @@
 # Source Code — repeatable simulation and new branch
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Colter Stevens repeatedly enters the reconstructed eight minutes of a train passenger's life, but discovers within the repeatable circuit a distinct branch of the world, not just a record of the past.
 
@@ -21,10 +21,11 @@ In the final session, Stevens neutralizes Frost, rescues passengers, says goodby
 **UWI contour.**
 
 ```
+M[source_code]
 H[stevens] <> D/O[source_code] -> H[stevens][fentress]
 S(W)[train]@t[0] -> S(W)[train]@t[1]
 H[stevens][fentress] <> S(W)[train] -> ~H[stevens].U
-REVERSIBLE?(~H[stevens].U@t[1],H[stevens].U@t[0]) = FALSE
+REVERSIBLE?(W/H[stevens].U@t[1],W/H[stevens].U@t[0]) = FALSE
 !H[stevens][fentress] -> H[stevens]
 ACCESS?(H[goodwin],H[stevens].U) = FALSE
 TRANSMIT?(H[fentress].U,H[stevens][fentress].U) = FALSE
@@ -59,7 +60,7 @@ Civ[source_branch]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[source_branch]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[source_branch]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

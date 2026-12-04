@@ -1,6 +1,6 @@
 # Roadside Picnic — Contact with the Unfathomable through the Zone
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 After an unmanifested visit to the Earth, there are Zones with objects and processes that violate the usual laws. Humans explore, sell, and use alien tracks without getting any direct contact with aliens or proof of their intentions.
 
@@ -21,6 +21,7 @@ Contact with the Zone changes people’s bodies, health and offspring. These eff
 **UWI contour.**
 
 ```
+M[roadside_picnic]
 E[visitors][hypothesis] -> +W/O[artifacts] + ~W[zone]
 H[stalker] <> W/O + ~W -> ~H.U + ~V + MAY?(!H)
 H[scientist] <> W/O -> +D/O[models]
@@ -30,7 +31,7 @@ H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
 Civ[earth]/Basis[biological,technological]
-(Civ[visitors]/Basis[biological,technological,spiritual]) = UNKNOWN
+(Civ[visitors]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -54,7 +55,7 @@ Visitors and the Zone can receive the status of `G` in stalker and religious des
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[visitors]`, the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[visitors]` the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Eighteen-year-old Geralt leaves Caer Morchen and faces the professional, legal a
 
 ## UWI contour
 
-`H[geralt] <> H[preston_holt][joint_path] -> ~H[geralt].U`; `H[geralt] <> V/E + H -> ~H[geralt].U + MAY?(!V/H)`; `H[authorities] <> H[witcher] -> ~H[geralt]`
+`M[witcher]`; `H[geralt] <> H[preston_holt][joint_path] -> ~H[geralt].U`; `H[geralt] <> V/E + H -> ~H[geralt].U + MAY?(!V/H)`; `H[authorities] <> H[witcher] -> ~H[geralt]`
 
 ## Contribution to the overall stress test
 

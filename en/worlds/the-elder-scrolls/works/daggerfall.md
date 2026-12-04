@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Activation of Numidium leads to the Dragon Rip: one event receives several contr
 
 ## UWI contour
 
-`M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]`; `M/O[dwemer_ruins] -> H/E <> O -> ~H.U + ~E.U`
+`M[the_elder_scrolls]`; `M/O[numidium] -> W@t[0] -> W@t[1][a] AND W@t[0] -> W@t[1][b]`; `M/O[dwemer_ruins] -> H/E <> O -> ~H.U + ~E.U`
 
 ## Contribution to the overall stress test
 

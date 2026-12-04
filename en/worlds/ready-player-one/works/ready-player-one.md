@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Wade Watts and other hunters search for an Easter egg left by the deceased James
 
 ## UWI contour
 
-`H[halliday] -> +D/O[easter_egg] -> H <> O -> ~H.U`; `H[ioi] <> H[surveillance,debts,violence] -> ~H.U + !H`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `H[wade] + H[allies] <> S(D) -> C(H[wade])`; `H[wade] -> ~S(D)[closure_days]`
+`M[ready_player_one]`; `H[halliday] -> +D/O[easter_egg] -> H <> O -> ~H.U`; `H[ioi] <> H[surveillance,debts,violence] -> ~H.U + !H`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `H[wade] + H[allies] <> S(D) -> C(H[wade])`; `H[wade] -> ~S(D)[closure_days]`
 
 ## Contribution to the overall stress test
 

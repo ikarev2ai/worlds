@@ -1,6 +1,6 @@
 # World of Warcraft — Simulation of the world and traces beyond it
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Millions of people live as avatars in a simulation of another world. Simulation events leave irreversible traces in the natural world.
 
@@ -8,8 +8,8 @@ Millions of people live as avatars in a simulation of another world. Simulation 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.22 | Avatars, Corrupted Blood and Social Traces |
-| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.22 | Sargeras and the threat of the destruction of Life |
+| World of Warcraft | Blizzard Entertainment | [`world-of-warcraft.md`](works/world-of-warcraft.md) | UWI v1.25 | Avatars, Corrupted Blood and Social Traces |
+| Legion | Blizzard Entertainment | [`legion.md`](works/legion.md) | UWI v1.25 | Sargeras and the threat of the destruction of Life |
 
 ## Main part
 
@@ -24,6 +24,7 @@ NPC Azerota — Programming Figures Without Self Understanding To which players 
 **UWI contour.**
 
 ```
+M[world_of_warcraft]
 H <> S(M/Uni[great_dark]/P[azeroth])
 REVERSIBLE?(S(M/Uni[great_dark]/P[azeroth])@t[1],S(M/Uni[great_dark]/P[azeroth])@t[0])
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
@@ -56,7 +57,7 @@ Titans and other powerful entities of Azeroth can receive the status `G` in the 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[alliance]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[horde]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`.
+- The living nature of participants in `Civ[alliance]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[horde]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

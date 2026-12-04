@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Xardas saves the hero after a battle with the Sleeper and directs him against th
 
 ## UWI contour
 
-`H[xardas] <> H[hero] -> ~H[hero].U`; `H[hero] <> M/O[eye_of_innos] -> C(H[hero])`; `H[hero] -> !E[undead_dragon]`
+`M[gothic]`; `H[xardas] <> H[hero] -> ~H[hero].U`; `H[hero] <> M/O[eye_of_innos] -> C(H[hero])`; `H[hero] -> !E[undead_dragon]`
 
 ## Contribution to the overall stress test
 

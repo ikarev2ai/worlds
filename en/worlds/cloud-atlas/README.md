@@ -1,6 +1,6 @@
 # Cloud Atlas — traces of actions through epochs and forms of carriers
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Six stories are joined together by diaries. letters, music, Movies and testimonies: the act of one carrier changes people in another era. (a) the creation of manufacturers and their destruction test the difference of prepared understanding, Life and the social role of things.
 
@@ -8,8 +8,8 @@ Six stories are joined together by diaries. letters, music, Movies and testimoni
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Cloud Atlas (novel) | David Mitchell | [`novel.md`](works/novel.md) | UWI v1.22 | Six nested stories and trace transfer |
-| Cloud Atlas (film) | Lana Wachowski Lilly Wachowski, Tom Tykwer | [`film.md`](works/film.md) | UWI v1.22 | Visual reincarnation and repetitive relationships |
+| Cloud Atlas (novel) | David Mitchell | [`novel.md`](works/novel.md) | UWI v1.25 | Six nested stories and trace transfer |
+| Cloud Atlas (film) | Lana Wachowski Lilly Wachowski, Tom Tykwer | [`film.md`](works/film.md) | UWI v1.25 | Visual reincarnation and repetitive relationships |
 
 The novel and film share a common set of events, but differ in composition and power of the reincarnation claim. The repetition of actors and characters in the film is not interpreted as evidence of the transfer of one `U`; . General analysis is based on observed traces and independent carriers.
 
@@ -23,11 +23,11 @@ Sonmi-451 and other manufacturers — synthetic `H[fabricant]`: their living bod
 
 The corporate system uses the labor of the manufacturers, and then destroys them and recycles the bodies into resources for new copies. This cycle includes `!H` and `!V`; . Mass production of bodies is not a copy of one `U`. Sunmi's declaration and the recording of her interrogation outlive the host and become a trail for later societies.
 
-After the Fall, Zakri and Meronim belong to people with different technical conditions and knowledge. Sonmi receives the status of goddess in the beliefs of the valley, but this cultural `G[sonmi]` does not prove the continuation of her carrier. The actions of Ewing, Frobisher, Luisa, Cavendish, Sonmi and Zakri have an impact through the specific footprints and decisions of others, rather than through the observed common soul.
-
+After the Fall, Zachry and Meronym belong to people with different technical conditions and knowledge. Sonmi acquires the status of a goddess in the valley's beliefs, but this cultural `G[sonmi]` does not prove continuation of her bearer. The actions of Ewing, Frobisher, Luisa, Cavendish, Sonmi, and Zachry have an impact through specific traces and other people's decisions, not through an observed shared soul. `An` remains a possible interpretation of reincarnation rather than an established link between bearers.
 **UWI contour.**
 
 ```
+M[cloud_atlas]
 H[ewing] -> +W/O[diary] -> H[frobisher] <> O -> ~H[frobisher].U
 H[frobisher] -> +W/O[letters,sextet] -> H[luisa] <> O -> ~H[luisa].U
 H[luisa] + H[cavendish] -> +W/O[manuscripts,films] -> H[sonmi] <> O -> ~H[sonmi].U
@@ -38,7 +38,7 @@ H[zachry] <> O -> G[sonmi]
 Civ[corpocracy]@t[0] -> !Civ[corpocracy]@t[1]
 O[diary,music,interrogation] -> +Civ[valley]
 Civ[corpocracy]/Basis[biological,technological]
-Civ[valley]/Basis[biological,spiritual]
+Civ[valley]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -62,7 +62,15 @@ The inhabitants of the valley venerate Sunmi as `G[sonmi]`. This is a religious 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[corpocracy]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[valley]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[corpocracy]`.** Humans and biologically grown fabricants establish `biological`. Factories, ships, digital records, and Neo-Seoul's corporate infrastructure establish `technological`; the legal devaluation of fabricants does not cancel their nature.
+- **`Civ[valley]`.** The valley's inhabitants are biological humans using tools, dwellings, and preserved technical traces, so they also have `technological`. Prayers and ritual veneration of Sonmi as a goddess are transmitted through oral tradition and unite society, establishing `spiritual`. The possible reincarnation of the heroes remains undetermined and does not serve as grounds for the formula.
+
+**Ontology terms.**
+
+- `Civ[corpocracy]/Basis[biological,technological]`
+- `Civ[valley]/Basis[biological,technological,spiritual]`
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ After the defeat of Infinity, Chief meets a surviving pilot and a new AI weapon 
 
 ## UWI contour
 
-`H -> +A[weapon][prototype,A[cortana]]`; `A[weapon].U`; `TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE`; `H[chief] <> A[weapon] -> ~H.U + ~A.U`; `E[banished] <> H[unsc] -> !H/E + ~W/P[zeta]`; `A[cortana] -> +D/O[final_message] -> ~A[weapon].U + ~H[chief].U`
+`M[halo]`; `H -> +A[weapon][prototype,A[cortana]]`; `A[weapon].U`; `TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE`; `H[chief] <> A[weapon] -> ~H.U + ~A.U`; `E[banished] <> H[unsc] -> !H/E + ~W/P[zeta]`; `A[cortana] -> +D/O[final_message] -> ~A[weapon].U + ~H[chief].U`
 
 ## Contribution to the overall stress test
 

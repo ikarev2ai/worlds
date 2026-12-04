@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Celestials use planets and civilizations as conditions for the emergence of new 
 
 ## UWI contour
 
-`C(E[celestial]) -> ~M/P + !V -> +E[celestial]`; `E[eternal] <> H -> (!W/P[earth]/V) = FALSE`
+`M[mcu]`; `C(E[celestial]) -> ~M/P + !V -> +E[celestial]`; `E[eternal] <> H -> (!W/P[earth]/V) = FALSE`
 
 ## Contribution to the overall stress test
 

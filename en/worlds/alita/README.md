@@ -1,6 +1,6 @@
 # Alita: Battle Angel — Human Carrier in Cybernetic Body
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Alita retains the human brain and local understanding as the body changes. The restoration of the past through traces and struggle does not make it a copy of the former man, nor does it make the body a measure of the value of the bearer.
 
@@ -21,6 +21,7 @@ In the Iron City, warrior hunters, Vector, and the cyborgs he controls participa
 **UWI contour.**
 
 ```
+M[alita]
 H[ido] -> +W/O[body] -> ~H[alita]
 H[alita] <> H[ido] + H[hugo] -> ~H[alita].U + ~H[ido].U
 H[alita] <> W/O[bodies,weapons,motorball] -> +D/O[memories] -> ~H[alita].U
@@ -54,7 +55,15 @@ Civ[iron_city]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[zalem]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[iron_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[zalem]`.** Zalem's inhabitants remain human, while Nova's rule relies on the floating city, technical implants, and the connection with Iron City. This combines participants' biological nature with technological reproduction of the environment; the cosmic past of the war does not prove continued independent exploration of space.
+- **`Civ[iron_city]`.** Humans and cyborgs live through biological brains and organs, while hunter-warriors, Ido's clinic, motorball, and body production rely on machines. The city therefore combines `biological` and `technological`; replacing body parts does not cancel the biological nature of Alita and other humans.
+
+**Ontology terms.**
+
+- `Civ[zalem]/Basis[biological,technological]`
+- `Civ[iron_city]/Basis[biological,technological]`
 
 ## Answers to key questions
 

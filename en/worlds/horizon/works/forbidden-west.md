@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Eloy is looking for a way to restore GAIA and stabilize the biosphere after its 
 
 ## UWI contour
 
-`H[aloy] <> A[gaia] -> +W/V`; `D/O[sobek,traces] -> +H[beta]`; `TRANSMIT?(H[sobek].U,H[beta].U) = FALSE`; `H[far_zenith] <> A[gaia] -> MAY?(~A[gaia]) + MAY?(~V)`; `A[nemesis] -> MAY?(!V[W/P[earth]])`
+`M[horizon]`; `H[aloy] <> A[gaia] -> +W/V`; `D/O[sobek,traces] -> +H[beta]`; `TRANSMIT?(H[sobek].U,H[beta].U) = FALSE`; `H[far_zenith] <> A[gaia] -> MAY?(~A[gaia]) + MAY?(~V)`; `A[nemesis] -> MAY?(!V[W/P[earth]])`
 
 ## Contribution to the overall stress test
 

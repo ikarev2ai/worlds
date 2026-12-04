@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Chosen One, a descendant of the Exodus, leaves Arroyo in search of G.E.C.K. 
 
 ## UWI contour
 
-`H[chosen] <> W/O[G.E.C.K.] -> MAY?(+V)`; `C(H[enclave])[FEV] -> MAY?(!V)`; `H[chosen] -> !W/O[platform]`
+`M[fallout]`; `H[chosen] <> W/O[G.E.C.K.] -> MAY?(+V)`; `C(H[enclave])[FEV] -> MAY?(!V)`; `H[chosen] -> !W/O[platform]`
 
 ## Contribution to the overall stress test
 

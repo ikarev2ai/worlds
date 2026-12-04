@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Second Academy covertly corrects deviations from the Seldon Plan through tra
 
 ## UWI contour
 
-`H[second_foundation] <> H[hidden_traces] -> ~H.U + ~W`; `H[second_foundation] <> W/O[plan] -> ~W[trajectory]`
+`M[foundation]`; `H[second_foundation] <> H[hidden_traces] -> ~H.U + ~W`; `H[second_foundation] <> W/O[plan] -> ~W[trajectory]`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # A Fire Upon the Deep — collective carrier
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The understanding of one subject is distributed over a flock of organisms — the death of an individual changes the understanding itself.
 
@@ -17,11 +17,12 @@ The environment of the natural world is divided into physical zones with differe
 **UWI contour.**
 
 ```
+M[fire_upon_the_deep]
 V[1..n] -> E[tines].U
 !V[1] -> ~E[tines].U
 Civ[human] <> Civ[tines][N → 1]
 C(E[blight]) -> !Civ[1..n]
-Civ[human]/Basis[biological,technological]
+Civ[human]/Basis[biological,technological,cosmic]
 Civ[tines]/Basis[biological,technological]
 ```
 
@@ -46,7 +47,7 @@ Civ[tines]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[tines]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[tines]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

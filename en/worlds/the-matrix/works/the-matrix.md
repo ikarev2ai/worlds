@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Humans are physically in capsules, and their perceptions are connected to a glob
 
 ## UWI contour
 
-`H <> S(W)[matrix]`; `!<>(H[neo],S(W)) -> ~H[neo].U`; `E[smith] ∈ S(W) -> MAY?(!(H@S(W) -> H@W))`
+`M[the_matrix]`; `H <> S(W)[matrix]`; `!<>(H[neo],S(W)) -> ~H[neo].U`; `E[smith] ∈ S(W) -> MAY?(!(H@S(W) -> H@W))`
 
 ## Contribution to the overall stress test
 

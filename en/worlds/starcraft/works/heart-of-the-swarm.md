@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Kerrigan regains influence over the swarm and chooses between human relationship
 
 ## UWI contour
 
-`E[kerrigan] <> E[zerg][swarm] -> C(E[kerrigan])`; `E[kerrigan] <> H[raynor] -> ~E[kerrigan].U + ~H[raynor].U`
+`M[starcraft]`; `E[kerrigan] <> E[zerg][swarm] -> C(E[kerrigan])`; `E[kerrigan] <> H[raynor] -> ~E[kerrigan].U + ~H[raynor].U`
 
 ## Contribution to the overall stress test
 

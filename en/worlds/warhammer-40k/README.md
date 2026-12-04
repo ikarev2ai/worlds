@@ -1,6 +1,6 @@
 # Warhammer 40,000 — Galactic host and warp war
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Human Empire, alien civilizations, and Chaos forces are connected by technology, psychic influence, and warp. Nearly every side declares alien existence a threat, and religious attribution of events prevents objective access to or understanding of the gods.
 
@@ -25,6 +25,7 @@ The emperor has a planetary-relevant ability and maintains the Astronomicon whil
 **UWI contour.**
 
 ```
+M[warhammer_40k]
 H[imperium] <> E[xenos][L,trade,war] -> ~H.U + ~E.U + !V
 H[psyker] <> M[warp] -> C(H[psyker]) + MAY?(~H[psyker] OR !H[psyker])
 G[chaos] <> H/E[cults,demons,traces] -> ~H.U + ~E.U + !V
@@ -68,7 +69,7 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[imperium]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`. The living nature of the participants in `Civ[eldar]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`. The living nature of the participants in `Civ[ork]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[tau]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The digital or machine nature of the participants in `Civ[necron]` requires `Basis[technological]`. `Civ[tyranid]` has biological participants and therefore necessarily contains `Basis[biological]`. The biological basis is mandatory for the Imperium's humans, the Eldar, the Orks, and the Tau; the Necrons' machine nature establishes a technological basis, and the Tyranids' nature establishes a biological one.
+- The living nature of participants in `Civ[imperium]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[eldar]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[ork]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[tau]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[necron]` requires `Basis[technological]`. `Civ[tyranid]` has biological participants and therefore necessarily contains `Basis[biological]`. The biological basis is mandatory for humans of the Imperium, eldar, orks, and tau; the machine nature of necrons establishes the technological basis, and that of tyranids establishes the biological basis.
 
 ## Answers to key questions
 

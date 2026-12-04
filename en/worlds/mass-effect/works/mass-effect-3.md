@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The catalyst explains cyclic harvesting as a way to preserve organic life from t
 
 ## UWI contour
 
-`A[catalyst] -> @t[0] -> !V -> @t[1] -> !V`; `H[shepard] <> A[catalyst] -> MAY?(!A[reapers,geth,edi])`; `(!A = !V) = UNKNOWN`
+`M[mass_effect]`; `A[catalyst] -> @t[0] -> !V -> @t[1] -> !V`; `H[shepard] <> A[catalyst] -> MAY?(!A[reapers,geth,edi])`; `(!A = !V) = UNKNOWN`
 
 ## Contribution to the overall stress test
 

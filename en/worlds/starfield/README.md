@@ -1,6 +1,6 @@
 # Starfield — Unity and Repeatability of Worlds
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Researchers collect artifacts and discover the transition between universes. Repetitive search enhances media, but does not make their understanding identical to alternative versions.
 
@@ -19,6 +19,7 @@ The Hunter and the Emissary show two ways to use repetitiveness: to accumulate p
 **UWI contour.**
 
 ```
+M[starfield]
 H[constellation] <> M/O[artifacts,temples] -> ~H.U + C(H)
 H[player] <> M/O[unity] -> H[starborn]@M/Uni[i] -> H[starborn]@M/Uni[j]
 H[hunter] <> H[emissary] -> MATCH?(H[hunter]) = FALSE
@@ -53,7 +54,7 @@ Unity can be given the status `G` as the limit of understanding the origin of wo
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[united_colonies]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[freestar]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[starborn]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[united_colonies]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[freestar]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[starborn]` the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

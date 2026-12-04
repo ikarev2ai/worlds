@@ -1,6 +1,6 @@
 # Horizon — Death and Rebirth of Life
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Machines have consumed the biosphere as fuel. An agent on behalf of dead people grows Life again, and the subsequent conflict determines who will manage its restoration.
 
@@ -8,8 +8,8 @@ Machines have consumed the biosphere as fuel. An agent on behalf of dead people 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.22 | Plague Faro GAIA, HADES, APOLLO |
-| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.22 | GAIA Restoration, Beta, Far Zenith and Nemesis |
+| Horizon Zero Dawn | Guerrilla Games | [`zero-dawn.md`](works/zero-dawn.md) | UWI v1.25 | Plague Faro GAIA, HADES, APOLLO |
+| Horizon Forbidden West | Guerrilla Games | [`forbidden-west.md`](works/forbidden-west.md) | UWI v1.25 | GAIA Restoration, Beta, Far Zenith and Nemesis |
 
 ## Main part
 
@@ -22,6 +22,7 @@ At Forbidden West, Eloy restores GAIA and its sub-functions. Beta — is another
 **UWI contour.**
 
 ```
+M[horizon]
 D/O[faro_plague] <> W/O[machines] -> !V[W/P[earth]]
 A[gaia] -> S(W) + O -> +V + H[aloy]
 !D/O[APOLLO] -> H <> W/O[ruins] -> ~H.U[mythology]
@@ -32,8 +33,12 @@ H[far_zenith] <> A[gaia] -> ~A[gaia] + ~V
 A[nemesis] -> MAY?(!V)
 !Civ[old_ones]
 A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
-Civ[old_ones]/Basis[biological,technological]
-Civ[tribe]/Basis[biological,technological]
+A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
+H[aloy].U
+TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
+H[aloy]/Basis[biological]
+Civ[old_ones]/Basis[biological,technological,cosmic,planet]
+Civ[tribe]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -57,7 +62,8 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[old_ones]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[tribe]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- Humans grown by GAIA's machines, including Aloy and Beta, remain biological `H` and `V`: `H[aloy]/Basis[biological]`. The creator's technological basis is not transferred to the created human, and GAIA's understanding is not copied into `H[aloy].U`.
+- The living nature of participants in `Civ[old_ones]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[tribe]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

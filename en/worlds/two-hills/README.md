@@ -1,6 +1,6 @@
 # Two Hills — utopia and mutual recognition of people
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 After a biological catastrophe, isolated cities build security through matriarchy, human breeding, and AI control, while men outside the system are declared “primates.” The contact of Rada and Hera reveals the inconsistency of the order requiring the depreciation of the other group.
 
@@ -23,6 +23,7 @@ In the third season, former residents of cities and outside groups are forced to
 **UWI contour.**
 
 ```
+M[two_hills]
 H -> +W/O[biological_weapon] -> !V + ~H
 H[city] <> A[larisa] -> ~W/O + ~H.U
 H[rada] <> H[gera][L,joint,actions] -> ~H[rada].U + ~H[gera].U
@@ -60,7 +61,7 @@ Civ[city]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[city]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. For `Civ[city]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[city]` the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

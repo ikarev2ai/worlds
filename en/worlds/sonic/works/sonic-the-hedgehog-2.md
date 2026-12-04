@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Sonic teams up with Tails against Robotnik, who builds the Death Wing and contin
 
 ## UWI contour
 
-`E[sonic] <> E[tails] -> ~E.U`; `H[robotnik] + M/O[emeralds] -> +W/O[death_wing]`; `E[sonic] -> !W/O[station]`
+`M[sonic]`; `E[sonic] <> E[tails] -> ~E.U`; `H[robotnik] + M/O[emeralds] -> +W/O[death_wing]`; `E[sonic] -> !W/O[station]`
 
 ## Contribution to the overall stress test
 

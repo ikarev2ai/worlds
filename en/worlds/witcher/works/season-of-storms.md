@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Young Geralt is left without witch swords and tries to regain them, becoming inv
 
 ## UWI contour
 
-`H[geralt] <> H[mages] + H[agents] -> ~H[geralt].U`; `H[mages] -> +V/O[experiments] -> MAY?(!H/V)`; `H[geralt] <> W/O[swords] -> ~H[geralt]`
+`M[witcher]`; `H[geralt] <> H[mages] + H[agents] -> ~H[geralt].U`; `H[mages] -> +V/O[experiments] -> MAY?(!H/V)`; `H[geralt] <> W/O[swords] -> ~H[geralt]`
 
 ## Contribution to the overall stress test
 

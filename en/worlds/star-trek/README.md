@@ -1,6 +1,6 @@
 # Star Trek (2009–2016 trilogy) — alternative history and restored media
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Nero creates a branch of history with the destruction of Vulcan, and the crew of the Enterprise goes through the death and restoration of Kirk, the transformation of Edison into Krall and the choice between revenge and the preservation of carriers.
 
@@ -8,9 +8,9 @@ Nero creates a branch of history with the destruction of Vulcan, and the crew of
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Star Trek | J. Abram | [`star-trek.md`](works/star-trek.md) | UWI v1.22 | Nero, red matter and the destruction of Vulcan |
-| Star Trek Into Darkness | J. Abram | [`into-darkness.md`](works/into-darkness.md) | UWI v1.22 | Khan, The militarization of the Federation and the restoration of Kirk |
-| Star Trek Beyond | Justin Lin | [`beyond.md`](works/beyond.md) | UWI v1.22 | Roy Kralla, Edison transformation and Yorktown defense |
+| Star Trek | J. Abram | [`star-trek.md`](works/star-trek.md) | UWI v1.25 | Nero, red matter and the destruction of Vulcan |
+| Star Trek Into Darkness | J. Abram | [`into-darkness.md`](works/into-darkness.md) | UWI v1.25 | Khan, The militarization of the Federation and the restoration of Kirk |
+| Star Trek Beyond | Justin Lin | [`beyond.md`](works/beyond.md) | UWI v1.25 | Roy Kralla, Edison transformation and Yorktown defense |
 
 ## Main part
 
@@ -29,6 +29,7 @@ The three films distinguish between a branching story, recovery from death, and 
 **UWI contour.**
 
 ```
+M[star_trek]
 E[nero]@M[prime]@t[future] -> E[nero]@M[kelvin]@t[past]
 E[spock_prime]@M[prime]@t[future] -> E[spock_prime]@M[kelvin]@t[past]
 E[nero] <> W/O[narada,red_matter] -> !W/P[vulcan] + !E[1..n]
@@ -78,7 +79,7 @@ Civ[vulcan]/Basis[biological,technological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[federation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[klingon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[romulan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[vulcan]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[federation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[klingon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[romulan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[vulcan]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

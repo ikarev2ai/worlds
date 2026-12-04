@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ James Edwards is selected and becomes Agent J under K. The alien Beetle kills Ed
 ## UWI contour
 
 ```
+M[men_in_black]
 H[j] <> H[k] -> ~H[j].U
 E[bug] -> !H[edgar] + !E[rosenberg]
 E[bug] -> MAY?(!W/V)
@@ -24,7 +25,7 @@ H[j] + H[k] -> !E[bug]
 W/O[galaxy] <> E[arquillian][1..n]
 W/O[neuralyzer] -> ~H[k][memory]
 ACCESS?(H[j],H[k].U) = FALSE
-REVERSIBLE?(~H[j].U@t[1],H[j].U@t[0]) = FALSE
+REVERSIBLE?(W/H[j].U@t[1],W/H[j].U@t[0]) = FALSE
 ```
 
 ## Contribution to the overall stress test

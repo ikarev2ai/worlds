@@ -6,7 +6,7 @@
 
 **Type:** Season of the series
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Delos experiment attempts to recreate James Delos from records and behavior 
 
 ## UWI contour
 
-`D/O[delos_records] + W/O -> +A[delos][n]`; `A[delos][n].U`; `TRANSMIT?(H[delos].U,A[delos][n].U) = FALSE`; `D/O[arnold] + W/O -> +A[bernard]`; `A[bernard].U`; `REVERSIBLE?(S(W)[test]@t[1],S(W)[test]@t[0])`; `W[park]@t: !H`
+`M[westworld]`; `D/O[delos_records] + W/O -> +A[delos][n]`; `A[delos][n].U`; `TRANSMIT?(H[delos].U,A[delos][n].U) = FALSE`; `D/O[arnold] + W/O -> +A[bernard]`; `A[bernard].U`; `REVERSIBLE?(S(W)[test]@t[1],S(W)[test]@t[0])`; `W[park]@t: !H`
 
 ## Contribution to the overall stress test
 

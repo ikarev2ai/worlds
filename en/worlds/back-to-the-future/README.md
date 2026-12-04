@@ -1,6 +1,6 @@
 # Back to the Future (trilogy) — The Changing History and Memory of Travelers
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Three films about Marty McFly and Doc Brown show a world where the transfer of media and traces over time changes entire biographies and branches of history, and travelers retain their own understanding of past events.
 
@@ -8,9 +8,9 @@ Three films about Marty McFly and Doc Brown show a world where the transfer of m
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Back to the Future | Robert Zemeckis Bob Gale | [`back-to-the-future.md`](works/back-to-the-future.md) | UWI v1.22 | Interference with parental acquaintance and the changed 1985 |
-| Back to the Future Part II | Robert Zemeckis Bob Gale | [`back-to-the-future-part-ii.md`](works/back-to-the-future-part-ii.md) | UWI v1.22 | Biff's Almanac, Alternative 1985 and revisit 1955 |
-| Back to the Future Part III | Robert Zemeckis Bob Gale | [`back-to-the-future-part-iii.md`](works/back-to-the-future-part-iii.md) | UWI v1.22 | Letter from 1885 Doc's rescue and an uncertain future |
+| Back to the Future | Robert Zemeckis Bob Gale | [`back-to-the-future.md`](works/back-to-the-future.md) | UWI v1.25 | Interference with parental acquaintance and the changed 1985 |
+| Back to the Future Part II | Robert Zemeckis Bob Gale | [`back-to-the-future-part-ii.md`](works/back-to-the-future-part-ii.md) | UWI v1.25 | Biff's Almanac, Alternative 1985 and revisit 1955 |
+| Back to the Future Part III | Robert Zemeckis Bob Gale | [`back-to-the-future-part-iii.md`](works/back-to-the-future-part-iii.md) | UWI v1.25 | Letter from 1885 Doc's rescue and an uncertain future |
 
 ## Main part
 
@@ -27,6 +27,7 @@ Photos, newspapers, tombstone and fax — changing traces of the state of the wo
 **UWI contour.**
 
 ```
+M[back_to_the_future]
 H[marty]@t[1985] -> H[marty]@t[1955]
 H[marty] <> H[george] -> ~H[george].U
 H[marty] <> H[lorraine] -> ~H[lorraine].U
@@ -75,7 +76,13 @@ Civ[hill_valley]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[hill_valley]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[hill_valley]`.** The McFly, Brown, and Tannen families reproduce as biological humans, while town life relies on electricity, automobiles, the railroad, and Doc's inventions. The DeLorean and time locomotive are technological means, but not cosmic exploration or planetary transformation. Religious or spiritual practices play no reproducible role in the described events.
+
+**Ontology terms.**
+
+- `Civ[hill_valley]/Basis[biological,technological]`
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ A Kel-Morian artifact links ancient traces of Zel'naga to the current conflict. 
 
 ## UWI contour
 
-`+M/O[kel_morian_artifact] -> ~E[kerrigan] + ~E[swarm]`; `H[raider] <> E[kerrigan] -> ~E[kerrigan]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[starcraft]`; `+M/O[kel_morian_artifact] -> ~E[kerrigan] + ~E[swarm]`; `H[raider] <> E[kerrigan] -> ~E[kerrigan]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

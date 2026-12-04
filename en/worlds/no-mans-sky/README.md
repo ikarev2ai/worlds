@@ -1,6 +1,6 @@
 # No Man's Sky — Universe as Simulation of Atlas
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The agent simulates the universe many times to understand his own demise. Travelers are aware of themselves inside the simulation, and players leave footprints on each other.
 
@@ -19,6 +19,7 @@ Players share one simulation and exchange footprints without direct contact: the
 **UWI contour.**
 
 ```
+M[no_mans_sky]
 A[atlas] ∈ D -> +S(M/Uni[atlas])
 REVERSIBLE?(S(M/Uni[atlas])@t[n],S(M/Uni[atlas])@t[0])
 E[traveller] ∈ S(M/Uni[atlas]); MATCH?(E[traveller]) = FALSE -> E[traveller] <> A[atlas]
@@ -28,7 +29,7 @@ H[1] -> +D/O[planet,name,base] -> H[2] <> O -> ~H[2].U
 MAY?(H[player] -> (S(M/Uni[atlas])@t[1] -> S(M/Uni[atlas])@t[0])) = FALSE
 !S(M/Uni[atlas]) -> !Civ[simulated]
 (Civ[simulated][restored]) = UNKNOWN
-Civ[simulated]/Basis[biological,technological]
+Civ[simulated]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -53,7 +54,7 @@ The Atlas can receive the status of `G` in the understanding of travelers as the
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

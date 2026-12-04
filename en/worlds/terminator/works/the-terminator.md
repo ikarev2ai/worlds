@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Skynet sends T-800s from the future to destroy Sarah Connor. Kyle Reese follows 
 
 ## UWI contour
 
-`D/O[program,T,800] <> W/O[body] -> MAY?(!H[sarah])`; `W@t[future] -> W@t[past]`; `H[reese] <> H[sarah] -> +H[john]`
+`M[terminator]`; `D/O[program,T,800] <> W/O[body] -> MAY?(!H[sarah])`; `W@t[future] -> W@t[past]`; `H[reese] <> H[sarah] -> +H[john]`
 
 ## Contribution to the overall stress test
 

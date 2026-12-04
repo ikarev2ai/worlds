@@ -1,6 +1,6 @@
 # District 9 — alienation
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Vicus changes biological form and position in society through contact with alien technology, and Christopher Johnson tries to preserve his people. The identity of Vikus after transformation remains an admission of description.
 
@@ -23,6 +23,7 @@ The final metal rose connects Vicus with his former life and relationship with h
 **UWI contour.**
 
 ```
+M[district_9]
 E[christopher]@W/P[earth]
 H[1..n][mnu] -> ~W/P[earth]/E[prawn][camp]
 H[1..n][mnu] -> !E[prawn][1..n]
@@ -35,11 +36,11 @@ ACCESS?(H[1..n][mnu],E[christopher].U) = FALSE
 H[wikus] + E[christopher] -> W/O[command_module]
 E[christopher]@W/P[earth] -> E[christopher]@W/P[home]
 W/O[metal_rose] -> ~H[wikus].U
-REVERSIBLE?(~H[wikus].U@t[1],H[wikus].U@t[0]) = FALSE
+REVERSIBLE?(W/H[wikus].U@t[1],W/H[wikus].U@t[0]) = FALSE
 Civ[earth] <> Civ[prawn]
 E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
 Civ[earth]/Basis[biological,technological]
-Civ[prawn]/Basis[biological,technological]
+Civ[prawn]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -63,7 +64,15 @@ Civ[prawn]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[prawn]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Humans and the biological processes of Wikus's transformation establish `biological`, while MNU, weapons, laboratories, and urban infrastructure establish `technological`. Using an alien ship does not prove Earth's own cosmic exploration.
+- **`Civ[prawn]`.** The aliens are another form of biological Life, while their biologically restricted weapons, command module, and ship form a technological environment. Their arrival on Earth and Christopher's ability to organize a return voyage establish `cosmic`. No spiritual teachings or practices of the aliens are established in the description.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[biological,technological]`
+- `Civ[prawn]/Basis[biological,technological,cosmic]`
 
 ## Answers to key questions
 

@@ -1,6 +1,6 @@
 # Mortal Kombat (original continuity) — Worlds Tournament and Armageddon
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The tournament should limit the capture of some worlds by others, but Shang Zong, Shao Kang, Shinnok, Onaga and other media use its rules, souls and artifacts to submit; The build-up of power leads to Armageddon and Raiden's trail into the past.
 
@@ -8,13 +8,13 @@ The tournament should limit the capture of some worlds by others, but Shang Zong
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.22 | Tenth tournament and victory of Liu Kang |
-| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.22 | Outer World Tournament and Shao Kahn |
-| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.22 | Sindel. fusion of worlds and invasion |
-| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.22 | Shinnock. Kuan Chi and Edenia |
-| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.22 | The death of Liu Kang and Onaga's army |
-| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.22 | Shujinko Kamidogu and the return of Onaga |
-| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.22 | Blaze, Taven and Raiden's message |
+| Mortal Kombat | Midway Games | [`mortal-kombat.md`](works/mortal-kombat.md) | UWI v1.25 | Tenth tournament and victory of Liu Kang |
+| Mortal Kombat II | Midway Games | [`mortal-kombat-2.md`](works/mortal-kombat-2.md) | UWI v1.25 | Outer World Tournament and Shao Kahn |
+| Mortal Kombat 3 | Midway Games | [`mortal-kombat-3.md`](works/mortal-kombat-3.md) | UWI v1.25 | Sindel. fusion of worlds and invasion |
+| Mortal Kombat 4 | Midway Games | [`mortal-kombat-4.md`](works/mortal-kombat-4.md) | UWI v1.25 | Shinnock. Kuan Chi and Edenia |
+| Mortal Kombat: Deadly Alliance | Midway Games | [`deadly-alliance.md`](works/deadly-alliance.md) | UWI v1.25 | The death of Liu Kang and Onaga's army |
+| Mortal Kombat: Deception | Midway Games | [`deception.md`](works/deception.md) | UWI v1.25 | Shujinko Kamidogu and the return of Onaga |
+| Mortal Kombat: Armageddon | Midway Games | [`armageddon.md`](works/armageddon.md) | UWI v1.25 | Blaze, Taven and Raiden's message |
 
 The description covers the original game continuity from the first tournament to Armageddon. Subsequent restarts, movies and standalone offshoots are not included; The post-Rayden story is another continuity.
 
@@ -28,7 +28,7 @@ People are `H`; Shocatans, Tarcatans, Edenians, demons and other non-human carri
 
 Raiden acts eventfully as `E[raiden]` with `C`, at the same time receiving the status of god-protector `G[raiden]` in the description of people. Shinnok — is a fallen Elder God, whose actions can also be recorded through `E[shinnok]` and `C` operations without access to divine understanding by others. The Elder Gods set rules and intervene through Raiden, artifacts and signs, but do not provide a measure of the good of the worlds.
 
-Souls are designated. `An`Shang Zong consumes them, and sorcerers use them to revive the Dragon King's army. The resurrection of Sindel, Scorpio, and Nuba Saibot is described by changing the contour of the host. Preservation of `An`, memory or appearance does not prove the preservation of the previous `U`. The withdrawal and absorption of souls are not the same as `!E`, `!V` or a direct comparison of understandings.
+Souls are denoted `An`: Shang Tsung absorbs them, and sorcerers use them to revive the Dragon King's army. Extraction, absorption, and use for resurrection are local properties of `An` in this continuity, not universal operations on a soul. The resurrections of Sindel, Scorpion, and Noob Saibot are described as changes to the bearer's contour; preservation of `An`, memory, or appearance does not prove preservation of the former `U`. Extraction and absorption of souls are not identical to `!E`, `!V`, or direct comparison of understandings.
 
 Liu Kang defeats Goro, Shang Zong, Shao Kang and Shinnok, but each victory leaves existing power infrastructures. The Deadly Alliance kills Liu Kang and resurrects the Dragon King's army. Shujinko spent decades collecting Kamidoga, mistaking the image of Damasha for the voice of the Elder Gods, but this helps to bring Onaga back. A trace of a false message changes his understanding only after a discrepancy is discovered.
 
@@ -37,6 +37,7 @@ The growing number of powerful warriors leads to Armageddon. Blaze must transfer
 **UWI contour.**
 
 ```
+M[mortal_kombat]
 W/P[earth] <> M[outworld] + M[netherrealm] + M[edenia][portals,tournament]
 C(E[shao_kahn]) -> ~M + !V
 H[liu_kang] <> E[shang_tsung] + E[shao_kahn] + E[shinnok] -> (!W/P[earth]) = FALSE
@@ -47,7 +48,7 @@ E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
 Civ[earthrealm]/Basis[biological,technological,spiritual]
-Civ[outworld]/Basis[biological,technological]
+Civ[outworld]/Basis[biological,technological,spiritual]
 Civ[netherrealm]/Basis[biological,technological,spiritual]
 ```
 
@@ -76,7 +77,7 @@ The One Being can be described as the source of worlds without obligatory subjec
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earthrealm]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of the participants in `Civ[outworld]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[netherrealm]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[earthrealm]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[outworld]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[netherrealm]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

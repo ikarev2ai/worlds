@@ -6,7 +6,7 @@
 
 **Type:** Season of the series
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Wanda changes local reality and creates conditions of life corresponding to her 
 
 ## UWI contour
 
-`C(H[wanda]) -> ~M + ~H/E[westview]`; `H[wanda] <> H[vision] -> ~H[wanda].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[mcu]`; `C(H[wanda]) -> ~M + ~H/E[westview]`; `H[wanda] <> H[vision] -> ~H[wanda].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

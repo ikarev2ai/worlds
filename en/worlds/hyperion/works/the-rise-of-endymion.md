@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -19,6 +19,7 @@ Pax begins a crusade against the Austers. De Soya refuses to participate in the 
 ## UWI contour
 
 ```
+M[hyperion]
 H[aenea] <> H[1..n] -> ~H[1..n].U
 H[aenea] <> H[1..n] -> !W/O[cruciform]
 TRANSMIT?(H[aenea].U,H[1..n].U) = FALSE

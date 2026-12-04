@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Cheng Xin is involved in the change of deterrence and makes decisions whose cons
 
 ## UWI contour
 
-`E[x] <> W/O[dimensional_strike] -> ~W/P[solar] + !V`; `H <> M[i][mini_universe] -> ((!H) = FALSE OR ~M[j])`; `@t[0] -> @t[1][dT]`; `H@t[0] -> +O@t[1] -> ~W`
+`M[three_body_problem]`; `E[x] <> W/O[dimensional_strike] -> ~W/P[solar] + !V`; `H <> M[i][mini_universe] -> ((!H) = FALSE OR ~M[j])`; `@t[0] -> @t[1][dT]`; `H@t[0] -> +O@t[1] -> ~W`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # Borderlands (1–3) — Eridian footprints and Warehouse fight
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Corporations, sirens, Warehouse seekers and machines battle for the ancient footprints of Pandora. Access to foreign power does not reveal its purpose and does not justify the submission of the carriers.
 
@@ -8,9 +8,9 @@ Corporations, sirens, Warehouse seekers and machines battle for the ancient foot
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.22 | First Storage, Angel and Destroyer |
-| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.22 | Handsome Jack, Angel and Warrior |
-| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.22 | Twins of Calypso and the Great Warehouse |
+| Borderlands | Gearbox Software | [`borderlands.md`](works/borderlands.md) | UWI v1.25 | First Storage, Angel and Destroyer |
+| Borderlands 2 | Gearbox Software | [`borderlands-2.md`](works/borderlands-2.md) | UWI v1.25 | Handsome Jack, Angel and Warrior |
+| Borderlands 3 | Gearbox Software | [`borderlands-3.md`](works/borderlands-3.md) | UWI v1.25 | Twins of Calypso and the Great Warehouse |
 
 ## Main part
 
@@ -25,6 +25,7 @@ Iron — synthetic `A[claptrap]` with local understanding. Its comedicity, fear 
 **UWI contour.**
 
 ```
+M[borderlands]
 E[eridian] -> +W/O[vaults,records] -> H <> O -> ~H.U
 C(H[jack]) -> W/O[Hyperion] <> H[angel] -> ~H[angel] + !V
 C(H[calypso]) -> H/E[followers] <> V -> ~V + !V
@@ -32,9 +33,9 @@ H/E <> A[claptrap] -> ~H.U + ~A.U
 C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
-Civ[eridian]/Basis[biological,technological]
-Civ[corporate]/Basis[biological,technological]
-Civ[pandora]/Basis[biological,technological]
+Civ[eridian]/Basis[biological,technological,cosmic]
+Civ[corporate]/Basis[biological,technological,cosmic]
+Civ[pandora]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -58,7 +59,17 @@ Calypso and other carriers of `C` can receive the status `G` in the cults of fol
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[eridian]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[corporate]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[pandora]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[eridian]`.** The Eridians were living bearers who created technological Vaults on multiple planets. The scale and location of these traces establish `biological`, `technological`, and `cosmic`, although their spiritual teachings cannot be established from artifacts alone.
+- **`Civ[corporate]`.** The corporations consist primarily of humans and use mass robotics, weapons, and interplanetary logistics. Hyperion and the Vault expeditions establish all three bases: `biological`, `technological`, `cosmic`.
+- **`Civ[pandora]`.** Local communities consist of humans and other Life, reproduce settlements, weapons, transport, and communications, and their history depends on interplanetary expeditions and trade. The Calypso cult demonstrates religious worship but is not distinguished in the description as a reproducible practice of Pandora's entire network, so `spiritual` is not assigned to it.
+
+**Ontology terms.**
+
+- `Civ[eridian]/Basis[biological,technological,cosmic]`
+- `Civ[corporate]/Basis[biological,technological,cosmic]`
+- `Civ[pandora]/Basis[biological,technological,cosmic]`
 
 ## Answers to key questions
 

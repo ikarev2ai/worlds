@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Zeus and the other inhabitants of the universal pantheon receive divine statuses
 
 ## UWI contour
 
-`E[zeus] + E[pantheon] -> G[status_in_H/E_description]`; `E[thor] <> E[zeus][L,actions]`; `(C(E) = G.U) = FALSE`
+`M[mcu]`; `E[zeus] + E[pantheon] -> G[status_in_H/E_description]`; `E[thor] <> E[zeus][L,actions]`; `(C(E) = G.U) = FALSE`
 
 ## Contribution to the overall stress test
 

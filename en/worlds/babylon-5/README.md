@@ -1,6 +1,6 @@
 # Babylon 5 — Station as an open node
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The neutral station as a contour of peaceful interaction of civilizations against the background of the war of ancient races with understandings inaccessible to direct comparison.
 
@@ -19,6 +19,7 @@ A separate circuit — Babylon-4: the station is moved from the future to the pa
 **UWI contour.**
 
 ```
+M[babylon_5]
 +W/O[babylon,5] -> (H + E[minbari] + E[narn] + E[centauri] + E[vorlon]) <>
 E[vorlon] <> E[shadows][younger,races] -> !V
 !<>(E[vorlon] + E[shadows],H + E[minbari]) -> ~H.U + ~E.U
@@ -26,8 +27,8 @@ W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[biological,technological]
-Civ[vorlon]/Basis[biological,technological,spiritual]
+Civ[younger_races]/Basis[biological,technological,cosmic,spiritual]
+Civ[vorlon]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -51,7 +52,15 @@ Civ[vorlon]/Basis[biological,technological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[younger_races]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[vorlon]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[younger_races]`.** Humans, Minbari, Narns, and Centauri are biological peoples whose ships and stations support continual interstellar connections. This establishes `biological`, `technological`, and `cosmic`. Minbari religious rites, Valen's legacy, and reproducible cults of the younger races address the sacred and limits of understanding, so their shared network also has `spiritual`.
+- **`Civ[vorlon]`.** The Vorlons are an ancient living form using encounter suits, ships, and interstellar intervention; hence `biological`, `technological`, and `cosmic`. Their question “Who are you?” and angelic imagery influence other religions but alone do not prove a reproducible spiritual practice of the Vorlons themselves.
+
+**Ontology terms.**
+
+- `Civ[younger_races]/Basis[biological,technological,cosmic,spiritual]`
+- `Civ[vorlon]/Basis[biological,technological,cosmic]`
 
 ## Answers to key questions
 

@@ -1,6 +1,6 @@
 # Oblivion (2013 film) — Created copies and independence of understanding
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 An alien machine uses clones of humans and a false history of war to extract Earth's resources. Shared bodies and prepared memories do not make Jack-49 and Jack-52 a single carrier, and contact with survivors allows the clone to change his own understanding.
 
@@ -23,6 +23,7 @@ Julia, records, a lake house and contact with Malcolm Beach give Jack 49 new tra
 **UWI contour.**
 
 ```
+M[oblivion]
 E[unknown] -> +A[tet]
 A[tet] + W/O[biological_traces,bodies] + D/O[prepared_data] -> +H[jack][49] + H[jack][52] + H[vika][i]
 H[jack][49].U
@@ -39,7 +40,7 @@ A[tet] -> ~Civ[human]
 !A[tet] -> ~Civ[human]
 (Civ[alien]) = UNKNOWN
 Civ[human]/Basis[biological,technological]
-(Civ[alien]/Basis[biological,technological]) = UNKNOWN
+(Civ[alien]/Basis[biological,technological,cosmic]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -63,7 +64,7 @@ Civ[human]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]`, the assertion of `Basis[biological,technological]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]` the assertion of `Basis[biological,technological]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

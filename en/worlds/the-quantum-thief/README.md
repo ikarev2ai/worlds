@@ -1,6 +1,6 @@
 # The Quantum Thief — Gogols, memory and independence of copies
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Posthumans create multiple digital versions of themselves and manage memory through technical protocols. The same origin does not make gogols one carrier, and the removal of Jean le Flambert from prison does not return the original person.
 
@@ -23,6 +23,7 @@ Sobornost unites many gogols and governing structures, but the scale of the netw
 **UWI contour.**
 
 ```
+M[the_quantum_thief]
 H[jean] -> +A[gogol][1..n][synthetic,carriers]
 A[gogol][i] <> S(D)[dilemma,prison] -> ~A[gogol][i].U
 A[jean][i]@S(D) -> A[jean][i]@W
@@ -33,7 +34,7 @@ A[sobornost][network,<>]
 C(A[sobornost])
 A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
 Civ[oubliette] <> D/O[privacy,memory]
-Civ[oubliette]/Basis[biological,technological,spiritual]
+Civ[oubliette]/Basis[biological,technological]
 Civ[sobornost]/Basis[technological]
 ```
 
@@ -59,7 +60,7 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[oubliette]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`. The digital or machine nature of the participants in `Civ[sobornost]` requires `Basis[technological]`.
+- The living nature of participants in `Civ[oubliette]` requires `Basis[biological]`, while technological forms and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[sobornost]` requires `Basis[technological]`. Digital memory, gogols, and copy management create neither `Basis[spiritual]` nor a need for `An`.
 
 ## Answers to key questions
 
@@ -75,7 +76,7 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 
 **→ Key question 6:** `Civ[oubliette]` reproduces itself through memory protocols, while `Civ[sobornost]` does so through gogols; multiple `A` do not prove `N → 1` or shared understanding, and the networks have different continuity.
 
-**→ Key question 7:** the Oubliette combines `Basis[biological,technological,spiritual]`, while Sobornost relies on a technological basis; the future depends on preserving privacy and autonomy, not merely on the number of copies.
+**→ Key question 7:** Oubliette combines `Basis[biological,technological]`, while Sobornost relies on the technological basis; the future depends on preserving privacy and autonomy, not merely the number of copies. Digital data and memory alone do not create a spiritual basis.
 
 ## Open questions
 

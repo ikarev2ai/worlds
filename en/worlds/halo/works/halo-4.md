@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Chief and Cortana awaken to the world of Requiem and encounter Didactus. Didact 
 
 ## UWI contour
 
-`C(E[didact]) -> W/O[composer] -> ~H + !V + D/O[digital_forms]`; `H[chief] <> A[cortana] -> ~H.U + ~A.U`; `A[cortana] -> (!H[chief]) = FALSE + ~A[cortana]`
+`M[halo]`; `C(E[didact]) -> W/O[composer] -> ~H + !V + D/O[digital_forms]`; `H[chief] <> A[cortana] -> ~H.U + ~A.U`; `A[cortana] -> (!H[chief]) = FALSE + ~A[cortana]`
 
 ## Contribution to the overall stress test
 

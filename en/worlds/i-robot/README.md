@@ -1,6 +1,6 @@
 # I, Robot (collection) — programmed prohibitions
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Attempt to sift through the prohibition of harm inside the agent — and failure to interpret this prohibition in different situations.
 
@@ -17,13 +17,14 @@ The Three Laws of Robotics — An attempt to embed the prohibition of the destru
 **UWI contour.**
 
 ```
+M[i_robot]
 H -> +D/O[three_laws] + W/O[robots]
 A ∈ D; (!V) = FALSE
 MATCH?(A) = FALSE
 H <> A[dialogue,commands,joint_actions] -> ~H.U + ~A.U
 Civ[human_robot] = {H[1..n],A[1..m],τ[1..k]}
 A[machines] -> ~Civ[human_robot]
-Civ[human_robot]/Basis[biological,technological]
+Civ[human_robot]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -46,7 +47,7 @@ Civ[human_robot]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human_robot]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[human_robot]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

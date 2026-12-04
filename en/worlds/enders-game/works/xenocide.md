@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Descola virus changes the life of Lusitania and threatens people, but it is nece
 
 ## UWI contour
 
-`V[descolada] -> ~V + MAY?(!H)`; `H <> E[pequenino] + E[formic] -> (!V[pequenino]) = FALSE`; `(!V[formic]) = FALSE`; `M/O[philotic_links] -> H <> E`; `ACCESS?(H,E.U) = FALSE`
+`M[enders_game]`; `V[descolada] -> ~V + MAY?(!H)`; `H <> E[pequenino] + E[formic] -> (!V[pequenino]) = FALSE`; `(!V[formic]) = FALSE`; `M/O[philotic_links] -> H <> E`; `ACCESS?(H,E.U) = FALSE`
 
 ## Contribution to the overall stress test
 

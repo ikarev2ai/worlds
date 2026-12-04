@@ -1,6 +1,6 @@
 # Fallout (1–4 and New Vegas) — Survival after mass destruction and created media
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 After the Great War, humans, altered beings, and synthetic carriers rebuild society among experimental shelters and warring factions. The preservation of civilization does not coincide with the management of the inhabitants as a resource.
 
@@ -8,11 +8,11 @@ After the Great War, humans, altered beings, and synthetic carriers rebuild soci
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.22 | Output, Creator and water chip |
-| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.22 | Favorites, Enclave and G.E.C.K. |
-| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.22 | Lonely Traveler and Water Purifier |
-| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.22 | Courier Factions and Independent New Vegas |
-| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.22 | Institute, synths and consent of carriers |
+| Fallout | Interplay Productions | [`fallout.md`](works/fallout.md) | UWI v1.25 | Output, Creator and water chip |
+| Fallout 2 | Black Isle Studios | [`fallout-2.md`](works/fallout-2.md) | UWI v1.25 | Favorites, Enclave and G.E.C.K. |
+| Fallout 3 | Bethesda Game Studios | [`fallout-3.md`](works/fallout-3.md) | UWI v1.25 | Lonely Traveler and Water Purifier |
+| Fallout: New Vegas | Obsidian Entertainment | [`new-vegas.md`](works/new-vegas.md) | UWI v1.25 | Courier Factions and Independent New Vegas |
+| Fallout 4 | Bethesda Game Studios | [`fallout-4.md`](works/fallout-4.md) | UWI v1.25 | Institute, synths and consent of carriers |
 
 The description is limited to five major singles of total continuity. Fallout 76, the TV series and add-ons are not used as independent sources. Options of endings are seen as possible solutions, not as a binding only outcome.
 
@@ -31,6 +31,7 @@ The Institute creates — synthetic `A[synth]` synths with local understanding a
 **UWI contour.**
 
 ```
+M[fallout]
 H -> !V + ~W[great_war]
 C(H[vault_tec]) -> +S(W)[social_experiments]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
@@ -40,7 +41,7 @@ H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
 !W/V -> !Civ[prewar]
 H[survivor] + O[prewar_traces] -> +Civ[1..n]
-Civ[postwar]/Basis[biological,technological]
+Civ[postwar]/Basis[biological,technological,spiritual]
 Civ[institute]/Basis[biological,technological]
 ```
 
@@ -68,7 +69,15 @@ Wasteland religions and faction cultures may describe atoms, technologies, or le
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[postwar]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[institute]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[postwar]`.** Humans, ghouls, and super mutants retain their biological nature, while vaults, water systems, robots, and weapons establish `technological`. The Church of Atom in Megaton and other stable religious communities transmit teachings and perform rites around the sacred, adding `spiritual`; a faction's ideology without such practices does not create it. G.E.C.K. changes local ecosystems but does not prove reproducible transformation of an entire planet.
+- **`Civ[institute]`.** Institute scientists are biological humans, while synth production, teleportation, and automated underground infrastructure establish `technological`. Their scientific control and genetic engineering do not form a spiritual teaching.
+
+**Ontology terms.**
+
+- `Civ[postwar]/Basis[biological,technological,spiritual]`
+- `Civ[institute]/Basis[biological,technological]`
 
 ## Answers to key questions
 

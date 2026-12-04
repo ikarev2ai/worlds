@@ -2,60 +2,64 @@
 
 The project is developed collaboratively. Any participant may add worlds, works, and theory descriptions, correct documentation, and propose and prepare changes to the ontology. The `H_author` role is not required to prepare a contribution.
 
-The `H`, `H_author` and `A` roles describe the dialog side rather than the level of access to the content work. The only role limitation is that any change to the manifesto requires a new version and is carried out only at the explicit direction of the author (`H_author`).
+The `H`, `H_author`, and `A` roles describe the dialogue party rather than the level of access to substantive work. The only role limitation is that changes to the manifest are made only at the explicit instruction of the author (`H_author`); the version number increases once when the working cycle is finalized.
 
 ## Basic rules
 
-- Source of truth on ontology — `ontology/manifest.md` Do not duplicate its definitions in other documents.
-- Open and closed questions are kept separately in `ontology/questions.md`.
-- Any meaningful reasoning is tested by the three axioms of section 3 of the manifesto.
-- Changes are assessed on the content and undergo general review regardless of the role of the participant.
-- Amendments outside the manifesto do not require the author's decision. The merger is performed according to the access rules of the repository.
-- Any change to the manifesto is accompanied by a new version and a retest of all worlds. Without an explicit indication of the author, the manifesto does not change the version.
-- The contribution prepared by the AI agent is checked by a person before acceptance. The agents follow `AGENTS.md` and `ontology/system-prompt.md`.
+- The source of truth for the ontology is `ontology/manifest.md`; do not duplicate its definitions in other documents.
+- Open and closed questions are maintained separately in `ontology/questions.md`.
+- Every substantive argument is checked against the three axioms in section 3 of the manifest.
+- Changes are assessed by content and undergo shared review regardless of the participant's role.
+- Changes outside the manifest do not require the author's decision. Merging follows the repository's access rules.
+- During a working cycle, the manifest changes without increasing the version number; all worlds are checked before finalization. The manifest is not changed without the author's explicit instruction.
+- A contribution prepared by an AI agent is checked by a human before acceptance. Agents follow `AGENTS.md` and `ontology/system-prompt.md`.
+- Work is conducted only in Russian sources. English translations and `en/source-hashes.json` are synchronized as a separate change only upon an explicit user request; until then, `en/` remains unchanged.
 
 ## Working arrangements
 
-1. Read `ontology/manifest.md` and related documents.
+1. Read `ontology/manifest.md` and documents related to the task.
 2. Create a separate branch. If you do not have permission to write to the repository, use a fork.
-3. Limit one change to one clear task: the new world, the refinement of ontology, the correction of documentation.
-4. Perform checks from the section below.
-5. Create a pull request by template: describe the motive, the essence of the change and its relationship with axioms and ontology issues.
-6. Participate in peer review: discuss specific formulations, contours, and implications, not the identity of the participant.
+3. Limit one change to one clear task: a new world, an ontology refinement, or a documentation correction.
+4. Perform the checks from the section below.
+5. Create a pull request using the template: describe the motivation, substance of the change, and its relationship with the axioms and ontology questions.
+6. Participate in peer review: discuss specific formulations, contours, and implications, not the participant's identity.
 
-## Adding peace
+## Adding a world
 
-1. Create `worlds/<slug>/README.md` by `worlds/template.md`. Use a unique slug Latin alphabet in the lower case through a hyphen.
+1. Create `worlds/<slug>/README.md` using `worlds/template.md`. Use a unique lowercase Latin slug with hyphens.
 2. Make the description self-contained: do not rely on comparisons with other worlds and do not require reading them.
-3. Describe the events, UWI circuit, and applicability check. In the 'Civilizations' section, identify specific `Civ`, their role in the plot, and their continuity; explicitly record a negative or undetermined case. Put relations to key questions and open questions in separate sections.
-4. For several works of one continuous history, add cards to `works/` by `worlds/template-work.md`. Reset and alternate continuity as separate worlds.
-5. Add the world to the `worlds/README.md` index with the current version of ontology.
-6. Create an English translation using the same logical path in `en/worlds/`, update `en/worlds/README.md` and write down the hashes of Russian sources in `en/source-hashes.json`.
-7. New gaps in ontology are recorded in section 5 `ontology/questions.md` with reference to the world source. Adding and clarifying open questions does not change the version of the manifesto.
+3. Describe the events, UWI contour, and ontology applicability check. In the 'Civilizations' section, identify specific `Civ`, their role in the plot, and their continuity; explicitly record a negative or undetermined case. Put relations to key questions and open questions in separate sections.
+4. For several works of one continuous history, add cards to `works/` using `worlds/template-work.md`. Treat reboots and alternative continuities as separate worlds.
+5. Add the world to the `worlds/README.md` index with the current ontology version.
+6. Do not create or update an English translation without an explicit request. Upon such a request, synchronize `en/worlds/`, `en/worlds/README.md`, and the Russian source hashes in `en/source-hashes.json` as a separate change.
+7. Record new ontology gaps in section 5 of `ontology/questions.md` with a link to the source world. Adding and refining open questions does not change the manifest version.
 
 ## Adding a theory
 
 1. Create `theories/<slug>/README.md` using `theories/template.md`. Do not add a theory to the catalog without a self-contained description and sources.
-2. Describe the original propositions in natural language separately from their UWI interpretation. Do not attribute the comparison to the theory's authors.
-3. Complete the correspondence table, UWI circuit, sufficiency and axiom checks, answers to key questions, and translation assumptions. Record anything inexpressible as a partial or absent correspondence.
+2. Describe the original propositions in natural language separately from their UWI interpretation. Do not attribute the mapping to the theory's authors.
+3. Complete the correspondence table, UWI contour, sufficiency and axiom checks, answers to key questions, and translation assumptions. Record anything inexpressible as a partial or absent correspondence.
 4. Add the theory to the `theories/README.md` index with the current description version.
 5. Record new ontology gaps in section 5 of `ontology/questions.md` with a link to the source theory. Adding a theory does not itself change the manifest version.
-6. When synchronizing translations, create an English counterpart in `en/theories/` and update the hashes after review.
+6. The English counterpart in `en/theories/` and the hashes are updated after review only upon an explicit translation synchronization request.
 
-## Changing ontology
+## Changing the ontology
 
-- Any change to `ontology/manifest.md` requires a new version, an explicit indication of `H_author` and a re-check of all worlds. There are no exceptions for small or editorial edits.
-- A participant without the role of the author can prepare a proposal. Until the author is explicitly instructed to change the version of the manifesto and its version, do not change it.
-- After receiving the instruction, synchronize `ontology/system-prompt.md`, `README.md`, `AGENTS.md`, templates, index, and world descriptions.
-- Check each of the three axioms and indicate which worlds confirm the change or reveal the need for it.
-- Introduce new concepts through the alphabet of the manifesto. Do not substitute metaphors for ontology.
-- Perform consistency checks from `docs/export-requirements.md`, including rechecking all worlds. Do not export PDF without an explicit user request.
+Changes are made only at the explicit instruction of `H_author`; a participant without this role may prepare a proposal. The version number does not change during a working cycle, and historical notes are not added to term definitions.
+
+1. **Check the ontology file.** Check completeness of definitions, syntax and absence of undefined terms, consistency of natural language and contours, the three axioms, seven key questions, links, and Markdown. Correct all discovered contradictions before proceeding.
+2. **Check connections with questions and theories.** Compare open and closed questions, sources, and `UNKNOWN` statuses; verify that hypotheses are separated from axioms and theory descriptions use current terms and all seven questions. Register new gaps in `ontology/questions.md`.
+3. **Check all worlds without edits.** For each world and its works, record whether it is compatible, requires updating, or loads the ontology. Check contours, bases, bearers, reversibility, and connections with questions. Do not update descriptions at this stage.
+4. **Refine the ontology.** Resolve contradictions revealed by the worlds and repeat stages 1–3. If substantive decisions or unregistered gaps remain, continue refinement without finalizing the version.
+5. **Decision point.** If the ontology is still changing, return to stage 4. If it is stable, update all descriptions of worlds, works, indexes, templates, questions, and theories to a consistent state. Open questions are permitted only as explicitly registered research limitations, not hidden errors.
+6. **Finalization criteria.** After the last ontology change, all worlds have been rechecked; there are no contradictions with axioms, undefined terms, outdated links, or unaccounted descriptions; the Russian build and `git diff --check` pass; the system prompt and current snapshot match. Obtain the author's explicit confirmation and only then increase the version number once, synchronizing Russian version mentions.
+7. **After finalization.** New edits begin the next working cycle. English translations are synchronized separately only upon an explicit request. PDF is not exported without an explicit user request.
 
 ## Documentation and processing
 
-- Canonical language — Russian; UWI formulas are written in Latin on the notation of the manifesto and are not translated.
-- English translations are placed in `en/` with the same logical paths and slug. The Russian source remains normative; Translation should not add or change meaningful statements.
-- If you change the published Russian Markdown review the English counterpart and update it to SHA-256 `en/source-hashes.json`. Do not update the hash without checking the translation.
+- The canonical language is Russian; UWI formulas are written in Latin according to the manifest notation and are not translated.
+- English translations are placed in `en/` with the same logical paths and slugs. The Russian source remains normative; translation must not add or change substantive assertions.
+- Do not change the English counterpart or SHA-256 in `en/source-hashes.json` without an explicit synchronization request. Upon such a request, review the translation and only then update the hash.
 - Keep the existing structure of files and templates.
 - Check relative links, paths, section numbers, and version mentions.
 - Do not include generated files from `dist/`.
@@ -65,19 +69,19 @@ The `H`, `H_author` and `A` roles describe the dialog side rather than the level
 - [ ] The change is consistent with the three UWI axioms.
 - [ ] The new world follows the template and is added to `worlds/README.md`; the 'Civilizations' section is complete.
 - [ ] The new theory follows the template, is added to `theories/README.md`, and has sources; its original propositions are separated from the UWI interpretation.
-- [ ] New open questions are reflected in `ontology/questions.md` with references to sources, without changing the version of the manifesto.
-- [ ] Related documents are updated, the old wording does not contradict the new rules.
-- [ ] English translations and `en/source-hashes.json` are synchronized with Russian sources. UWI contours unchanged.
-- [ ] The `python3 web/build.py` command successfully assembles both language versions. For isolated work on the original, a `python3 web/build.py --languages ru`, check is permissible, but a full assembly is required before acceptance.
-- [ ] Any change to the manifesto is accompanied by a new version, an explicit indication of the author and a re-check of all worlds.
-- [ ] The `git diff --check` command ends without error.
+- [ ] New open questions are reflected in `ontology/questions.md` with links to sources, without changing the manifest version.
+- [ ] Related documents are updated, and old wording does not contradict the new rules.
+- [ ] `en/` and `en/source-hashes.json` are unchanged without an explicit request; upon a requested synchronization, translations are reviewed, hashes updated, and UWI contours preserved.
+- [ ] For Russian-language work, `python3 web/build.py --languages ru` passes; after an explicitly requested translation synchronization, the full `python3 web/build.py` successfully builds both language versions.
+- [ ] The manifest change is made at the author's instruction without changing the number during the working cycle; all worlds and the criteria in 'Changing the ontology' are rechecked before finalization.
+- [ ] The `git diff --check` command completes without errors.
 - [ ] There are no extraneous or generated files in `git status --short`.
-- [ ] PDF is created only if there is an explicit user request.
+- [ ] PDF is created only upon an explicit user request.
 
-If the item does not apply to the change, mark this in the pull request description.
+If an item does not apply to the change, note this in the pull request description.
 
 ## Reviewing
 
-All participants can review. Check the self-sufficiency of the description, the correctness of the notation, compliance with the axioms and the completeness of the related edits. Comments should be specific and reproducible.
+All participants may review. Check the self-sufficiency of the description, correctness of notation, compliance with axioms, and completeness of related edits. Comments should be specific and reproducible.
 
-No author’s approval is required for contributions outside the manifesto. Any change to the manifesto is accepted only with a new version, at the express direction of the author and after re-checking all worlds.
+Author approval is not required for contributions outside the manifest. Manifest changes are made at the author's explicit instruction; the version is finalized with a new number only after all worlds are rechecked and the working-cycle criteria are met.

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Ender Wiggin is trained through combat simulations. In the decisive battle, the 
 
 ## UWI contour
 
-`H[ender] <> S(W)[training,interface] -> !W/P[formic] + !V`; `H[command] <> H[ender][hidden_stake] -> ~H[ender].U`
+`M[enders_game]`; `H[ender] <> S(W)[training,interface] -> !W/P[formic] + !V`; `H[command] <> H[ender][hidden_stake] -> ~H[ender].U`
 
 ## Contribution to the overall stress test
 

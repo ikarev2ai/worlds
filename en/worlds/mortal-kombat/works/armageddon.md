@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The increased number of powerful fighters brings the predicted Armageddon closer
 
 ## UWI contour
 
-`C(E[blaze]) -> ~E + MAY?(!W/M)`; `E[taven] <> E[daegon] -> !E[daegon]`; `E[shao_kahn] -> !E[blaze] -> C(E[shao_kahn])`; `E[raiden]@t[1] -> +O[message]@t[0]`
+`M[mortal_kombat]`; `C(E[blaze]) -> ~E + MAY?(!W/M)`; `E[taven] <> E[daegon] -> !E[daegon]`; `E[shao_kahn] -> !E[blaze] -> C(E[shao_kahn])`; `E[raiden]@t[1] -> +O[message]@t[0]`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # Pathfinder (Owlcat) — The vehicle between power, myth and gods
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The ruler of the Stolen Lands and the Commander of the Crusade are empowered to change entire nations, but their decisions remain local choices of the bearers, not direct fulfillment of the available will of the gods.
 
@@ -8,8 +8,8 @@ The ruler of the Stolen Lands and the Commander of the Crusade are empowered to 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.22 | Baronship Nirissa and the Lantern King |
-| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.22 | World Ulcer, Mythical Paths and Areel |
+| Pathfinder: Kingmaker | Owlcat Games | [`kingmaker.md`](works/kingmaker.md) | UWI v1.25 | Baronship Nirissa and the Lantern King |
+| Pathfinder: Wrath of the Righteous | Owlcat Games | [`wrath-of-the-righteous.md`](works/wrath-of-the-righteous.md) | UWI v1.25 | World Ulcer, Mythical Paths and Areel |
 
 ## Main part
 
@@ -24,6 +24,7 @@ Gods like Desna, Jomeda, and Farasma operate through visions, messengers, sacred
 **UWI contour.**
 
 ```
+M[pathfinder]
 H/E[ruler] <> H/E[companion][L,laws,quests] -> ~H[ruler].U + ~E[ruler].U + ~M
 G[lantern_king] <> E[nyrissa][curse] -> ~H/E + !V
 H[commander] <> M/O[mythic,power] -> C(H[commander]) + ~H
@@ -31,11 +32,10 @@ G[1..n] <> H/E[visions,messengers,O]
 ACCESS?(H/E,G.U) = FALSE
 H[player] <> S(M)
 REVERSIBLE?(S(M)@t[1],S(M)@t[0])
-REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+REVERSIBLE?(W/H[player].U@t[1],W/H[player].U@t[0]) = FALSE
 H[ruler] -> +W/O[settlements] + +O[laws] -> +Civ[stolen_lands]
 Civ[stolen_lands] <> Civ[neighbour]
-Civ[stolen_lands]/Basis[biological,technological]
-(Civ[stolen_lands]/Basis[biological,spiritual]) = UNKNOWN
+Civ[stolen_lands]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -59,7 +59,7 @@ Desna, Jomedea, Farasma and other gods form `G[1..n]`; The lantern king may act 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[stolen_lands]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[stolen_lands]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[stolen_lands]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Religious institutions, teachings, and practices add `Basis[spiritual]`, but create neither shared faith nor a predetermined moral outcome of rule.
 
 ## Answers to key questions
 
@@ -75,7 +75,7 @@ Desna, Jomedea, Farasma and other gods form `G[1..n]`; The lantern king may act 
 
 **→ Key question 6:** `Civ[stolen_lands]` emerges from settlements, laws, and alliances; the ruler's disappearance does not necessarily destroy the network if institutions and traces continue to reproduce.
 
-**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while the spiritual path depends on the historical variant and remains `UNKNOWN`; the barony's sustainability is determined by reproducible institutions, not only by the ruler's power.
+**→ Key question 7:** Biological peoples have `Basis[biological,technological]`, while religious institutions and practices add `Basis[spiritual]`; the barony's sustainability depends on reproducible institutions, not only the ruler's power or shared faith.
 
 ## Open questions
 

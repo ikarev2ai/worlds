@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Handsome Jack uses the resources of Hyperion against new Warehouse seekers and S
 
 ## UWI contour
 
-`C(H[jack]) -> ~H[angel] + !H[roland]`; `H[angel] <> H[vault_hunter] -> MATCH?(H[angel]) = FALSE -> ~H.U`; `W/O[vault] -> +E[warrior] -> MAY?(!V)`
+`M[borderlands]`; `C(H[jack]) -> ~H[angel] + !H[roland]`; `H[angel] <> H[vault_hunter] -> MATCH?(H[angel]) = FALSE -> ~H.U`; `W/O[vault] -> +E[warrior] -> MAY?(!V)`
 
 ## Contribution to the overall stress test
 

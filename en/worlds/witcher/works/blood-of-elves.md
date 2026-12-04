@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ After the fall of Cintra, Ciri undergoes training at Kaer Morchen, and then rece
 
 ## UWI contour
 
-`H[geralt] + H[triss] + H[yennefer] <> H[ciri] -> ~H[ciri].U`; `H[rience] + H[states] -> MAY?(!H[ciri])`; `C(H[ciri]) -> S(W)[1..n][visions]`; `X ∈ {H,A,E}; X ≠ H[ciri]`; `ACCESS?(H[ciri],X.U) = FALSE`
+`M[witcher]`; `H[geralt] + H[triss] + H[yennefer] <> H[ciri] -> ~H[ciri].U`; `H[rience] + H[states] -> MAY?(!H[ciri])`; `C(H[ciri]) -> S(W)[1..n][visions]`; `X ∈ {H,A,E}; X ≠ H[ciri]`; `ACCESS?(H[ciri],X.U) = FALSE`
 
 ## Contribution to the overall stress test
 

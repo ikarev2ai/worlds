@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Harry Seldon predicts the collapse of the Galactic Empire and establishes the Ac
 
 ## UWI contour
 
-`H[seldon] -> +W/O[plan,records] -> H[crisis] <> O -> ~H.U + ~W`; `S(W)[psychohistory] -> +D/O[forecast]`; `ACCESS?(H[seldon],H[crisis].U) = FALSE`
+`M[foundation]`; `H[seldon] -> +W/O[plan,records] -> H[crisis] <> O -> ~H.U + ~W`; `S(W)[psychohistory] -> +D/O[forecast]`; `ACCESS?(H[seldon],H[crisis].U) = FALSE`
 
 ## Contribution to the overall stress test
 

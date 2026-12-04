@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -19,6 +19,7 @@ On Hyperion, Brown Lamia frees Martin Silenus from the Tree of Pain. An adult Ra
 ## UWI contour
 
 ```
+M[hyperion]
 +W/O[keats,poems] -> +D/A[severn]
 TRANSMIT?(A[johnny].U,A[severn].U) = FALSE
 A[core] <> D[farcasters] -> ~W/P[1..n]

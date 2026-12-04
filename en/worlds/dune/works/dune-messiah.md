@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The religion around Paul and the galactic jihad transcend his direct rule. The c
 
 ## UWI contour
 
-`H[paul] -> +W/O[muad_dib_religion] -> !V[jihad]`; `H[conspiracy] <> H[paul] -> ~H[paul].U + !H + !V`
+`M[dune]`; `H[paul] -> +W/O[muad_dib_religion] -> !V[jihad]`; `H[conspiracy] <> H[paul] -> ~H[paul].U + !H + !V`
 
 ## Contribution to the overall stress test
 

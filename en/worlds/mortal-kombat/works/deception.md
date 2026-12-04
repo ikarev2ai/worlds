@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Shujinko completes a years-long search for Kamidogu, begun on behalf of Damashi,
 
 ## UWI contour
 
-`E[onaga][Damashi] <> H[shujinko] -> +M/O[kamidogu] + ~H.U`; `E[onaga] -> ~E[reptile_form] + MAY?(!M)`; `C(E[raiden]) + E[alliance] -> (!E[onaga]) = FALSE`; `H[shujinko] + H[nightwolf] -> +M/O[onaga_sealing]`
+`M[mortal_kombat]`; `E[onaga][Damashi] <> H[shujinko] -> +M/O[kamidogu] + ~H.U`; `E[onaga] -> ~E[reptile_form] + MAY?(!M)`; `C(E[raiden]) + E[alliance] -> (!E[onaga]) = FALSE`; `H[shujinko] + H[nightwolf] -> +M/O[onaga_sealing]`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # The War of the Worlds — withholding contact
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Aliens destroy the local Life instead of the interaction — and die from the microflora of the planet.
 
@@ -17,6 +17,7 @@ Martians are transported to Earth and are exterminating people and the Earth’s
 **UWI contour.**
 
 ```
+M[war_of_the_worlds]
 E[mars] ∈ W/P[mars] -> E[mars] ∈ W/P[earth] -> !H + !W/P[earth]/V
 E[mars] <> W/P[earth]/V[bacteria] -> !E[mars]
 Civ[martian] <> Civ[earth] -> ~Civ[earth]
@@ -44,7 +45,7 @@ Civ[martian]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[martian]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[martian]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

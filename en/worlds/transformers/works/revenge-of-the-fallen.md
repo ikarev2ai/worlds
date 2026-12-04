@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ The Allspark shard leaves unfamiliar symbols in Sam's understanding and makes hi
 ## UWI contour
 
 ```
+M[transformers]
 W/O[allspark_shard] -> ~H[sam].U
 E[decepticon][1..n] -> +E[megatron][restored]
 E[megatron] -> !E[optimus]

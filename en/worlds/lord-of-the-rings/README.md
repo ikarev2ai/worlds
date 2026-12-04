@@ -1,6 +1,6 @@
 # The Lord of the Rings — trace subjecting carriers
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The artifact preserves the will of the creator and changes the carriers. The destruction of the trace becomes a condition for the liberation of the world without the destruction of its life.
 
@@ -19,6 +19,7 @@ The Brotherhood of the Ring unites beings with conflicting understandings to des
 **UWI contour.**
 
 ```
+M[lord_of_the_rings]
 E[sauron] -> +M/O[one_ring] -> H/E <> O -> ~H.U + ~E.U
 H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
 E[valar] <> M[carriers,traces]
@@ -52,7 +53,7 @@ The Iluvatar era is described as the one Creator and ultimate foundation of the 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[gondor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[rohan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[elf]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[gondor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[rohan]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[elf]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Ender restores his understanding of what happened through stories of the dead an
 
 ## UWI contour
 
-`H[ender] <> E[pequenino][L,stories] -> ~H.U + ~E.U`; `A[jane] ∈ D[ansible]`; `E[pequenino]: ~V[form_change]`
+`M[enders_game]`; `H[ender] <> E[pequenino][L,stories] -> ~H.U + ~E.U`; `A[jane] ∈ D[ansible]`; `E[pequenino]: ~V[form_change]`
 
 ## Contribution to the overall stress test
 

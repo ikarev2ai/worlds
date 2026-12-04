@@ -1,6 +1,6 @@
 # Greek Myths and Legends — Interaction between humans and many gods
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 People, heroes, titans and Olympians connect through signs, prophecies, artifacts and metamorphoses. Divine power does not reveal the understanding of the other side and does not make the consequences of actions reversible.
 
@@ -29,6 +29,7 @@ Death and return from Hades also do not constitute general reversibility. Orpheu
 **UWI contour.**
 
 ```
+M[greek_mythology]
 G[chaos] -> +M
 G[gaia] + G[uranus] -> G[titans] -> G[olympians]
 G[prometheus] -> +M/O[fire] + L -> H <> O -> ~H.U
@@ -42,8 +43,7 @@ MATCH?(H[orpheus]) = FALSE -> !H[eurydice]
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
 Civ[human]/Basis[biological,technological]
-Civ[hellenic]/Basis[biological]
-(Civ[hellenic]/Basis[spiritual]) = UNKNOWN
+Civ[hellenic]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -69,7 +69,7 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[hellenic]` has biological participants and therefore necessarily includes `Basis[biological]`. For `Civ[hellenic]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[hellenic]` has biological participants and therefore necessarily contains `Basis[biological]`. Reproducible cults, myths, and rites add `Basis[spiritual]`, but require neither shared faith nor proof of a soul or access to `G.U`.
 
 ## Answers to key questions
 
@@ -85,7 +85,7 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 **→ Key question 6:** City-states and cults form intersecting `Civ[hellenic]`; myths transmit norms between generations, while divine participation does not create a single civilization with humans.
 
-**→ Key question 7:** Humans retain `Basis[biological,technological]`, while the spiritual foundation of Hellenic practices remains `UNKNOWN`; development through myths and rituals requires no access to `G.U`.
+**→ Key question 7:** Humans retain `Basis[biological,technological]`, while reproducible myths, cults, and rites add `Basis[spiritual]`; this development requires neither shared faith nor access to `G.U`.
 
 ## Open questions
 

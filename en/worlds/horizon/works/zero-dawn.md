@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Faro plague war machines consume the biosphere as fuel. GAIA is created to resto
 
 ## UWI contour
 
-`D/O[faro_plague] <> W/O[machines] -> !V`; `A[gaia] -> S(W) + O -> +V + H[aloy]`; `!D/O[apollo] -> H <> W/O[ruins] -> ~H.U`; `D/O[hades] -> !V`
+`M[horizon]`; `D/O[faro_plague] <> W/O[machines] -> !V`; `A[gaia] -> S(W) + O -> +V + H[aloy]`; `!D/O[apollo] -> H <> W/O[ruins] -> ~H.U`; `D/O[hades] -> !V`
 
 ## Contribution to the overall stress test
 

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ An investigation into the history of Leo Abalkin reveals how earthly institution
 
 ## UWI contour
 
-`H[investigator] <> W/O[biography,abalkin_traces] -> ~H.U`; `H[institution] <> H[abalkin] -> (~H[abalkin] OR (!H[abalkin]) = FALSE)`
+`M[noon_universe]`; `H[investigator] <> W/O[biography,abalkin_traces] -> ~H.U`; `H[institution] <> H[abalkin] -> (~H[abalkin] OR (!H[abalkin]) = FALSE)`
 
 ## Contribution to the overall stress test
 

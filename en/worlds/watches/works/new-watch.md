@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Anton rescues Kesha and discovers that he is a prophet. Kesha is hunted by the T
 
 ## UWI contour
 
-`H[kesha]@t[0] <> W@t[1] -> ~H[kesha].U@t[0] + +L[prophecy]`; `E[tiger] -> MAY?(!H[kesha])`; `H[anton] + H[watches] + H[inquisition] <> E[tiger] -> (!H[kesha]) = FALSE`; `H[kesha] -> +W/O/L[prophecy_trace] -> ~H.U`
+`M[watches]`; `H[kesha]@t[0] <> W@t[1] -> ~H[kesha].U@t[0] + +L[prophecy]`; `E[tiger] -> MAY?(!H[kesha])`; `H[anton] + H[watches] + H[inquisition] <> E[tiger] -> (!H[kesha]) = FALSE`; `H[kesha] -> +W/O/L[prophecy_trace] -> ~H.U`
 
 ## Contribution to the overall stress test
 

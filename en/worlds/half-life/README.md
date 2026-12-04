@@ -1,6 +1,6 @@
 # Half-Life (main games) — Interworld Invasion and Media Rate Management
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The Black Mesa incident links Earth to the Xen and paves the way for the Alliance. Resistance of humans and vortigonts is built through joint actions, while G-Man is able to remove carriers from the usual time and change the outcomes already shown.
 
@@ -8,11 +8,11 @@ The Black Mesa incident links Earth to the Xen and paves the way for the Allianc
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.22 | Cascade resonance, Zen and Nihilanth |
-| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.22 | Occupation of the Earth and Rebellion in the City 17 |
-| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.22 | Evacuation and destruction of the Citadel |
-| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.22 | White Grove, Rocket and Eli's death |
-| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.22 | Release of G-Man and change of outcome |
+| Half-Life | Valve | [`half-life.md`](works/half-life.md) | UWI v1.25 | Cascade resonance, Zen and Nihilanth |
+| Half-Life 2 | Valve | [`half-life-2.md`](works/half-life-2.md) | UWI v1.25 | Occupation of the Earth and Rebellion in the City 17 |
+| Half-Life 2: Episode One | Valve | [`episode-one.md`](works/episode-one.md) | UWI v1.25 | Evacuation and destruction of the Citadel |
+| Half-Life 2: Episode Two | Valve | [`episode-two.md`](works/episode-two.md) | UWI v1.25 | White Grove, Rocket and Eli's death |
+| Half-Life: Alyx | Valve | [`alyx.md`](works/alyx.md) | UWI v1.25 | Release of G-Man and change of outcome |
 
 The description is limited to the five major Valve games. Subscriptions and Portal are not used.
 
@@ -33,6 +33,7 @@ Episode Two ends with Eli's death after the launch of the rocket and the closure
 **UWI contour.**
 
 ```
+M[half_life]
 H[black_mesa] <> W/O[crystal] -> ~W + W/P[earth] <> M[xen]
 H[gordon] <> E[nihilanth] -> !E[nihilanth]
 C(E[combine]) -> ~W/P[earth] + ~V + !H/E
@@ -44,7 +45,7 @@ C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
 Civ[earth]/Basis[biological,technological]
-Civ[combine]/Basis[biological,technological]
+Civ[combine]/Basis[biological,technological,cosmic,planet]
 ```
 
 ## Ontology applicability check
@@ -71,7 +72,7 @@ G-Man and its employers may be the limit of human description due to an unknown 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[combine]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[combine]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

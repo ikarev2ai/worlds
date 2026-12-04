@@ -1,6 +1,6 @@
 # Radar (Okko series) — mediators in the human body
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Aliens connect to residents of Radiogorsk and use their bodies to transmit coordinates of the Earth. Children find the frequency of liberation, but the final Ark shows that the destruction of the local circuit does not complete the invasion.
 
@@ -23,6 +23,7 @@ Released engineer Igor creates an audible signal, displacing the intermediaries.
 **UWI contour.**
 
 ```
+M[radar]
 E[mediator][1..n]@W/P[earth]
 E[mediator] <> H[host] -> H[host][possessed]
 1 → N: H[host] + E[mediator]
@@ -37,11 +38,11 @@ W/O[infrasound] -> H[1..n][released]
 H[1..n] -> !W/O[scout_ship]
 E[ark]@W/P[earth]@t[final]
 (W/P[earth]@t[1]) = UNKNOWN
-REVERSIBLE?(~H[1..n].U@t[1],H[1..n].U@t[0]) = FALSE
+REVERSIBLE?(W/H[1..n].U@t[1],W/H[1..n].U@t[0]) = FALSE
 E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
 (Civ[earth]@t[1]) = UNKNOWN
 Civ[earth]/Basis[biological,technological]
-Civ[path]/Basis[biological,technological]
+Civ[path]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -65,7 +66,7 @@ The way — is the collective principle and ultimate goal of the aliens, but the
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[path]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[path]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

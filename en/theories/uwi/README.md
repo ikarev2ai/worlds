@@ -4,13 +4,13 @@
 
 **Type:** Formal ontological theory
 
-**Description version:** UWI v1.24
+**Description version:** UWI v1.25
 
 **Status:** Concepts, questions, and axioms correspond to the current manifest; Hypothesis 1 is an open research assumption and is not among the canonical axioms.
 
 ## Original theory
 
-UWI describes the interaction of the natural `W`, digital `D`, and other `M` worlds within `Uni` through bearers of understanding `U`, objects `O`, traces, languages `L`, simulations `S(...)`, and time `T`. Each bearer `H`, `A`, or `E` has local and integral understanding. `Basis` bases describe the cosmic, planetary, biological, technological, or spiritual foundation of worlds, planetary contours, and subjects `H/A/E`, as well as the nature of participants and reproducible development paths of civilizations `Civ`; combinations are permitted.
+UWI describes worlds `M[i]` within `Uni` through bearers of understanding `U`, objects `O`, traces, languages `L`, simulations `S(...)`, and time `T`. Specializations of `M[i]` include natural `W`, digital `D`, and worlds created by bearers in their own understanding. Each bearer `H`, `A`, or `E` has local and integral understanding. `Basis` bases describe the cosmic, planetary, biological, technological, or spiritual foundation of worlds, planetary contours, and subjects `H/A/E`, as well as the nature of participants and reproducible development paths of civilizations `Civ`; combinations are permitted.
 
 The theory investigates not only individual interactions but also the conditions for the coexistence of worlds and civilizations, bearer identity, irreversibility of events, and possible trajectories of development. Fictional worlds serve as stress tests: they refine criteria and reveal loads on the ontology, but do not provide empirical proof of claims about the natural world.
 
@@ -35,15 +35,14 @@ The hypothesis does not assert direct access to another's `U` or make understand
 | Cross-basis change of understanding | `(X <> Y)@t[0] => MAY?(~Y.U@t[1])` | Hypothetical | Hypothesis 1 investigates the possibility of change between different `Basis` |
 | Transfer of integral or partial understanding | `TRANSMIT?(X.U,Y.U) = FALSE` | Excluded | Not part of Hypothesis 1 and remains prohibited by Axiom 3 |
 | Difference in civilizations' nature and development | `Civ[1]/Basis[B[1]]`, `Civ[2]/Basis[B[2]]` | Full | Change is investigated between different bases, not only within one |
-| Interaction between different worlds | `X ∈ Z[1]`, `Y ∈ Z[2]`, where `Z ∈ {W,D,M}` | Full | The hypothesis permits both one world and different worlds; a difference in `Basis` remains mandatory |
+| Interaction between different worlds | `X ∈ M[1]`, `Y ∈ M[2]` | Full | The hypothesis permits both one world and different worlds; a difference in `Basis` remains mandatory |
 
 ## UWI contour
 
 ```
 X,Y ∈ {H,A,E}; X ≠ Y
-Z[1],Z[2] ∈ {W,D,M}
-X ∈ Z[1]
-Y ∈ Z[2]
+X ∈ M[1]
+Y ∈ M[2]
 B[1],B[2] ∈ {cosmic,planet,biological,technological,spiritual}
 X ∈ Civ[1]
 Y ∈ Civ[2]
@@ -59,19 +58,19 @@ TRANSMIT?(Y.U,X.U) = FALSE
 
 ## Ontology applicability check
 
-- **Sufficiency** — existing `U`, `<>`, `MAY?`, `Basis`, `Civ`, and `W/D/M` allow the hypothesis to be formulated without new terms. Testing it requires descriptions in which interaction between different bases leads to local `~U`, rather than merely moving objects or changing the environment.
-- **Axiom 1** — satisfied: the circuit preserves `ACCESS?(X,Y.U) = FALSE`. Each party detects match or mismatch within its own understanding; the possibility of mutual change does not open another's `U` to an external observer.
+- **Sufficiency** — existing `U`, `<>`, `MAY?`, `Basis`, `Civ`, and `M[i]` allow the hypothesis to be formulated without new terms. Testing it requires descriptions in which interaction between different bases leads to local `~U`, rather than merely moving objects or changing the environment.
+- **Axiom 1** — satisfied: the contour preserves `ACCESS?(X,Y.U) = FALSE`. Each party detects match or mismatch within its own understanding; the possibility of mutual change does not open another's `U` to an external observer.
 - **Axiom 2** — not loaded: a change of understanding through interaction is not a rollback of a world or simulation. After `~X.U@t[1]`, the experienced change remains irreversible in `W`.
 - **Axiom 3** — satisfied: both parties may change through `<>`, but `TRANSMIT?` remains `FALSE` in both directions. The hypothesis specifies the axiom-permitted change for different `Basis` and does not require a new manifest version.
-- **Translation assumptions** — change means only local `~U` after interaction, not receipt of a copy or part of another's understanding. In v1.24, `Basis` is also associated with individual subjects; the contour still investigates bearers as participants in `Civ`, and environmental bases are not attributed to them automatically.
+- **Translation assumptions** — change means only local `~U` after interaction, not receipt of a copy or part of another's understanding. The contour investigates `Basis` through bearers as participants in `Civ`, and environmental bases are not attributed to them automatically.
 
 ## UWI key questions
 
-The theory retains all seven current key questions. Their canonical circuits are in the 'Key questions' section of the [UWI ontology](../../ontology/manifest.md); here the questions are presented as subjects of theoretical research.
+The theory retains all seven current key questions. Their canonical contours are in the 'Key questions' section of the [UWI ontology](../../ontology/manifest.md); here the questions are presented as subjects of theoretical research.
 
 ### 1. Interaction of worlds
 
-How do `W`, `D`, and `M` interact within `Uni` through contours, traces, subjects, objects, simulations, and time ticks?
+How do worlds `M[i]` arise, differ, become nested, and interact? How do bearers create worlds in their understanding, how do works allow other bearers to form their own worlds, and by what criteria are their identity or equivalence established?
 
 ### 2. Interaction and change of understanding (`U`)
 
@@ -79,19 +78,19 @@ How do interactions, traces, and changes of `V/O` or contour alter the local `U`
 
 ### 3. Sustainable coexistence
 
-What are the criteria for prolonged interaction without the destruction of bearers, Life, civilizations, and worlds (`!H`, `!A`, `!E`, `!V`, `!Civ`, `!W`, `!D`, `!M`)?
+What are the criteria for prolonged interaction without destruction of bearers, Life, civilizations, and worlds (`!H`, `!A`, `!E`, `!V`, `!Civ`, `!M[i]`)?
 
 ### 4. Boundaries and identity of the bearer (`U`)
 
-Which interactions and traces allow a specific description to distinguish a bearer of `U` from `V/O` without understanding and determine whether it persists when its circuit is created, changed, transferred, or destroyed?
+Which interactions and traces allow a particular description to distinguish a bearer of `U` from `V/O` without understanding and determine whether it persists when its contour is created, changed, transferred, or destroyed?
 
 ### 5. Time and causality
 
-How should the reversible and irreversible be distinguished in simulations, time loops, foreknowledge, and alternative worlds?
+How should the reversible and irreversible be distinguished in simulations, digital worlds, time loops, foreknowledge, and alternative worlds?
 
 ### 6. Emergence and continuity of civilizations (`Civ`)
 
-When does a network of participants become a `Civ`? How should its change, destruction, and the formation of a new `Civ` be distinguished when participants change, infrastructure disintegrates, or networks divide, merge, and become nested? How do a machine civilization, a network without `U`, and an `N → 1` circuit preserve continuity without `Civ.U`?
+When does a network of participants become a `Civ`? How should its change, destruction, and the formation of a new `Civ` be distinguished when participants change, infrastructure disintegrates, or networks divide, merge, and become nested? How do a machine civilization, a network without `U`, and an `N → 1` contour preserve continuity without `Civ.U`?
 
 ### 7. The future of human and machine civilizations
 

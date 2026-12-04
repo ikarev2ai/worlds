@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ A survivor emerges from Vault 111 after a cryopreservation and searches for Sean
 
 ## UWI contour
 
-`H[institute] -> +A[synth] + ~W/O[human_replacement]`; `H[sole_survivor] <> H[shaun] -> ~H.U`; `MATCH?(H[sole_survivor]) = FALSE`; `H[railroad] <> A[synth] -> (!A[synth]) = FALSE`; `C(H[brotherhood]) -> MAY?(!A[synth])`; `H[sole_survivor] -> (!W/O[institute] OR (!W/O[institute]) = FALSE)`
+`M[fallout]`; `H[institute] -> +A[synth] + ~W/O[human_replacement]`; `H[sole_survivor] <> H[shaun] -> ~H.U`; `MATCH?(H[sole_survivor]) = FALSE`; `H[railroad] <> A[synth] -> (!A[synth]) = FALSE`; `C(H[brotherhood]) -> MAY?(!A[synth])`; `H[sole_survivor] -> (!W/O[institute] OR (!W/O[institute]) = FALSE)`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # Avatar (all released films) — link to Pandora's live network
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humans and Na'vi interact through avatar bodies, biological traces, and Eiva. Consciousness transfer technology and contact with a living network do not provide external proof of identity or content `U`.
 
@@ -8,9 +8,9 @@ Humans and Na'vi interact through avatar bodies, biological traces, and Eiva. Co
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Avatar | James Cameron | [`avatar.md`](works/avatar.md) | UWI v1.22 | Jake's Avatar and the Destruction of the House Tree |
-| Avatar: The Way of Water | James Cameron | [`the-way-of-water.md`](works/the-way-of-water.md) | UWI v1.22 | Recombinants, Tulcunes and Amrite |
-| Avatar: Fire and Ash | James Cameron | [`fire-and-ash.md`](works/fire-and-ash.md) | UWI v1.22 | Kiri, Spider and Ava's reply |
+| Avatar | James Cameron | [`avatar.md`](works/avatar.md) | UWI v1.25 | Jake's Avatar and the Destruction of the House Tree |
+| Avatar: The Way of Water | James Cameron | [`the-way-of-water.md`](works/the-way-of-water.md) | UWI v1.25 | Recombinants, Tulcunes and Amrite |
+| Avatar: Fire and Ash | James Cameron | [`fire-and-ash.md`](works/fire-and-ash.md) | UWI v1.25 | Kiri, Spider and Ava's reply |
 
 ## Main part
 
@@ -23,6 +23,7 @@ Sally's family continues to make contact with different peoples and Pandora's li
 **UWI contour.**
 
 ```
+M[avatar]
 H[jake] <> D/O[avatar] <> W/O[body_navi] -> ~H[jake].U
 H/E <> W/P[pandora]/V[neural_link] -> ~H.U + ~E.U
 H[quaritch] <> D/O[recombinant] -> C(H[quaritch])
@@ -30,8 +31,11 @@ E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V
 H[spider] <> E[navi][spirit_trees] -> ~H[spider].U
 Civ[navi] <> Civ[rda]
 !W/O[home_tree] -> ~Civ[navi]
+W/P[pandora]/V[eywa]
+G[eywa]
+W/P[pandora]/Basis[planet,biological,spiritual]
 Civ[navi]/Basis[biological,spiritual]
-Civ[rda]/Basis[biological,technological]
+Civ[rda]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -57,7 +61,17 @@ Eiwa appears `G` in the religious understanding of the Na'vi as the ultimate fou
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[navi]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of the participants in `Civ[rda]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Among the Na'vi, a biological connection with Pandora is combined with spiritual practices; within the RDA, humanity's living nature persists alongside machine expansion.
+**Natural language.**
+
+- **Pandora.** The planetary ecosystem connects organisms through Eywa and sustains Life, establishing `planet` and `biological`. Appeals to Eywa, connection with the Tree of Souls, and preservation of traces of the dead form reproducible spiritual processes and practices, so the environment also has `spiritual`.
+- **`Civ[navi]`.** The Na'vi are biological peoples. Initiations, rites at spirit trees, and ritual appeals to Eywa are transmitted within clans, establishing `spiritual`. Their connection with the planetary network alone does not prove their own transformation of the planet, so `planet` is not assigned to the Na'vi.
+- **`Civ[rda]`.** Humans remain biological participants, while avatars, recombinants, machines, and bases reproduce a technological path. Interstellar expeditions and the continual return to Pandora establish `cosmic`; Pandora's bases are not automatically transferred to the corporation.
+
+**Ontology terms.**
+
+- `W/P[pandora]/Basis[planet,biological,spiritual]`
+- `Civ[navi]/Basis[biological,spiritual]`
+- `Civ[rda]/Basis[biological,technological,cosmic]`
 
 ## Answers to key questions
 

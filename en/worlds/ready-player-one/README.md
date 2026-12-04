@@ -1,6 +1,6 @@
 # Ready Player One and Ready Player Two — Simulation, Neurocontact and Digital Media
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humanity closes the sensory circuit to OASIS, and the legacy of Halliday first transfers control of the world through Easter, then creates a neural interface and independent digital media; Recorded experiences and neural data do not make someone else’s understanding directly accessible or copyable.
 
@@ -8,8 +8,8 @@ Humanity closes the sensory circuit to OASIS, and the legacy of Halliday first t
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Ready Player One | Ernest Kline | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.22 | Easter Halliday and control of OASIS |
-| Ready Player Two | Ernest Kline | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.22 | ONI. Anornak, Levkosy and digital copies |
+| Ready Player One | Ernest Kline | [`ready-player-one.md`](works/ready-player-one.md) | UWI v1.25 | Easter Halliday and control of OASIS |
+| Ready Player Two | Ernest Kline | [`ready-player-two.md`](works/ready-player-two.md) | UWI v1.25 | ONI. Anornak, Levkosy and digital copies |
 
 The description refers to the book continuity of Ernest Klein; The film is not used.
 
@@ -23,7 +23,9 @@ After Halliday's death, his Easter egg continues to change the understanding of 
 
 In the sequel, Wade discovers the ONI neural interface, which transmits sensations directly between the brain and OASIS and allows you to record and reproduce experiences. Samantha warns of addiction and withdrawal from Earth's problems, and Wade sees an opportunity to expand the available experience. The recording of other people's sensations remains `D/O`: it can cause `~H.U`, but does not reveal the whole `U` of the recorded person.
 
-Anornak — is a reasonable and corrupted digital form of Halliday's avatar, described as a synthetic `A[anorak]`, rather than a continuation of `H[halliday].U`. It hijacks the ONI and retains about half a billion users, threatening to exceed the secure connectivity limit. The reversibility of the virtual avatar is separated from the irreversible threat to the body.
+Anorak is an intelligent and corrupted digital form of Halliday's avatar, described as synthetic `A[anorak]`, not a continuation of `H[halliday].U`. It seizes ONI and holds about half a billion users, threatening to exceed the safe connection limit. The reversibility of the virtual avatar is separated from the irreversible threat to the body.
+
+The Seven Shards of the Siren's Soul contain traces of Kira Morrow's memory and are denoted `D/O`, not `An`: the name does not turn digital data into a special Soul. Joining them creates Leucosia, a new synthetic `A[leucosia]`, rather than a proven return of the deceased Kira. Ogden Morrow's victory over Anorak frees the hostages, but Og himself dies of wounds in `W`.
 
 The Seven Siren Soul Shards contain traces of Kira Morrow's memory. Their unification creates Leukosia — a new synthetic `A[leucosia]`, rather than a proven return of the deceased Kira. Ogden Morrow's victory over Anornac frees the hostages, but Og himself dies of wounds in `W`.
 
@@ -32,6 +34,7 @@ Leukosia transmits the Resurrection Wand to Wade, capable of creating digital me
 **UWI contour.**
 
 ```
+M[ready_player_one]
 H <> S(D)[oasis] -> ~H.U + ~W@t
 H[halliday] -> +D/O[easter_egg] -> H <> O -> ~H.U
 H[wade] -> C(H[wade])[OASIS]
@@ -45,8 +48,8 @@ H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
 Civ[earth] <> Civ[oasis]
 !D[oasis] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-Civ[oasis]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[oasis]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -73,7 +76,7 @@ Halliday can derive the features `G` as the creator of OASIS, and Anornac has al
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[oasis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[oasis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

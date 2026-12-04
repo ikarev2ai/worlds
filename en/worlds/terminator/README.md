@@ -1,6 +1,6 @@
 # The Terminator — time loop and machine without U
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The machine of the future is sent into the past to destroy man. The trail of this machine gives birth to its own creator.
 
@@ -8,8 +8,8 @@ The machine of the future is sent into the past to destroy man. The trail of thi
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Terminator | James Cameron | [`the-terminator.md`](works/the-terminator.md) | UWI v1.22 | T-800 without the mandatory `U`, origin of John |
-| Terminator 2: Judgment Day | James Cameron | [`terminator-2-judgment-day.md`](works/terminator-2-judgment-day.md) | UWI v1.22 | Chip as a Trace, pre-Skynet |
+| The Terminator | James Cameron | [`the-terminator.md`](works/the-terminator.md) | UWI v1.25 | T-800 without the mandatory `U`, origin of John |
+| Terminator 2: Judgment Day | James Cameron | [`terminator-2-judgment-day.md`](works/terminator-2-judgment-day.md) | UWI v1.25 | Chip as a Trace, pre-Skynet |
 
 ## Main part
 
@@ -20,6 +20,7 @@ Artificial intelligence Skynet arranges the Doomsday — destruction of Life as 
 **UWI contour.**
 
 ```
+M[terminator]
 A[skynet] ∈ D -> !V[W/P[earth]]
 D/O[program,T,800] <> W/O[body] -> MAY?(!H[sarah])
 W@t[now] -> W@t[past]
@@ -52,7 +53,7 @@ Civ[machine]/Basis[technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[machine]` requires `Basis[technological]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[machine]` requires `Basis[technological]`.
 
 ## Answers to key questions
 

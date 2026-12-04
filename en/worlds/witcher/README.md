@@ -1,6 +1,6 @@
 # The Witcher (books) — Spheres conjugation and independence of carriers
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humans, older races, witches and monsters share a world shaped by the convergence of different spheres. The Elder Blood of Ciri opens the way between the worlds, but purpose, magic and alien origin do not reveal understanding and do not justify mutual destruction.
 
@@ -8,15 +8,15 @@ Humans, older races, witches and monsters share a world shaped by the convergenc
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.22 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
-| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.22 | Ciri, Broquilon and Purpose |
-| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.22 | Teaching and hunting Ciri |
-| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.22 | Transverse on Tanedda and separation of media |
-| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.22 | Geralt and Ciri's squad among the Rats |
-| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.22 | Bonart, Highness and Swallow Tower |
-| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.22 | World Aen Elle, War and Rivia |
-| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.22 | Young Geralt and Magical Experiments |
-| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.22 | The Formation of Geralt and Preston Holt |
+| The Last Wish | Andrzej Sapkowski | [`the-last-wish.md`](works/the-last-wish.md) | UWI v1.25 | Geralt, Yennifer and the Moral Ambiguity of Monsters |
+| Sword of Destiny | Andrzej Sapkowski | [`sword-of-destiny.md`](works/sword-of-destiny.md) | UWI v1.25 | Ciri, Broquilon and Purpose |
+| Blood of Elves | Andrzej Sapkowski | [`blood-of-elves.md`](works/blood-of-elves.md) | UWI v1.25 | Teaching and hunting Ciri |
+| Time of Contempt | Andrzej Sapkowski | [`time-of-contempt.md`](works/time-of-contempt.md) | UWI v1.25 | Transverse on Tanedda and separation of media |
+| Baptism of Fire | Andrzej Sapkowski | [`baptism-of-fire.md`](works/baptism-of-fire.md) | UWI v1.25 | Geralt and Ciri's squad among the Rats |
+| The Tower of the Swallow | Andrzej Sapkowski | [`the-tower-of-swallows.md`](works/the-tower-of-swallows.md) | UWI v1.25 | Bonart, Highness and Swallow Tower |
+| The Lady of the Lake | Andrzej Sapkowski | [`the-lady-of-the-lake.md`](works/the-lady-of-the-lake.md) | UWI v1.25 | World Aen Elle, War and Rivia |
+| Season of Storms | Andrzej Sapkowski | [`season-of-storms.md`](works/season-of-storms.md) | UWI v1.25 | Young Geralt and Magical Experiments |
+| Crossroads of Ravens | Andrzej Sapkowski | [`crossroads-of-ravens.md`](works/crossroads-of-ravens.md) | UWI v1.25 | The Formation of Geralt and Preston Holt |
 
 It covers nine books of major literary history, including both standalone prequels. Games, series and adaptations are not used as sources.
 
@@ -37,6 +37,7 @@ The prequels show the formation of Geralt before the main saga. Preston Holt com
 **UWI contour.**
 
 ```
+M[witcher]
 M[1..n] <> W[conjunction_of_spheres] -> +V + +H/E
 H <> E[L,trade,war] -> ~H.U + ~E.U + !V
 H[witcher] <> V/E -> ((!V) = FALSE OR !V)
@@ -75,7 +76,7 @@ The cults of Melitele, Eternal Fire, the Great Sun and other religions offer dif
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[northern_kingdoms]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[nilfgaard]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. `Civ[elder_races]` has biological participants and therefore necessarily contains `Basis[biological]`. For `Civ[elder_races]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[northern_kingdoms]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[nilfgaard]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[elder_races]` has biological participants and therefore necessarily contains `Basis[biological]`. For `Civ[elder_races]` the assertion of `Basis[spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

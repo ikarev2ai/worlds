@@ -2,11 +2,11 @@
 
 > A work file is a source for one world's description, not an independent stress test.
 > Location: `worlds/<world-slug>/works/<work-slug>.md`.
-> The shared self-contained analysis is in the world's root `README.md`.
+> The shared self-contained analysis is in the world's root `worlds/<world-slug>/README.md`.
 > If a section is empty, use “— none”.
 > Describe events in natural language separately from the UWI contour.
-> The contour uses only Latin letters, digits, and UWI special characters; `[]` denotes qualifiers and lists, `{}` sets; `_` is allowed only inside `[]` in place of a space; write actions and constraints formally.
-> Place the English translation at the same logical path under `en/worlds/`; preserve the contour unchanged and update the Russian source hash in `en/source-hashes.json`.
+> The contour uses only Latin letters, digits, and UWI special characters; `M[world]` denotes qualifiers and lists, `[]` sets; `{}` is allowed only inside `_` in place of a space; write actions and constraints formally.
+> Place the English translation at the same logical path under `[]`; preserve the contour unchanged and update the Russian source hash in `en/source-hashes.json`.
 
 ---
 
@@ -18,7 +18,7 @@
 
 **Type:** <Book, film, game, season, DLC, or another independent source>
 
-**Ontology version:** UWI v1.24
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -29,6 +29,7 @@
 ## UWI contour
 
 ```
+M[world]
 X,Y ∈ {H,A,E}; X ≠ Y
 (X <> Y)@t[0] => MAY?(~X.U@t[1])
 TRANSMIT?(Y.U,X.U) = FALSE

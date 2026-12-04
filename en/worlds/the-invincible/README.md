@@ -1,6 +1,6 @@
 # The Invincible — Swarm power without understanding
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Mechanical evolution creates a collective form capable of defeating people without a detectable carrier of understanding. Military superiority does not replace contact with the environment.
 
@@ -19,6 +19,7 @@ Rohan explores a dead city and faces the limits of human control. The cruiser's 
 **UWI contour.**
 
 ```
+M[the_invincible]
 W/O[mechanical,flies] -> ~W/P[regis3] + !H
 H[crew] <> W/O[swarm] -> MATCH?(H[crew]) = FALSE
 H[crew] <> W/P[regis3][condor,traces,dead,city] -> ~H.U
@@ -51,7 +52,7 @@ Civ[regis]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[regis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[swarm]`, the assertion of `Basis[technological]` remains `UNKNOWN`. The mechanical swarm relates to a possible technological rather than biological foundation.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[regis]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[swarm]`, the assertion of `Basis[technological]` remains `UNKNOWN`. The mechanical swarm belongs to a possible technological rather than biological basis.
 
 ## Answers to key questions
 

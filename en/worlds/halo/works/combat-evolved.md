@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ After the fall of Reach, the Pillar of Autumn arrives at Installation 04. Master
 
 ## UWI contour
 
-`H[chief] + A[cortana] <> E[covenant] -> ~H.U + !E`; `E[flood] -> ~V + !H/E`; `A[spark] <> H[chief][incomplete_message]`; `C(A[spark]) -> MAY?(!V)`; `H[chief] + A[cortana] -> !W/O[Installation,04]`
+`M[halo]`; `H[chief] + A[cortana] <> E[covenant] -> ~H.U + !E`; `E[flood] -> ~V + !H/E`; `A[spark] <> H[chief][incomplete_message]`; `C(A[spark]) -> MAY?(!V)`; `H[chief] + A[cortana] -> !W/O[Installation,04]`
 
 ## Contribution to the overall stress test
 

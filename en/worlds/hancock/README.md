@@ -1,6 +1,6 @@
 # Hancock — closeness
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Hancock and Mary retain superpowers only away from each other, so care requires separation. Loss of memory and change of power do not reveal them `U` They don't cancel the relationship.
 
@@ -23,6 +23,7 @@ The film connects long-term interaction not with a permanent presence, but with 
 **UWI contour.**
 
 ```
+M[hancock]
 E[hancock] <> H[ray] -> ~E[hancock].U
 E[hancock] <> H[ray] -> ~H[ray].U
 E[hancock] <> E[mary] -> ~E[hancock][mortal]
@@ -36,9 +37,11 @@ E[hancock]@W/P[earth][near] -> ~E[hancock][weak]
 E[hancock]@W/P[earth][far] -> C(E[hancock])
 E[hancock]@W/P[earth][far] -> E[mary][healed]
 E[hancock] <> H[ray] -> ~E[hancock].U
-REVERSIBLE?(~E[hancock].U@t[1],E[hancock].U@t[0]) = FALSE
+REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
+E[hancock]/Basis[biological]
+E[mary]/Basis[biological]
 Civ[earth]/Basis[biological,technological]
 ```
 
@@ -63,7 +66,7 @@ Hancock and Mary were formerly called gods and angels, but in the actual outline
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

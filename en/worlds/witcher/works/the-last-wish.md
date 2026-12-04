@@ -6,7 +6,7 @@
 
 **Type:** Stories collection
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Geralt encounters a striga, Renfrey, a golden dragon and other creatures where o
 
 ## UWI contour
 
-`H[geralt] <> V/E -> ((!V) = FALSE OR !V)`; `(E.U) = UNKNOWN`; `H[geralt] <> H[yennefer] -> ~H.U`; `H <> H[witcher][prejudices] -> ~H.U + MATCH?(H) = FALSE`
+`M[witcher]`; `H[geralt] <> V/E -> ((!V) = FALSE OR !V)`; `(E.U) = UNKNOWN`; `H[geralt] <> H[yennefer] -> ~H.U`; `H <> H[witcher][prejudices] -> ~H.U + MATCH?(H) = FALSE`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # Atomic Heart — Managed Network and Interpretation Conflict
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Collective 2.0 promises the liberation of humans by combining with machines, but hidden combat functions and competing media turn the aid infrastructure into a contour of mass control and destruction.
 
@@ -23,6 +23,7 @@ The P-3 final election distinguishes between refusing to intervene further and c
 **UWI contour.**
 
 ```
+M[atomic_heart]
 H[sechenov] -> +D/O[collective] + W/O[robots]
 D/O[combat_mode] <> W/O -> !H
 H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
@@ -55,7 +56,13 @@ Civ[soviet]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[soviet]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[soviet]`.** The people of Facility 3826 live and die as biological beings. Robots, polymer interfaces, the KHRAZ glove, and the Collective network are mass-produced and connect institutions, making the technological basis certain. Limb visions and KHRAZ's goals are not a reproducible spiritual teaching or practice and do not add `spiritual`.
+
+**Ontology terms.**
+
+- `Civ[soviet]/Basis[biological,technological]`
 
 ## Answers to key questions
 

@@ -1,6 +1,6 @@
 # Edge of Tomorrow — Repeating the day at an irreversible rate
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The war of people with facial expressions receives a mechanism of returning to its former tact: William Cage retains the experience of repetition and learns through death, but restoring the environment does not turn what happened to the host into a reversible simulation.
 
@@ -23,17 +23,18 @@ Repeats allow you to find Omega and prepare a joint operation. Cage loses the ab
 **UWI contour.**
 
 ```
+M[edge_of_tomorrow]
 E[mimic] <> H[humanity] -> !V + ~W/P[earth]
 C(E[omega]) -> W@t[1] -> W@t[0]
 H[cage] <> E[alpha] -> C(H[cage])
 H[cage] <> H[rita]@t[0][i] -> ~H[cage].U
 !H[cage]@t[1][i] -> W@t[0][i+1]
-REVERSIBLE?(~H[cage].U@t[1],H[cage].U@t[0]) = FALSE
+REVERSIBLE?(W/H[cage].U@t[1],W/H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
 Civ[human] <> Civ[mimic][N → 1]
 REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN
 Civ[human]/Basis[biological,technological]
-Civ[mimic]/Basis[biological]
+Civ[mimic]/Basis[biological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -58,7 +59,15 @@ Civ[mimic]/Basis[biological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[mimic]` has biological participants and therefore necessarily includes `Basis[biological]`.
+**Natural language.**
+
+- **`Civ[human]`.** Humans retain their biological nature, while unified defense relies on exoskeletons, aviation, communications, and military infrastructure. This establishes `biological` and `technological`; repetitions of the day add no separate basis.
+- **`Civ[mimic]`.** Alphas, Omega, and subordinate forms form a biological network, while their invasion of Earth from space establishes `cosmic`. Their ability to alter time is connected with organisms and blood, not demonstrated technology or spiritual practice, so `technological` and `spiritual` are not assigned.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[biological,technological]`
+- `Civ[mimic]/Basis[biological,cosmic]`
 
 ## Answers to key questions
 

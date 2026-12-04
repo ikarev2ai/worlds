@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The chip of the first T-800 is preserved after its destruction and becomes the m
 
 ## UWI contour
 
-`W/O[future_t800_chip] -> MAY?(+D/A[skynet])`; `H[sarah] + H[john] -> !W/O[chip,research] -> MAY?(+D/A[skynet]) = UNKNOWN`
+`M[terminator]`; `W/O[future_t800_chip] -> MAY?(+D/A[skynet])`; `H[sarah] + H[john] -> !W/O[chip,research] -> MAY?(+D/A[skynet]) = UNKNOWN`
 
 ## Contribution to the overall stress test
 

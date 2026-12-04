@@ -1,6 +1,6 @@
 # Men in Black (trilogy) — Hidden Coexistence and a Changed History
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Agents J and K protect Earth and aliens through treaties, cover-ups, and personal sacrifices. Neuraliser changes memory, and a trip to 1969 creates a new sequence without recoiling. `U`.
 
@@ -8,9 +8,9 @@ Agents J and K protect Earth and aliens through treaties, cover-ups, and persona
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Men in Black | Barry Sonnenfeld | [`men-in-black.md`](works/men-in-black.md) | UWI v1.22 | Galaxy in the artifact, Beetle and recruitment J |
-| Men in Black II | Barry Sonnenfeld | [`men-in-black-ii.md`](works/men-in-black-ii.md) | UWI v1.22 | Memory recovery K and Zarta Light |
-| Men in Black 3 | Barry Sonnenfeld | [`men-in-black-3.md`](works/men-in-black-3.md) | UWI v1.22 | Boris, ArkNet, Griffin and the Death of Father J |
+| Men in Black | Barry Sonnenfeld | [`men-in-black.md`](works/men-in-black.md) | UWI v1.25 | Galaxy in the artifact, Beetle and recruitment J |
+| Men in Black II | Barry Sonnenfeld | [`men-in-black-ii.md`](works/men-in-black-ii.md) | UWI v1.25 | Memory recovery K and Zarta Light |
+| Men in Black 3 | Barry Sonnenfeld | [`men-in-black-3.md`](works/men-in-black-3.md) | UWI v1.25 | Boris, ArkNet, Griffin and the Death of Father J |
 
 ## Main part
 
@@ -29,6 +29,7 @@ J and K install ArkNet on the Apollo 11 rocket and stop both Boris states. J's f
 **UWI contour.**
 
 ```
+M[men_in_black]
 H[j] <> H[k] -> ~H[j].U
 H[j] <> H[k] -> ~H[k].U
 E[bug] -> !H[edgar]
@@ -52,8 +53,8 @@ H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
 Civ[earth] <> Civ[galactic]
 W/O[neuralyzer] -> ~Civ[earth][knowledge]
-Civ[earth]/Basis[biological,technological]
-Civ[galactic]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic,planet]
+Civ[galactic]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -79,7 +80,7 @@ Civ[galactic]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

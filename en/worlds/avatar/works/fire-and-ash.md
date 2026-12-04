@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Mangkwan Warang makes an alliance with Quaritch. Kiri alters Spider's body throu
 
 ## UWI contour
 
-`E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V`; `W/V[mycelium] -> ~H[spider] -> ~H[spider].U`; `H[spider] <> M/O[dead_traces] -> ~H.U`
+`M[avatar]`; `E[kiri] <> W/P[pandora]/V[eywa] -> ~W + ~V`; `W/V[mycelium] -> ~H[spider] -> ~H[spider].U`; `H[spider] <> M/O[dead_traces] -> ~H.U`
 
 ## Contribution to the overall stress test
 

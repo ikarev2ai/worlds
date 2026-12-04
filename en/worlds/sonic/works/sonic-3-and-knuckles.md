@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Death Wing falls on Angel Island. A robot tricks Knuckles against Sonic and 
 
 ## UWI contour
 
-`H[robotnik] <> E[knuckles][false_message] -> E[knuckles] <> E[sonic]`; `E[knuckles] <> H[robotnik][actions] -> ~E[knuckles].U`; `E[sonic] <> E[knuckles] -> (!M/O[master_emerald]) = FALSE`
+`M[sonic]`; `H[robotnik] <> E[knuckles][false_message] -> E[knuckles] <> E[sonic]`; `E[knuckles] <> H[robotnik][actions] -> ~E[knuckles].U`; `E[sonic] <> E[knuckles] -> (!M/O[master_emerald]) = FALSE`
 
 ## Contribution to the overall stress test
 

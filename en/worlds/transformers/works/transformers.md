@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ Sam Whitwicky buys a car that turns out to be Bumblebee. The Autobots search for
 ## UWI contour
 
 ```
+M[transformers]
 H[sam] <> E[bumblebee] -> ~H[sam].U
 H[sam] <> E[optimus] -> ~E[optimus].U
 W/O[glasses] -> ~H[sam].U

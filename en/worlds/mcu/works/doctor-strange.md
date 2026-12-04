@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Dr. Strange uses the Eye of Agamotto and the Time Stone for local event reversal
 
 ## UWI contour
 
-`H[strange] <> M/O[eye_of_agamotto] -> W@t[1] -> W@t[0]`; `H[strange] <> E[dormammu][repeating_cycle] -> ~H.U`; `E[dormammu] -> ~M`
+`M[mcu]`; `H[strange] <> M/O[eye_of_agamotto] -> W@t[1] -> W@t[0]`; `H[strange] <> E[dormammu][repeating_cycle] -> ~H.U`; `E[dormammu] -> ~M`
 
 ## Contribution to the overall stress test
 

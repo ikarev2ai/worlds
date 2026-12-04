@@ -1,6 +1,6 @@
 # 2001: A Space Odyssey — trace that changes media
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Monoliths guide the development of mankind through unknown traces, and the man-made HAL 9000 becomes an independent participant in the conflict. Bowman's final transformation does not give an external answer as to the identity of his understanding.
 
@@ -23,6 +23,7 @@ In Jupiter, Bowman meets another monolith, passes through the Stargate and obser
 **UWI contour.**
 
 ```
+M[space_odyssey]
 W/O[monolith] <> H[ancestor] -> ~H[ancestor].U + +W/O[tool]
 W/O[monolith_moon] -> +W/O[jupiter_signal]
 H -> +D/O + W/O[discovery_one] -> +A[hal][N → 1]
@@ -57,7 +58,7 @@ The creators of monoliths and the Star Child can be given the status `G` in huma
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[monolith_creators]`, the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[monolith_creators]` the assertion of `Basis[biological,technological,spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

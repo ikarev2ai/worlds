@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Anton investigates the murder of the Russian Other in Samarkand and participates
 
 ## UWI contour
 
-`H[anton] <> H[rustam] + H[gesar] -> +W/O[traces] + ~H.U`; `H[merlin] -> +W/O[artifact]`; `!H[merlin]`; `H <> O -> ~H.U`; `H[last_watch] <> H[other] -> MAY?(!H[humanity]) = FALSE`; `H[anton] <> M[twilight] -> C(H[anton])`
+`M[watches]`; `H[anton] <> H[rustam] + H[gesar] -> +W/O[traces] + ~H.U`; `H[merlin] -> +W/O[artifact]`; `!H[merlin]`; `H <> O -> ~H.U`; `H[last_watch] <> H[other] -> MAY?(!H[humanity]) = FALSE`; `H[anton] <> M[twilight] -> C(H[anton])`
 
 ## Contribution to the overall stress test
 

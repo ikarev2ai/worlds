@@ -1,6 +1,6 @@
 # The Windup Girl — Synthetic Life and the Monopoly of Reproduction
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Calorie corporations control survival through proprietary seeds and created forms of life. Emiko, a man-made carrier `U`, is considered a thing, and the fight for a genetic bank ends with the destruction of city defenses.
 
@@ -23,6 +23,7 @@ Anderson Lake looks for a seed bank for AgriGen, Hawk Sen tries to survive and r
 **UWI contour.**
 
 ```
+M[the_windup_girl]
 H[corporation] -> +V[seeds,organisms] + W/O[patents,market] -> ~V
 H -> +H[emiko]
 H[emiko].U
@@ -46,7 +47,7 @@ Civ[calorie_company]/Basis[biological,technological]
 
 ## Gods
 
-Religious claims about the soul of new people are descriptions of `H.U` and possible `G`, not an external measure of Emiko's understanding. The creators of synthetic Life do not become `G` because of the operation `+V`.
+Religious claims about the souls of new people are descriptions of faith in `H.U` and possible `G`, not an external measure of Emiko's understanding. `An` is not introduced: a claim about a soul proves neither its special entity nor its absence. Creators of synthetic Life do not become `G` merely through the operation `+V`.
 
 ## Superbeings
 
@@ -59,7 +60,7 @@ Religious claims about the soul of new people are descriptions of `H.U` and poss
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[thailand]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[bangkok]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[calorie_company]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[thailand]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[bangkok]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[calorie_company]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

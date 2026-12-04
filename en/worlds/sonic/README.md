@@ -1,6 +1,6 @@
 # Sonic (early games and Adventure) — Power of Emeralds and Machine Awakening
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Sonic and his allies protect the worlds from Eggman’s robotics and the power of Chaos, while E-102 Gamma alters its purpose through contact and sacrifices form to liberate Life.
 
@@ -8,10 +8,10 @@ Sonic and his allies protect the worlds from Eggman’s robotics and the power o
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.22 | Eggman. Robotics and Chaos Emeralds |
-| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.22 | Tails and Death Wing |
-| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.22 | Nackles. Master of Emerald and Trust |
-| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.22 | Chaos and Gamma self-sacrifice |
+| Sonic the Hedgehog | Sonic Team / Sega | [`sonic-the-hedgehog.md`](works/sonic-the-hedgehog.md) | UWI v1.25 | Eggman. Robotics and Chaos Emeralds |
+| Sonic the Hedgehog 2 | Sonic Team / Sega | [`sonic-the-hedgehog-2.md`](works/sonic-the-hedgehog-2.md) | UWI v1.25 | Tails and Death Wing |
+| Sonic 3 & Knuckles | Sonic Team / Sega | [`sonic-3-and-knuckles.md`](works/sonic-3-and-knuckles.md) | UWI v1.25 | Nackles. Master of Emerald and Trust |
+| Sonic Adventure | Sonic Team / Sega | [`sonic-adventure.md`](works/sonic-adventure.md) | UWI v1.25 | Chaos and Gamma self-sacrifice |
 
 ## Main part
 
@@ -26,6 +26,7 @@ In Sonic Adventure, Eggman amplifies Chaos with emeralds but loses control of it
 **UWI contour.**
 
 ```
+M[sonic]
 H[eggman] -> +D/O + W/O[robots] -> ~V + ~M
 E[sonic] + E[tails] + E[knuckles] <> M/O[emeralds] -> C(E) -> (!V) = FALSE
 E[chaos] + M/O[emeralds] -> C(E[chaos]) + !V
@@ -58,7 +59,7 @@ Chaos is called the god of destruction and can receive the status `G` in the des
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[echidna]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[echidna]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

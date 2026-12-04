@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Ciri after the wound is restored by the hermit Vysogoty and tells about the pers
 
 ## UWI contour
 
-`H[bonhart] -> ~H[ciri] + !H[rats]`; `H[vysogota] <> H[ciri] -> (!H[ciri]) = FALSE + ~H.U`; `H[ciri] <> W/O[tower] -> C(H[ciri]) -> W <> M`; `[H[geralt],companions]@P[1] -> [H[geralt],companions]@P[2][ciri_search]`
+`M[witcher]`; `H[bonhart] -> ~H[ciri] + !H[rats]`; `H[vysogota] <> H[ciri] -> (!H[ciri]) = FALSE + ~H.U`; `H[ciri] <> W/O[tower] -> C(H[ciri]) -> W <> M`; `[H[geralt],companions]@P[1] -> [H[geralt],companions]@P[2][ciri_search]`
 
 ## Contribution to the overall stress test
 

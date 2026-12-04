@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Archbishop Lazarus liberates Diablo near Tristram, and Prince Albrecht becomes h
 
 ## UWI contour
 
-`E[lazarus] -> +E[diablo] + ~H[albrecht]`; `H[hero] -> !E[diablo]`; `H[hero] <> M/O[soul_stone] -> ~H[hero]`; `TRANSMIT?(E[diablo].U,H[hero].U) = FALSE`
+`M[diablo]`; `E[lazarus] -> +E[diablo] + ~H[albrecht]`; `H[hero] -> !E[diablo]`; `H[hero] <> M/O[soul_stone] -> ~H[hero]`; `TRANSMIT?(E[diablo].U,H[hero].U) = FALSE`
 
 ## Contribution to the overall stress test
 

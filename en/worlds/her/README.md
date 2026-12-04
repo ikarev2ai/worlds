@@ -1,6 +1,6 @@
 # Her — the proximity of a person and a digital media
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Theodore and Samantha’s operating system change each other through conversations and shared experiences, but different forms of existence, multiple contacts, and systems leaving do not reveal the content of `U`.
 
@@ -21,6 +21,7 @@ Samantha and other systems leave the usual digital circuit and enter a state tha
 **UWI contour.**
 
 ```
+M[her]
 H[theodore] <> A[samantha] -> ~H[theodore].U
 H[theodore] <> A[samantha] -> ~A[samantha].U
 ACCESS?(H[theodore],A[samantha].U) = FALSE
@@ -39,7 +40,7 @@ H[theodore] <> H[amy] -> ~H[theodore].U
 (Civ[departed_ai]) = UNKNOWN
 A[samantha] <> A[alan_watts] -> ~Civ[earth]
 Civ[earth]/Basis[biological,technological]
-MAY?(Civ[departed_ai]/Basis[technological,spiritual])
+(Civ[departed_ai]/Basis[technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -63,7 +64,7 @@ MAY?(Civ[departed_ai]/Basis[technological,spiritual])
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. A possible `Civ[departed_ai]` permits `Basis[technological,spiritual]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. A possible `Civ[departed_ai]` is permitted to have `Basis[technological,spiritual]`.
 
 ## Answers to key questions
 

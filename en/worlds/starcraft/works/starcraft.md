@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Terrans, Protoss and Zergs come into conflict in the Koprulu sector. Supermind d
 
 ## UWI contour
 
-`E[overmind] -> E[zerg][N → 1]`; `H[kerrigan] -> E[kerrigan][infestation,~V]`; `H[terran] <> E[protoss] + E[zerg]`
+`M[starcraft]`; `E[overmind] -> E[zerg][N → 1]`; `H[kerrigan] -> E[kerrigan][infestation,~V]`; `H[terran] <> E[protoss] + E[zerg]`
 
 ## Contribution to the overall stress test
 

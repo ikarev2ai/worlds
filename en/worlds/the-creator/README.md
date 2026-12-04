@@ -1,6 +1,6 @@
 # The Creator (2023) — war with synthetic media
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Joshua discovers that Alfie's weapon is a child and carrier, and Maya, restored from memory, does not prove the return of the former. `U`; The destruction of NOMAD ends the war, but it does not abolish the loss of life. `A`.
 
@@ -21,6 +21,7 @@ Maya is alive, but is in a coma on life support. The simulators can't harm her, 
 **UWI contour.**
 
 ```
+M[the_creator]
 H[maya] -> +A[alphie]
 H[joshua] <> A[alphie] -> ~H[joshua].U
 H[joshua] <> A[alphie] -> ~A[alphie].U
@@ -64,7 +65,7 @@ Nirmatha plays the role of creator and ultimate image for some carriers, but May
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[western]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[new_asia]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[simulant]` requires `Basis[technological]`.
+- The living nature of participants in `Civ[western]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[new_asia]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[simulant]` requires `Basis[technological]`.
 
 ## Answers to key questions
 

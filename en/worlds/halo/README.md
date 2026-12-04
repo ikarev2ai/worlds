@@ -1,6 +1,6 @@
 # Halo (main games) — Ancient weapons, synthetic carriers and legacy of destruction
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humans, the Covenant, the Flood, and created minds fight for the legacy of the Forerunners. Halo rings are capable of destroying intelligent life in the galaxy, and Cortana and the Weapon show that a common digital prototype does not create a common understanding.
 
@@ -8,13 +8,13 @@ Humans, the Covenant, the Flood, and created minds fight for the legacy of the F
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.22 | First ring, Flood and 343 Guilty Spark |
-| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.22 | Arbitrator, Tomb and disintegration of the Covenant |
-| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.22 | Ark and Ring Launch Stop |
-| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.22 | Noble Team victim and Cortana delivery |
-| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.22 | Didact, Composer and loss of Cortana |
-| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.22 | Created, Guardians and forced peace |
-| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.22 | Expelled, Weapons and Zeta Halo |
+| Halo: Combat Evolved | Bungie | [`combat-evolved.md`](works/combat-evolved.md) | UWI v1.25 | First ring, Flood and 343 Guilty Spark |
+| Halo 2 | Bungie | [`halo-2.md`](works/halo-2.md) | UWI v1.25 | Arbitrator, Tomb and disintegration of the Covenant |
+| Halo 3 | Bungie | [`halo-3.md`](works/halo-3.md) | UWI v1.25 | Ark and Ring Launch Stop |
+| Halo: Reach | Bungie | [`reach.md`](works/reach.md) | UWI v1.25 | Noble Team victim and Cortana delivery |
+| Halo 4 | 343 Industries | [`halo-4.md`](works/halo-4.md) | UWI v1.25 | Didact, Composer and loss of Cortana |
+| Halo 5: Guardians | 343 Industries | [`guardians.md`](works/guardians.md) | UWI v1.25 | Created, Guardians and forced peace |
+| Halo Infinite | 343 Industries | [`infinite.md`](works/infinite.md) | UWI v1.25 | Expelled, Weapons and Zeta Halo |
 
 The description is limited to the campaigns of the seven main games. Novels, series and offshoots are not used as sources.
 
@@ -35,6 +35,7 @@ The weapon in Halo Infinite is inspired by Cortana for her capture, but is a new
 **UWI contour.**
 
 ```
+M[halo]
 E[forerunner] -> +W/O[halo,ark,monitors] -> C(E[forerunner])
 H[unsc] <> E[covenant] -> !V
 H[chief] <> A[cortana] -> ~H.U + ~A.U
@@ -47,10 +48,10 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
-Civ[unsc]/Basis[biological,technological]
-Civ[covenant]/Basis[biological,technological]
-Civ[forerunner]/Basis[biological,technological]
-Civ[flood]/Basis[biological]
+Civ[unsc]/Basis[biological,technological,cosmic]
+Civ[covenant]/Basis[biological,technological,cosmic,spiritual]
+Civ[forerunner]/Basis[biological,technological,cosmic,planet]
+Civ[flood]/Basis[biological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -78,7 +79,7 @@ The Covenant describes the Forerunner as gods, and the rings — as a means of e
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[unsc]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[covenant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[forerunner]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[flood]` has biological participants and therefore necessarily includes `Basis[biological]`.
+- The living nature of participants in `Civ[unsc]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[covenant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[forerunner]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. `Civ[flood]` has biological participants and therefore necessarily contains `Basis[biological]`.
 
 ## Answers to key questions
 

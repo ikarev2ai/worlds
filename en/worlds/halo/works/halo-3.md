@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ People and sanghali together pass through the portal to the Ark. The Prophet of 
 
 ## UWI contour
 
-`H[chief] + E[arbiter] <> E[truth] -> !E[truth]`; `(!V) = FALSE`; `E[gravemind] <> H/E[temporary_alliance] -> ~H.U + ~E.U`; `H[chief] + A[cortana] -> !W/O[ring] -> ~E[gravemind]`
+`M[halo]`; `H[chief] + E[arbiter] <> E[truth] -> !E[truth]`; `(!V) = FALSE`; `E[gravemind] <> H/E[temporary_alliance] -> ~H.U + ~E.U`; `H[chief] + A[cortana] -> !W/O[ring] -> ~E[gravemind]`
 
 ## Contribution to the overall stress test
 

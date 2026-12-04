@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Neo meets the Architect of a — digital agent involved in managing the Matrix. 
 
 ## UWI contour
 
-`A[architect] ∈ D -> ~S(W)`; `A[architect] <> H[neo] -> +D/O[contour_description] -> ~H[neo].U`
+`M[the_matrix]`; `A[architect] ∈ D -> ~S(W)`; `A[architect] <> H[neo] -> +D/O[contour_description] -> ~H[neo].U`
 
 ## Contribution to the overall stress test
 

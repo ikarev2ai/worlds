@@ -1,6 +1,6 @@
 # The Expanse (TV series) — Alien Footprint and Survival Politics
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The protomolecule connects humans to a vanished civilization through destructive transformations and a network of gates, and Earth, Mars and the Belt must choose between using the trail as a weapon and preserving the possibility of contact.
 
@@ -23,6 +23,7 @@ After the events on Venus, a ring — enters a gateway network connecting many w
 **UWI contour.**
 
 ```
+M[the_expanse]
 H[earth] <> H[mars] + H[belt][L,diplomacy,war] -> ~H.U + !V
 W/O[protomolecule] -> ~V + !V[Eros] -> +W/O[ring]
 W/O[protomolecule] + D/O[miller_traces] -> +A[investigator]
@@ -60,7 +61,7 @@ The creators of the gates and the forces that destroyed them can have the status
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[belt]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[ring_builders]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[belt]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[ring_builders]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

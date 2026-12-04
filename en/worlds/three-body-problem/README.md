@@ -1,6 +1,6 @@
 # The Three-Body Problem (trilogy) — closed by H.U.
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Civilization with open thought transmission faces closed understanding of people — And space becomes a dark forest.
 
@@ -8,9 +8,9 @@ Civilization with open thought transmission faces closed understanding of people
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Three-Body Problem | Liu Cixin | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.22 | First contact and open thoughts of Trisolarians |
-| The Dark Forest | Liu Cixin | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.22 | Preventive Destruction and Deterrence |
-| Death's End | Liu Cixin | [`deaths-end.md`](works/deaths-end.md) | UWI v1.22 | Two-dimensional impact, Mini universes and the cost of survival |
+| The Three-Body Problem | Liu Cixin | [`three-body-problem.md`](works/three-body-problem.md) | UWI v1.25 | First contact and open thoughts of Trisolarians |
+| The Dark Forest | Liu Cixin | [`the-dark-forest.md`](works/the-dark-forest.md) | UWI v1.25 | Preventive Destruction and Deterrence |
+| Death's End | Liu Cixin | [`deaths-end.md`](works/deaths-end.md) | UWI v1.25 | Two-dimensional impact, Mini universes and the cost of survival |
 
 ## Main part
 
@@ -25,6 +25,7 @@ In The Dark Forest, deterrence arises through the mutual vulnerability of worlds
 **UWI contour.**
 
 ```
+M[three_body_problem]
 E[tri] ∈ W/P[trisolaris]
 E[tri] <> E[tri][open,traces]
 H <> E[tri][dT]
@@ -59,7 +60,7 @@ Civ[trisolaris]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[trisolaris]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[trisolaris]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

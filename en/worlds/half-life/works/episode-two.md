@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ After a train crash, Gordon and Alix deliver stolen Alliance data to White Grove
 
 ## UWI contour
 
-`H[alyx] + H[gordon] -> +D/O -> H[white_forest]`; `E[vortigaunt] <> H[alyx] -> (!H[alyx]) = FALSE`; `C(E[gman]) <> H[gordon] -> +O[message]`; `ACCESS?(E[gman],H[gordon].U) = FALSE`; `H[white_forest] -> +W/O[rocket] -> !<>(M,W)`; `E[advisor] -> !H[eli]`
+`M[half_life]`; `H[alyx] + H[gordon] -> +D/O -> H[white_forest]`; `E[vortigaunt] <> H[alyx] -> (!H[alyx]) = FALSE`; `C(E[gman]) <> H[gordon] -> +O[message]`; `ACCESS?(E[gman],H[gordon].U) = FALSE`; `H[white_forest] -> +W/O[rocket] -> !<>(M,W)`; `E[advisor] -> !H[eli]`
 
 ## Contribution to the overall stress test
 

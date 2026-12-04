@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -19,6 +19,7 @@ The consul talks about the destruction of the ecology and culture of Maui Covena
 ## UWI contour
 
 ```
+M[hyperion]
 H[1..7] <> L[stories] -> ~H[1..7].U
 W/O[cruciform] -> !H[dure] -> +H[dure][restored]
 (H[dure] = H[dure][restored]) = UNKNOWN

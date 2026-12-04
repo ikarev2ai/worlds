@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Tesseract opens a portal between Earth and the cosmic contour of the invasio
 
 ## UWI contour
 
-`H <> E[asgardian]`; `M/O[tesseract] -> M[earth] <> M[x]`; `H/E <> M/O -> ~M + !V`
+`M[mcu]`; `H <> E[asgardian]`; `M/O[tesseract] -> M[earth] <> M[x]`; `H/E <> M/O -> ~M + !V`
 
 ## Contribution to the overall stress test
 

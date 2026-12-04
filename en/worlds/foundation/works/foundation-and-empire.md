@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The mule has the ability to massively change people’s emotions and decisions. 
 
 ## UWI contour
 
-`C(H[mule]) -> ~H.U[mass_influence] -> ~W`; `S(W)[seldon_plan] -> +D/O[forecast]`; `MATCH?(H[seldon]) = FALSE`
+`M[foundation]`; `C(H[mule]) -> ~H.U[mass_influence] -> ~W`; `S(W)[seldon_plan] -> +D/O[forecast]`; `MATCH?(H[seldon]) = FALSE`
 
 ## Contribution to the overall stress test
 

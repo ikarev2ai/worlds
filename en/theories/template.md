@@ -7,7 +7,7 @@
 > - formulas use only Latin letters, digits, and UWI special characters; `[]` specifies qualifiers, `{}` specifies sets;
 > - if a section is inapplicable, retain the '— none' marker with an explanation;
 > - a new theory is added to the `theories/README.md` index;
-> - the English translation is created at the same logical path in `en/theories/`, and the Russian source hash is updated in `en/source-hashes.json` after the translation is reviewed.
+> - the English translation in `en/theories/` and the Russian source hash in `en/source-hashes.json` are updated after review only upon an explicit synchronization request.
 
 ---
 
@@ -17,7 +17,7 @@
 
 **Type:** <Philosophical, natural-scientific, social, formal, or interdisciplinary theory>
 
-**Description version:** UWI v1.24
+**Description version:** UWI v1.25
 
 ## Original theory
 

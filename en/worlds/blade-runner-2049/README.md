@@ -1,6 +1,6 @@
 # Blade Runner 2049 — artificial memory and carrier identity
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Replicant K and digital Joy form their own relationships and actions through implanted memories, products, and footprints, but neither body origin nor copy of the program measure `U`.
 
@@ -23,6 +23,7 @@ K frees Deckard from Wallace, defeats Louv and leads his father to Ana. His sacr
 **UWI contour.**
 
 ```
+M[blade_runner_2049]
 H[rachel] + H[deckard] -> +H[ana]
 H[k] -> !H[replicant]
 W/O[memory][horse] -> H[k] -> ~H[k].U
@@ -67,7 +68,15 @@ Civ[replicant]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[replicant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Humans and biologically created replicants participate in producing and reproducing society, establishing `biological`. The Wallace Corporation, implanted memories, police systems, and digital Joi support `technological`. K's synthetic origin does not make him `A`.
+- **`Civ[replicant]`.** The underground network consists of biological replicants and uses preserved traces, covert communications, and technical means, combining the same two bases. Shared memories and the search for origins are not a spiritual teaching.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[biological,technological]`
+- `Civ[replicant]/Basis[biological,technological]`
 
 ## Answers to key questions
 

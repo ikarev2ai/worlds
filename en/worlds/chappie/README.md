@@ -1,6 +1,6 @@
 # Chappie — Education and Transfer
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Chappie develops from a police car through the care, violence and promises of others. The transfer of data to new bodies saves the form of the story, but does not prove the transfer of `U` or the identity of the carriers.
 
@@ -21,6 +21,7 @@ Yolandi dies, but Chappie retains her digital image and prepares a robotic shape
 **UWI contour.**
 
 ```
+M[chappie]
 H[deon] -> +A[chappie]
 H[yolandi] <> A[chappie] -> ~A[chappie].U
 H[ninja] <> A[chappie] -> ~A[chappie].U
@@ -40,7 +41,7 @@ TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
 (Civ[machine]) = UNKNOWN
 Civ[earth] <> A[chappie]
 Civ[earth]/Basis[biological,technological]
-(Civ[machine]/Basis[technological,spiritual]) = UNKNOWN
+(Civ[machine]/Basis[technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -64,7 +65,15 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[machine]`, the assertion of `Basis[technological,spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[earth]`.** Humans remain biological participants in the urban and corporate network. Mass production of Scouts, Moose, neural helmets, and Deon's computing systems establishes `technological`. Data transfer and care for Chappie are not a spiritual teaching or practice.
+- **Possible `Civ[machine]`.** Chappie, digital Deon, and the prepared form of Yolandi would be technological bearers but do not yet form a self-reproducing network with shared traces. The technological basis of a possible machine civilization therefore remains `UNKNOWN`; the events provide no grounds for `spiritual`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[biological,technological]`
+- `(Civ[machine]/Basis[technological]) = UNKNOWN`
 
 ## Answers to key questions
 

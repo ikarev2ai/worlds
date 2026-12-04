@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The fall of a star in Tristram begins the search for Tyrael and a new phase of t
 
 ## UWI contour
 
-`E[adria] + M/O[black_stone] -> ~H[leah] + C(E[diablo])`; `H[nephalem] -> !V[diablo_form]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `C(E[malthael]) -> MAY?(!H)`; `H[nephalem] -> !E[malthael]`
+`M[diablo]`; `E[adria] + M/O[black_stone] -> ~H[leah] + C(E[diablo])`; `H[nephalem] -> !V[diablo_form]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`; `C(E[malthael]) -> MAY?(!H)`; `H[nephalem] -> !E[malthael]`
 
 ## Contribution to the overall stress test
 

@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Twenty years after the death of Kitawa, society is struggling to rebuild amid th
 
 ## UWI contour
 
-`W@t[kitava] -> @t[20][dT]`; `H[exile][2]@t[20]`; `H[exile][2] <> V/E + M/O[traces] -> ~H.U + C(H[exile][2])`; `!E[gods]`; `REVERSIBLE?(M@t[1],M@t[0]) = FALSE`
+`M[path_of_exile]`; `W@t[kitava] -> @t[20][dT]`; `H[exile][2]@t[20]`; `H[exile][2] <> V/E + M/O[traces] -> ~H.U + C(H[exile][2])`; `!E[gods]`; `REVERSIBLE?(M@t[1],M@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

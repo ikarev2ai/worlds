@@ -1,6 +1,6 @@
 # Planet of the Apes (1968 film) — Earth after the change of civilizations
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Taylor takes advanced apes for an alien civilization, but discovers traces of a lost human world on his own Earth. The change of forms of life and domination does not make others `U` observable.
 
@@ -21,6 +21,7 @@ In the Forbidden Zone, traces of human artifacts and intelligent life predating 
 **UWI contour.**
 
 ```
+M[planet_of_the_apes]
 H[taylor]@t[0] -> H[taylor]@t[future]
 W/P[earth]@t[0] -> W/P[earth]@t[future]
 W/P[earth]/E[ape]@t[future]
@@ -33,11 +34,11 @@ W/O[artifacts]@t[past] -> W/O[artifacts]@t[future]
 H[taylor] <> W/O[artifacts] -> ~H[taylor].U
 H[taylor] <> W/O[statue_of_liberty] -> ~H[taylor].U
 REVERSIBLE?(W@t[future],W@t[past]) = FALSE
-REVERSIBLE?(~H[taylor].U@t[1],H[taylor].U@t[0]) = FALSE
+REVERSIBLE?(W/H[taylor].U@t[1],W/H[taylor].U@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
 O[forbidden_zone] -> ~Civ[ape]
-Civ[human]/Basis[biological,technological]
-Civ[ape]/Basis[biological,technological]
+Civ[human]/Basis[biological,technological,cosmic]
+Civ[ape]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -61,7 +62,7 @@ The religious teaching of orangutans contains `G` as a limit to the description 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[ape]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[ape]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

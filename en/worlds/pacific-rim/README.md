@@ -1,6 +1,6 @@
 # Pacific Rim — drift and protection of the common world
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Ranger pilots link neural tracks for joint control of the machine, and Newton contacts the brain of the kaiju; drift changes understanding through interaction, but does not make `U` copyable or common.
 
@@ -23,13 +23,14 @@ Pentecost sacrifices himself in battle, Raleigh and Mako guide the Gypsy Tramp t
 **UWI contour.**
 
 ```
+M[pacific_rim]
 M/Uni[anteverse]/E[precursor] -> +W/O[breach]
 W/O[breach] -> M/E[kaiju]@W/P[earth]
 M/E[kaiju] -> !H[1..n] + !V + ~W/P[earth]
 H[raleigh] + H[yancy] <> W/O[gipsy_danger]
 (H[raleigh] <> H[yancy])[drift] -> ~H[raleigh].U
 M/E[kaiju] -> !H[yancy]
-REVERSIBLE?(~H[raleigh].U@t[1],H[raleigh].U@t[0]) = FALSE
+REVERSIBLE?(W/H[raleigh].U@t[1],W/H[raleigh].U@t[0]) = FALSE
 H[raleigh] + H[mako] <> W/O[gipsy_danger]
 (H[raleigh] <> H[mako])[drift] -> ~H[raleigh].U
 (H[raleigh] <> H[mako])[drift] -> ~H[mako].U
@@ -41,7 +42,7 @@ H[raleigh] + H[mako] -> !W/O[breach]
 Civ[earth] <> Civ[precursor]
 !W/O[portal] -> ~Civ[earth]
 Civ[earth]/Basis[biological,technological]
-Civ[precursor]/Basis[biological,technological]
+Civ[precursor]/Basis[biological,technological,planet]
 ```
 
 ## Ontology applicability check
@@ -66,7 +67,7 @@ Civ[precursor]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[precursor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[precursor]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

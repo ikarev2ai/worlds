@@ -1,6 +1,6 @@
 # Predestination — closed biography of one carrier
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The Temporary Bureau closes the birth, recruitment and crimes of one person: Jane, John, the agent and the Bomber are states of the same carrier, coexisting in different parts of his personal sequence.
 
@@ -25,6 +25,7 @@ The film sets the identity of Jane, John, agent, bartender, and bomber in a plot
 **UWI contour.**
 
 ```
+M[predestination]
 H[doe][baby] = H[doe][jane]
 H[doe][jane] = H[doe][john]
 H[doe][john] = H[doe][agent]
@@ -48,7 +49,7 @@ H[doe][barkeep][helper]@t[1975]
 ACCESS?(H[doe][agent],H[doe][jane].U) = FALSE
 TRANSMIT?(H[doe][jane].U,H[doe][john].U) = FALSE
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
-REVERSIBLE?(~H[doe].U@t[1],H[doe].U@t[0]) = FALSE
+REVERSIBLE?(W/H[doe].U@t[1],W/H[doe].U@t[0]) = FALSE
 W/O[time_agency] -> ~Civ[earth]
 Civ[earth]@t[0] -> Civ[earth]@t[1]
 Civ[earth]/Basis[biological,technological]
@@ -76,7 +77,7 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ The ship "Ark" with Sentinel Prime and the pillars of the space bridge discovere
 ## UWI contour
 
 ```
+M[transformers]
 H[1..n] <> W/O[ark] -> +E[sentinel][restored]
 E[sentinel] -> !E[ironhide]
 E[sentinel] + E[megatron] <> W/O[space_bridge]

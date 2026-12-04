@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ Jake Sully receives the Na'vi body as an avatar, learns from Neytiri and changes
 ## UWI contour
 
 ```
+M[avatar]
 H[jake] ∈ W; X ∈ {H,A,E}; X ≠ H[jake]
 H[jake] <> D/O[avatar] <> W/O[body_navi] -> ~H[jake].U
 H[rda] -> !W/P[pandora]/V

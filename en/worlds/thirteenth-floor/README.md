@@ -1,6 +1,6 @@
 # The Thirteenth Floor — nested simulations
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Simulation inside the simulation: the inhabitant of the nested world reaches the limit of his reality.
 
@@ -17,6 +17,7 @@ Humans in the natural world are building a computational simulation of the 1990s
 **UWI contour.**
 
 ```
+M[thirteenth_floor]
 W/P[earth][H[real]] -> +S(W)[1][1990s,E[1]] -> +S(S(W)[1])[2][1937,E[2]]
 !S(W)[simulated] -> !Civ[simulated]
 (Civ[simulated][restored]) = UNKNOWN
@@ -44,7 +45,7 @@ Civ[simulated]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[simulated]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ A new group of heroes pursues the Dark Wanderer and tries to prevent the release
 
 ## UWI contour
 
-`H[heroes] <> E[prime_evil] -> !E[prime_evil] + !H/E`; `E[baal] <> M/O[world_stone] -> ~M[sanctuary]`; `C(H[tyrael]) -> !M/O[stone] -> ~M[sanctuary]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[diablo]`; `H[heroes] <> E[prime_evil] -> !E[prime_evil] + !H/E`; `E[baal] <> M/O[world_stone] -> ~M[sanctuary]`; `C(H[tyrael]) -> !M/O[stone] -> ~M[sanctuary]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

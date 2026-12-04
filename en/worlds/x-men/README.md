@@ -1,6 +1,6 @@
 # X-Men (original trilogy) — contact at the threat of mutual destruction
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humans and mutants remain carriers. `H.U`But fear of the abilities of another group breeds registration, weapons of mass change, and destruction projects. Telepathy does not replace trust.
 
@@ -8,9 +8,9 @@ Humans and mutants remain carriers. `H.U`But fear of the abilities of another gr
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| X-Men | Marvel / 20th Century Fox | [`x-men.md`](works/x-men.md) | UWI v1.22 | Magneto, registration and mutation machine |
-| X2 | Marvel / 20th Century Fox | [`x2.md`](works/x2.md) | UWI v1.22 | Stryker and Cerebro as weapons |
-| X-Men: The Last Stand | Marvel / 20th Century Fox | [`the-last-stand.md`](works/the-last-stand.md) | UWI v1.22 | The cure, Phoenix and the selection price |
+| X-Men | Marvel / 20th Century Fox | [`x-men.md`](works/x-men.md) | UWI v1.25 | Magneto, registration and mutation machine |
+| X2 | Marvel / 20th Century Fox | [`x2.md`](works/x2.md) | UWI v1.25 | Stryker and Cerebro as weapons |
+| X-Men: The Last Stand | Marvel / 20th Century Fox | [`the-last-stand.md`](works/the-last-stand.md) | UWI v1.25 | The cure, Phoenix and the selection price |
 
 ## Main part
 
@@ -25,6 +25,7 @@ The decisions of Wolverine, Jean, Xavier and others have irreversible consequenc
 **UWI contour.**
 
 ```
+M[x_men]
 H[mutant] <> H[human][L,laws,joint_actions] -> ~H.U
 C(H[xavier]) -> D/O[cerebro] <> H[1..n]
 ACCESS?(H[xavier],H.U) = FALSE
@@ -59,7 +60,7 @@ Civ[mutant]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[mutant]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mutant]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

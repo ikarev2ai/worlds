@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Katniss is called up by a participant instead of Prim and, along with Pete, gets
 
 ## UWI contour
 
-`C(H[capitol]) -> +S(M)[arena] + D/O[broadcast] -> !H`; `H[katniss] <> H[peeta] + H[haymitch] -> (!H[katniss]) = FALSE`; `(!H[peeta]) = FALSE`; `H[katniss] + H[peeta] -> MAY?(!H) -> ~M/O[game_rules]`
+`M[the_hunger_games]`; `C(H[capitol]) -> +S(M)[arena] + D/O[broadcast] -> !H`; `H[katniss] <> H[peeta] + H[haymitch] -> (!H[katniss]) = FALSE`; `(!H[peeta]) = FALSE`; `H[katniss] + H[peeta] -> MAY?(!H) -> ~M/O[game_rules]`
 
 ## Contribution to the overall stress test
 

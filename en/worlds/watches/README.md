@@ -1,6 +1,6 @@
 # The Watch series — The Treaty of Light and Darkness without Common Understanding
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The Light and Dark Others limit mutual destruction to the Treaty, the Night and Day Watch and the Inquisition, but use people and each other in covert operations. Predictions, magic and Twilight do not provide an objective measure of someone else's understanding.
 
@@ -8,12 +8,12 @@ The Light and Dark Others limit mutual destruction to the Treaty, the Night and 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Night Watch | Sergey Lukyanenko | [`night-watch.md`](works/night-watch.md) | UWI v1.22 | Contract, Anton, Svetlana and Yegor |
-| Day Watch | Sergey Lukyanenko, Vladimir Vasiliev | [`day-watch.md`](works/day-watch.md) | UWI v1.22 | Alice, Mirror and Mel Destiny |
-| Twilight Watch | Sergey Lukyanenko | [`twilight-watch.md`](works/twilight-watch.md) | UWI v1.22 | Fuaran and the transformation of man into the Other |
-| Last Watch | Sergey Lukyanenko | [`last-watch.md`](works/last-watch.md) | UWI v1.22 | Merlin and the Protection of Humanity |
-| New Watch | Sergey Lukyanenko | [`new-watch.md`](works/new-watch.md) | UWI v1.22 | Prophet Kesh and Tiger |
-| Sixth Watch | Sergey Lukyanenko | [`sixth-watch.md`](works/sixth-watch.md) | UWI v1.22 | Double and Alliance against General Annihilation |
+| Night Watch | Sergey Lukyanenko | [`night-watch.md`](works/night-watch.md) | UWI v1.25 | Contract, Anton, Svetlana and Yegor |
+| Day Watch | Sergey Lukyanenko, Vladimir Vasiliev | [`day-watch.md`](works/day-watch.md) | UWI v1.25 | Alice, Mirror and Mel Destiny |
+| Twilight Watch | Sergey Lukyanenko | [`twilight-watch.md`](works/twilight-watch.md) | UWI v1.25 | Fuaran and the transformation of man into the Other |
+| Last Watch | Sergey Lukyanenko | [`last-watch.md`](works/last-watch.md) | UWI v1.25 | Merlin and the Protection of Humanity |
+| New Watch | Sergey Lukyanenko | [`new-watch.md`](works/new-watch.md) | UWI v1.25 | Prophet Kesh and Tiger |
+| Sixth Watch | Sergey Lukyanenko | [`sixth-watch.md`](works/sixth-watch.md) | UWI v1.25 | Double and Alliance against General Annihilation |
 
 The description is limited to six completed novels of the main cycle. The unfinished Eternal Watch, short stories, works by other authors, and cinematic adaptations are not used.
 
@@ -36,6 +36,7 @@ In later novels, the prophet Kesha gains knowledge of the future without moving 
 **UWI contour.**
 
 ```
+M[watches]
 H[other] <> M[twilight] -> C(H[other]) + ~W
 H[light] <> H[dark][treaty,watches,inquisition] -> (!H) = FALSE
 H[light] <> H[dark] -> +D/O[covert_operations]
@@ -78,7 +79,7 @@ Light and Darkness are the ultimate bases in the descriptions of the Others, but
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[other]` requires `Basis[biological]`, technological forms or infrastructure require `Basis[technological]`, and spiritual entities or reproducible practices require `Basis[spiritual]`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[other]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

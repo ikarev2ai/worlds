@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Players enter Azeroth through avatars: the character’s rebirth is reversible, 
 
 ## UWI contour
 
-`H <> S(M/P[azeroth])`; `S(M) -> !O[avatars] -> ~S(M)[patch]`; `+D/O[corrupted_blood,leroy] -> H <> O -> ~H.U`
+`M[world_of_warcraft]`; `H <> S(M/P[azeroth])`; `S(M) -> !O[avatars] -> ~S(M)[patch]`; `+D/O[corrupted_blood,leroy] -> H <> O -> ~H.U`
 
 ## Contribution to the overall stress test
 

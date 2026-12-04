@@ -1,6 +1,6 @@
 # Man of Steel (2013) — The legacy of Krypton and the choice of Earth
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Kal-El preserves the biological and digital traces of the deceased Krypton, but chooses to protect terrestrial carriers. Jor-El's interactive model does not prove the transfer of it `U`.
 
@@ -23,6 +23,7 @@ Digital Jor-El contains the knowledge and behavior of the father, but is not a p
 **UWI contour.**
 
 ```
+M[man_of_steel]
 ~W/P[krypton][core] -> !W/P[krypton] + !E[1..n]
 E[jor_el] + E[lara] -> +E[kal_el]
 E[jor_el] -> E[kal_el]@W/P[earth]
@@ -40,7 +41,7 @@ E[clark] -> !E[zod]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[krypton] -> !Civ[krypton]
 E[zod] -> MAY?(!Civ[earth])
-Civ[krypton]/Basis[biological,technological]
+Civ[krypton]/Basis[biological,technological,cosmic,planet]
 Civ[earth]/Basis[biological,technological]
 ```
 
@@ -66,7 +67,7 @@ Civ[earth]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[krypton]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[krypton]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

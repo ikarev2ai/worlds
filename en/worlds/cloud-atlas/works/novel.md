@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Six nested narratives run from Adam Ewing's journey to the post-apocalyptic life
 
 ## UWI contour
 
-`H[i] -> +W/O[text,music,recording] -> H[j]@t[i+1] <> O -> ~H[j].U`; `H -> +H[fabricant]`; `H[fabricant].U`; `C(H[corporation]) -> !H[fabricant] + !V`; `H[sonmi] -> +W/O[testimony] -> G[sonmi]`
+`M[cloud_atlas]`; `H[i] -> +W/O[text,music,recording] -> H[j]@t[i+1] <> O -> ~H[j].U`; `H -> +H[fabricant]`; `H[fabricant].U`; `C(H[corporation]) -> !H[fabricant] + !V`; `H[sonmi] -> +W/O[testimony] -> G[sonmi]`
 
 ## Contribution to the overall stress test
 

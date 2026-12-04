@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Long before the Martian invasion, the Maikra used the Executioner in Argent D'No
 
 ## UWI contour
 
-`E[maykr] <> H[slayer][tether] -> ~H[slayer]`; `ACCESS?(E[maykr],H[slayer].U) = FALSE`; `C(E[ahzrak]) -> M[argent_dnur] <> W + !V`; `H[slayer] -> !V[slayer_form] -> H[slayer]@M[hell]`; `E[valen] -> H[slayer]@M[hell] -> H[slayer]@W`; `H[slayer] -> !E[kreed] + !E[ahzrak]`; `(!E[thira]) = FALSE`
+`M[doom]`; `E[maykr] <> H[slayer][tether] -> ~H[slayer]`; `ACCESS?(E[maykr],H[slayer].U) = FALSE`; `C(E[ahzrak]) -> M[argent_dnur] <> W + !V`; `H[slayer] -> !V[slayer_form] -> H[slayer]@M[hell]`; `E[valen] -> H[slayer]@M[hell] -> H[slayer]@W`; `H[slayer] -> !E[kreed] + !E[ahzrak]`; `(!E[thira]) = FALSE`
 
 ## Contribution to the overall stress test
 

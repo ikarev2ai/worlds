@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The unnamed hero falls behind the magical Horinis Valley Barrier. The Old, New a
 
 ## UWI contour
 
-`H[hero] <> H[camps] -> ~H[hero].U`; `E[sleeper] <> H[brotherhood] -> G[in_description]`; `H[hero] -> !E[sleeper] + ~M/O[barrier]`
+`M[gothic]`; `H[hero] <> H[camps] -> ~H[hero].U`; `E[sleeper] <> H[brotherhood] -> G[in_description]`; `H[hero] -> !E[sleeper] + ~M/O[barrier]`
 
 ## Contribution to the overall stress test
 

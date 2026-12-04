@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The native leaves Vault 13 to replace the water chip and gets acquainted with th
 
 ## UWI contour
 
-`H[vault_dweller] <> W/O[water_chip] -> (!H[vault13]) = FALSE`; `C(H[master])[FEV] -> ~H + !V`; `H[vault_dweller] <> H[master] -> !H[master]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[fallout]`; `H[vault_dweller] <> W/O[water_chip] -> (!H[vault13]) = FALSE`; `C(H[master])[FEV] -> ~H + !V`; `H[vault_dweller] <> H[master] -> !H[master]`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

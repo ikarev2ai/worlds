@@ -1,6 +1,6 @@
 # The Hunger Games (original trilogy) — Real death as a controlled spectacle
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The Capitol turns the extermination of children into a broadcast ritual of power, and the rebellion uses Katniss as the opposite symbol. Neither the regime nor the revolution has the right to sacrifice the bearers for the sake of a controlled picture of the world.
 
@@ -8,9 +8,9 @@ The Capitol turns the extermination of children into a broadcast ritual of power
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| The Hunger Games | Susan Collins | [`the-hunger-games.md`](works/the-hunger-games.md) | UWI v1.22 | Voluntary replacement Prim and double victory |
-| Catching Fire | Susan Collins | [`catching-fire.md`](works/catching-fire.md) | UWI v1.22 | Quarter-century games and arena destruction |
-| Mockingjay | Susan Collins | [`mockingjay.md`](works/mockingjay.md) | UWI v1.22 | War, Propaganda and rejection of new games |
+| The Hunger Games | Susan Collins | [`the-hunger-games.md`](works/the-hunger-games.md) | UWI v1.25 | Voluntary replacement Prim and double victory |
+| Catching Fire | Susan Collins | [`catching-fire.md`](works/catching-fire.md) | UWI v1.25 | Quarter-century games and arena destruction |
+| Mockingjay | Susan Collins | [`mockingjay.md`](works/mockingjay.md) | UWI v1.25 | War, Propaganda and rejection of new games |
 
 The description is limited to the original book trilogy. Prequels and movies are not used.
 
@@ -29,6 +29,7 @@ In the war, Katniss assumes the role of Mockingjay and gradually discovers a dis
 **UWI contour.**
 
 ```
+M[the_hunger_games]
 C(H[snow]) -> W/O[arena] + D/O[broadcast] -> !H + ~H.U[viewers]
 H[katniss] <> H[peeta] -> ~H.U
 H[katniss] + H[peeta] -> MAY?(!H) -> ~M/O[rules]
@@ -64,7 +65,7 @@ Civ[panem]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[panem]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[panem]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

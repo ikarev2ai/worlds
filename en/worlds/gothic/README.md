@@ -1,6 +1,6 @@
 # Gothic (1–3) — The choice of carrier in the war of gods and people
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The unnamed hero goes from the prisoner of the magical Barrier to the participant of the war Innos, Adanos and Beliar; God’s purposes are available to him only through followers, artifacts, and the consequences of choice.
 
@@ -8,9 +8,9 @@ The unnamed hero goes from the prisoner of the magical Barrier to the participan
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.22 | Barrier, Camps and Sleeping |
-| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.22 | Xardas Eye of Innos and Dragons |
-| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.22 | War of the Gods and Three Outcomes |
+| Gothic | Piranha Bytes | [`gothic.md`](works/gothic.md) | UWI v1.25 | Barrier, Camps and Sleeping |
+| Gothic II | Piranha Bytes | [`gothic-2.md`](works/gothic-2.md) | UWI v1.25 | Xardas Eye of Innos and Dragons |
+| Gothic 3 | Piranha Bytes | [`gothic-3.md`](works/gothic-3.md) | UWI v1.25 | War of the Gods and Three Outcomes |
 
 ## Main part
 
@@ -25,6 +25,7 @@ In Worldtan, the hero meets the consequences of the war between humans and orcs 
 **UWI contour.**
 
 ```
+M[gothic]
 H[hero] <> H[camps][L,quests,exchange] -> ~H.U
 E[sleeper] <> H[brotherhood] -> G[sleeper]
 H[hero] <> M/O[eye_of_innos,runes] -> C(H[hero])
@@ -33,8 +34,7 @@ G[innos] + G[beliar] + G[adanos] -> H/E <> H/E -> !V
 H[hero] -> ~M + ~H
 W/O[barrier] -> +Civ[colony]
 Civ[myrtana] <> Civ[orc] -> ~Civ[myrtana]
-Civ[myrtana]/Basis[biological,technological]
-(Civ[myrtana]/Basis[biological,spiritual]) = UNKNOWN
+Civ[myrtana]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -58,7 +58,7 @@ Innos, Adanos, and Beliar form `G[1..3]` with different descriptions of order, b
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[myrtana]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[myrtana]`, the assertion of `Basis[biological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[myrtana]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The cults of Innos, Beliar, Adanos, and the Sleeper reproduce teachings and practices, adding `Basis[spiritual]` without proving shared faith or divine understanding.
 
 ## Answers to key questions
 
@@ -74,7 +74,7 @@ Innos, Adanos, and Beliar form `G[1..3]` with different descriptions of order, b
 
 **→ Key question 6:** `Civ[myrtana]`, the colony beneath the Barrier, and orc societies reproduce themselves through different institutions; the Hero's victory changes conditions but does not guarantee preservation of previous networks.
 
-**→ Key question 7:** Living peoples have `Basis[biological,technological]`, while a shared spiritual path remains `UNKNOWN`; magical power is no substitute for sustainable conditions of coexistence.
+**→ Key question 7:** Living peoples have `Basis[biological,technological]`, while reproducible cults add `Basis[spiritual]`; shared faith and magical power do not replace sustainable conditions of coexistence.
 
 ## Open questions
 

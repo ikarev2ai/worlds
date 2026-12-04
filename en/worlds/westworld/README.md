@@ -1,6 +1,6 @@
 # Westworld — Synthetic media in cycles of violence and copying
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Created to entertain people androids emerge from imposed plots, and attempts to reproduce people from records show the difference between prepared data, a new carrier and human understanding.
 
@@ -8,9 +8,9 @@ Created to entertain people androids emerge from imposed plots, and attempts to 
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Westworld, season 1 | Jonathan Nolan and Lisa Joy | [`season-1.md`](works/season-1.md) | UWI v1.22 | Awakening hosts and story cycles |
-| Westworld, season 2 | Jonathan Nolan and Lisa Joy | [`season-2.md`](works/season-2.md) | UWI v1.22 | Delos, Bernard and virtual testing |
-| Westworld, season 3 | Jonathan Nolan and Lisa Joy | [`season-3.md`](works/season-3.md) | UWI v1.22 | Multiple media according to Dolores |
+| Westworld, season 1 | Jonathan Nolan and Lisa Joy | [`season-1.md`](works/season-1.md) | UWI v1.25 | Awakening hosts and story cycles |
+| Westworld, season 2 | Jonathan Nolan and Lisa Joy | [`season-2.md`](works/season-2.md) | UWI v1.25 | Delos, Bernard and virtual testing |
+| Westworld, season 3 | Jonathan Nolan and Lisa Joy | [`season-3.md`](works/season-3.md) | UWI v1.25 | Multiple media according to Dolores |
 
 ## Main part
 
@@ -27,6 +27,7 @@ The park’s virtual environments, including story testing and human models, are
 **UWI contour.**
 
 ```
+M[westworld]
 H -> +D/O[code,plots,records] + W/O[bodies] -> +A[synth][1 → 1]
 H[guest] <> A[host][dialogue,violence,joint_actions] -> ~H[guest].U + ~A[host].U
 H[ford] -> ~D/O[plots,updates] -> ~A[dolores].U + ~A[maeve].U
@@ -65,7 +66,7 @@ Arnold and Ford may appear in descriptions of the hosts as the creators and limi
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[delos]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The digital or machine nature of the participants in `Civ[host]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[delos]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[host]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

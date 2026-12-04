@@ -1,6 +1,6 @@
 # Sliders — Contact with Alternative Earths
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 A group of travelers travel between parallel Earths, where the same people and cities have a different history. Doubles are not copies of understanding, and sliding technology can support both saving and conquering worlds.
 
@@ -23,6 +23,7 @@ Cromaggi — civilization `E[kromagg]`, mastered sliding and using it to capture
 **UWI contour.**
 
 ```
+M[sliders]
 H[quinn] -> +W/O[timer] -> H <> W/Uni[1..n]/P[earth]
 H[traveler]@W/Uni[i] -> H[traveler]@W/Uni[j]
 H[traveler] <> H[double][i][L,joint,actions] -> ~H.U
@@ -58,7 +59,7 @@ Civ[kromagg]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[kromagg]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[kromagg]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

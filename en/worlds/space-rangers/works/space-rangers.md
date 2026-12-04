@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The five races of the Coalition interact through stations, commerce, diplomacy a
 
 ## UWI contour
 
-`H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MATCH?(E[klissan]) = FALSE`; `H/E <> H/E -> ~H.U + ~E.U`
+`M[space_rangers]`; `H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MATCH?(E[klissan]) = FALSE`; `H/E <> H/E -> ~H.U + ~E.U`
 
 ## Contribution to the overall stress test
 

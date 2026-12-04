@@ -1,6 +1,6 @@
 # Dune (four books) — Foresight and price of the Golden Way
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Spices bind worlds and strengthen carriers, and religious traces turn the leader into a god. Foresight does not negate irreversible sacrifices and the inability to measure the understanding of others.
 
@@ -8,10 +8,10 @@ Spices bind worlds and strengthen carriers, and religious traces turn the leader
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Dune | Frank Herbert | [`dune.md`](works/dune.md) | UWI v1.22 | Spice, Mouad'Dib and Missionaria Protectiva |
-| Dune Messiah | Frank Herbert | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.22 | Jihad and the independence of the religious trail |
-| Children of Dune | Frank Herbert | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.22 | Alia, ancestral identity and the beginning of the Golden Way |
-| God Emperor of Dune | Frank Herbert | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.22 | Golden Way and Long-Term Force |
+| Dune | Frank Herbert | [`dune.md`](works/dune.md) | UWI v1.25 | Spice, Mouad'Dib and Missionaria Protectiva |
+| Dune Messiah | Frank Herbert | [`dune-messiah.md`](works/dune-messiah.md) | UWI v1.25 | Jihad and the independence of the religious trail |
+| Children of Dune | Frank Herbert | [`children-of-dune.md`](works/children-of-dune.md) | UWI v1.25 | Alia, ancestral identity and the beginning of the Golden Way |
+| God Emperor of Dune | Frank Herbert | [`god-emperor-of-dune.md`](works/god-emperor-of-dune.md) | UWI v1.25 | Golden Way and Long-Term Force |
 
 ## Main part
 
@@ -24,6 +24,7 @@ Paul Atreides receives the foresight of possible futures and the status of Muad'
 **UWI contour.**
 
 ```
+M[dune]
 W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)
 +W/O[myths] -> H/E <> O -> ~H.U + ~E.U
 H[paul] -> C(H[paul]) + G[muad_dib] -> !V[jihad]
@@ -33,9 +34,9 @@ H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[biological,technological,spiritual]
-Civ[fremen]/Basis[biological,spiritual]
-Civ[bene_gesserit]/Basis[biological,spiritual]
+Civ[imperium]/Basis[biological,technological,cosmic,spiritual]
+Civ[fremen]/Basis[biological,technological,cosmic,planet,spiritual]
+Civ[bene_gesserit]/Basis[biological,technological,cosmic,spiritual]
 ```
 
 ## Ontology applicability check
@@ -61,7 +62,17 @@ Paul and Summer II receive status `G` religious descriptions of the Freemen and 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[imperium]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of the participants in `Civ[fremen]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of the participants in `Civ[bene_gesserit]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. Among the Fremen and Bene Gesserit, biological nature is complemented by reproducible practices for developing the body, self-observation, and understanding.
+**Natural language.**
+
+- **`Civ[imperium]`.** The human Houses are biological, use ships, weapons, and infrastructure, and reproduce their political order across multiple worlds, establishing `cosmic`. The cult of Muad'Dib, the religious institutions of jihad, and Leto II's rule create reproducible rites and teachings, adding `spiritual`.
+- **`Civ[fremen]`.** The Fremen are biological communities using stillsuits, weapons, and water infrastructure. Their prayers, water rites, veneration of Muad'Dib, and participation in interstellar jihad establish `spiritual` and `cosmic`. The long-term project to transform Arrakis's climate and hydrosphere also provides `planet`.
+- **`Civ[bene_gesserit]`.** The order consists of biological humans and uses technical means alongside bodily discipline. Its interplanetary network of schools and Missionaria Protectiva establishes `cosmic`, while reproducible rituals and work with myths, memory, and the limits of human capability establish `spiritual`. Bodily training alone without this teaching would not be sufficient.
+
+**Ontology terms.**
+
+- `Civ[imperium]/Basis[biological,technological,cosmic,spiritual]`
+- `Civ[fremen]/Basis[biological,technological,cosmic,planet,spiritual]`
+- `Civ[bene_gesserit]/Basis[biological,technological,cosmic,spiritual]`
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Covenant invades Reach, and the Noble Team consistently loses carriers, prot
 
 ## UWI contour
 
-`E[covenant] -> ~W/P[reach] + !V`; `H[noble_team] <> A[cortana] -> +D/O`; `A[cortana]@W/P[1] -> A[cortana]@W/P[2]`; `!H[noble_six] -> (!W/O[ship]) = FALSE`; `A[cortana].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[halo]`; `E[covenant] -> ~W/P[reach] + !V`; `H[noble_team] <> A[cortana] -> +D/O`; `A[cortana]@W/P[1] -> A[cortana]@W/P[2]`; `!H[noble_six] -> (!W/O[ship]) = FALSE`; `A[cortana].U`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

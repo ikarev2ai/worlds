@@ -1,6 +1,6 @@
 # Interstellar — Salvation of Life through Traces in Closed Time
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The Earth is losing a suitable biosphere for mankind, and an expedition through a wormhole must choose between saving living people and continuing the species on another planet. Critical knowledge comes through gravitational traces, the source of which belongs to the future.
 
@@ -23,6 +23,7 @@ Inside the tesseract, Cooper sees episodes of Murph's room and acts on the past 
 **UWI contour.**
 
 ```
+M[interstellar]
 ~W/P[earth]/V -> MAY?(!H)
 H[nasa] <> W/O[wormhole_ship] -> W/P[1..n]
 H[nasa] -> +A[tars] + A[case]
@@ -33,9 +34,9 @@ H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
 !V[crops] -> ~Civ[earth]
 H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
-Civ[earth]/Basis[biological,technological]
-Civ[cooper_station]/Basis[biological,technological]
-Civ[edmundo]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[cooper_station]/Basis[biological,technological,cosmic]
+Civ[edmundo]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -59,7 +60,7 @@ Future creators of the wormhole and tesseract may be perceived by humans as `G`,
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[cooper_station]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[edmundo]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[cooper_station]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[edmundo]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

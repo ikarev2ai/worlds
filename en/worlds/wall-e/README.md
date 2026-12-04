@@ -1,6 +1,6 @@
 # WALL-E — Synthetic Carriers and the Return of Man to Life
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Human-made robots gain their own understanding through contact with the traces of a vanished civilization, and then help people get out of controlled isolation and return to Earth.
 
@@ -23,6 +23,7 @@ WALL-E and EBA have a basic topology `1 → 1`: each has one form and one ascrib
 **UWI contour.**
 
 ```
+M[wall_e]
 H -> +D/O[programs] + W/O[bodies] -> +A[walle] + A[eve][1 → 1]
 A[walle] <> W/O[objects,records] + W/V[roach] -> ~A[walle].U
 A[walle] <> A[eve] <> W/V[plant] -> ~A[walle].U + ~A[eve].U
@@ -55,7 +56,7 @@ Civ[axiom]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[axiom]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[axiom]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

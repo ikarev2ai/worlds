@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Ye Wenjie makes contact with Trisolaris. Earthlings discover a civilization whos
 
 ## UWI contour
 
-`H[ye] <> E[tri][radio_signal] -> ~H.U + ~E.U`; `E[tri] <> E[tri][open,traces]`; `W/O[sophons] -> ~W`; `MAY?(H -> +D/O[science]) = FALSE`
+`M[three_body_problem]`; `H[ye] <> E[tri][radio_signal] -> ~H.U + ~E.U`; `E[tri] <> E[tri][open,traces]`; `W/O[sophons] -> ~W`; `MAY?(H -> +D/O[science]) = FALSE`
 
 ## Contribution to the overall stress test
 

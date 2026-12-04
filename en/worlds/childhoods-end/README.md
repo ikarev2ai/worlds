@@ -1,6 +1,6 @@
 # Childhood's End (novel) — Managed World and the End of Individual Humanity
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Overlords end wars and create a safe civilization, but serve to transfer children to the Superintelligence. The preservation of life and order does not coincide with the preservation of independent carriers. `U`.
 
@@ -23,6 +23,7 @@ Ian Rodrix secretly travels to the Lords home planet and returns to Earth after 
 **UWI contour.**
 
 ```
+M[childhoods_end]
 E[overlord][1..n]@W/P[earth]
 E[karellen] <> H[stormgren] -> ~H[stormgren].U
 E[overlord] -> ~W/P[earth][peace] + ~H[1..n].U
@@ -42,7 +43,6 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1]
 !Civ[human] -> +O[overlord_records]
 Civ[human]/Basis[biological,technological]
-(Civ[overmind]/Basis[spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -67,7 +67,14 @@ Superintelligence is denoted `G[overmind]` as the limit of understanding of men 
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[overmind]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[human]`.** Humanity retains its biological nature, while its cities, science, and infrastructure in the Overlords' era establish `technological`. Jan travels on the Overlords' ship, so this single voyage does not create humanity's own cosmic basis.
+- **Overmind.** The children's transformation and merger with `G[overmind]` are not described as a self-reproducing network of participants, objects, and traces. Therefore neither the formula `Civ[overmind]` nor its spiritual basis is asserted: going beyond human understanding alone proves neither a civilization nor a reproducible spiritual practice.
+
+**Ontology terms.**
+
+- `Civ[human]/Basis[biological,technological]`
 
 ## Answers to key questions
 

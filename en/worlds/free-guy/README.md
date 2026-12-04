@@ -1,6 +1,6 @@
 # Free Guy — digital media and restart of the world
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The non-player character Guy becomes the interaction side, experiences memory deletion and helps people recognize the independence of digital media, but the restart does not prove the identity of the restored `A`.
 
@@ -21,6 +21,7 @@ When Entwan physically destroys the servers, Keys and Muser help Guy, the reside
 **UWI contour.**
 
 ```
+M[free_guy]
 H[keys] + H[millie] -> +D/O[life_itself]
 H[antwan] -> ~D/O[life_itself][free_city]
 A[guy] <> H[millie] -> ~A[guy].U
@@ -39,7 +40,7 @@ H[millie] <> H[keys] -> ~H[millie].U
 !D/O[servers] -> MAY?(!Civ[free_city])
 +D[free_life] -> +Civ[free_life]
 Civ[free_city]/Basis[biological,technological]
-Civ[free_life]/Basis[technological,spiritual]
+Civ[free_life]/Basis[technological]
 ```
 
 ## Ontology applicability check
@@ -64,7 +65,7 @@ Civ[free_life]/Basis[technological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[free_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[free_life]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[free_city]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[free_life]` requires `Basis[technological]`, while reproducible spiritual practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

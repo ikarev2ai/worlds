@@ -1,6 +1,6 @@
 # 1984 — Track management and self-contact elimination
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The party rewrites records, controls language, and observes people's bodies, but does not gain direct access to their understanding. That's why she uses violence to force Winston to replace his own inconsistency with an imposed description of the world.
 
@@ -23,6 +23,7 @@ The image of Big Brother unites the population through posters, broadcasts and r
 **UWI contour.**
 
 ```
+M[nineteen_eighty_four]
 H[party] -> ~W/O[archives] + !W/O[previous,records] -> ~H.U
 H[party] -> ~L[newspeak] -> MAY?(H[1] <> H[2][mismatch_report]) = FALSE
 H[winston] <> H[julia] -> ~H.U
@@ -30,7 +31,7 @@ C(H[party]) -> D/W/O[surveillance] <> H -> ~H.U + MAY?(!H)
 H[party] -> +W/O[big_brother] -> G[big_brother]
 Civ[oceania] -> +O[rewritten_history] + L[newspeak]
 O[rewritten_history] -> ~Civ[oceania]
-Civ[oceania]/Basis[biological,technological,spiritual]
+Civ[oceania]/Basis[biological,technological]
 ```
 
 ## Ontology applicability check
@@ -54,7 +55,7 @@ Big Brother can be described as omniscient and omnipresent `G[big_brother]`. Thi
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[oceania]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[oceania]` requires `Basis[biological]`, technological forms or infrastructure add `Basis[technological]`. The reproducible cult of Big Brother and practices of forced self-observation add `Basis[spiritual]`, but prove neither the existence of `G` nor sincere faith among participants.
 
 ## Answers to key questions
 

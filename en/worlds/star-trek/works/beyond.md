@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ Crall lures the Enterprise to Altamid and destroys the ship with a swarm of mach
 ## UWI contour
 
 ```
+M[star_trek]
 H[edison] -> E[krall]
 (H[edison] = E[krall]) = UNKNOWN
 E[krall] -> !W/O[enterprise] + !H[1..n]

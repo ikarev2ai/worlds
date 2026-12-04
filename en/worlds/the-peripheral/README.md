@@ -1,6 +1,6 @@
 # The Peripheral — information communication with the branched past
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 People of the post-catastrophic future connect to the past through data and create an independent branch of history. Flynn Fisher controls the artificial body from a distance, but her understanding is not transferred or copied to the peripheral device.
 
@@ -23,6 +23,7 @@ Factions of the future are trying to use murder, technology and stability to the
 **UWI contour.**
 
 ```
+M[the_peripheral]
 H[future] <> D/O[channel] -> +W[stub][past,branch]
 H[flynne] <> D <> W/O[peripheral] -> ~W/O
 X ∈ {H,A,E}; X ≠ H[flynne]
@@ -59,7 +60,7 @@ Civ[stub]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[past]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`. The living nature of the participants in `Civ[stub]` requires `Basis[biological]`, while reproducible technology and infrastructure require `Basis[technological]`.
+- The living nature of participants in `Civ[past]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[future]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[stub]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

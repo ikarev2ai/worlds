@@ -1,6 +1,6 @@
 # Judge Dredd (1995 film) — clones and rule of law
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Dredd and Rico come from the same genetic program, but have separate `U`; . The system of judges connects court and execution, and the robot and genetic data do not solve the question of understanding the host.
 
@@ -23,6 +23,7 @@ Shared DNA does not transmit `U` and does not make Dredd and Rico the same carri
 **UWI contour.**
 
 ```
+M[judge_dredd]
 H[fargo] -> +H[dredd] + +H[rico]
 TRANSMIT?(H[fargo].U,H[dredd].U) = FALSE
 TRANSMIT?(H[fargo].U,H[rico].U) = FALSE
@@ -37,7 +38,7 @@ TRANSMIT?(H[rico].U,H[clone][1..n].U) = FALSE
 H[dredd] <> H[hershey] -> ~H[dredd].U
 H[dredd] -> !H[rico]
 H[dredd] -> !A[abc]
-REVERSIBLE?(~H[dredd].U@t[1],H[dredd].U@t[0]) = FALSE
+REVERSIBLE?(W/H[dredd].U@t[1],W/H[dredd].U@t[0]) = FALSE
 H[rico] -> ~Civ[mega_city_one]
 W/O[justice_system] -> ~Civ[mega_city_one]
 Civ[mega_city_one]/Basis[biological,technological]
@@ -64,7 +65,7 @@ Civ[mega_city_one]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[mega_city_one]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[mega_city_one]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

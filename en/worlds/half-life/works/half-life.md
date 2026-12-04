@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The experiment with an unknown crystal in the Black Mesa causes a cascading reso
 
 ## UWI contour
 
-`H[black_mesa] <> W/O[crystal] -> W/P[earth] <> M[xen]`; `H[hecu] -> !H + !E`; `H[gordon] -> !E[nihilanth]`; `E[gman] <> H[gordon] -> +O[offer] -> ~H[gordon]`
+`M[half_life]`; `H[black_mesa] <> W/O[crystal] -> W/P[earth] <> M[xen]`; `H[hecu] -> !H + !E`; `H[gordon] -> !E[nihilanth]`; `E[gman] <> H[gordon] -> +O[offer] -> ~H[gordon]`
 
 ## Contribution to the overall stress test
 

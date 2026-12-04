@@ -1,6 +1,6 @@
 # Children of Time — synthesis instead of destruction
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Another Intelligent Life avoids war with humans through direct contact. — The interconnection of the two branches of life.
 
@@ -17,14 +17,15 @@ On a terraformed planet, another intelligent life evolves under the supervision 
 **UWI contour.**
 
 ```
+M[children_of_time]
 A[kern] ∈ D; A[kern] <> E[portia][L[spider]]
 E[portia] <> H[biological,trace] -> ~H.U
 (!V) = FALSE
 Civ[human] <> Civ[portia]
 (Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
-Civ[portia]/Basis[biological,technological]
-Civ[human]/Basis[biological,technological]
-Civ[joint]/Basis[biological,technological]
+Civ[portia]/Basis[biological,technological,cosmic]
+Civ[human]/Basis[biological,technological,cosmic]
+Civ[joint]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -48,7 +49,17 @@ Kern can receive the status `G` in the description of spiders as the creator and
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[portia]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[joint]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[portia]`.** Spiders are a biological species with inherited memory; their vibrational tools, buildings, and technological development establish `biological` and `technological`. Reaching the orbital environment and contacting the arriving ship demonstrate a reproducible cosmic path.
+- **`Civ[human]`.** Surviving humans retain their biological nature, use archives and ship infrastructure, and travel interstellar to the terraformed planet, establishing `cosmic`. Merely living on the transformed planet does not give them `planet`.
+- **`Civ[joint]`.** A possible shared network inherits the biological nature of humans and spiders, both sides' technical knowledge, and their cosmic capabilities. The spiders' treatment of Kern as a goddess does not replace evidence of a reproducible spiritual practice of the joint civilization.
+
+**Ontology terms.**
+
+- `Civ[portia]/Basis[biological,technological,cosmic]`
+- `Civ[human]/Basis[biological,technological,cosmic]`
+- `Civ[joint]/Basis[biological,technological,cosmic]`
 
 ## Answers to key questions
 

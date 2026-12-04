@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Tyreen and Troy Calypso combine bandits into the Warehouse Children and appropri
 
 ## UWI contour
 
-`C(H[calypso]) -> ~H[siren] + !V`; `H[vault_hunter] <> H[lilith] -> ~H.U`; `C(H[lilith]) -> (!W/P[pandora]) = FALSE`
+`M[borderlands]`; `C(H[calypso]) -> ~H[siren] + !V`; `H[vault_hunter] <> H[lilith] -> ~H.U`; `C(H[lilith]) -> (!W/P[pandora]) = FALSE`
 
 ## Contribution to the overall stress test
 

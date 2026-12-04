@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The fallen Elder God Shinnok emerges from the Underworld and attacks Edenia, see
 
 ## UWI contour
 
-`C(E[shinnok]) + E[quan_chi] -> M[edenia] <> W + !E/V`; `E[quan_chi] <> E[scorpion][false_traces] -> ~E[scorpion].U`; `E[raiden] + H[liu_kang] -> !<>(E[shinnok],M[edenia])`
+`M[mortal_kombat]`; `C(E[shinnok]) + E[quan_chi] -> M[edenia] <> W + !E/V`; `E[quan_chi] <> E[scorpion][false_traces] -> ~E[scorpion].U`; `E[raiden] + H[liu_kang] -> !<>(E[shinnok],M[edenia])`
 
 ## Contribution to the overall stress test
 

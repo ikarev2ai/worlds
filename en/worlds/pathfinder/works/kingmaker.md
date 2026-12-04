@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The hero is given the right to establish a barony in the Stolen Lands and govern
 
 ## UWI contour
 
-`H/E[ruler] <> H/E[companion] -> +M/O[laws] + ~M`; `G[lantern_king] <> E[nyrissa][curse] -> !V`; `C(H[ruler]) -> ((!M) = FALSE OR ~M)`
+`M[pathfinder]`; `H/E[ruler] <> H/E[companion] -> +M/O[laws] + ~M`; `G[lantern_king] <> E[nyrissa][curse] -> !V`; `C(H[ruler]) -> ((!M) = FALSE OR ~M)`
 
 ## Contribution to the overall stress test
 

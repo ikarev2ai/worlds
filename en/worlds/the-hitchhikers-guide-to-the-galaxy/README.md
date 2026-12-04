@@ -1,6 +1,6 @@
 # The Hitchhiker's Guide to the Galaxy (2005 film) — Earth Destruction and Incomplete Response
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The Vogons destroy the Earth for the sake of the track, and the surviving Arthur discovers that the planet was a computational contour for the question. The answer "42" and the new Earth do not restore the lost `U`.
 
@@ -23,6 +23,7 @@ The Guide, Deep Thought Records, and the Planet Project are footprints. They cha
 **UWI contour.**
 
 ```
+M[the_hitchhikers_guide_to_the_galaxy]
 E[vogon] -> !W/P[earth] + !H[1..n] + !V
 H[arthur] + E[ford] -> W/O[spaceship]
 H[arthur] <> E[ford] -> ~H[arthur].U
@@ -66,7 +67,7 @@ Deep Thought and the creators of the planets are not `G`They answer questions an
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[vogon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[vogon]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[galactic]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The Earth progressor Rumata secretly observes Arkanar and tries to reduce violen
 
 ## UWI contour
 
-`H[rumata] <> E[arkanar][observation,isolated_actions] -> +O[traces] -> ~E.U + ~W/P[arkanar]`
+`M[noon_universe]`; `H[rumata] <> E[arkanar][observation,isolated_actions] -> +O[traces] -> ~E.U + ~W/P[arkanar]`
 
 ## Contribution to the overall stress test
 

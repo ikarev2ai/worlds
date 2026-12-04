@@ -1,6 +1,6 @@
 # The Fifth Element — contact as a condition for saving life
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Recreated in biological traces Lilu has the power to save the world, but the decisive action becomes possible only after interaction with man and a new shift in her understanding.
 
@@ -23,6 +23,7 @@ Before activating the weapon, Lilu investigates records of war and violence and 
 **UWI contour.**
 
 ```
+M[the_fifth_element]
 E[mondoshawan] -> +W/O[stones,sarcophagus,ritual] -> H <> O -> ~H.U
 H -> +W/O[body] + D/O[data] -> +E[leeloo_synth]
 E[leeloo_synth].U
@@ -59,7 +60,7 @@ Lilu is called a "supreme being" and can receive the status `G` in the descripti
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[mondoshawan]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mondoshawan]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

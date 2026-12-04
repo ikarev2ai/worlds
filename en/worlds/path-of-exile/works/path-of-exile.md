@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ The exile survives on the banks of Reclass and passes through the settlements, r
 
 ## UWI contour
 
-`H[exile] <> M/O[stones] -> C(H[exile])`; `H[exile] -> !E[dominus] + !E[malachi] + !E[kitava]`; `M/O[atlas] -> H[exile] <> M[1..n]`; `C(E[elder]) + C(E[maven]) -> ~M + MAY?(!V)`
+`M[path_of_exile]`; `H[exile] <> M/O[stones] -> C(H[exile])`; `H[exile] -> !E[dominus] + !E[malachi] + !E[kitava]`; `M/O[atlas] -> H[exile] <> M[1..n]`; `C(E[elder]) + C(E[maven]) -> ~M + MAY?(!V)`
 
 ## Contribution to the overall stress test
 

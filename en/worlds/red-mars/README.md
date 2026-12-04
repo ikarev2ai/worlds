@@ -1,6 +1,6 @@
 # Red Mars — irreversible transformation of the planet and the rights of its inhabitants
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The First Hundred colonizes Mars and diverges between preserving the planet and terraforming it. The technical ability to create the conditions of Life intensifies political conflict, but does not give anyone an objective criterion for the right future world.
 
@@ -23,6 +23,7 @@ The assassination of John Boone opens up an acute phase of the conflict. Sabotag
 **UWI contour.**
 
 ```
+M[red_mars]
 H[first_hundred] <> W/P[mars] -> +W/O[settlements] + ~W/P[mars]
 H[terraformer] -> ~W/P[mars] + +V
 H[red] <> H[green][L,research,politics] -> ~H.U
@@ -31,8 +32,8 @@ C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
 H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
 Civ[earth] <> Civ[mars]
-Civ[earth]/Basis[biological,technological]
-Civ[mars]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[mars]/Basis[biological,technological,cosmic,planet,spiritual]
 ```
 
 ## Ontology applicability check
@@ -58,7 +59,7 @@ Hiroko's areophany and other practices may describe Mars as `G[mars]` — the ul
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[mars]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
 
 ## Answers to key questions
 

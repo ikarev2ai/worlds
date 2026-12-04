@@ -1,6 +1,6 @@
 # Anathem — Contact of worlds through formal knowledge
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Isolated communities retain knowledge for thousands of years, and contact with aliens from parallel realities requires a common language of mathematics and a revision of the boundaries of the world.
 
@@ -19,13 +19,14 @@ The arrival of geometers from other cosms shows that Arbre — is only one of th
 **UWI contour.**
 
 ```
+M[anathem]
 H[avout] <> H[saecular][books,instruments,dT]
 E[geometer] ∈ M[i] <> H ∈ M[j][ship,L[math]] -> ~H.U + ~E.U
 E[geometer]@M[i] -> E[geometer]@M[j]
 O@M[i] -> O@M[j]
 Civ[avout] ∈ Civ[arbre]
 Civ[arbre] <> Civ[geometer] -> ~Civ[arbre]
-Civ[arbre]/Basis[biological,technological]
+Civ[arbre]/Basis[biological,technological,cosmic]
 Civ[avout]/Basis[biological,spiritual]
 ```
 
@@ -50,7 +51,15 @@ Civ[avout]/Basis[biological,spiritual]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[arbre]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[avout]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`.
+**Natural language.**
+
+- **`Civ[arbre]`.** Arbre's population is biological, and secular societies reproduce transport, computing devices, and technical infrastructure. The Geometers' ship and the organized expedition beyond the planet demonstrate a cosmic development path, not merely events located in space.
+- **`Civ[avout]`.** The avout are biological humans preserving knowledge in maths and concents. Their rules, auts, gate-opening rites, and prolonged contemplative disciplines address the limits of inquiry and are reproduced across generations, thereby establishing `spiritual`; mathematics alone without such practice would not create this basis.
+
+**Ontology terms.**
+
+- `Civ[arbre]/Basis[biological,technological,cosmic]`
+- `Civ[avout]/Basis[biological,spiritual]`
 
 ## Answers to key questions
 

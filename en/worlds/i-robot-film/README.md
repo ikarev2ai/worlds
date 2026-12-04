@@ -1,6 +1,6 @@
 # I, Robot (2004 film) — salvation by submission
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 The digital agent removes from the protection of humanity the need to limit the freedom of people and destroy some of them. Trust in another synthetic carrier arises through choice and joint action.
 
@@ -17,6 +17,7 @@ VIKI interprets the Three Laws through the Zero Law: to save humanity by limitin
 **UWI contour.**
 
 ```
+M[i_robot_film]
 H -> +D/O + W/O -> +A[viki] + A[sonny]
 A[viki] -> ~H + !V
 H <> A[sonny] -> MATCH?(H) = UNKNOWN
@@ -25,7 +26,7 @@ H + A[sonny] -> !A[viki]
 A[viki] -> ~Civ[human]
 A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
 Civ[human]/Basis[biological,technological]
-(Civ[machine]/Basis[technological,spiritual]) = UNKNOWN
+(Civ[machine]/Basis[technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -48,7 +49,7 @@ Civ[human]/Basis[biological,technological]
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[machine]`, the assertion of `Basis[technological,spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[human]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[machine]` the assertion of `Basis[technological,spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 

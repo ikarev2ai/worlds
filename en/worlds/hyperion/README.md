@@ -1,6 +1,6 @@
 # Hyperion — Resurrection, time and liberation from the Technokernel
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Dan Simmons's four novels and the novella Orphans of the Helix connect the pilgrimage to the Time Tombs, the Fall of the WorldWeb, Aenea's struggle against the Pax, and humanity's later development: restoring a body does not prove carrier preservation, and acting through a trace is not a transfer of understanding.
 
@@ -8,11 +8,11 @@ Dan Simmons's four novels and the novella Orphans of the Helix connect the pilgr
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Hyperion | Dan Simmons | [`hyperion.md`](works/hyperion.md) | UWI v1.22 | Pilgrims, the cruciform, Rachel, and the Keats cybrid |
-| The Fall of Hyperion | Dan Simmons | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.22 | The second Keats persona, Moneta, and destruction of the WorldWeb |
-| Endymion | Dan Simmons | [`endymion.md`](works/endymion.md) | UWI v1.22 | The Pax, Aenea's path, and de Soya's repeated resurrections |
-| The Rise of Endymion | Dan Simmons | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.22 | Aenea's communion, her death, and the revolt against the TechnoCore |
-| Orphans of the Helix | Dan Simmons | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.22 | Spacefaring Ousters, the harvester, and Aenea's voluntary legacy |
+| Hyperion | Dan Simmons | [`hyperion.md`](works/hyperion.md) | UWI v1.25 | Pilgrims, the cruciform, Rachel, and the Keats cybrid |
+| The Fall of Hyperion | Dan Simmons | [`the-fall-of-hyperion.md`](works/the-fall-of-hyperion.md) | UWI v1.25 | The second Keats persona, Moneta, and destruction of the WorldWeb |
+| Endymion | Dan Simmons | [`endymion.md`](works/endymion.md) | UWI v1.25 | The Pax, Aenea's path, and de Soya's repeated resurrections |
+| The Rise of Endymion | Dan Simmons | [`the-rise-of-endymion.md`](works/the-rise-of-endymion.md) | UWI v1.25 | Aenea's communion, her death, and the revolt against the TechnoCore |
+| Orphans of the Helix | Dan Simmons | [`orphans-of-the-helix.md`](works/orphans-of-the-helix.md) | UWI v1.25 | Spacefaring Ousters, the harvester, and Aenea's voluntary legacy |
 
 ## Main part
 
@@ -33,6 +33,7 @@ The crew could destroy the harvester but refrains until it has investigated the 
 **UWI contour.**
 
 ```
+M[hyperion]
 A[core] ∈ D[farcasters]
 H[1..7] <> L[stories] -> ~H[1..7].U
 W/O[cruciform] -> !H[host] -> +H[host][restored]
@@ -69,12 +70,12 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[biological,technological]
-Civ[technocore]/Basis[technological]
-Civ[ouster]/Basis[biological,technological]
-Civ[amoiete]/Basis[biological,technological,spiritual]
-Civ[aenean]/Basis[biological,spiritual]
-Civ[cinder]/Basis[biological,technological]
+Civ[hegemony]/Basis[biological,technological,cosmic]
+Civ[technocore]/Basis[technological,cosmic]
+Civ[ouster]/Basis[biological,technological,cosmic]
+Civ[amoiete]/Basis[biological,technological,cosmic,spiritual]
+Civ[aenean]/Basis[biological,technological,cosmic,spiritual]
+Civ[cinder]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -102,7 +103,7 @@ Shrike receives the status `G` in the legends of pilgrims as the fulfiller of wi
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[hegemony]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of the participants in `Civ[technocore]` requires `Basis[technological]`. The living nature of the participants in `Civ[ouster]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[amoiete]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of the participants in `Civ[aenean]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of the participants in `Civ[cinder]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The Ousters' biological nature includes inherited adaptation to space; Aenea's legacy combines biological changes with voluntary spiritual practices.
+- The living nature of participants in `Civ[hegemony]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The digital or machine nature of participants in `Civ[technocore]` requires `Basis[technological]`. The living nature of participants in `Civ[ouster]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[amoiete]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`. The living nature of participants in `Civ[aenean]` requires `Basis[biological]`, while reproducible spiritual practices add `Basis[spiritual]`. The living nature of participants in `Civ[cinder]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Ousters' biological nature includes inherited adaptation to space; Aenea's legacy combines biological changes with voluntary spiritual practices.
 
 ## Answers to key questions
 

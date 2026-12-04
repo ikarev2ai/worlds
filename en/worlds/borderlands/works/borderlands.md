@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Four Warehouse seekers arrive at Pandora following the Angel's messages. They co
 
 ## UWI contour
 
-`H[vault_hunter] <> H[angel][messages] -> ~H.U`; `W/O[vault_key] -> +E[destroyer]`; `H[vault_hunter] -> !E[destroyer]`
+`M[borderlands]`; `H[vault_hunter] <> H[angel][messages] -> ~H.U`; `W/O[vault_key] -> +E[destroyer]`; `H[vault_hunter] -> !E[destroyer]`
 
 ## Contribution to the overall stress test
 

@@ -1,6 +1,6 @@
 # Soul (Pixar) — Soul, body and willingness to live
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Joe Gardner gets a chance at a new life after an accident, and the soul 22 first communicates with Earth. The movement of souls between bodies does not negate the differences in local understandings and the irreversibility of the experience.
 
@@ -14,7 +14,7 @@ Joe Gardner gets a chance at a new life after an accident, and the soul 22 first
 
 School music teacher Joe Gardner receives an invitation to play jazz on stage, but soon finds himself in an accident. His body remains in the hospital, and the soul is in the Great After and then in the Great Before. These spaces are described as `M`, rather than as a reversible `S(M)`: simulation: returning to life does not roll back events `W@t`.
 
-Joe seeks to return to his body and meets a soul of 22 who does not want to be born on Earth. Within the film description, souls are subject `E[joe]` and `E[22]` with local `E[joe].U` and `E[22].U`, . associated with `An[joe]` and `An[22]`. Joe’s mentoring, experiences of other souls, and observation of life change 22 through `<>`, rather than copying someone else’s understanding.
+Joe seeks to return to his body and meets soul 22, who does not want to be born on Earth. Within the film's description, souls are subjects `E[joe]` and `E[22]` with local `E[joe].U` and `E[22].U`, associated with `An[joe]` and `An[22]`. Separability from the body, existence before birth and after the accident, and movement between forms are local properties of these `An`, not necessary features of a soul in other descriptions. Joe's mentorship, the experiences of other souls, and observation of life change 22 through `<>`, not by copying another's understanding.
 
 Returning to Earth, the soul 22 is in Joe's body, and Joe's soul is in Joe's. — in a cat's body. One form binds to another `An` and another local `U`; . The body itself does not determine the identity of the carrier. Experiences of eating, moving, talking, music, and caring for other people become 22 trails. `W`through which the willingness to live is formed. Joe notices the value of ordinary events that were previously set aside for a single purpose.
 
@@ -23,8 +23,11 @@ The lost soul 22 shows a mismatch between its self-description and its experienc
 **UWI contour.**
 
 ```
+M[soul]
 W/P[earth]/H[joe]/An[joe]@t[0] -> M/E[joe]/An[joe]@t[1]
 M/E[joe]/An[joe] <> M/E[22]/An[22] -> ~E[joe].U + ~E[22].U
+M/E[joe]/Basis[spiritual]
+M/E[22]/Basis[spiritual]
 W/P[earth]/V[joe]/An[22]@t[2]; E[22].U
 W/P[earth]/V[cat]/An[joe]@t[2]; E[joe].U
 M/E[22]/An[22] -> W/P[earth]/H[new]/An[22] (+H[new].U)
@@ -56,7 +59,7 @@ Jerry and Terry control the Great Before processes, but their abilities do not a
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[great_before]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. Joe's and 22's souls, as independent spiritual entities, have `Basis[spiritual]`. For `Civ[great_before]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`, since the civilization itself is not established; mentorship requires neither shared faith nor copying of `U`.
 
 ## Answers to key questions
 

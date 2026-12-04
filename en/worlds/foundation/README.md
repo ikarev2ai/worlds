@@ -1,6 +1,6 @@
 # Foundation — model of history without access to U
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Harry Seldon leaves after his death a plan and records that guide civilizations. Statistical predictability of masses does not reveal an understanding of the individual carrier.
 
@@ -8,9 +8,9 @@ Harry Seldon leaves after his death a plan and records that guide civilizations.
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Foundation | Isaac Asimov | [`foundation.md`](works/foundation.md) | UWI v1.22 | Seldon Plan and Posthumous Records |
-| Foundation and Empire | Isaac Asimov | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.22 | Mule and the limit of psychohistory |
-| Second Foundation | Isaac Asimov | [`second-foundation.md`](works/second-foundation.md) | UWI v1.22 | Hidden history correction |
+| Foundation | Isaac Asimov | [`foundation.md`](works/foundation.md) | UWI v1.25 | Seldon Plan and Posthumous Records |
+| Foundation and Empire | Isaac Asimov | [`foundation-and-empire.md`](works/foundation-and-empire.md) | UWI v1.25 | Mule and the limit of psychohistory |
+| Second Foundation | Isaac Asimov | [`second-foundation.md`](works/second-foundation.md) | UWI v1.25 | Hidden history correction |
 
 ## Main part
 
@@ -23,6 +23,7 @@ The plan operates through institutions, artifacts and repeatable contours of int
 **UWI contour.**
 
 ```
+M[foundation]
 H[seldon] -> +W/O[plan,records] -> H[crisis] <> O -> ~H[crisis].U + ~W
 S(W)[psychohistory] -> +D/O[forecast]
 ACCESS?(H[seldon],H[crisis].U) = FALSE
@@ -30,9 +31,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
-Civ[empire]/Basis[biological,technological]
-Civ[foundation]/Basis[biological,technological]
-Civ[second_foundation]/Basis[biological,technological,spiritual]
+Civ[empire]/Basis[biological,technological,cosmic]
+Civ[foundation]/Basis[biological,technological,cosmic,spiritual]
+Civ[second_foundation]/Basis[biological,technological,cosmic]
 ```
 
 ## Ontology applicability check
@@ -57,7 +58,7 @@ Seldon may acquire prophetic status or `G` in later cultural descriptions of the
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[foundation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[second_foundation]` requires `Basis[biological]`; technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
+- The living nature of participants in `Civ[empire]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[foundation]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of participants in `Civ[second_foundation]` requires `Basis[biological]`, while technological forms or infrastructure add `Basis[technological]`, while spiritual entities or reproducible practices add `Basis[spiritual]`.
 
 ## Answers to key questions
 

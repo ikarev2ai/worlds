@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Anton investigates the blackmail of the Watches and interacts with the supreme v
 
 ## UWI contour
 
-`H[anton] <> H[kostya] + H[inquisition] -> +D/O[investigation] + ~H.U`; `H[other] <> W/O[fuaran] -> ~H[human] -> +H[other]`; `C(H[kostya]) -> ~H + MAY?(!H) + ~W`
+`M[watches]`; `H[anton] <> H[kostya] + H[inquisition] -> +D/O[investigation] + ~H.U`; `H[other] <> W/O[fuaran] -> ~H[human] -> +H[other]`; `C(H[kostya]) -> ~H + MAY?(!H) + ~W`
 
 ## Contribution to the overall stress test
 

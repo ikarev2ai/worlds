@@ -1,6 +1,6 @@
 # Blindsight (and Echopraxia) — mind without consciousness and carrier limits
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Two Rain of Fire novels explore the unconscious mind: language. Learning and complex purposeful behavior can occur without understanding. While modified humans and vampires do not lose their carrier status. `U` It's because of their unusual way of thinking.
 
@@ -8,8 +8,8 @@ Two Rain of Fire novels explore the unconscious mind: language. Learning and com
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| Blindsight | Peter Watts | [`blindsight.md`](works/blindsight.md) | UWI v1.22 | Mind and language without `U` James' personalities, destruction of scramblers |
-| Echopraxia | Peter Watts | [`echopraxia.md`](works/echopraxia.md) | UWI v1.22 | Bicamerals, Valerie, Portia, religious description `G` |
+| Blindsight | Peter Watts | [`blindsight.md`](works/blindsight.md) | UWI v1.25 | Mind and language without `U` James' personalities, destruction of scramblers |
+| Echopraxia | Peter Watts | [`echopraxia.md`](works/echopraxia.md) | UWI v1.25 | Bicamerals, Valerie, Portia, religious description `G` |
 
 ## Main part
 
@@ -24,6 +24,7 @@ In both novels, people go into the virtual worlds of Paradise. These `S(M)` are 
 **UWI contour.**
 
 ```
+M[blindsight]
 H[crew] <> W/O[rorschach][L[nat]] -> ~H[crew].U
 W/V[scrambler] + W/V[portia] -> ~W + !H + ~H.U
 1 → 4: W/V[james] -> H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U
@@ -33,8 +34,8 @@ H <> S(M)[heaven] -> ~H.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> W/O[rorschach]
 (Civ[scrambler]) = UNKNOWN
-Civ[earth]/Basis[biological,technological]
-(Civ[scrambler]/Basis[biological,technological]) = UNKNOWN
+Civ[earth]/Basis[biological,technological,cosmic]
+(Civ[scrambler]/Basis[biological,technological,cosmic]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -58,7 +59,15 @@ Bicamerals describe scientific revelation through religious imagery and allow th
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[scrambler]`, the assertion of `Basis[biological,technological]` remains `UNKNOWN`.
+**Natural language.**
+
+- **`Civ[earth]`.** Humans, vampires, and bicamerals retain their biological nature even after radical neuro modifications. The Theseus and Crown of Thorns expeditions, the Icarus station, and digital Heavens establish `technological`, while regular work beyond Earth establishes `cosmic`. The bicamerals' religious language describes their understanding of science but does not form a separate spiritual basis without a reproducible practice of addressing the transcendent.
+- **Possible `Civ[scrambler]`.** Scramblers are described as Life, and Rorschach demonstrates complex technology in space. Their self-reproducing network and accumulation of shared traces are not established, so assigning a civilization biological, technological, and cosmic bases remains `UNKNOWN`.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `(Civ[scrambler]/Basis[biological,technological,cosmic]) = UNKNOWN`
 
 ## Answers to key questions
 

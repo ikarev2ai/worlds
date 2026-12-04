@@ -6,7 +6,7 @@
 
 **Type:** Game
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Five years before Gordon's return, Alix and Eli are involved in the resistance. 
 
 ## UWI contour
 
-`H[alyx] <> E[combine] -> (!H[eli]) = FALSE`; `H[alyx] <> E[combine] -> (!E[gman]) = FALSE`; `E[gman] -> +S(W)[future,!H[eli]] -> ~H[alyx].U`; `C(E[gman]) -> ~W@t[H[eli]]`; `E[gman] -> ~H[alyx]`
+`M[half_life]`; `H[alyx] <> E[combine] -> (!H[eli]) = FALSE`; `H[alyx] <> E[combine] -> (!E[gman]) = FALSE`; `E[gman] -> +S(W)[future,!H[eli]] -> ~H[alyx].U`; `C(E[gman]) -> ~W@t[H[eli]]`; `E[gman] -> ~H[alyx]`
 
 ## Contribution to the overall stress test
 

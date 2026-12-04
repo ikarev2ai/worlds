@@ -6,7 +6,7 @@
 
 **Type:** Film
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -17,6 +17,7 @@ Admiral Marcus awakens Khan and uses him to prepare for war. Khan places his ass
 ## UWI contour
 
 ```
+M[star_trek]
 H[marcus] -> H[khan][awakened]
 H[khan] -> !H[pike]
 H[kirk] -> MAY?(!H[khan]) = FALSE
@@ -25,7 +26,7 @@ H[kirk] -> !H[kirk][radiation]
 W/O[khan_blood] -> +H[kirk][restored]
 (H[kirk][original] = H[kirk][restored]) = UNKNOWN
 TRANSMIT?(H[khan].U,H[kirk][restored].U) = FALSE
-REVERSIBLE?(~E[spock].U@t[1],E[spock].U@t[0]) = FALSE
+REVERSIBLE?(W/E[spock].U@t[1],W/E[spock].U@t[0]) = FALSE
 ```
 
 ## Contribution to the overall stress test

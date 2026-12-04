@@ -1,6 +1,6 @@
 # DOOM (modern trilogy) — Operation of Hell and Independence of the Executioner
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 Humans and Maikras use the energy of Hell and Executioner as a means of salvation and power. The war of the worlds requires the distinction between demonic forms, carriers `U`, artificial intelligence VEGA and the ability to end the absorption circuit without new domination.
 
@@ -8,10 +8,10 @@ Humans and Maikras use the energy of Hell and Executioner as a means of salvatio
 
 | Work | Author | File | Description version | Contribution to the stress test |
 |--------------|-------|------|-----------------|---------------------|
-| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.22 | UAC, Argent energy and VEGA |
-| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.22 | Han Maikr, Urdak and Icon of Sin |
-| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.22 | Davot and Conclusion of Urdak |
-| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.22 | Argent D'Noor, Teter and release of the Executioner |
+| DOOM (2016) | id Software | [`doom-2016.md`](works/doom-2016.md) | UWI v1.25 | UAC, Argent energy and VEGA |
+| DOOM Eternal | id Software | [`doom-eternal.md`](works/doom-eternal.md) | UWI v1.25 | Han Maikr, Urdak and Icon of Sin |
+| DOOM Eternal: The Ancient Gods | id Software | [`the-ancient-gods.md`](works/the-ancient-gods.md) | UWI v1.25 | Davot and Conclusion of Urdak |
+| DOOM: The Dark Ages | id Software | [`the-dark-ages.md`](works/the-dark-ages.md) | UWI v1.25 | Argent D'Noor, Teter and release of the Executioner |
 
 The description is limited to the modern related trilogy and The Ancient Gods as a necessary sequel to Eternal. The Dark Ages is used as a prequel to DOOM (2016) Classic games, DOOM 3 and other add-ons are not included.
 
@@ -32,6 +32,7 @@ The executioner destroys the demonic control centers, Khan Maikr and Davot. Thes
 **UWI contour.**
 
 ```
+M[doom]
 H[uac] <> M[hell] -> +D/O[argent,energy] + !V
 C(E[khan_maykr]) -> !M[1]..!M[n] + !V
 H[slayer][altered_carrier] <> E[demon] -> !E/V
@@ -42,8 +43,8 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-Civ[argent_d_nur]/Basis[biological,technological]
+Civ[earth]/Basis[biological,technological,cosmic]
+Civ[argent_d_nur]/Basis[biological,technological,spiritual]
 ```
 
 ## Ontology applicability check
@@ -70,7 +71,15 @@ Davot and Father receive the status of creators `G` In religious and cosmologica
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. The living nature of the participants in `Civ[argent_d_nur]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`.
+**Natural language.**
+
+- **`Civ[earth]`.** Humans retain their biological nature, while UAC makes mass use of robotics, VEGA, Martian complexes, and portals. Permanent infrastructure beyond Earth establishes `cosmic`, and Argent-energy extraction establishes `technological`. Cultic practices of individual employees are not shown as a spiritual basis for Earth's entire network.
+- **`Civ[argent_d_nur]`.** The people of Argent D'Nur are biological, while their weapons, fortresses, Tether, and use of Elemental energy establish `technological`. The Night Sentinels' rites, appeals to the Maykrs, and the religious framing of Khan Maykr's rule are reproduced through orders and temples, adding `spiritual`. Interworld portals alone do not imply cosmic exploration.
+
+**Ontology terms.**
+
+- `Civ[earth]/Basis[biological,technological,cosmic]`
+- `Civ[argent_d_nur]/Basis[biological,technological,spiritual]`
 
 ## Answers to key questions
 

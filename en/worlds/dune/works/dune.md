@@ -6,7 +6,7 @@
 
 **Type:** Book
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 ## Events used
 
@@ -16,7 +16,7 @@ Arrakis and spice link navigation, politics, and altered abilities. Paul Atreide
 
 ## UWI contour
 
-`W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)`; `+W/O[myths] -> H/E <> O -> ~H.U + ~E.U`; `H[paul] -> C(H[paul]) + G[in_description]`
+`M[dune]`; `W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)`; `+W/O[myths] -> H/E <> O -> ~H.U + ~E.U`; `H[paul] -> C(H[paul]) + G[in_description]`
 
 ## Contribution to the overall stress test
 

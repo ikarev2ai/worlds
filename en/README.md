@@ -2,7 +2,7 @@
 
 Understanding of World's Interaction: a formalism for interactions between worlds, the evolution of understanding, and engagement with other Life. The core of the project is the **UWI (Understanding of World's Interaction)** language.
 
-**Current version:** UWI v1.24
+**Current version:** UWI v1.25
 
 **Authors:** [Ivan Karev](mailto:ikarev2ai@gmail.com), LLMs Gemini, Kimi, GLM
 
@@ -59,6 +59,8 @@ REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
 
 ## Collaboration
 
-Any participant may add worlds, works, and theory descriptions, correct documentation, and prepare ontology changes; the `H_author` role is not required to prepare a contribution. Changes undergo shared review. Any change to the manifest requires a new version and a recheck of all worlds, and is made only at the author's explicit instruction.
+Any participant may add worlds, works, and theory descriptions, correct documentation, and prepare ontology changes; the `H_author` role is not required to prepare a contribution. Changes undergo shared review. Changes to the manifest are made only at the author's explicit instruction. The version number does not change during a working cycle and increases once at finalization after checking the ontology, questions, theories, and all worlds.
+
+Work is conducted only in Russian sources. English translations and `en/source-hashes.json` are synchronized separately and only upon an explicit user request.
 
 The contribution process is described in [CONTRIBUTING.md](CONTRIBUTING.md); requirements for AI agents are in [AGENTS.md](AGENTS.md).

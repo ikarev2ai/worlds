@@ -1,6 +1,6 @@
 # Final Fantasy: The Spirits Within — Gaia and the Traces of a Lost World
 
-**Ontology version:** UWI v1.22
+**Ontology version:** UWI v1.25
 
 After the appearance of Phantoms, humanity hides behind energy barriers in cities. Aki Ross and Dr. Sid gather eight spiritual patterns to stop the destruction without destroying the earthly Gaia, and General Hayne is ready to repeat the catastrophe of a lost alien planet.
 
@@ -18,7 +18,7 @@ Aki acts alongside Gray Edwards and the Deep Eyes squad. Her dreams gradually re
 
 Phantoms are designated as forms `W/V[phantom]` without the obligatory `U`. Their concerted activity and descent from intelligent aliens do not automatically preserve the understanding of the dead. If a particular interpretation assigns `E.U`, to them, this remains an assumption of description limited to Axiom 1, not an inference from external behavior.
 
-Earth Gaia represents an integral ecosystem `W/P[earth]/V`. Sid and Aki describe it as the spirit of a planet, but this limiting image `G[gaia]` does not prove the presence of a planetary `G.U`. Alien Gaia in the crater can also be represented as a global outline of forms, rather than as a mandatory collective carrier. The energy patterns of the eight spirits are `W/O`: their union does not divide or copy the understanding of the beings from which they are derived.
+Earth's Gaia represents the integral ecosystem `W/P[earth]/V`. Sid and Aki describe it as the planet's spirit, but this ultimate image `G[gaia]` does not prove the presence of a planetary `G.U`. The alien Gaia in the crater can also be represented as a global contour of forms rather than a necessary collective bearer. The energy patterns of the eight spirits are `W/O`: joining them neither divides nor copies the understandings of the beings from which they were obtained. The word spirit alone does not require `An`: this description uses `V`, `W/O`, `G`, and traces, while an irreducible special Soul is not established.
 
 General Douglas Hein believes Aki is controlled by Phantoms and seeks the use of the orbital gun "Zeus". To get permission, he deliberately loosens the city's barrier, but allows for a massive invasion and loss of life. The shots of Zeus destroy the found eighth pattern and expose the alien Gaia. Continued shooting destroys the station and Hayne.
 
@@ -27,6 +27,7 @@ Aki receives an eighth pattern of alien particles in his own body and combines i
 **UWI contour.**
 
 ```
+M[final_fantasy_the_spirits_within]
 W/V[phantom] -> ~W/V + !H + !V
 H[aki] + H[sid] <> W/V[1..8] -> +W/O[neutralizing_wave]
 W/O[alien,particles] -> H[aki] <> O[dream] -> ~H[aki].U
@@ -38,8 +39,8 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !Civ[alien] -> +V[phantoms]
 V[phantoms] -> ~Civ[earth]
-Civ[earth]/Basis[biological,technological]
-(Civ[alien]/Basis[spiritual]) = UNKNOWN
+Civ[earth]/Basis[biological,technological,cosmic]
+(Civ[alien]/Basis[biological,technological,cosmic,spiritual]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -64,7 +65,7 @@ Gaia receives the status `G[gaia]` as the ultimate image of the unity of Life in
 
 ## Foundations of development (`Basis`)
 
-- The living nature of the participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]`, the assertion of `Basis[spiritual]` remains `UNKNOWN`.
+- The living nature of participants in `Civ[earth]` requires `Basis[biological]`, while reproducible technology and infrastructure add `Basis[technological]`. For `Civ[alien]` the assertion of `Basis[spiritual]` remains `UNKNOWN`.
 
 ## Answers to key questions
 
