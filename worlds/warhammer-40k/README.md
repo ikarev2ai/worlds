@@ -32,11 +32,11 @@ G[chaos] <> H/E[cults,demons,traces] -> ~H.U + ~E.U + !V
 E[necrontyr] + E[ctan] -> +E[necron]
 E[necron].U
 H -> +A[men_of_iron]
-N → 1[E[tyranid],E[hive_mind]]
+E[hive_mind][N → 1]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
 Civ[tyranid][N → 1]
 C(E[1..n]) -> !Civ[1..n]
-Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]
+Civ[imperium]/Basis[planet_earth,biological,technological_imperium]
 Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]
 Civ[ork]/Basis[planet,biological_ork,technological_ork,field]
 Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]
@@ -50,6 +50,7 @@ Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 - **Аксиома 1** — выполняется: психические контакты, вера, энграммы и поведение роя не открывают целостные `U`. Даже контакт с `G` остаётся контуром конкретного описания, а не измерением божественного понимания.
 - **Аксиома 2** — выполняется: экстерминатус, поглощение биосфер, гибель цивилизаций и пережитые изменения необратимы. Металлическое тело или перенос формы не гарантируют сохранения прежнего носителя.
 - **Аксиома 3** — выполняется: варп, психические сообщения, артефакты и культы оставляют следы и создают взаимодействия. Биоперенос и производство Людей Железа создают условия носителей без доказанного копирования `U`.
+- **Аксиома 4** — выполняется: описание содержит взаимодействие различных космологических или вложенных контуров; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -71,7 +72,7 @@ Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 
 **Естественный язык.**
 
-- **`Civ[imperium]`.** Империум происходит с Земли и сохраняет `planet_earth`. Люди и космодесантники обосновывают `biological_earth`, а флот, сервиторы и Механикум — `technological_imperium`; преобразование миров не создаёт `cosmic`, а использование Варпа как навигационной инфраструктуры не создаёт `field`.
+- **`Civ[imperium]`.** Империум происходит с Земли и сохраняет `planet_earth`. Люди и космодесантники обосновывают `biological`, а флот, сервиторы и Механикум — `technological_imperium`; преобразование миров не создаёт `cosmic`, а использование Варпа как навигационной инфраструктуры не создаёт `field`.
 - **`Civ[eldar]`.** Эльдар имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Их биология обосновывает `biological_eldar`, а корабли и миры-кузни — `technological_eldar`; варп, камни душ и защита от Слаанеш необходимо поддерживают существование носителей и сети, обосновывая `field`.
 - **`Civ[ork]`.** Орки имеют планетарное происхождение без установленной родной планеты, поэтому используется `planet`. Их биология и споровое размножение обосновывают `biological_ork`, а оружие и корабли — `technological_ork`; коллективное поле Вааагх! необходимо организует иерархию и массовые кампании, обосновывая `field`.
 - **`Civ[tau]`.** Планета Тау является исходной средой сети, поэтому присваивается `planet_tau`. Тау и союзные виды обосновывают `biological_tau`, а батлсьюты, дроны и флот — `technological_tau`; Высшее Благо не создаёт `field`.
@@ -80,7 +81,7 @@ Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 
 **Термины онтологии.**
 
-- `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`
+- `Civ[imperium]/Basis[planet_earth,biological,technological_imperium]`
 - `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`
 - `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`
 - `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`
@@ -101,8 +102,8 @@ Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 
 **→ Ключевой вопрос 6:** Империум, эльдар, орки, тау, некроны и тираниды воспроизводятся разными способами; экстерминатус связывает `!V` с `!Civ`, а Разум роя не отождествляется со всей цивилизационной сетью.
 
-**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`; `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`; `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`; `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`; `Civ[necron]/Basis[planet,technological_necron]`; `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological,technological_imperium]`; `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`; `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`; `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`; `Civ[necron]/Basis[planet,technological_necron]`; `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-Атрибуция знамений и событий варпа конкретным богам Хаоса или Императору не может быть проверена через доступ к `G.U`; пример присоединён к [Вопросу 6 «Атрибуция действия `G`»](../../ontology/questions.md#вопрос-6-атрибуция-действия-бога-g-уточнено-в-v110) раздела «Открытые вопросы». Уничтожение Людей Железа относится к [Вопросу 1](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) о цене `!A`; новых вопросов не добавлено.
+Атрибуция знамений и событий варпа конкретным богам Хаоса или Императору не может быть проверена через доступ к `G.U`; пример присоединён к [Вопросу 6 «Атрибуция действия `G`»](../../ontology/questions.md#вопрос-6-атрибуция-действия-бога-g-уточнено-в-v110) раздела «Открытые вопросы». Уничтожение Людей Железа относится к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы» о цене `!A`; новых вопросов не добавлено.

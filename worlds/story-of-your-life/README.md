@@ -29,7 +29,7 @@ W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 Civ[earth] <> Civ[heptapod]
 (H[louise] <> L[heptapod]) -> ~H[louise].U
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 ```
 
@@ -39,6 +39,7 @@ Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 - **Аксиома 1** — выполняется: Луиза выводит иной режим восприятия гептаподов из языка и совместных действий, а не из прямого сравнения `H.U` и `E.U`. Несоответствие понимания обнаруживается ею и сообщается через новые взаимодействия.
 - **Аксиома 2** — нагружается: эпизоды будущего переживаются до их наступления, но носитель не перемещается назад по `W@t` и не откатывает события. Сдвиг `~H[louise].U`, рождение и смерть дочери остаются необратимыми.
 - **Аксиома 3** — выполняется: письменность и семаграммы становятся следами, через которые изменяется `H[louise].U`; понимание гептаподов не копируется в Луизу. Её предзнание также не является копированием `U` будущей версии себя.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -56,12 +57,12 @@ Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а лаборатории, связь и технические сеансы контакта — `technological_earth`.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатории, связь и технические сеансы контакта — `technological`.
 - **`Civ[heptapod]`.** Гептаподы имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological_heptapod`, а корабли и средства обмена — `technological_heptapod`; прибытие из другого мира и восприятие времени не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`
 
 ## Ответы на ключевые вопросы
@@ -78,8 +79,8 @@ Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[heptapod]` обмениваются следами без установления общей цивилизации; язык поддерживает преемственность контакта, но не открывает коллективного `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-Переживание будущих событий без перемещения носителя, следов из будущего или обратимой симуляции нагружает границу между `U`, `S(W)` и `T`. Также не формализовано действие носителя, которому исход уже известен. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 8 «Предзнание без петли времени»](../../ontology/questions.md#вопрос-8-предзнание-без-петли-базового-времени-uniwt)).
+Переживание будущих событий без перемещения носителя, следов из будущего или обратимой симуляции нагружает границу между `U`, `S(W)` и `T`. Также не формализовано действие носителя, которому исход уже известен. См. [Вопрос 8 «Предзнание без петли времени»](../../ontology/questions.md#вопрос-8-предзнание-без-петли-базового-времени-uniwt) раздела «Открытые вопросы».

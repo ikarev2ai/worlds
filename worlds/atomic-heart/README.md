@@ -27,12 +27,12 @@ M[atomic_heart]
 H[sechenov] -> +D/O[collective] + W/O[robots]
 D/O[combat_mode] <> W/O -> !H
 H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
-A[charles] <> H[p3][messages] -> MISMATCH?(H[p3].U,A[charles] <> H[p3][messages]) = UNKNOWN
+A[charles] <> H[p3][messages] -> MISMATCH?(H[p3].U,H[p3] <> A[charles][messages]) = UNKNOWN
 (~H[p3].U) = TRUE
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
 H[sechenov] -> +D[collective] -> ~Civ[soviet]
-Civ[soviet]/Basis[planet_earth,biological_earth,technological]
+Civ[soviet]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -41,6 +41,7 @@ Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: версии Сеченова, ХРАЗ и Филатовой нельзя проверить прямым чтением пониманий. P-3 обнаруживает несоответствия через события и новые сообщения; его собственное `H.U` также не раскрывается внешне.
 - **Аксиома 2** — выполняется: гибель персонала, повреждения и пережитые провалы памяти необратимы. Видения Лимба и перезапуск машин не являются откатом `W@t`.
 - **Аксиома 3** — выполняется: влияние идёт через нейросети, полимеры, сообщения и объекты. Подключение к общей сети не копирует `U` между людьми и агентами.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -59,11 +60,11 @@ Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[soviet]`.** Предприятие 3826 и его люди изначально существуют на Земле, поэтому сеть имеет `planet_earth`. Люди обосновывают `biological_earth`, а роботы, полимерные интерфейсы, перчатка ХРАЗ и «Коллектив» — `technological`. Видения Лимба не доказывают необходимой нематериальной среды для `field`.
+- **`Civ[soviet]`.** Предприятие 3826 и его люди изначально существуют на Земле, поэтому сеть имеет `planet_earth`. Люди обосновывают `biological`, а роботы, полимерные интерфейсы, перчатка ХРАЗ и «Коллектив» — `technological`. Видения Лимба не доказывают необходимой нематериальной среды для `field`.
 
 **Термины онтологии.**
 
-- `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[soviet]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -79,7 +80,7 @@ Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[soviet]` зависит от общей сети и робототехники; сбой или смена управления меняет цивилизацию, но не доказывает ни её полного исчезновения, ни возникновения коллективного `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`; централизованная автоматизация расширяет возможности, но без сохранения автономии носителей ведёт к разрушительной зависимости.
+**→ Ключевой вопрос 7:** `Civ[soviet]/Basis[planet_earth,biological,technological]`; централизованная автоматизация расширяет возможности, но без сохранения автономии носителей ведёт к разрушительной зависимости.
 
 ## Открытые вопросы
 

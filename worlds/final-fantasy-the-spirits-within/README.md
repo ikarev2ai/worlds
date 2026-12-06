@@ -39,8 +39,8 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !Civ[alien] -> +V[phantoms]
 V[phantoms] -> ~Civ[earth]
-W/P[earth]/Basis[planet_earth,biological_earth,field]
-Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
+W/P[earth]/Basis[planet_earth,biological,field]
+Civ[earth]/Basis[planet_earth,biological,technological,field]
 (Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -50,6 +50,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
 - **Аксиома 1** — выполняется: сны, энергетические паттерны и поведение Фантомов не позволяют внешне сравнить понимания или доказать их отсутствие. Ошибка Хейна возникает из приписывания Аки чужого управления без наблюдения её `U`.
 - **Аксиома 2** — выполняется: гибель отряда, города, Хейна и Грэя необратима. Нейтрализация Фантомов и восстановление условий земной Жизни не возвращают уничтоженных носителей.
 - **Аксиома 3** — выполняется: заражение, сны и духовные паттерны воздействуют как материальные следы. Восьмой паттерн изменяет возможности Аки и исход контакта без копирования в неё понимания пришельца.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -68,14 +69,14 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
 
 **Естественный язык.**
 
-- **Земная Гайя.** Земля является описываемой планетарной средой, поэтому присваивается `planet_earth`; планетарная Жизнь обосновывает `biological_earth`. Гайя как нематериальная среда необходима для её сохранения и восстановления, что добавляет `field`.
-- **`Civ[earth]`.** Земная сеть имеет исходную основу `planet_earth`. Люди обосновывают `biological_earth`, а города-барьеры, Deep Eyes и пушка «Зевс» — `technological`; орбитальное размещение пушки не создаёт `cosmic`. Необходимая связь выживания и восстановления с Гайей обосновывает `field`.
+- **Земная Гайя.** Земля является описываемой планетарной средой, поэтому присваивается `planet_earth`; планетарная Жизнь обосновывает `biological`. Гайя как нематериальная среда необходима для её сохранения и восстановления, что добавляет `field`.
+- **`Civ[earth]`.** Земная сеть имеет исходную основу `planet_earth`. Люди обосновывают `biological`, а города-барьеры, Deep Eyes и пушка «Зевс» — `technological`; орбитальное размещение пушки не создаёт `cosmic`. Необходимая связь выживания и восстановления с Гайей обосновывает `field`.
 - **Исчезнувшая `Civ[alien]`.** Фантомы и чужая Гайя не раскрывают исходную планету, носителей, технику и характер нематериальной связи. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `W/P[earth]/Basis[planet_earth,biological_earth,field]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`
+- `W/P[earth]/Basis[planet_earth,biological,field]`
+- `Civ[earth]/Basis[planet_earth,biological,technological,field]`
 - `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -92,7 +93,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
 
 **→ Ключевой вопрос 6:** Остаток `Civ[earth]` сохраняется городами-крепостями, а исчезнувшая `Civ[alien]` представлена энергетическими следами; эти следы не восстанавливают её носителей или общее `U`.
 
-**→ Ключевой вопрос 7:** `W/P[earth]/Basis[planet_earth,biological_earth,field]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `W/P[earth]/Basis[planet_earth,biological,field]`; `Civ[earth]/Basis[planet_earth,biological,technological,field]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

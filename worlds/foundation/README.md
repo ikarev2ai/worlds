@@ -31,9 +31,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
-Civ[empire]/Basis[planet_trantor,biological_earth,technological]
-Civ[foundation]/Basis[planet_terminus,biological_earth,technological]
-Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
+Civ[empire]/Basis[planet_trantor,biological,technological]
+Civ[foundation]/Basis[planet_terminus,biological,technological]
+Civ[second_foundation]/Basis[planet_trantor,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -42,6 +42,7 @@ Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
 - **Аксиома 1** — выполняется: психоистория описывает статистические закономерности, но не объективно сравнивает и не измеряет `U` отдельных людей.
 - **Аксиома 2** — выполняется: модель допускает пересчёт и ветвление, однако реализованная история, гибель носителей и пережитые сдвиги `~H.U` необратимы.
 - **Аксиома 3** — выполняется: Селдон воздействует после смерти через записи и институты; Вторая Академия работает через контакты и следы, а не через передачу единого `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -60,15 +61,15 @@ Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[empire]`.** Трантор является исходным центром формирования имперской сети, поэтому используется `planet_trantor`. Люди обосновывают `biological_earth`, а техническая инфраструктура и управление — `technological`; межзвёздный масштаб не добавляет `cosmic`.
-- **`Civ[foundation]`.** Первая Академия изначально основана на Терминусе и имеет `planet_terminus`. Её специалисты обосновывают `biological_earth`, а ядерная техника и торговля — `technological`; техножрецы и миссионерские храмы не создают `field`.
-- **`Civ[second_foundation]`.** Вторая Академия связывает своё происхождение и скрытую сеть с Трантором, поэтому имеет `planet_trantor`. Люди обосновывают `biological_earth`, а галактическая связь и техника — `technological`; ментальная тренировка не устанавливает `field`.
+- **`Civ[empire]`.** Трантор является исходным центром формирования имперской сети, поэтому используется `planet_trantor`. Люди обосновывают `biological`, а техническая инфраструктура и управление — `technological`; межзвёздный масштаб не добавляет `cosmic`.
+- **`Civ[foundation]`.** Первая Академия изначально основана на Терминусе и имеет `planet_terminus`. Её специалисты обосновывают `biological`, а ядерная техника и торговля — `technological`; техножрецы и миссионерские храмы не создают `field`.
+- **`Civ[second_foundation]`.** Вторая Академия связывает своё происхождение и скрытую сеть с Трантором, поэтому имеет `planet_trantor`. Люди обосновывают `biological`, а галактическая связь и техника — `technological`; ментальная тренировка не устанавливает `field`.
 
 **Термины онтологии.**
 
-- `Civ[empire]/Basis[planet_trantor,biological_earth,technological]`
-- `Civ[foundation]/Basis[planet_terminus,biological_earth,technological]`
-- `Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]`
+- `Civ[empire]/Basis[planet_trantor,biological,technological]`
+- `Civ[foundation]/Basis[planet_terminus,biological,technological]`
+- `Civ[second_foundation]/Basis[planet_trantor,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -84,7 +85,7 @@ Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[empire]` распадается, а два Основания создают разные сети преемственности через знания и практики; выполнение плана не гарантирует тождества будущей цивилизации исходной Империи.
 
-**→ Ключевой вопрос 7:** `Civ[empire]/Basis[planet_trantor,biological_earth,technological]`; `Civ[foundation]/Basis[planet_terminus,biological_earth,technological]`; `Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]`; устойчивость зависит от автономии носителей, а не только от прогноза.
+**→ Ключевой вопрос 7:** `Civ[empire]/Basis[planet_trantor,biological,technological]`; `Civ[foundation]/Basis[planet_terminus,biological,technological]`; `Civ[second_foundation]/Basis[planet_trantor,biological,technological]`; устойчивость зависит от автономии носителей, а не только от прогноза.
 
 ## Открытые вопросы
 

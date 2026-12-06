@@ -40,9 +40,9 @@ TRANSMIT?(H[arthur].U,H[human][new].U) = FALSE
 REVERSIBLE?(W/P[earth][new]@t[1],W/P[earth][original]@t[0]) = FALSE
 !W/P[earth] -> !Civ[earth]
 O[guide] -> ~Civ[earth][survivors]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]
-Civ[galactic]/Basis[planet,biological_galactic,technological]
+Civ[galactic]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -51,6 +51,7 @@ Civ[galactic]/Basis[planet,biological_galactic,technological]
 - **Аксиома 1** — выполняется: мыши исследуют мозг и поведение людей, но не получают доступа к `U`; Глубокая Мысль сообщает ответ как след, не открывая понимание Вселенной.
 - **Аксиома 2** — выполняется: строительство новой Земли не отменяет уничтожение исходной и гибель её Жизни. Путешествие героев и их изменения необратимы.
 - **Аксиома 3** — выполняется: Артур меняется через встречи, утрату и сведения из путеводителя; вычислительная программа не копирует понимание людей.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -69,15 +70,15 @@ Civ[galactic]/Basis[planet,biological_galactic,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и земной Жизни, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological_earth`, а города, транспорт и программа Глубокой Мысли — `technological`; спасение Артура на чужом корабле не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной Жизни, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological`, а города, транспорт и программа Глубокой Мысли — `technological`; спасение Артура на чужом корабле не создаёт `cosmic`.
 - **`Civ[vogon]`.** Вогсфера является исходной планетой вогонов, поэтому присваивается `planet_vogsphere`. Вогоны обосновывают `biological_vogsphere`, а бюрократические институты, корабли и строительство — `technological`; межзвёздные работы не создают `cosmic`.
-- **`Civ[galactic]`.** Галактическая сеть объединяет виды с разных планет, поэтому используется `planet`. Биологические виды обосновывают `biological_galactic`, а `A`, корабли и магратейская промышленность — `technological`; строительство планет и ответ «42» не создают дополнительных основ.
+- **`Civ[galactic]`.** Галактическая сеть объединяет виды с разных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а `A`, корабли и магратейская промышленность — `technological`; строительство планет и ответ «42» не создают дополнительных основ.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`
-- `Civ[galactic]/Basis[planet,biological_galactic,technological]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -93,7 +94,7 @@ Civ[galactic]/Basis[planet,biological_galactic,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` исчезает ради галактической трассы, тогда как галактические институты продолжаются; «Путеводитель» и новая Земля сохраняют следы и условия без тождества исходной цивилизации.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`; `Civ[galactic]/Basis[planet,biological_galactic,technological]`; восстановление планеты не восстанавливает носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`; `Civ[galactic]/Basis[planet,biological,technological]`; восстановление планеты не восстанавливает носителей.
 
 ## Открытые вопросы
 

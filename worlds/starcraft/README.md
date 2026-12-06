@@ -34,7 +34,7 @@ E[amon] -> !V[hybrids,swarms]
 +M/O[kel_morian_artifact] -> ~E[kerrigan]
 Civ[zerg][N → 1]
 Civ[terran] <> Civ[protoss] <> Civ[zerg]
-Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]
+Civ[terran]/Basis[planet_earth,biological,technological_terran]
 Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]
 Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 ```
@@ -45,6 +45,7 @@ Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 - **Аксиома 1** — выполняется: телепатия и роевое управление не дают внешнего сравнения `U`; понимание Сверхразума, Керриган и отдельных особей остаётся локальным.
 - **Аксиома 2** — выполняется: заражение, гибель видов и пережитые сдвиги необратимы; изменение формы Керриган не является откатом симуляции.
 - **Аксиома 3** — выполняется: пророчества, артефакты и телепатические контуры воздействуют через следы; управление роем не означает копирования единого `U` в каждую особь.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -65,13 +66,13 @@ Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 
 **Естественный язык.**
 
-- **`Civ[terran]`.** Терраны являются потомками земных экспедиций и сохраняют `planet_earth`. Их биология обосновывает `biological_earth`, а корабли, оружие и колонии — `technological_terran`; расселение не создаёт `cosmic`.
+- **`Civ[terran]`.** Терраны являются потомками земных экспедиций и сохраняют `planet_earth`. Их биология обосновывает `biological`, а корабли, оружие и колонии — `technological_terran`; расселение не создаёт `cosmic`.
 - **`Civ[protoss]`.** Айур является исходной планетой протоссов, поэтому присваивается `planet_aiur`. Их биология обосновывает `biological_aiur`, а техника и флот — `technological_protoss`; Хала и Пустота необходимо поддерживают общность, обучение и развитие ветвей, обосновывая `field`.
 - **`Civ[zerg]`.** Зерус является исходной планетой зергов, поэтому присваивается `planet_zerus`. Их биологические роевые формы обосновывают `biological_zerus`; псионическая связь Сверхразума, церебратов или Керриган необходимо определяет управляемый рой, обосновывая `field`, а межзвёздное распространение не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]`
+- `Civ[terran]/Basis[planet_earth,biological,technological_terran]`
 - `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`
 - `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`
 
@@ -89,7 +90,7 @@ Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 
 **→ Ключевой вопрос 6:** `Civ[terran]`, `Civ[protoss]` и `Civ[zerg]` сохраняются через государства, кланы и роевые контуры; ассимиляция и союз по-разному меняют границы без отождествления всей сети с одним `U`.
 
-**→ Ключевой вопрос 7:** `Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]`; `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`; `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[terran]/Basis[planet_earth,biological,technological_terran]`; `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`; `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

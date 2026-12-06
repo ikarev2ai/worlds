@@ -29,7 +29,7 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
-Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
+Civ[galactic]/Basis[planet,biological,technological]
 Civ[geth]/Basis[planet_rannoch,technological_geth]
 Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 ```
@@ -40,6 +40,7 @@ Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 - **Аксиома 1** — выполняется: наличие `A.U` у гетов нельзя установить внешним измерением; враждебные действия сторон не являются доказательством наличия или отсутствия понимания.
 - **Аксиома 2** — выполняется: Жизнь необратима, жатву нельзя откатить; «сохранение через уничтожение» является ошибкой обратимости.
 - **Аксиома 3** — выполняется: реле и Цитадель как следы направляют развитие носителей `U` и цивилизаций без прямой передачи понимания.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -58,13 +59,13 @@ Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[galactic]`.** Галактическая сеть объединяет народы с разных исходных планет, поэтому используется `planet`. Органические народы обосновывают `biological_galactic`, а Цитадель, реле, корабли и связь — `technological_galactic`; межсистемная деятельность не создаёт `cosmic`.
+- **`Civ[galactic]`.** Галактическая сеть объединяет народы с разных исходных планет, поэтому используется `planet`. Органические народы обосновывают `biological`, а Цитадель, реле, корабли и связь — `technological`; межсистемная деятельность не создаёт `cosmic`.
 - **`Civ[geth]`.** Геты возникли в вычислительной среде Ранноха, поэтому имеют `planet_rannoch`. Программы и платформы обосновывают `technological_geth`; флот не добавляет `cosmic`, а биология квариан не переносится на них.
 - **`Civ[reaper]`.** Жнецы существуют как синтетические существа в открытой космической среде, поэтому имеют `cosmic`. Переработанная биологическая Жизнь обосновывает `biological_reaper`, а синтетические тела и реле — `technological_reaper`.
 
 **Термины онтологии.**
 
-- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
 - `Civ[geth]/Basis[planet_rannoch,technological_geth]`
 - `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`
 
@@ -82,8 +83,8 @@ Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 
 **→ Ключевой вопрос 6:** Жнецы последовательно производят `!Civ[prothean]` и позднейших обществ, а реле направляют новые сети; `Civ[geth]` может иметь `N → 1`, но не тождественна платформе или общему `A.U`.
 
-**→ Ключевой вопрос 7:** `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; `Civ[geth]/Basis[planet_rannoch,technological_geth]`; `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`; разрыв цикла требует прекращения навязанного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[galactic]/Basis[planet,biological,technological]`; `Civ[geth]/Basis[planet_rannoch,technological_geth]`; `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`; разрыв цикла требует прекращения навязанного уничтожения.
 
 ## Открытые вопросы
 
-Статус `A` относительно ключевого вопроса 3 и `U`: синтетики не являются `V`, но при признании за ними `U` цена `!A` может быть эквивалентна `!V`. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u)).
+Статус `A` относительно ключевого вопроса 3 и `U`: синтетики не являются `V`, но при признании за ними `U` цена `!A` может быть эквивалентна `!V`. См. [Вопрос 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы».

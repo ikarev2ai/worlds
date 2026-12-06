@@ -32,8 +32,8 @@ C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
 H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
 Civ[earth] <> Civ[mars]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[mars]/Basis[planet_mars,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[mars]/Basis[planet_mars,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -42,6 +42,7 @@ Civ[mars]/Basis[planet_mars,biological_earth,technological]
 - **Аксиома 1** — выполняется: научные модели и политические программы не открывают целостные понимания сторон. Несоответствие становится известным через речь, решения и насильственные последствия.
 - **Аксиома 2** — выполняется: изменение атмосферы, гибель людей и разрушение поселений необратимы как события `W@t`. Создание новой `V` не отменяет утрату исходной среды.
 - **Аксиома 3** — выполняется: взаимодействие идёт через исследования, обучение, инфраструктуру, политические решения и изменённую планету. Общая работа не копирует понимание между колонистами.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -61,13 +62,13 @@ Civ[mars]/Basis[planet_mars,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земные государства и корпорации имеют исходную среду `planet_earth`. Люди обосновывают `biological_earth`, а техническая инфраструктура — `technological`; регулярная связь с Марсом не создаёт `cosmic`.
-- **`Civ[mars]`.** Марсианская сеть формируется на Марсе и имеет `planet_mars`. Колонисты и новые поколения обосновывают `biological_earth`, а поселения, корабли и технические системы — `technological`; преобразование планеты не создаёт дополнительной основы, а ареофания Хироко не доказывает `field`.
+- **`Civ[earth]`.** Земные государства и корпорации имеют исходную среду `planet_earth`. Люди обосновывают `biological`, а техническая инфраструктура — `technological`; регулярная связь с Марсом не создаёт `cosmic`.
+- **`Civ[mars]`.** Марсианская сеть формируется на Марсе и имеет `planet_mars`. Колонисты и новые поколения обосновывают `biological`, а поселения, корабли и технические системы — `technological`; преобразование планеты не создаёт дополнительной основы, а ареофания Хироко не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[mars]/Basis[planet_mars,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[mars]/Basis[planet_mars,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -83,7 +84,7 @@ Civ[mars]/Basis[planet_mars,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** Постоянные поселения и новые поколения постепенно образуют `Civ[mars]` внутри исходной земной сети; революция меняет границы без заданного численностью момента возникновения.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

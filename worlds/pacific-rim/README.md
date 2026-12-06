@@ -41,7 +41,7 @@ H[stacker] -> !H[stacker] + !M/E[kaiju]
 H[raleigh] + H[mako] -> !W/O[breach]
 Civ[earth] <> Civ[precursor]
 !W/O[portal] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 ```
 
@@ -51,6 +51,7 @@ Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 - **Аксиома 1** — выполняется: пилоты воспринимают воспоминания как следы, но не получают непосредственного доступа к `U`; Ньютон видит образы кайдзю без копирования их понимания.
 - **Аксиома 2** — выполняется: гибель Янси и Пентекоста, разрушения городов и пережитые дрейфы необратимы. Закрытие разлома не откатывает `W@t`.
 - **Аксиома 3** — выполняется: Роли, Мако и Ньютон меняются через взаимодействие и следы; машина и мозг кайдзю не передают готовое `U`.
+- **Аксиома 4** — выполняется: описание содержит взаимодействие различных космологических или вложенных контуров; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -69,12 +70,12 @@ Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и земной обороны, поэтому присваивается `planet_earth`. Люди и кайдзю обосновывают `biological_earth`, а егери, дрейф, лаборатории и глобальная оборона — `technological_earth`.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной обороны, поэтому присваивается `planet_earth`. Люди и кайдзю обосновывают `biological`, а егери, дрейф, лаборатории и глобальная оборона — `technological`.
 - **`Civ[precursor]`.** Создатели имеют исходную планетарную среду Антеверса без установленного имени планеты, поэтому используется `planet`. Их биология обосновывает `biological_precursor`, а воспроизводство кайдзю и биотехнология — `technological_precursor`; разлом не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`
 
 ## Ответы на ключевые вопросы
@@ -91,7 +92,7 @@ Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` создаёт общую оборону, а `Civ[precursor]` воспроизводит экспансию через кайдзю; закрытие пролива останавливает вторжение, но не доказывает уничтожения цивилизации Создателей.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`; совместное управление егерями развивает носителей без общего `U`.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`; совместное управление егерями развивает носителей без общего `U`.
 
 ## Открытые вопросы
 

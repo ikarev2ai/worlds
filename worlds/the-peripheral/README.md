@@ -33,9 +33,9 @@ C(H[future_faction]) -> D/W/O -> ~W[stub] + MAY?(!V)
 REVERSIBLE?(W[future]@t[1],W[future]@t[0]) = FALSE
 H[future] -> +W[stub] -> +Civ[stub]
 (Civ[stub] = Civ[past]) = FALSE
-Civ[past]/Basis[planet_earth,biological_earth,technological]
-Civ[future]/Basis[planet_earth,biological_earth,technological]
-Civ[stub]/Basis[planet_earth,biological_earth,technological]
+Civ[past]/Basis[planet_earth,biological,technological]
+Civ[future]/Basis[planet_earth,biological,technological]
+Civ[stub]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -44,6 +44,7 @@ Civ[stub]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: прямое сенсорное подключение и управление телом не делают `U` сторон наблюдаемыми. Убийство и мотивы расследуются через свидетельства и действия.
 - **Аксиома 2** — нагружена: стаб не является `S(W)`, а связь с прошлым порождает независимые необратимые события. Техническое повторное подключение не отменяет ставок носителей.
 - **Аксиома 3** — выполняется: будущее влияет на прошлое через данные, инструкции и созданные устройства. Флинн получает новый опыт через интерфейс без переноса её понимания в периферию.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -62,15 +63,15 @@ Civ[stub]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[past]`.** Общество до Джекпота существует на Земле и имеет `planet_earth`. Люди обосновывают `biological_earth`, а местная техника, связь, транспорт и производство — `technological`; дистанционная периферия не создаёт `field`.
-- **`Civ[future]`.** Будущее человечество сохраняет исходную `planet_earth`. Люди обосновывают `biological_earth`, а вычислительные каналы, биотехнологии и искусственные тела — `technological`.
-- **`Civ[stub]`.** Стаб воспроизводит земную среду и имеет `planet_earth`. Его население обосновывает `biological_earth`, а исходная и переданная будущим техника — `technological`.
+- **`Civ[past]`.** Общество до Джекпота существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а местная техника, связь, транспорт и производство — `technological`; дистанционная периферия не создаёт `field`.
+- **`Civ[future]`.** Будущее человечество сохраняет исходную `planet_earth`. Люди обосновывают `biological`, а вычислительные каналы, биотехнологии и искусственные тела — `technological`.
+- **`Civ[stub]`.** Стаб воспроизводит земную среду и имеет `planet_earth`. Его население обосновывает `biological`, а исходная и переданная будущим техника — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[past]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[future]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[stub]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[past]/Basis[planet_earth,biological,technological]`
+- `Civ[future]/Basis[planet_earth,biological,technological]`
+- `Civ[stub]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +87,7 @@ Civ[stub]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[past]`, `Civ[future]` и `Civ[stub]` развиваются независимо после ответвления; вмешательство будущих фракций меняет стаб, но не отменяет `!Civ` исходной истории и не делает сети одной.
 
-**→ Ключевой вопрос 7:** `Civ[past]/Basis[planet_earth,biological_earth,technological]`; `Civ[future]/Basis[planet_earth,biological_earth,technological]`; `Civ[stub]/Basis[planet_earth,biological_earth,technological]`; передача технологий между ветвями меняет будущее без отмены уже произошедших разрушений.
+**→ Ключевой вопрос 7:** `Civ[past]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; `Civ[stub]/Basis[planet_earth,biological,technological]`; передача технологий между ветвями меняет будущее без отмены уже произошедших разрушений.
 
 ## Открытые вопросы
 

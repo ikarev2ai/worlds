@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[mcu]`; `E[thanos] <> M/O[gauntlet] -> !0.5 V`; `H[strange] <> M/O[time_stone] -> S(M)[1..n][outcomes]`; `C(E[thanos]) -> ~M`
+`M[mcu]`; `E[thanos] <> M/O[gauntlet] -> !W/V[half]`; `H[strange] <> M/O[time_stone] -> S(M)[1..n][outcomes]`; `C(E[thanos]) -> ~M`
 
 ## Вклад в общий стресс-тест
 

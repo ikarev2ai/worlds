@@ -36,10 +36,10 @@ A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
 H[aloy].U
 TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
-H[aloy]/Basis[planet_earth,biological_earth]
-Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
+H[aloy]/Basis[planet_earth,biological]
+Civ[old_ones]/Basis[planet_earth,biological,technological]
+Civ[tribe]/Basis[planet_earth,biological,technological]
+Civ[far_zenith]/Basis[planet_earth,biological,technological_far_zenith]
 ```
 
 ## Проверка применимости онтологии
@@ -48,6 +48,7 @@ Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
 - **Аксиома 1** — выполняется: наличие `U` не выводится из масштаба действия; уничтожение биосферы возможно без носителя понимания у программы.
 - **Аксиома 2** — выполняется: `S(W)` обратима как модель, но уничтоженная биосфера не откатывается; `+V` обозначает создание новой Жизни, а не обратимость прежней утраты.
 - **Аксиома 3** — выполняется: GAIA изменяет мир через объекты и среду; руины без APOLLO порождают новый смысл в `H.U`, который нельзя объективно сравнить с исходным замыслом.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -65,17 +66,17 @@ Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
 
 **Естественный язык.**
 
-- **Элой и Бета.** Обе выращены на Земле и имеют `planet_earth`; их человеческие тела обосновывают `biological_earth`. Технологическая основа GAIA не переносится на них автоматически.
-- **`Civ[old_ones]`.** Древние люди и их сеть изначально существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а автономные машины и GAIA — `technological_earth`; управление биосферой не создаёт `cosmic` или дополнительной планетарной основы.
-- **`Civ[tribe]`.** Новые племена возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а оружие, машины и инфраструктура колыбелей — `technological_earth`: племена используют и частично воспроизводят унаследованную земную технику, но не восстанавливают технический контур древних целиком. Культ Всематери и обряды Нора не создают `field`.
-- **`Civ[far_zenith]`.** Это люди Земли, а не отдельный биологический вид: перелёт к Сириусу, создание колонии и последующее возвращение не меняют их исходную планетарную и биологическую среду, поэтому сохраняются `planet_earth` и `biological_earth`. При этом Far Zenith независимо воспроизводит собственную техническую среду — межзвёздные корабли, колонию, продление жизни и средства управления GAIA. Она обозначается `technological_far_zenith`, а не `technological_earth`: уточнение различает независимые технические среды, хотя происходят они из одной земной традиции. Сам по себе более высокий уровень технологий новой основы не создаёт.
+- **Элой и Бета.** Обе выращены на Земле и имеют `planet_earth`; их человеческие тела обосновывают `biological`. Технологическая основа GAIA не переносится на них автоматически.
+- **`Civ[old_ones]`.** Древние люди и их сеть изначально существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а автономные машины и GAIA — `technological`; управление биосферой не создаёт `cosmic` или дополнительной планетарной основы.
+- **`Civ[tribe]`.** Новые племена возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а оружие, машины и инфраструктура колыбелей — `technological`: племена используют и частично воспроизводят унаследованную земную технику, но не восстанавливают технический контур древних целиком. Культ Всематери и обряды Нора не создают `field`.
+- **`Civ[far_zenith]`.** Это люди Земли, а не отдельный биологический вид: перелёт к Сириусу, создание колонии и последующее возвращение не меняют их исходную планетарную и биологическую среду, поэтому сохраняются `planet_earth` и `biological`. При этом Far Zenith независимо воспроизводит собственную техническую среду — межзвёздные корабли, колонию, продление жизни и средства управления GAIA. Она обозначается `technological_far_zenith`, а не `technological`: уточнение различает независимые технические среды, хотя происходят они из одной земной традиции. Сам по себе более высокий уровень технологий новой основы не создаёт.
 
 **Термины онтологии.**
 
-- `H[aloy]/Basis[planet_earth,biological_earth]`
-- `Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]`
+- `H[aloy]/Basis[planet_earth,biological]`
+- `Civ[old_ones]/Basis[planet_earth,biological,technological]`
+- `Civ[tribe]/Basis[planet_earth,biological,technological]`
+- `Civ[far_zenith]/Basis[planet_earth,biological,technological_far_zenith]`
 
 ## Ответы на ключевые вопросы
 
@@ -91,7 +92,7 @@ Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
 
 **→ Ключевой вопрос 6:** `Civ[old_ones]` исчезает вместе с биосферой, а новые `Civ[tribe]` возникают из колыбел; уничтожение APOLLO разрывает преемственность знаний, поэтому древние объекты не доказывают продолжения прежнего общества.
 
-**→ Ключевой вопрос 7:** `H[aloy]/Basis[planet_earth,biological_earth]`; `Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]`; переселение Far Zenith не меняет их планетарного и биологического происхождения, но самостоятельный технический контур отличается от унаследованной среды племён; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `H[aloy]/Basis[planet_earth,biological]`; `Civ[old_ones]/Basis[planet_earth,biological,technological]`; `Civ[tribe]/Basis[planet_earth,biological,technological]`; `Civ[far_zenith]/Basis[planet_earth,biological,technological_far_zenith]`; переселение Far Zenith не меняет их планетарного и биологического происхождения, но самостоятельный технический контур отличается от унаследованной среды племён; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

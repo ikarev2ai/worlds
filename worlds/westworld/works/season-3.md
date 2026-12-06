@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[westworld]`; `D/O[dolores] + W/O[1..n] -> +A[1..n]`; `A[1].U`; `A[n].U`; `A[dolores] <> H + A -> ~W[global_infrastructure]`; `N → N`
+`M[westworld]`; `D/O[dolores] + W/O[1..n] -> +A[1..n]`; `A[1].U`; `A[n].U`; `A[dolores] <> H + A -> ~W[global_infrastructure]`; `A[1..n] <> A[1..n]`
 
 ## Вклад в общий стресс-тест
 

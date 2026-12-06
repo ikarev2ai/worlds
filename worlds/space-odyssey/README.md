@@ -33,7 +33,7 @@ H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
 W/O[monolith] -> ~Civ[earth]
 (Civ[monolith_creators]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -43,6 +43,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: ни действия HAL, ни речь при отключении, ни происхождение Звёздного Дитя не открывают `U` внешнему измерению. Несоответствие экипаж и HAL обнаруживают через ошибки, сообщения и действия, а не через сравнение пониманий.
 - **Аксиома 2** — выполняется: гибель экипажа, старение Боумана и развитие Жизни не откатываются. Проход через Звёздные врата и появление новой формы не названы откатом `W@t` или восстановлением уничтоженной `V`.
 - **Аксиома 3** — выполняется: монолиты влияют как следы. HAL имеет собственное понимание: при создании подготовлены его контур и следы, но не `A[hal].U`. Дальнейшие сдвиги происходят через взаимодействия и объекты; ни монолит, ни создатели HAL не копируют собственное понимание в другого носителя.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -60,12 +61,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей от ранних гоминид до экипажа Discovery One, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а орудия, лунная база, корабль и HAL — `technological`; лунные и межпланетные операции не создают `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей от ранних гоминид до экипажа Discovery One, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а орудия, лунная база, корабль и HAL — `technological`; лунные и межпланетные операции не создают `cosmic`.
 - **Возможная `Civ[monolith_creators]`.** Монолиты и Звёздные врата не раскрывают исходную планету, носителей, технику и возможную нематериальную связь их источника. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -82,7 +83,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` развивается под влиянием монолитов, а `Civ[monolith_creators]` остаётся `UNKNOWN`; артефакты направляют преемственность, но не описывают общество создателей и не переносят их `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`; переход одного носителя не задаёт будущего всей цивилизации.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`; переход одного носителя не задаёт будущего всей цивилизации.
 
 ## Открытые вопросы
 

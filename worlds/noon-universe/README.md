@@ -32,7 +32,7 @@ H <> E[luden]
 ACCESS?(H,E[luden].U) = FALSE
 H[progressor] <> Civ[other] -> ~Civ[other]
 C(E[wanderers]) -> ~Civ[1..n]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -42,6 +42,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: технологический или биологический уровень не открывает `U` другой цивилизации; прогрессор не может объективно измерить правильность своего представления о благе.
 - **Аксиома 2** — выполняется: вмешательство в живую историю необратимо, даже если его технические средства повторяемы.
 - **Аксиома 3** — выполняется: культура и понимание изменяются через людей, объекты, обучение и институты, а не через прямую передачу `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -60,12 +61,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной планетой землян, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а корабли, связь и институты прогрессорства — `technological`; работа на других планетах не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной планетой землян, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а корабли, связь и институты прогрессорства — `technological`; работа на других планетах не создаёт `cosmic`.
 - **Возможная `Civ[wanderers]`.** Следы Странников не раскрывают их исходную планету, телесную природу, технику и возможную нематериальную связь. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -82,7 +83,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и планетарные общества меняются через прогрессоров и Странников, но техническое превосходство не задаёт объективно правильной преемственности чужой цивилизации.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`; прогрессорская практика требует отказа от навязанного единственного пути.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`; прогрессорская практика требует отказа от навязанного единственного пути.
 
 ## Открытые вопросы
 

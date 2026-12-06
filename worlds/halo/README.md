@@ -48,10 +48,11 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
-Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]
+Civ[unsc]/Basis[planet_earth,biological,technological]
+Civ[covenant]/Basis[planet,biological,technological_forerunner]
 Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]
 Civ[flood]/Basis[biological_flood]
+(Civ[flood]/Basis[cosmic,technological]) = UNKNOWN
 ```
 
 ## Проверка применимости онтологии
@@ -60,6 +61,7 @@ Civ[flood]/Basis[biological_flood]
 - **Аксиома 1** — выполняется: Домен, нейронные связи Потопа, общий код Кортаны и Оружия не делают `U` внешне сравнимыми. Союзники вынуждены проверять намерения через действия.
 - **Аксиома 2** — выполняется: уничтожение Reach, смерти, запуск или разрушение колец и изменения людей Композером необратимы. Создание нового ИИ не восстанавливает погибший носитель.
 - **Аксиома 3** — выполняется: обучение, пророчества, записи Предтеч и Домен влияют через взаимодействия и следы. Кортана, мониторы и Оружие имеют собственные понимания; при создании подготавливаются контуры и следы, но не переносится готовое `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -81,17 +83,18 @@ Civ[flood]/Basis[biological_flood]
 
 **Естественный язык.**
 
-- **`Civ[unsc]`.** Земля является исходной планетой людей и UNSC, поэтому присваивается `planet_earth`. Люди и спартанцы обосновывают `biological_earth`, а корабли, ИИ и военная инфраструктура — `technological_earth`; колонии не добавляют `cosmic`.
-- **`Civ[covenant]`.** Многовидовой союз имеет несколько исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological_covenant`, а флот и техника Предтеч — `technological_covenant`; Великое Путешествие не создаёт необходимой `field`.
+- **`Civ[unsc]`.** Земля является исходной планетой людей и UNSC, поэтому присваивается `planet_earth`. Люди и спартанцы обосновывают `biological`, а корабли, ИИ и военная инфраструктура — `technological`; колонии не добавляют `cosmic`.
+- **`Civ[covenant]`.** Многовидовой союз имеет несколько исходных планет, поэтому используется `planet`. Биологические виды обосновывают `biological`, а флот и техника Предтеч — `technological_forerunner`; Великое Путешествие не создаёт необходимой `field`.
 - **`Civ[forerunner]`.** Предтечи имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Их биология обосновывает `biological_forerunner`, а мониторы, корабли, Кольца и Ковчег — `technological_forerunner`; управление экосистемами не добавляет отдельной основы.
-- **`Civ[flood]`.** Потоп является биологической сетью, поэтому имеет `biological_flood`. Его исходная естественная среда в описании не установлена, а распространение через заражённые чужие корабли не создаёт `cosmic` или собственной `technological`.
+- **`Civ[flood]`.** Потоп является биологической сетью, поэтому имеет `biological_flood`. Его исходная естественная среда в описании не установлена, а распространение через заражённые чужие корабли не доказывает `cosmic` или собственную `technological`: эти основы остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]`
+- `Civ[unsc]/Basis[planet_earth,biological,technological]`
+- `Civ[covenant]/Basis[planet,biological,technological_forerunner]`
 - `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`
 - `Civ[flood]/Basis[biological_flood]`
+- `(Civ[flood]/Basis[cosmic,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
 
@@ -107,7 +110,7 @@ Civ[flood]/Basis[biological_flood]
 
 **→ Ключевой вопрос 6:** `Civ[unsc]`, `Civ[covenant]` и `Civ[forerunner]` сохраняются через разные институты и артефакты; раскол Ковенанта меняет границы сети, а кольца способны уничтожить цивилизации без отката их истории.
 
-**→ Ключевой вопрос 7:** `Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]`; `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`; `Civ[flood]/Basis[biological_flood]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[unsc]/Basis[planet_earth,biological,technological]`; `Civ[covenant]/Basis[planet,biological,technological_forerunner]`; `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`; `Civ[flood]/Basis[biological_flood]`; `(Civ[flood]/Basis[cosmic,technological]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

@@ -37,8 +37,8 @@ REVERSIBLE?(W@t[future],W@t[past]) = FALSE
 REVERSIBLE?(W/H[taylor].U@t[1],W/H[taylor].U@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
 O[forbidden_zone] -> ~Civ[ape]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[ape]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[ape]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -47,6 +47,7 @@ Civ[ape]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: Зира и Корнелиус делают выводы по речи и действиям Тейлора, но не сравнивают его `U` со своим; немые люди не лишены внутреннего понимания из-за внешней классификации обезьян.
 - **Аксиома 2** — выполняется: прибытие в будущее не откатывает гибель человеческой цивилизации, а знание прошлого не восстанавливает мир автоматически.
 - **Аксиома 3** — выполняется: понимание Тейлора и его союзников меняется через взаимодействие, артефакты и скрытые записи, без передачи готового `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -64,13 +65,13 @@ Civ[ape]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Древнее человечество происходит с Земли и имеет `planet_earth`. Люди обосновывают `biological_earth`, а корабли, анабиоз и найденные технические артефакты — `technological`; полёт Тейлора не создаёт `cosmic`.
-- **`Civ[ape]`.** Общество обезьян возникло на Земле и имеет `planet_earth`. Развитые обезьяны обосновывают `biological_earth`, а оружие, одежда, письменность и городская инфраструктура — `technological`; религиозная каста и обряды не создают `field`.
+- **`Civ[human]`.** Древнее человечество происходит с Земли и имеет `planet_earth`. Люди обосновывают `biological`, а корабли, анабиоз и найденные технические артефакты — `technological`; полёт Тейлора не создаёт `cosmic`.
+- **`Civ[ape]`.** Общество обезьян возникло на Земле и имеет `planet_earth`. Развитые обезьяны обосновывают `biological`, а оружие, одежда, письменность и городская инфраструктура — `technological`; религиозная каста и обряды не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[ape]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[ape]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +87,7 @@ Civ[ape]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** Прежняя `Civ[human]` исчезает как господствующая сеть, а `Civ[ape]` воспроизводится через касты и законы; древние артефакты связывают эпохи, но не восстанавливают прежние общества и понимания.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[ape]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[ape]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

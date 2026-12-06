@@ -51,7 +51,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[cybertron] = {E[autobot][1..n],E[decepticon][1..m],τ[1..k]}
 C(E[megatron]) -> MAY?(!Civ[earth])
 Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -60,6 +60,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 - **Аксиома 1** — выполняется: люди и кибертронцы узнают цели друг друга через речь и поступки; Оллспарк, сканирование и управление телом не открывают `U` для внешнего сравнения.
 - **Аксиома 2** — выполняется: восстановление Оптимуса не отменяет его гибель и пережитые союзниками события; разрушение устройства Падшего и Кибертрона необратимо.
 - **Аксиома 3** — выполняется: Сэм, Микейла и автоботы меняются через доверие и совместные действия. Символы и Матрица являются следами и условиями контура, а не копиями `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -80,12 +81,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 **Естественный язык.**
 
 - **`Civ[cybertron]`.** Кибертрон является исходной планетой кибертронцев, поэтому присваивается `planet_cybertron`. Механические носители, тела, корабли и техническая инфраструктура обосновывают `technological_cybertron`; межзвёздная война и космический мост не создают `cosmic`.
-- **`Civ[earth]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а транспорт, оружие, связь и лунные исследования — `technological_earth`; исследования Луны не создают `cosmic`.
+- **`Civ[earth]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а транспорт, оружие, связь и лунные исследования — `technological`; исследования Луны не создают `cosmic`.
 
 **Термины онтологии.**
 
 - `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -101,8 +102,8 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 
 **→ Ключевой вопрос 6:** `Civ[cybertron]` расколота на фракции, а `Civ[earth]` становится ресурсом её восстановления; Оллспарк создаёт условия новых носителей без общего `U`, а выжившие сохраняют сеть после гибели планеты.
 
-**→ Ключевой вопрос 7:** `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; спасение одной цивилизации за счёт другой не является устойчивым развитием.
+**→ Ключевой вопрос 7:** `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; спасение одной цивилизации за счёт другой не является устойчивым развитием.
 
 ## Открытые вопросы
 
-Восстановление Оптимуса и Мегатрона после разрушения тела относится к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела). Новый отдельный вопрос не требуется.
+Восстановление Оптимуса и Мегатрона после разрушения тела относится к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы». Новый отдельный вопрос не требуется.

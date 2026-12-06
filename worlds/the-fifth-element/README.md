@@ -36,7 +36,7 @@ C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
 Civ[earth] <> Civ[mondoshawan]
 O[elements] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 ```
 
@@ -46,6 +46,7 @@ Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 - **Аксиома 1** — выполняется: ни происхождение Лилу, ни её сила не делают её понимание доступным людям. Сомнение обнаруживается ею внутри и сообщается через взаимодействие; Корбен не измеряет её `U`, а отвечает новым контактом.
 - **Аксиома 2** — выполняется: гибель мондошаван, дивы и других существ, разрушение тел и пережитые сдвиги понимания необратимы. Повторяемый цикл возвращения Великого Зла не является откатом `W@t`, а воссоздание формы Лилу не отменяет разрушения прежней.
 - **Аксиома 3** — выполняется: Лилу имеет собственное понимание; при создании подготавливаются её контур и следы, но не `E[leeloo].U`. Дальнейшие сдвиги вызываются языком, цифровыми записями, совместными действиями и личным контактом; биологические следы и данные не копируют готовое понимание.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -63,12 +64,12 @@ Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а лаборатория воссоздания Лилу, транспорт и космический курорт — `technological_earth`; курорт не создаёт `cosmic`, а орден Вито Корнелиуса не доказывает `field` всей сети.
+- **`Civ[earth]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а лаборатория воссоздания Лилу, транспорт и космический курорт — `technological`; курорт не создаёт `cosmic`, а орден Вито Корнелиуса не доказывает `field` всей сети.
 - **`Civ[mondoshawan]`.** Мондошаваны имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological_mondoshawan`, а корабли, саркофаги и камни — `technological_mondoshawan`; экспедиции и храмовые обряды не создают `cosmic` или `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`
 
 ## Ответы на ключевые вопросы
@@ -85,7 +86,7 @@ Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[mondoshawan]` сохраняют защиту через смену поколений, язык и артефакты; восстановление Лилу не восстанавливает прежние цивилизации или чужое `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

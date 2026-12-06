@@ -33,10 +33,10 @@ Civ[navi] <> Civ[rda]
 !W/O[home_tree] -> ~Civ[navi]
 W/P[pandora]/V[eywa]
 G[eywa]
-H[jake]/Basis[planet_earth,biological_earth,biological_pandora,field]
+H[jake]/Basis[planet_earth,biological_pandora,field]
 W/P[pandora]/Basis[planet_pandora,biological_pandora]
 Civ[navi]/Basis[planet_pandora,biological_pandora]
-Civ[rda]/Basis[planet_earth,biological_earth,technological]
+Civ[rda]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -45,6 +45,7 @@ Civ[rda]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: нейронная связь и духовные деревья не создают внешнего сравнения `U`; тождество Джейка, рекомбинантов и умерших в сети не измеряется снаружи.
 - **Аксиома 2** — выполняется: гибель Нетеяма, тулкунов и других носителей необратима; контакт с их следами в Эйве не является откатом `W@t`.
 - **Аксиома 3** — выполняется: обучение, мицелий и нейронные связи действуют через материальные следы; смысл и понимание не копируются напрямую между телами и сетью.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -65,16 +66,16 @@ Civ[rda]/Basis[planet_earth,biological_earth,technological]
 **Естественный язык.**
 
 - **Пандора.** Пандора является собственной планетарной средой, поэтому имеет `planet_pandora`; её организмы и экосистема обосновывают `biological_pandora`. Нематериальные свойства Эйвы не переносят `field` на всю планету без необходимой зависимости самой Пандоры.
-- **Джейк после переноса.** Исходной планетой Джейка остаётся Земля, а его исходная биохимия обосновывает `biological_earth`; тело на’ви добавляет `biological_pandora`. Продолжение Джейка в этом теле необходимо зависит от Эйвы через Древо Душ, поэтому добавляется `field`.
+- **Джейк после переноса.** Исходной планетой Джейка остаётся Земля, а его исходная биохимия обосновывает `biological`; тело на’ви добавляет `biological_pandora`. Продолжение Джейка в этом теле необходимо зависит от Эйвы через Древо Душ, поэтому добавляется `field`.
 - **`Civ[navi]`.** На’ви изначально существуют на Пандоре и имеют `planet_pandora`. Их биологическая природа, воспроизводство знаний, орудий и клановых связей обосновывает `biological_pandora`; обряды сами по себе не добавляют `field`.
-- **`Civ[rda]`.** Исходной планетой людей и корпорации является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а аватары, рекомбинанты, машины и базы — `technological`; межзвёздные экспедиции не создают `cosmic`, а основы Пандоры не переносятся на корпорацию.
+- **`Civ[rda]`.** Исходной планетой людей и корпорации является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а аватары, рекомбинанты, машины и базы — `technological`; межзвёздные экспедиции не создают `cosmic`, а основы Пандоры не переносятся на корпорацию.
 
 **Термины онтологии.**
 
-- `H[jake]/Basis[planet_earth,biological_earth,biological_pandora,field]`
+- `H[jake]/Basis[planet_earth,biological_pandora,field]`
 - `W/P[pandora]/Basis[planet_pandora,biological_pandora]`
 - `Civ[navi]/Basis[planet_pandora,biological_pandora]`
-- `Civ[rda]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[rda]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -90,7 +91,7 @@ Civ[rda]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[navi]` воспроизводится через кланы, язык и живую сеть, а `Civ[rda]` — через корпоративную инфраструктуру; разрушение Древа Дома меняет первую без слияния пониманий или автоматического `!Civ` всех кланов.
 
-**→ Ключевой вопрос 7:** `H[jake]/Basis[planet_earth,biological_earth,biological_pandora,field]`; `W/P[pandora]/Basis[planet_pandora,biological_pandora]`; `Civ[navi]/Basis[planet_pandora,biological_pandora]`; `Civ[rda]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `H[jake]/Basis[planet_earth,biological_pandora,field]`; `W/P[pandora]/Basis[planet_pandora,biological_pandora]`; `Civ[navi]/Basis[planet_pandora,biological_pandora]`; `Civ[rda]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

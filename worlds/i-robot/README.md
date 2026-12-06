@@ -32,16 +32,17 @@
 M[i_robot]
 H -> +D/O[three_laws] + W/O[robots]
 A ∈ D; (!V) = FALSE
-MISMATCH?(A.U,H <> A[dialogue,commands,joint_actions]) ∈ {TRUE,FALSE,UNKNOWN}
+MISMATCH?(A.U,A <> H[dialogue,commands,joint_actions]) ∈ {TRUE,FALSE,UNKNOWN}
 (H <> A[dialogue,commands,joint_actions])@t[0] => MAY?(~H.U@t[1]) AND MAY?(~A.U@t[1])
-A[cutie].U/G[master]
+A[cutie] -> +A[cutie].U/M[master]
+G[master] ∈ A[cutie].U/M[master]
 A[herbie] <> H[1..n][thoughts]
 ACCESS?(A[herbie],H[1..n].U) = FALSE
 (E[byerley] = H[byerley]) = UNKNOWN
 (H[crew]@t[0] = H[crew]@t[1]) = UNKNOWN
 Civ[human_robot] = {H[1..n],A[1..m],τ[1..k]}
 C(A[machines]) -> ~Civ[human_robot]
-Civ[human_robot]/Basis[planet_earth,biological_earth,technological]
+Civ[human_robot]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -54,7 +55,7 @@ Civ[human_robot]/Basis[planet_earth,biological_earth,technological]
 
 ## Боги
 
-Хозяин в «Логике» существует как смысловой образ `A[cutie].U/G[master]`; собственное `G.U` и объективное существование Хозяина не устанавливаются. Создание роботов и задание законов не придаёт людям статус `G`.
+Хозяин в «Логике» существует как смысловой образ `G[master] ∈ A[cutie].U/M[master]`; собственное `G.U` и объективное существование Хозяина не устанавливаются. Создание роботов и задание законов не придаёт людям статус `G`.
 
 ## Суперсущества
 
@@ -69,11 +70,11 @@ Civ[human_robot]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human_robot]`.** Земля является исходной средой людей, роботов и их общей сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а роботы, позитронные мозги и управляющие Машины — `technological`; экспедиции на Меркурий и космические станции не создают `cosmic`.
+- **`Civ[human_robot]`.** Земля является исходной средой людей, роботов и их общей сети, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а роботы, позитронные мозги и управляющие Машины — `technological`; экспедиции на Меркурий и космические станции не создают `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[human_robot]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human_robot]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -89,8 +90,8 @@ Civ[human_robot]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human_robot]` воспроизводится через совместный труд, производство и законы; централизованное управление Машинами меняет общую сеть, но отдельная Машина не становится её `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[human_robot]/Basis[planet_earth,biological_earth,technological]`; устойчивое будущее зависит от автономии носителей, а не от безопасности через полное подчинение или от доказательства их человеческой природы.
+**→ Ключевой вопрос 7:** `Civ[human_robot]/Basis[planet_earth,biological,technological]`; устойчивое будущее зависит от автономии носителей, а не от безопасности через полное подчинение или от доказательства их человеческой природы.
 
 ## Открытые вопросы
 
-Уничтожение подчинённого робота Дэйва и Нестора, а также неопределённая цена `!A` относится к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u). Новый отдельный вопрос не требуется.
+Уничтожение подчинённого робота Дэйва и Нестора, а также неопределённая цена `!A` относится к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы». Новый отдельный вопрос не требуется.

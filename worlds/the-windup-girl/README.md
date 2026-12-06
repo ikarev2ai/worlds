@@ -33,9 +33,9 @@ H[kanya] <> H[corporation] -> !H
 C(H[kanya]) -> W/O[dams] -> ~W + !V
 H[kanya] -> !W/O[dams] -> !Civ[bangkok]
 O[seed_bank] -> MAY?(+Civ[future])
-Civ[thailand]/Basis[planet_earth,biological_earth,technological]
-Civ[bangkok]/Basis[planet_earth,biological_earth,technological]
-Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
+Civ[thailand]/Basis[planet_earth,biological,technological]
+Civ[bangkok]/Basis[planet_earth,biological,technological]
+Civ[calorie_company]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -44,6 +44,7 @@ Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: юридический статус и внешнее поведение Эмико не делают её `U` наблюдаемым. Носители сообщают собственные несоответствия через действия и взаимодействия.
 - **Аксиома 2** — выполняется: эпидемии, разрушение Бангкока и смерти необратимы. Сохранённые семена позволяют новое `+V`, но не возвращают уничтоженную Жизнь.
 - **Аксиома 3** — выполняется: Эмико формируется через созданный контур и последующие взаимодействия, а не через копирование `U` создателей. Корпорации влияют на людей через семена, законы и материальную зависимость.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -62,15 +63,15 @@ Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[thailand]`.** Таиланд существует на Земле и имеет `planet_earth`. Люди и созданные организмы обосновывают `biological_earth`, а генераторы, фабрики и генетические лаборатории — `technological`; храмы и представления о карме не создают `field`.
-- **`Civ[bangkok]`.** Бангкок имеет исходную среду `planet_earth`. Жители обосновывают `biological_earth`, а энергетика, дамбы и транспорт — `technological`; разрушение дамб не меняет основы.
-- **`Civ[calorie_company]`.** Калорийные корпорации возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а генетическое проектирование, патенты и логистика — `technological`; изменение биосфер других стран не создаёт дополнительной основы.
+- **`Civ[thailand]`.** Таиланд существует на Земле и имеет `planet_earth`. Люди и созданные организмы обосновывают `biological`, а генераторы, фабрики и генетические лаборатории — `technological`; храмы и представления о карме не создают `field`.
+- **`Civ[bangkok]`.** Бангкок имеет исходную среду `planet_earth`. Жители обосновывают `biological`, а энергетика, дамбы и транспорт — `technological`; разрушение дамб не меняет основы.
+- **`Civ[calorie_company]`.** Калорийные корпорации возникли на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а генетическое проектирование, патенты и логистика — `technological`; изменение биосфер других стран не создаёт дополнительной основы.
 
 **Термины онтологии.**
 
-- `Civ[thailand]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[bangkok]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[thailand]/Basis[planet_earth,biological,technological]`
+- `Civ[bangkok]/Basis[planet_earth,biological,technological]`
+- `Civ[calorie_company]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +87,7 @@ Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[thailand]`, `Civ[bangkok]` и калорийные компании борются за воспроизводство питания; разрушение города не уничтожает автоматически все связанные сети, а семенной банк поддерживает лишь условия будущей преемственности.
 
-**→ Ключевой вопрос 7:** `Civ[thailand]/Basis[planet_earth,biological_earth,technological]`; `Civ[bangkok]/Basis[planet_earth,biological_earth,technological]`; `Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[thailand]/Basis[planet_earth,biological,technological]`; `Civ[bangkok]/Basis[planet_earth,biological,technological]`; `Civ[calorie_company]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

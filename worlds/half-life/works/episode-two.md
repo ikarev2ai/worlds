@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[half_life]`; `H[alyx] + H[gordon] -> +D/O -> H[white_forest]`; `E[vortigaunt] <> H[alyx] -> (!H[alyx]) = FALSE`; `C(E[gman]) <> H[gordon] -> +O[message]`; `ACCESS?(E[gman],H[gordon].U) = FALSE`; `H[white_forest] -> +W/O[rocket] -> !<>(M,W)`; `E[advisor] -> !H[eli]`
+`M[half_life]`; `H[alyx] + H[gordon] -> +D/O -> H[white_forest]`; `E[vortigaunt] <> H[alyx] -> (!H[alyx]) = FALSE`; `C(E[gman]) <> H[gordon] -> +O[message]`; `ACCESS?(E[gman],H[gordon].U) = FALSE`; `H[white_forest] -> +W/O[rocket] -> (M <> W) = FALSE`; `E[advisor] -> !H[eli]`
 
 ## Вклад в общий стресс-тест
 

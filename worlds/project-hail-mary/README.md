@@ -32,7 +32,7 @@ MAY?(!H[grace])
 H[grace] <> E[rocky]
 (!Civ[earth]) = FALSE
 (!Civ[erid]) = FALSE
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]
 W/V[astrophage]/Basis[biological_astrophage,cosmic]
 W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
@@ -44,6 +44,7 @@ W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 - **Аксиома 1** — выполняется: Грейс и Рокки не сравнивают `U` напрямую. Несоответствия обнаруживаются в неудачных переводах и экспериментах, после чего стороны создают новые сообщения, модели и совместные действия.
 - **Аксиома 2** — выполняется: научные модели допускают пересчёт, но гибель экипажей, эксперименты с реальной `V`, восстановление памяти Грейса и его выбор происходят в необратимом `W@t`. Возвращение воспоминаний — новый сдвиг `~H.U`, а не откат к прежнему состоянию.
 - **Аксиома 3** — выполняется: понимание сторон меняется через язык, схемы, инструменты, образцы и совместные действия. Математика и научные результаты являются следами, а не копированием `H.U` или `E.U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -61,13 +62,13 @@ W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и экосистем, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а научные институты, «Аве Мария» и зонды — `technological_earth`; экспедиция к Тау Кита не создаёт `cosmic` у человечества.
+- **`Civ[earth]`.** Земля является исходной средой людей и экосистем, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а научные институты, «Аве Мария» и зонды — `technological`; экспедиция к Тау Кита не создаёт `cosmic` у человечества.
 - **`Civ[erid]`.** Эрид является исходной планетой эридиан, поэтому присваивается `planet_erid`. Их биология обосновывает `biological_erid`, а материалы, инженерные школы и корабль — `technological_erid`; полёт к Тау Кита не добавляет `cosmic`.
 - **Астрофаг и таумёба.** Их естественной средой является космос без обязательной привязки к планете, поэтому обе формы Жизни имеют `cosmic`. Биологические процессы астрофага и таумёбы обосновывают также `biological_astrophage`, `biological_taumoeba`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`
 - `W/V[astrophage]/Basis[biological_astrophage,cosmic]`
 - `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`
@@ -86,8 +87,8 @@ W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[erid]` сохраняются через разные языки и институты; совместная работа создаёт общие следы и спасает условия обеих сетей без слияния пониманий.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`; `W/V[astrophage]/Basis[biological_astrophage,cosmic]`; `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`; будущее возникает из научного сотрудничества разных биологических форм, а не из замены одной другой.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`; `W/V[astrophage]/Basis[biological_astrophage,cosmic]`; `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`; будущее возникает из научного сотрудничества разных биологических форм, а не из замены одной другой.
 
 ## Открытые вопросы
 
-Сохранение Земли и Эрида требует подавления астрофага и изменения таумёбы — форм `V` без установленного `U`. Онтология не задаёт критерии, по которым такое `~V` или `!V` допустимо ради других форм Жизни, и не определяет пределы экологического риска при переносе организмов между средами. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 9 «Конфликт форм Жизни без `U`»](../../ontology/questions.md#вопрос-9-конфликт-форм-жизни-v-без-понимания-u)).
+Сохранение Земли и Эрида требует подавления астрофага и изменения таумёбы — форм `V` без установленного `U`. Онтология не задаёт критерии, по которым такое `~V` или `!V` допустимо ради других форм Жизни, и не определяет пределы экологического риска при переносе организмов между средами. См. [Вопрос 9 «Конфликт форм Жизни без `U`»](../../ontology/questions.md#вопрос-9-конфликт-форм-жизни-v-без-понимания-u) раздела «Открытые вопросы».

@@ -46,8 +46,8 @@ H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
 Civ[future] <> Civ[present]
 W/O[algorithm] -> MAY?(!Civ[present])
-Civ[present]/Basis[planet_earth,biological_earth,technological]
-Civ[future]/Basis[planet_earth,biological_earth,technological]
+Civ[present]/Basis[planet_earth,biological,technological]
+Civ[future]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -56,6 +56,7 @@ Civ[future]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: встреча состояний Протагониста и разная история дружбы Нила не делают `U` наблюдаемым или сравнимым; знание будущего события не является доступом к чужому пониманию.
 - **Аксиома 2 (нагрузка)** — инвертированные носители движутся назад по `W@t`, но сам базовый мир не откатывается. Гибель Нила и пережитые изменения понимания сохраняются; угроза Алгоритма направлена на `!W/V`, а не на обратимый `S(W)`.
 - **Аксиома 3** — выполняется: временные клещи передают сведения через следы, а отношения Протагониста и Нила меняют их `U` через взаимодействие. Одновременные состояния носителя не создаются переносом или копированием `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -74,13 +75,13 @@ Civ[future]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[present]`.** Современная сеть существует на Земле и имеет `planet_earth`. Люди обосновывают `biological_earth`, а турникеты, защитные костюмы, капсулы и военная логистика — `technological`.
-- **`Civ[future]`.** Будущее человечество сохраняет исходную основу `planet_earth`. Люди обосновывают `biological_earth`, а Алгоритм и средства обратной причинности — `technological`.
+- **`Civ[present]`.** Современная сеть существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а турникеты, защитные костюмы, капсулы и военная логистика — `technological`.
+- **`Civ[future]`.** Будущее человечество сохраняет исходную основу `planet_earth`. Люди обосновывают `biological`, а Алгоритм и средства обратной причинности — `technological`.
 
 **Термины онтологии.**
 
-- `Civ[present]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[future]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[present]/Basis[planet_earth,biological,technological]`
+- `Civ[future]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -96,7 +97,7 @@ Civ[future]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[present]` и `Civ[future]` связаны инверсированными объектами и скрытыми операциями; общая причинность не доказывает тождества цивилизаций на разных участках `W@t` или их общего понимания.
 
-**→ Ключевой вопрос 7:** `Civ[present]/Basis[planet_earth,biological_earth,technological]`; `Civ[future]/Basis[planet_earth,biological_earth,technological]`; инверсия расширяет технические возможности, но Алгоритм делает будущее разрушительным без запрета массового `!Civ`.
+**→ Ключевой вопрос 7:** `Civ[present]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; инверсия расширяет технические возможности, но Алгоритм делает будущее разрушительным без запрета массового `!Civ`.
 
 ## Открытые вопросы
 

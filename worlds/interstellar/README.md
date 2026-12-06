@@ -34,9 +34,9 @@ H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
 !V[crops] -> ~Civ[earth]
 H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]
-Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[cooper_station]/Basis[planet_earth,biological,technological]
+Civ[edmundo]/Basis[planet_edmunds,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -45,6 +45,7 @@ Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
 - **Аксиома 1** — выполняется: сообщения, настройки роботов и гравитационные знаки не позволяют сравнить `U`. Мёрф должна сама распознать смысл следа, а Купер не получает доказательства понимания будущих создателей.
 - **Аксиома 2** — нагружена: релятивистские различия времени необратимы, а тессеракт возвращает воздействие в прошлое `W@t`, не будучи `S(W)`. Такой откат не покрыт гарантией обратимости симуляции.
 - **Аксиома 3** — выполняется: квантовые данные и координаты влияют на Мёрф через часы, книги и гравитационные следы. Готовое `H[cooper].U` не переносится в неё. TARS и CASE имеют собственные понимания: при создании подготовлены их контуры и следы, а не копии `U` создателей.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -62,15 +63,15 @@ Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и исчезающих культур, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а NASA, TARS, CASE и корабли — `technological`; рейс через червоточину не создаёт `cosmic`.
-- **`Civ[cooper_station]`.** Люди и новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Биологические люди обосновывают `biological_earth`, а техническое воспроизводство условий жизни на орбите — `technological`; искусственная станция не создаёт `cosmic`.
-- **`Civ[edmundo]`.** Колония образует новую сеть на планете Эдмундс, поэтому имеет `planet_edmunds`. Люди и эмбрионы обосновывают `biological_earth`, а корабельное оборудование и постоянное поселение — `technological`; высадка сама по себе не добавляет `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и исчезающих культур, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а NASA, TARS, CASE и корабли — `technological`; рейс через червоточину не создаёт `cosmic`.
+- **`Civ[cooper_station]`.** Люди и новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Биологические люди обосновывают `biological`, а техническое воспроизводство условий жизни на орбите — `technological`; искусственная станция не создаёт `cosmic`.
+- **`Civ[edmundo]`.** Колония образует новую сеть на планете Эдмундс, поэтому имеет `planet_edmunds`. Люди и эмбрионы обосновывают `biological`, а корабельное оборудование и постоянное поселение — `technological`; высадка сама по себе не добавляет `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[cooper_station]/Basis[planet_earth,biological,technological]`
+- `Civ[edmundo]/Basis[planet_edmunds,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +87,7 @@ Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` распадается как условия воспроизводства ухудшаются, а станция Купера и колония Эдмундса образуют новые контуры; спасение части людей не доказывает тождества будущей цивилизации прежней.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]`; `Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]`; будущее зависит от сохранения условий Жизни, а не только от преодоления гравитации.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[cooper_station]/Basis[planet_earth,biological,technological]`; `Civ[edmundo]/Basis[planet_edmunds,biological,technological]`; будущее зависит от сохранения условий Жизни, а не только от преодоления гравитации.
 
 ## Открытые вопросы
 

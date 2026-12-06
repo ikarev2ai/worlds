@@ -43,7 +43,7 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]
 ```
 
@@ -53,6 +53,7 @@ Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technologica
 - **Аксиома 1** — выполняется: молчание Палача, демоническое поведение и цифровые сообщения VEGA не делают понимания внешне измеримыми. Мотивы Хейдена и майкров проверяются через действия.
 - **Аксиома 2** — выполняется: гибель населения и разрушение миров необратимы. Игровые повторы относятся к `S(M)` и не отменяют события истории; возвращение носителя не доказывает откат прежнего `U`.
 - **Аксиома 3** — выполняется: порталы, ритуалы, Тетер и инфраструктура воздействуют через взаимодействия и следы. Создание VEGA и усиление Палача не копируют готовое понимание.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -73,12 +74,12 @@ Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technologica
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и UAC, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а робототехника, VEGA, марсианские комплексы и порталы — `technological_earth`; инфраструктура за пределами Земли не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и UAC, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а робототехника, VEGA, марсианские комплексы и порталы — `technological`; инфраструктура за пределами Земли не создаёт `cosmic`.
 - **`Civ[argent_d_nur]`.** Аргент Д’Нур является исходной средой народа, поэтому используется `planet_argent_d_nur`. Его биологические жители обосновывают `biological_argent_d_nur`, а оружие, крепости, Тетер и использование энергии Стихий — `technological_argent_d_nur`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`
 
 ## Ответы на ключевые вопросы
@@ -95,7 +96,7 @@ Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technologica
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[argent_d_nur]` и адские сети связаны энергией и войной; массовое `!V` может разрушить `Civ`, но восстановление отдельной формы не откатывает эту утрату.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

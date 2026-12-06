@@ -20,14 +20,14 @@
 
 ```
 M[babylon_5]
-+W/O[babylon,5] -> (H + E[minbari] + E[narn] + E[centauri] + E[vorlon]) <>
++W/O[babylon_5] -> W/O[babylon_5] <> {H,E[minbari],E[narn],E[centauri],E[vorlon]}
 E[vorlon] <> E[shadows][younger,races] -> !V
-!<>(E[vorlon] + E[shadows],H + E[minbari]) -> ~H.U + ~E.U
+(E[vorlon] + E[shadows] <> H + E[minbari]) = FALSE -> ~H.U + ~E.U
 W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
+Civ[younger_races]/Basis[planet,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
 Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 ```
 
@@ -37,6 +37,7 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 - **Аксиома 1** — выполняется: Ворлоны, Тени и младшие расы не могут напрямую сравнивать `U`; Кош взаимодействует через редкие следы, не открывая `E.U`.
 - **Аксиома 2** — нагружается: Вавилон-4 и Вален перемещаются назад по базовому времени `W@t`, а след будущего оказывается в прошлом. Это не откат симуляции и требует уточнения границ необратимости.
 - **Аксиома 3** — выполняется: станция удерживает взаимодействие как `+W/O`; вопросы древних рас и след Валена изменяют понимание через контакт со следами, без копирования `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -54,12 +55,12 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 
 **Естественный язык.**
 
-- **`Civ[younger_races]`.** Эта сеть объединяет народы с разных исходных планет, поэтому используется обобщённый `planet`. Люди, минбарцы, нарны и центавриане обосновывают `biological_earth`, `biological_minbari`, `biological_narn`, `biological_centauri`, а корабли и станции — `technological_younger_races`; полёты между мирами не добавляют `cosmic`.
+- **`Civ[younger_races]`.** Эта сеть объединяет народы с разных исходных планет, поэтому используется обобщённый `planet`. Люди, минбарцы, нарны и центавриане обосновывают `biological`, `biological_minbari`, `biological_narn`, `biological_centauri`, а корабли и станции — `technological_younger_races`; полёты между мирами не добавляют `cosmic`.
 - **`Civ[vorlon]`.** Ворлоны имеют планетарное происхождение без необходимости уточнять планету, поэтому используется `planet`. Их живая форма обосновывает `biological_vorlon`, а encounter-костюмы и корабли — `technological_vorlon`.
 
 **Термины онтологии.**
 
-- `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
+- `Civ[younger_races]/Basis[planet,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
 - `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`
 
 ## Ответы на ключевые вопросы
@@ -76,8 +77,8 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 
 **→ Ключевой вопрос 6:** Земляне, минбарцы, нарны и центавриане сохраняют разные `Civ` через институты и общие следы; дипломатия создаёт пересекающиеся сети, а вмешательство древних рас меняет траектории без объединения `U`.
 
-**→ Ключевой вопрос 7:** `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[younger_races]/Basis[planet,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-Петля базового времени (Вавилон-4 → Вален): перемещение объекта и носителя назад по `W@t`, след, предшествующий своему источнику. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt)).
+Петля базового времени (Вавилон-4 → Вален): перемещение объекта и носителя назад по `W@t`, след, предшествующий своему источнику. См. [Вопрос 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt) раздела «Открытые вопросы».

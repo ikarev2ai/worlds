@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[the_matrix]`; `H <> S(W)[matrix]`; `!<>(H[neo],S(W)) -> ~H[neo].U`; `E[smith] ∈ S(W) -> MAY?(!(H@S(W) -> H@W))`
+`M[the_matrix]`; `H <> S(W)[matrix]`; `(H[neo] <> S(W)) = FALSE -> ~H[neo].U`; `E[smith] ∈ S(W) -> MAY?(!(H@S(W) -> H@W))`
 
 ## Вклад в общий стресс-тест
 

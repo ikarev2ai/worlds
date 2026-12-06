@@ -31,10 +31,10 @@ H[ender] <> S(W)[training] -> !W/P[formic] + !V
 H[ender] <> E[formic] + E[pequenino][L,stories,philotic_traces] -> ~H.U + ~E.U
 A[jane] ∈ D[ansible] -> C(A[jane])
 V[descolada] -> ~V + !V
-aiua -> X; X.U; (aiua = X.U) = FALSE
+O[aiua] <> X; X.U; (O[aiua] = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[human]/Basis[planet_earth,biological,technological]
 Civ[formic]/Basis[planet,biological_formic,technological_formic]
 Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]
 ```
@@ -45,6 +45,7 @@ Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequeni
 - **Аксиома 1** — выполняется: Эндер и иные виды не могут напрямую сравнить `U`; филотический контакт передаёт следы и сообщения, но не создаёт внешнего измерителя смысла.
 - **Аксиома 2** — выполняется: ксеноцид необратим, даже если командный интерфейс выглядел как обратимая `S(W)`; смена формы пекениносов и перенос через `Outside` не откатывают уничтоженную Жизнь.
 - **Аксиома 3** — выполняется: рассказы Эндера, филотические контуры и технические следы изменяют понимание без копирования `U`; `aiua` описывается как физическое основание носителя, а не как наблюдение или перенос самого `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -64,13 +65,13 @@ Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequeni
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а боевые школы, ансибли, корабли и вычислительные сети Джейн — `technological_earth`; колонизация не создаёт `cosmic`.
+- **`Civ[human]`.** Земля является исходной планетой людей, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а боевые школы, ансибли, корабли и вычислительные сети Джейн — `technological`; колонизация не создаёт `cosmic`.
 - **`Civ[formic]`.** Формики имеют планетарное происхождение без необходимой конкретизации планеты, поэтому используется `planet`. Королевы и биологические формы обосновывают `biological_formic`, а технические конструкции и флот — `technological_formic`.
 - **`Civ[pequenino]`.** Пекениносы изначально живут на Лузитании и имеют `planet_lusitania`. Их биологические стадии обосновывают `biological_pequenino`, а орудия и постройки — `technological_pequenino`; ритуалы перехода к древесной форме описывают биологическое воспроизводство, а не `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `Civ[formic]/Basis[planet,biological_formic,technological_formic]`
 - `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`
 
@@ -88,7 +89,7 @@ Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequeni
 
 **→ Ключевой вопрос 6:** `Civ[human]`, `Civ[formic]` и `Civ[pequenino]` имеют разные способы преемственности; сохранённая королева и рассказы Эндера позволяют восстановить условия формиков без возвращения уничтоженных `U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[formic]/Basis[planet,biological_formic,technological_formic]`; `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[formic]/Basis[planet,biological_formic,technological_formic]`; `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

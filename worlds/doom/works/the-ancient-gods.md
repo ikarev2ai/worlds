@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[doom]`; `H[slayer] -> +E[davoth] -> MAY?(!E[davoth])`; `C(E[davoth]) -> +M[hell_army] + !V`; `H[slayer] -> !E[davoth] -> !<>(M[hell],W)`; `(A[vega] = E[father]) = UNKNOWN`
+`M[doom]`; `H[slayer] -> +E[davoth] -> MAY?(!E[davoth])`; `C(E[davoth]) -> +M[hell_army] + !V`; `H[slayer] -> !E[davoth] -> (M[hell] <> W) = FALSE`; `(A[vega] = E[father]) = UNKNOWN`
 
 ## Вклад в общий стресс-тест
 

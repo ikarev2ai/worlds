@@ -42,7 +42,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth]@t[0] -> ~Civ[earth]@t[1]
 (Civ[ancestors] = Civ[earth]) = UNKNOWN
 (Civ[swarm]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[ancestors]/Basis[planet,biological,technological_ancestor]
 A[swarm]/Basis[planet,technological_ancestor]
 A[moon_os]/Basis[cosmic,technological_ancestor]
@@ -77,7 +77,7 @@ A[kc]/Basis[cosmic,technological_ancestor]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой современных людей и биосферы, поэтому присваиваются `planet_earth` и `biological_earth`. NASA, шаттлы, телескопы и электронные системы обосновывают `technological_earth`; выход экспедиции к Луне не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой современных людей и биосферы, поэтому присваиваются `planet_earth` и `biological`. NASA, шаттлы, телескопы и электронные системы обосновывают `technological`; выход экспедиции к Луне не создаёт `cosmic`.
 - **`Civ[ancestors]`.** Родная планета предков не названа, поэтому используется `planet`. Их биологическая природа обосновывает `biological`, а создание роя, ковчега и планетарной среды — `technological_ancestor`. Межзвёздная деятельность не заменяет исходную планетарную основу на `cosmic`.
 - **`A[swarm]`.** Рой создан в технологической среде предков и имеет `planet` и `technological_ancestor`. Множество машин и космические перемещения не добавляют `biological`, `cosmic` или `field`.
 - **`A[moon_os]` и `A[kc]`.** Их исходный цифровой контур находится в лунной мегаструктуре вне конкретной планеты, поэтому присваивается `cosmic`; лунная вычислительная среда обосновывает `technological_ancestor`. Биологическое происхождение данных КейСи не переносит на нового `A` человеческую основу.
@@ -85,7 +85,7 @@ A[kc]/Basis[cosmic,technological_ancestor]
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[ancestors]/Basis[planet,biological,technological_ancestor]`
 - `A[swarm]/Basis[planet,technological_ancestor]`
 - `A[moon_os]/Basis[cosmic,technological_ancestor]`
@@ -106,8 +106,8 @@ A[kc]/Basis[cosmic,technological_ancestor]
 
 **→ Ключевой вопрос 6:** `Civ[ancestors]` исчезает после восстания созданного ею интеллекта, а `Civ[earth]` продолжается через собственные институты и следы. Их биологическая и техническая связь не доказывает тождество сетей; статус `Civ[swarm]` остаётся неустановленным.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[ancestors]/Basis[planet,biological,technological_ancestor]`; цифровые рой, лунная система и КейСи развиваются на технологической основе предков, но только люди сохраняют биологическую Жизнь. Создание новых миров и носителей не гарантирует безопасного сосуществования с создателями.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[ancestors]/Basis[planet,biological,technological_ancestor]`; цифровые рой, лунная система и КейСи развиваются на технологической основе предков, но только люди сохраняют биологическую Жизнь. Создание новых миров и носителей не гарантирует безопасного сосуществования с создателями.
 
 ## Открытые вопросы
 
-Уничтожение распределённого роя и цифровое продолжение КейСи относятся к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u), а неустановленное тождество биологического и цифрового КейСи — к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела). Новый отдельный вопрос не требуется.
+Уничтожение распределённого роя и цифровое продолжение КейСи относятся к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы», а неустановленное тождество биологического и цифрового КейСи — к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы». Новый отдельный вопрос не требуется.

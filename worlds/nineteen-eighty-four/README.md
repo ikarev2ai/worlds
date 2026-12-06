@@ -31,7 +31,7 @@ C(H[party]) -> D/W/O[surveillance] <> H -> ~H.U + MAY?(!H)
 H[party] -> +W/O[big_brother] -> G[big_brother]
 Civ[oceania] -> +O[rewritten_history] + L[newspeak]
 O[rewritten_history] -> ~Civ[oceania]
-Civ[oceania]/Basis[planet_earth,biological_earth,technological]
+Civ[oceania]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -40,6 +40,7 @@ Civ[oceania]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: наблюдение и признание не открывают целостное `U`. Партия должна получать сообщения и принуждать к ним; Уинстон обнаруживает несоответствие внутри себя.
 - **Аксиома 2** — выполняется: переписывание документов не откатывает `W@t`, а уничтожение отношений, телесный вред и пережитые изменения необратимы.
 - **Аксиома 3** — выполняется: Партия меняет понимание через записи, язык, наблюдение и насилие. Ни новояз, ни пытки не являются прямым копированием `U` Партии в человека.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -57,11 +58,11 @@ Civ[oceania]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[oceania]`.** Океания существует на Земле и имеет `planet_earth`. Население обосновывает `biological_earth`, а телеэкраны, аппарат слежки, министерства и производство — `technological`; политические ритуалы и сакрализация идеологии не создают `field`.
+- **`Civ[oceania]`.** Океания существует на Земле и имеет `planet_earth`. Население обосновывает `biological`, а телеэкраны, аппарат слежки, министерства и производство — `technological`; политические ритуалы и сакрализация идеологии не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[oceania]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[oceania]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -77,7 +78,7 @@ Civ[oceania]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[oceania]` воспроизводится через партию, новояз, войну и перезапись следов; изменение архивов поддерживает преемственность власти без изменения базового прошлого.
 
-**→ Ключевой вопрос 7:** `Civ[oceania]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[oceania]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

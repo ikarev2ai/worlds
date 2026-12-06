@@ -39,8 +39,8 @@ H[joshua] + A[alphie] -> !W/O[nomad]
 A[alphie] -> A[nirmata][new]
 Civ[western] -> MAY?(!Civ[simulant])
 Civ[new_asia] <> Civ[simulant]
-Civ[western]/Basis[planet_earth,biological_earth,technological]
-Civ[new_asia]/Basis[planet_earth,biological_earth,technological]
+Civ[western]/Basis[planet_earth,biological,technological]
+Civ[new_asia]/Basis[planet_earth,biological,technological]
 Civ[simulant]/Basis[planet_earth,technological]
 ```
 
@@ -50,6 +50,7 @@ Civ[simulant]/Basis[planet_earth,technological]
 - **Аксиома 1** — выполняется: военные классифицируют симулянтов по внешнему виду и функциям, но не наблюдают их `U`; память Майи остаётся данными, а не доступом к её пониманию.
 - **Аксиома 2** — выполняется: уничтожение NOMAD не восстанавливает погибших, а симулянт Майи не отменяет смерть тела. Джошуа и Альфи сохраняют необратимые изменения через пережитые события.
 - **Аксиома 3** — выполняется: Джошуа меняется через отношения с Альфи и Харуном, а Альфи — через заботу, страх и выбор. Носитель памяти создаёт условия нового контура, но не переносит `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -67,14 +68,14 @@ Civ[simulant]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[western]`.** Западные государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а робототехника, корабли и орбитальная NOMAD — `technological`; орбитальная система не создаёт `cosmic`.
-- **`Civ[new_asia]`.** Новая Азия имеет исходную среду `planet_earth`. Люди обосновывают `biological_earth`, а симулянты, города и инфраструктура — `technological`; монастыри и почитание Нирматы не создают `field`.
-- **`Civ[simulant]`.** Симулянты возникли в земной технической среде и имеют `planet_earth`. Их носители, поселения и цифровая память обосновывают `technological`; религиозные службы не создают `field` или `biological_earth`.
+- **`Civ[western]`.** Западные государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а робототехника, корабли и орбитальная NOMAD — `technological`; орбитальная система не создаёт `cosmic`.
+- **`Civ[new_asia]`.** Новая Азия имеет исходную среду `planet_earth`. Люди обосновывают `biological`, а симулянты, города и инфраструктура — `technological`; монастыри и почитание Нирматы не создают `field`.
+- **`Civ[simulant]`.** Симулянты возникли в земной технической среде и имеют `planet_earth`. Их носители, поселения и цифровая память обосновывают `technological`; религиозные службы не создают `field` или `biological`.
 
 **Термины онтологии.**
 
-- `Civ[western]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[western]/Basis[planet_earth,biological,technological]`
+- `Civ[new_asia]/Basis[planet_earth,biological,technological]`
 - `Civ[simulant]/Basis[planet_earth,technological]`
 
 ## Ответы на ключевые вопросы
@@ -91,8 +92,8 @@ Civ[simulant]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[western]`, `Civ[new_asia]` и `Civ[simulant]` различаются отношением к `A` и инфраструктурой; Нирмата и записи Майи поддерживают преемственность без копирования `U`.
 
-**→ Ключевой вопрос 7:** `Civ[western]/Basis[planet_earth,biological_earth,technological]`; `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[western]/Basis[planet_earth,biological,technological]`; `Civ[new_asia]/Basis[planet_earth,biological,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-Уничтожение симулянтов и отключение носителей относятся к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u). Воссоздание Майи по памяти — к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела). Новый отдельный вопрос не требуется.
+Уничтожение симулянтов и отключение носителей относятся к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы». Воссоздание Майи по памяти — к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы». Новый отдельный вопрос не требуется.

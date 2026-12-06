@@ -36,9 +36,9 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 H[traveller] -> +W/O/L[story] -> ~H[listener].U
 Civ[human]@t[0] -> (Civ[eloi] + Civ[morlock])@t[future]
 Civ[eloi] <> Civ[morlock]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[eloi]/Basis[planet_earth,biological_earth]
-Civ[morlock]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[eloi]/Basis[planet_earth,biological]
+Civ[morlock]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -47,6 +47,7 @@ Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: наблюдение элоев и морлоков не даёт прямого сравнения их пониманий с пониманием путешественника. Его выводы зависят от следов и собственной модели.
 - **Аксиома 2** — нагружена: перемещение по `W@t` не является `S(W)`. Возврат путешественника не откатывает гибель Вины, эволюцию видов и пережитый `~H.U`.
 - **Аксиома 3** — выполняется: будущее воздействует на современников через возвращение носителя и его рассказ. Путешествие не копирует понимания будущих людей в прошлое.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -64,15 +65,15 @@ Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Современники Путешественника имеют исходную среду `planet_earth`. Их биология обосновывает `biological_earth`, а машина времени, письменные следы и инфраструктура — `technological`; перемещение по `W@t` не создаёт новой основы.
-- **`Civ[eloi]`.** Элои являются потомками земных людей и имеют `planet_earth`. Их биология обосновывает `biological_earth`; отсутствие воспроизводимой сложной техники не добавляет `technological`.
-- **`Civ[morlock]`.** Морлоки также имеют `planet_earth` и `biological_earth` как потомки людей. Их подземные машины и скрытая инфраструктура обосновывают `technological`.
+- **`Civ[human]`.** Современники Путешественника имеют исходную среду `planet_earth`. Их биология обосновывает `biological`, а машина времени, письменные следы и инфраструктура — `technological`; перемещение по `W@t` не создаёт новой основы.
+- **`Civ[eloi]`.** Элои являются потомками земных людей и имеют `planet_earth`. Их биология обосновывает `biological`; отсутствие воспроизводимой сложной техники не добавляет `technological`.
+- **`Civ[morlock]`.** Морлоки также имеют `planet_earth` и `biological` как потомки людей. Их подземные машины и скрытая инфраструктура обосновывают `technological`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[eloi]/Basis[planet_earth,biological_earth]`
-- `Civ[morlock]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[eloi]/Basis[planet_earth,biological]`
+- `Civ[morlock]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,7 +89,7 @@ Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** Общая `Civ[human]` распадается, а элои и морлоки образуют зависимые общества с разной преемственностью; общее происхождение не сохраняет единой цивилизации или взаимопонимания.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[eloi]/Basis[planet_earth,biological_earth]`; `Civ[morlock]/Basis[planet_earth,biological_earth,technological]`; разделение видов не является прогрессом и не обеспечивает устойчивого сосуществования.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[eloi]/Basis[planet_earth,biological]`; `Civ[morlock]/Basis[planet_earth,biological,technological]`; разделение видов не является прогрессом и не обеспечивает устойчивого сосуществования.
 
 ## Открытые вопросы
 

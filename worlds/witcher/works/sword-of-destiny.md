@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[witcher]`; `H[geralt] <> H[ciri] -> ~H[geralt].U`; `(!H[ciri]) = FALSE`; `E[dryad] <> H[ciri] -> MAY?(~H[ciri]) + ~E[dryad]`; `H[geralt] + H[yennefer] <> H[ciri][N → N]`
+`M[witcher]`; `H[geralt] <> H[ciri] -> ~H[geralt].U`; `(!H[ciri]) = FALSE`; `E[dryad] <> H[ciri] -> MAY?(~H[ciri]) + ~E[dryad]`; `H[geralt] + H[yennefer] <> H[ciri]`
 
 ## Вклад в общий стресс-тест
 

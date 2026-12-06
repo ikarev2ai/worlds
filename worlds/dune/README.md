@@ -28,15 +28,15 @@ M[dune]
 W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)
 +W/O[myths] -> H/E <> O -> ~H.U + ~E.U
 H[paul] -> C(H[paul]) + G[muad_dib] -> !V[jihad]
-H[alia]; 1 → N[ancestors]
+H[alia][1 → N]; H[ancestors].U
 (H[alia] = H[ancestors]) = UNKNOWN
 H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[planet_earth,biological_earth,technological]
-Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]
-Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
+Civ[imperium]/Basis[planet_earth,biological,technological]
+Civ[fremen]/Basis[planet_arrakis,biological,technological]
+Civ[bene_gesserit]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -45,6 +45,7 @@ Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: предвидение и обучение Бене Гессерит не создают внешнего измерителя `U`; мотивы и несоответствие остаются доступными сторонам только через внутреннее обнаружение и новые `<>`.
 - **Аксиома 2** — нагружается: видения допускают альтернативные исходы, но джихад, смерть и пережитые сдвиги необратимы; выбор Золотого пути не является откатом симуляции.
 - **Аксиома 3** — выполняется: пряность и мифы воздействуют как материальные и культурные следы; личности предков не доказывают прямое копирование `U` в Алию.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -64,15 +65,15 @@ Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[imperium]`.** Человеческая империя происходит с Земли и сохраняет `planet_earth` при расселении по другим мирам. Люди обосновывают `biological_earth`, а корабли, оружие и инфраструктура Домов — `technological`; множество колоний не добавляет `cosmic`.
-- **`Civ[fremen]`.** Фрименская сеть сформировалась на Арракисе, поэтому имеет `planet_arrakis`. Люди обосновывают `biological_earth`, а стилкостюмы и водная инфраструктура — `technological`; преобразование планеты и участие в межзвёздных событиях не создают дополнительных основ.
-- **`Civ[bene_gesserit]`.** Орден имеет земное человеческое происхождение, поэтому используется `planet_earth`. Его участницы обосновывают `biological_earth`, а технические средства и школы — `technological`; телесная дисциплина и Missionaria Protectiva не создают `field`.
+- **`Civ[imperium]`.** Человеческая империя происходит с Земли и сохраняет `planet_earth` при расселении по другим мирам. Люди обосновывают `biological`, а корабли, оружие и инфраструктура Домов — `technological`; множество колоний не добавляет `cosmic`.
+- **`Civ[fremen]`.** Фрименская сеть сформировалась на Арракисе, поэтому имеет `planet_arrakis`. Люди обосновывают `biological`, а стилкостюмы и водная инфраструктура — `technological`; преобразование планеты и участие в межзвёздных событиях не создают дополнительных основ.
+- **`Civ[bene_gesserit]`.** Орден имеет земное человеческое происхождение, поэтому используется `planet_earth`. Его участницы обосновывают `biological`, а технические средства и школы — `technological`; телесная дисциплина и Missionaria Protectiva не создают `field`.
 
 **Термины онтологии.**
 
-- `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`
-- `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[imperium]/Basis[planet_earth,biological,technological]`
+- `Civ[fremen]/Basis[planet_arrakis,biological,technological]`
+- `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -88,10 +89,10 @@ Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[imperium]`, `Civ[fremen]` и Бене Гессерит воспроизводятся через пряность, отбор и практики; Рассеивание создаёт новые общества, чья преемственность Империи не следует только из происхождения.
 
-**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[imperium]/Basis[planet_earth,biological,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-Предвидение альтернативных исходов и выбор одной ветви нагружает модель времени. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt)).
+Предвидение альтернативных исходов и выбор одной ветви нагружает модель времени. См. [Вопрос 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt) раздела «Открытые вопросы».
 
 Преобразование тела Лето II не доказывает внешне сохранение прежнего `H[leto2].U`. Тождество носителя при изменении тела относится к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы».

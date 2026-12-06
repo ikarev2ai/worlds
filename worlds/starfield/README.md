@@ -27,8 +27,8 @@ H[hunter] <> H[emissary] -> MISMATCH?(H[hunter].U,H[hunter] <> H[emissary]) = TR
 O@M/Uni[i] -> O@M/Uni[j]
 Civ[united_colonies] <> Civ[freestar]
 (Civ[1] = Civ[2]) = UNKNOWN
-Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]
-Civ[freestar]/Basis[planet_akila,biological_earth,technological]
+Civ[united_colonies]/Basis[planet_jemison,biological,technological]
+Civ[freestar]/Basis[planet_akila,biological,technological]
 (Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -38,6 +38,7 @@ Civ[freestar]/Basis[planet_akila,biological_earth,technological]
 - **Аксиома 1** — выполняется: альтернативные версии человека не получают прямого сравнения `U`; знание другой версии мира передаётся через сообщения и поступки.
 - **Аксиома 2** — нагружается: переход через Единство не является откатом `S(M)@t[0]`; смерть и последствия внутри каждой вселенной не отменяются началом следующего цикла.
 - **Аксиома 3** — выполняется: артефакты и храмы изменяют носителей через контакт; знание и способности не копируются между альтернативными людьми автоматически.
+- **Аксиома 4** — выполняется: описание содержит взаимодействие различных космологических или вложенных контуров; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -57,14 +58,14 @@ Civ[freestar]/Basis[planet_akila,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[united_colonies]`.** Объединённые Колонии сформировались вокруг Новой Атлантиды на Джемисоне, поэтому имеют `planet_jemison`. Люди обосновывают `biological_earth`, а корабли, города и архивы — `technological`; поселения на других мирах не создают `cosmic`.
-- **`Civ[freestar]`.** Коллектив Вольной Звезды сформировался на Акила-Сити и имеет `planet_akila`. Люди обосновывают `biological_earth`, а корабли, города и технические системы — `technological`.
+- **`Civ[united_colonies]`.** Объединённые Колонии сформировались вокруг Новой Атлантиды на Джемисоне, поэтому имеют `planet_jemison`. Люди обосновывают `biological`, а корабли, города и архивы — `technological`; поселения на других мирах не создают `cosmic`.
+- **`Civ[freestar]`.** Коллектив Вольной Звезды сформировался на Акила-Сити и имеет `planet_akila`. Люди обосновывают `biological`, а корабли, города и технические системы — `technological`.
 - **Возможная `Civ[starborn]`.** Звёздные сохраняют человеческие тела и используют корабли, но их общая исходная планета, самовоспроизводящаяся сеть и связь с Единством не установлены. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]`
-- `Civ[freestar]/Basis[planet_akila,biological_earth,technological]`
+- `Civ[united_colonies]/Basis[planet_jemison,biological,technological]`
+- `Civ[freestar]/Basis[planet_akila,biological,technological]`
 - `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -81,7 +82,7 @@ Civ[freestar]/Basis[planet_akila,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[united_colonies]`, `Civ[freestar]` и другие поселения воспроизводят различия через корабли и архивы; переход через Единство не доказывает тождества цивилизаций разных вселенных.
 
-**→ Ключевой вопрос 7:** `Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]`; `Civ[freestar]/Basis[planet_akila,biological_earth,technological]`; `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`; новый цикл не отменяет последствий прежнего.
+**→ Ключевой вопрос 7:** `Civ[united_colonies]/Basis[planet_jemison,biological,technological]`; `Civ[freestar]/Basis[planet_akila,biological,technological]`; `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`; новый цикл не отменяет последствий прежнего.
 
 ## Открытые вопросы
 

@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[half_life]`; `E[vortigaunt] <> E[gman] -> !<>(E[gman],H[gordon])`; `E[combine] -> +D/O + MAY?(!H) + !W/O[city_17]`; `H[gordon] + H[alyx] -> ~W/O`; `H@W/P[1] -> H@W/P[2]`; `H <> H -> ~H.U`
+`M[half_life]`; `E[vortigaunt] <> E[gman] -> (E[gman] <> H[gordon]) = FALSE`; `E[combine] -> +D/O + MAY?(!H) + !W/O[city_17]`; `H[gordon] + H[alyx] -> ~W/O`; `H@W/P[1] -> H@W/P[2]`; `H <> H -> ~H.U`
 
 ## Вклад в общий стресс-тест
 

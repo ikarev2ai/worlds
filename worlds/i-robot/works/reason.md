@@ -18,7 +18,8 @@
 
 ```
 M[i_robot]
-A[cutie] -> +A[cutie].U/G[master]
+A[cutie] -> +A[cutie].U/M[master]
+G[master] ∈ A[cutie].U/M[master]
 A[cutie] <> A[robots] -> +O[prophet_doctrine]
 ACCESS?(H[powell],A[cutie].U) = FALSE
 A[cutie] -> ~W/O[energy_beam] -> (!H[1..n]) = FALSE

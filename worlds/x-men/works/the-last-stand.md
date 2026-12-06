@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[x_men]`; `W/O[cure] -> ~H[mutant]`; `C(H[phoenix]) -> !H[xavier] + !V`; `H[wolverine] -> !H[jean] -> !<>(H[phoenix],W)`
+`M[x_men]`; `W/O[cure] -> ~H[mutant]`; `C(H[phoenix]) -> !H[xavier] + !V`; `H[wolverine] -> !H[jean] -> (H[phoenix] <> W) = FALSE`
 
 ## Вклад в общий стресс-тест
 

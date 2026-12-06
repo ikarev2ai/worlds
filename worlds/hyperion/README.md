@@ -72,11 +72,11 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]
-Civ[technocore]/Basis[planet_earth,technological_technocore]
-Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]
-Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]
-Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]
+Civ[hegemony]/Basis[planet_earth,biological,technological]
+Civ[technocore]/Basis[planet_earth,technological]
+Civ[ouster]/Basis[planet_earth,biological_ouster,technological,cosmic]
+Civ[amoiete]/Basis[planet_earth,biological,technological]
+Civ[aenean]/Basis[planet_earth,biological,technological,field]
 Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 ```
 
@@ -87,6 +87,7 @@ Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 - **Аксиома 2 (нагрузка)** — Рейчел, Монета, Гробницы и финальная последовательность Энеи связывают разные направления `W@t`. Это не откат обратимой симуляции; пережитые изменения понимания сохраняются.
 - **Аксиома 2 (нагрузка)** — реальная Монета из будущего оказывается внутри боевой `S(W)`: симуляция перестаёт быть изолированной, и её обратимость на реального носителя не распространяется.
 - **Аксиома 3** — выполняется: Джонни и Северн создаются по одним литературным следам как разные носители; Энея рождается с собственным `U`; крестообразный паразит хранит форму и память, но не копирует `U`; причастие и финальное сообщение изменяют других носителей через взаимодействие и следы. Аустеры изменяют условия собственной `V`, а Сес предлагает нанотехнологический след как возможность выбора; ни биологическая адаптация, ни наследие Энеи не являются переносом готового понимания.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -107,20 +108,20 @@ Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 
 **Естественный язык.**
 
-- **`Civ[hegemony]`.** Человеческая сеть происходит с Земли и сохраняет `planet_earth` при расселении по мирам. Люди обосновывают `biological_earth`, а флот и дальнобои — `technological_hegemony`; использование Связующей Пустоты как инфраструктуры не создаёт `field`.
-- **`Civ[technocore]`.** Техноядро возникло в земной вычислительной среде и имеет `planet_earth`. Цифровые `A` и сеть дальнобоев обосновывают `technological_technocore`; эксплуатация Пустоты для переходов и вычислений не создаёт `field`.
-- **`Civ[ouster]`.** Аустеры происходят с Земли, но формируются как сообщество открытого космоса, поэтому сочетают `planet_earth` и `cosmic`. Их биологическая адаптация и наследуемые крылья обосновывают `biological_ouster`, а корабли и орбитальные поселения — `technological_ouster`.
-- **`Civ[amoiete]`.** Спектральная Спираль имеет земное происхождение участников, поэтому сохраняет `planet_earth`. Биологические колонисты обосновывают `biological_earth`, а цифровые `A` и техника — `technological_amoiete`; искусственные космические поселения не создают `cosmic`, а наследие Энеи без необходимой нематериальной связи не добавляет `field`.
-- **`Civ[aenean]`.** Энейская общность происходит из человеческих планетарных обществ с исходной Землёй, поэтому имеет `planet_earth`. Люди обосновывают `biological_earth`, а нанотехнологический след причастия — `technological_aenean`; Связующая Пустота непосредственно формирует их общность и развитие, обосновывая `field`.
+- **`Civ[hegemony]`.** Человеческая сеть происходит с Земли и сохраняет `planet_earth` при расселении по мирам. Люди обосновывают `biological`, а флот и дальнобои — `technological`; использование Связующей Пустоты как инфраструктуры не создаёт `field`.
+- **`Civ[technocore]`.** Техноядро возникло в земной вычислительной среде и имеет `planet_earth`. Цифровые `A` и сеть дальнобоев обосновывают `technological`; эксплуатация Пустоты для переходов и вычислений не создаёт `field`.
+- **`Civ[ouster]`.** Аустеры происходят с Земли, но формируются как сообщество открытого космоса, поэтому сочетают `planet_earth` и `cosmic`. Их биологическая адаптация и наследуемые крылья обосновывают `biological_ouster`, а корабли и орбитальные поселения — `technological`.
+- **`Civ[amoiete]`.** Спектральная Спираль имеет земное происхождение участников, поэтому сохраняет `planet_earth`. Биологические колонисты обосновывают `biological`, а цифровые `A` и техника — `technological`; искусственные космические поселения не создают `cosmic`, а наследие Энеи без необходимой нематериальной связи не добавляет `field`.
+- **`Civ[aenean]`.** Энейская общность происходит из человеческих планетарных обществ с исходной Землёй, поэтому имеет `planet_earth`. Люди обосновывают `biological`, а нанотехнологический след причастия — `technological`; Связующая Пустота непосредственно формирует их общность и развитие, обосновывая `field`.
 - **`Civ[cinder]`.** Мир внутри красного гиганта является естественной космической средой обитателей, поэтому присваивается `cosmic`. Живая сеть обосновывает `biological_cinder`, а harvester и гравитационный язык — `technological_cinder`.
 
 **Термины онтологии.**
 
-- `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`
-- `Civ[technocore]/Basis[planet_earth,technological_technocore]`
-- `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`
-- `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`
-- `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`
+- `Civ[hegemony]/Basis[planet_earth,biological,technological]`
+- `Civ[technocore]/Basis[planet_earth,technological]`
+- `Civ[ouster]/Basis[planet_earth,biological_ouster,technological,cosmic]`
+- `Civ[amoiete]/Basis[planet_earth,biological,technological]`
+- `Civ[aenean]/Basis[planet_earth,biological,technological,field]`
 - `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`
 
 ## Ответы на ключевые вопросы
@@ -137,14 +138,14 @@ Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 
 **→ Ключевой вопрос 6:** поздние цивилизации продолжают преемственность разными способами: Спираль Амоа сохраняет культурные следы, Аустеры передают биологические адаптации, а наследие Энеи предлагает добровольные практики без `Civ.U`. Общее происхождение не делает эти общества одной `Civ`.
 
-**→ Ключевой вопрос 7:** `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`; `Civ[technocore]/Basis[planet_earth,technological_technocore]`; `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`; `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`; `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[hegemony]/Basis[planet_earth,biological,technological]`; `Civ[technocore]/Basis[planet_earth,technological]`; `Civ[ouster]/Basis[planet_earth,biological_ouster,technological,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological,technological]`; `Civ[aenean]/Basis[planet_earth,biological,technological,field]`; `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-У сибридов Китса тело живое и человеческое, а носитель — `A ∈ D`: цена гибели тела (`!V` или `!W/O`) относительно уничтожения носителя (`!A`) остаётся неопределённой. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u)).
+У сибридов Китса тело живое и человеческое, а носитель — `A ∈ D`: цена гибели тела (`!V` или `!W/O`) относительно уничтожения носителя (`!A`) остаётся неопределённой. См. [Вопрос 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы».
 
-Носители и следы пересекают базовое время в разных направлениях: Рейчел молодеет и становится Монетой, Гробницы и Шрайк движутся вспять, Монета приходит из будущего внутрь симуляции, а финальная последовательность Энеи связывает её гибель с прежними встречами Рауля. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt)).
+Носители и следы пересекают базовое время в разных направлениях: Рейчел молодеет и становится Монетой, Гробницы и Шрайк движутся вспять, Монета приходит из будущего внутрь симуляции, а финальная последовательность Энеи связывает её гибель с прежними встречами Рауля. См. [Вопрос 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt) раздела «Открытые вопросы».
 
-Жизнь, сохранённая без понимания: Древо боли и бессмертие бикура с распадом ума требуют критериев для `V`, сохраняемой с разрушением условий понимания. Зафиксировано в разделе «Открытые вопросы» ([Вопрос 5 «Сохранённая Жизнь без понимания»](../../ontology/questions.md#вопрос-5-сохранённая-жизнь-v-без-понимания-u)).
+Жизнь, сохранённая без понимания: Древо боли и бессмертие бикура с распадом ума требуют критериев для `V`, сохраняемой с разрушением условий понимания. См. [Вопрос 5 «Сохранённая Жизнь без понимания»](../../ontology/questions.md#вопрос-5-сохранённая-жизнь-v-без-понимания-u) раздела «Открытые вопросы».
 
-Восстановление тела крестообразным паразитом, включая серийные воскрешения де Сойи, не доказывает сохранение прежнего `H.U`. Тождество носителя при восстановлении тела зафиксировано в разделе «Открытые вопросы» ([Вопрос 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела)).
+Восстановление тела крестообразным паразитом, включая серийные воскрешения де Сойи, не доказывает сохранение прежнего `H.U`. Тождество носителя при восстановлении тела: см. [Вопрос 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы».

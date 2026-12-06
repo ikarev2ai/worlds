@@ -21,7 +21,7 @@ M[goblin_reservation]
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 (Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN
 ```
 
@@ -30,6 +30,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 - **Достаточность** — существующих понятий `W/P`, `M`, `H/E`, `O` и `<>` достаточно для описания общего пространства контакта без дополнительных допущений о природе сущностей.
 - **Аксиома 1** — выполняется: общий контур не даёт сторонам прямого сравнения `U`; взаимодействие строится через сообщения и следы.
 - **Аксиома 3** — выполняется: артефакты служат следами, через которые стороны разных миров изменяют понимание друг друга без копирования `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -47,12 +48,12 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Люди и организация заповедника существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а исследовательские институты, книги и приборы — `technological`; прибытие пришельцев не создаёт `cosmic`.
+- **`Civ[human]`.** Люди и организация заповедника существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а исследовательские институты, книги и приборы — `technological`; прибытие пришельцев не создаёт `cosmic`.
 - **Сообщества `Civ[reservation]`.** Заповедник находится на Земле, но самовоспроизводящаяся сеть обитателей и её необходимая нематериальная связь не установлены. Поэтому `planet_earth` и `field` в формуле возможной цивилизации остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -69,7 +70,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и сообщества заповедника сохраняют отдельные контуры через книги и институты; устойчивый контакт меняет их без образования общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`; развитие через взаимодействие возможно без сведения существ к одной природе.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`; развитие через взаимодействие возможно без сведения существ к одной природе.
 
 ## Открытые вопросы
 

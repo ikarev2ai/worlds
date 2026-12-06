@@ -30,7 +30,7 @@ H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -40,6 +40,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: исследование не открывает понимание посетителей, а слухи о Золотом Шаре не измеряют понимание Рэдрика. Каждый носитель формирует собственную модель Зоны.
 - **Аксиома 2** — выполняется: смерти, мутации и социальные последствия необратимы; повторный вход в Зону не откатывает предыдущие события.
 - **Аксиома 3** — выполняется: чужая цивилизация влияет исключительно через оставленную среду и объекты. Изменение людей происходит через контакт со следами без передачи `E.U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -57,12 +58,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и изменённых Зоной организмов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological_earth`, а лаборатории, снаряжение, транспорт и рынок артефактов — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и изменённых Зоной организмов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological`, а лаборатории, снаряжение, транспорт и рынок артефактов — `technological`.
 - **Возможная `Civ[visitors]`.** Оставленные предметы не раскрывают исходную планету, тела, технику и возможную нематериальную связь посетителей. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -79,7 +80,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` адаптируется через науку и чёрный рынок, а существование `Civ[visitors]` остаётся `UNKNOWN`; оставленные объекты меняют земную сеть без доказательства контакта с прежним обществом.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; использование чужой техники может изменить будущее без понимания её предназначения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; использование чужой техники может изменить будущее без понимания её предназначения.
 
 ## Открытые вопросы
 

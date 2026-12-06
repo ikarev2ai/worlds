@@ -32,9 +32,9 @@ C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
 O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
 !Civ[ring_builders]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]
-Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[mars]/Basis[planet_mars,biological,technological]
+Civ[belt]/Basis[planet_earth,biological,technological]
 Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]
 ```
 
@@ -44,6 +44,7 @@ Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_buil
 - **Аксиома 1** — выполняется: переговоры, образ Миллера и сообщения древних систем не дают прямого сравнения `U`. Холден проверяет Исследователя через действия и результаты, а не через внешнее сходство.
 - **Аксиома 2** — выполняется: гибель Эроса, войны и пережитые изменения необратимы. Преобразование материи и создание новых носителей не откатывают `W@t` и не возвращают уничтоженную Жизнь.
 - **Аксиома 3** — выполняется: протомолекула воздействует через материальные следы, а Исследователь — через диалог. Данные Миллера и чужие технологии создают условия нового носителя без доказанного копирования `H.U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -63,16 +64,16 @@ Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_buil
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной планетой землян, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а флот, техническая инфраструктура и планетарные системы — `technological_earth`; поселения за пределами Земли не создают `cosmic`.
-- **`Civ[mars]`.** Марсианская сеть сформировалась на Марсе и имеет `planet_mars`. Люди обосновывают `biological_earth`, а корабли, купола и программа терраформирования — `technological_earth`; терраформирование не создаёт дополнительной основы.
-- **`Civ[belt]`.** Жители Пояса происходят с Земли и сохраняют `planet_earth`. Люди обосновывают `biological_earth`, а станции, корабли и системы жизнеобеспечения — `technological_earth`; искусственные поселения и адаптация к низкой гравитации не создают `cosmic`.
+- **`Civ[earth]`.** Земля является исходной планетой землян, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а флот, техническая инфраструктура и планетарные системы — `technological`; поселения за пределами Земли не создают `cosmic`.
+- **`Civ[mars]`.** Марсианская сеть сформировалась на Марсе и имеет `planet_mars`. Люди обосновывают `biological`, а корабли, купола и программа терраформирования — `technological`; терраформирование не создаёт дополнительной основы.
+- **`Civ[belt]`.** Жители Пояса происходят с Земли и сохраняют `planet_earth`. Люди обосновывают `biological`, а станции, корабли и системы жизнеобеспечения — `technological`; искусственные поселения и адаптация к низкой гравитации не создают `cosmic`.
 - **`Civ[ring_builders]`.** Создатели врат имеют планетарное происхождение без установленной родной планеты, поэтому используется `planet`. Их биология обосновывает `biological_ring_builders`, а протомолекула, врата и техническая инфраструктура — `technological_ring_builders`; преобразование других планет не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]`
-- `Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[mars]/Basis[planet_mars,biological,technological]`
+- `Civ[belt]/Basis[planet_earth,biological,technological]`
 - `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`
 
 ## Ответы на ключевые вопросы
@@ -89,7 +90,7 @@ Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_buil
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[mars]` и `Civ[belt]` различаются средой и институтами; следы `Civ[ring_builders]` меняют все три сети, а исчезновение создателей не прекращает действие их объектов.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]`; `Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`; будущее зависит от преодоления взаимного уничтожения, а не только от врат.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; `Civ[belt]/Basis[planet_earth,biological,technological]`; `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`; будущее зависит от преодоления взаимного уничтожения, а не только от врат.
 
 ## Открытые вопросы
 

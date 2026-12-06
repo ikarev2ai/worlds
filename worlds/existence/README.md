@@ -28,7 +28,7 @@ H[povlov] <> H[posse][infosphere,L] -> ~H.U + ~W
 E[alien] <> H[artifacts,messages]
 (Civ[alien]) = UNKNOWN
 W/O[crystal] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -38,6 +38,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: сообщение «Join us» не открывает `E.U` отправителя; разные стороны обнаруживают несоответствие внутри себя и проверяют его новыми взаимодействиями, а не внешним измерителем.
 - **Аксиома 2** — выполняется: моделирование инструкций и сценариев обратимо, но реализация неизвестной технологии в `W` создаёт необратимые последствия для `V` и носителей.
 - **Аксиома 3** — выполняется: инопланетное влияние приходит через артефакты и инфосферу; коллективная проверка изменяет понимание через следы без копирования `U`.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -55,12 +56,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и дельфинов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological_earth`, а орбитальная работа Джеральда, инфосфера и распределённые технические средства — `technological`; орбитальная работа не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и дельфинов, поэтому присваивается `planet_earth`. Биологические участники обосновывают `biological`, а орбитальная работа Джеральда, инфосфера и распределённые технические средства — `technological`; орбитальная работа не создаёт `cosmic`.
 - **Возможная `Civ[alien]`.** Следы не раскрывают исходных носителей, их планету, технику и возможную нематериальную связь. Поэтому `planet`, `biological`, `technological` и `field` остаются `UNKNOWN`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -77,7 +78,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` может измениться или исчезнуть после принятия чужих инструкций, а существование `Civ[alien]` выводится лишь из артефактов и остаётся `UNKNOWN`; следы не доказывают преемственность сторон.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; принятие чужой техники без проверки может разрушить цивилизацию.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; принятие чужой техники без проверки может разрушить цивилизацию.
 
 ## Открытые вопросы
 

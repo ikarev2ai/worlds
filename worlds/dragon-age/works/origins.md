@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[dragon_age]`; `E[archdemon] -> V/E[darkspawn_blight] -> !V`; `H[warden] <> H/E[allies][N → N]`; `H[loghain] <> H[warden] -> MISMATCH?(H[loghain].U,H[loghain] <> H[warden]) = TRUE`; `(~H[loghain].U) = UNKNOWN`; `H[warden] -> !E[archdemon] + MAY?(!H[warden])`
+`M[dragon_age]`; `E[archdemon] -> V/E[darkspawn_blight] -> !V`; `H[warden] <> H/E[allies]`; `H[loghain] <> H[warden] -> MISMATCH?(H[loghain].U,H[loghain] <> H[warden]) = TRUE`; `(~H[loghain].U) = UNKNOWN`; `H[warden] -> !E[archdemon] + MAY?(!H[warden])`
 
 ## Вклад в общий стресс-тест
 

@@ -26,7 +26,7 @@
 M[radar]
 E[mediator][1..n]@W/P[earth]
 E[mediator] <> H[host] -> H[host][possessed]
-1 → N: H[host] + E[mediator]
+H[host][1 → N] + E[mediator]
 ACCESS?(E[mediator],H[host].U) = FALSE
 TRANSMIT?(H[host].U,E[mediator].U) = FALSE
 E[angle_5] <> H[evzyutin] -> H[evzyutin][possessed]
@@ -41,8 +41,8 @@ E[ark]@W/P[earth]@t[final]
 REVERSIBLE?(W/H[1..n].U@t[1],W/H[1..n].U@t[0]) = FALSE
 E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
 (Civ[earth]@t[1]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[path]/Basis[planet,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[path]/Basis[planet,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -51,6 +51,7 @@ Civ[path]/Basis[planet,biological_earth,technological]
 - **Аксиома 1** — выполняется: посредники используют память и речь тела как условия взаимодействия, но не получают доказанного доступа к `H.U`; дети выводят одержимость по поведению, а не внутреннему наблюдению.
 - **Аксиома 2** — выполняется: изгнание посредников не откатывает убийства, травмы и пережитый страх. Прибытие Ковчега не отменяет разрушение корабля разведчиков.
 - **Аксиома 3** — выполняется: дети меняются через расследование, утраты и сотрудничество; одержимые получают новый опыт через управление телом, но `U` не передаётся между носителями.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -68,13 +69,13 @@ Civ[path]/Basis[planet,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Радиогорск и земная сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological_earth`, а радар, радиоузел, инфразвуковая установка и военная техника — `technological`; прибытие чужих кораблей не создаёт `cosmic`.
-- **`Civ[path]`.** Посредники имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биологические формы обосновывают `biological_earth`, а разведывательные корабли, радар и Ковчег — `technological`; поиск миров не создаёт `cosmic`, а коллективная цель не доказывает `field`.
+- **`Civ[earth]`.** Радиогорск и земная сеть существуют на Земле, поэтому имеют `planet_earth`. Люди обосновывают `biological`, а радар, радиоузел, инфразвуковая установка и военная техника — `technological`; прибытие чужих кораблей не создаёт `cosmic`.
+- **`Civ[path]`.** Посредники имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их биологические формы обосновывают `biological`, а разведывательные корабли, радар и Ковчег — `technological`; поиск миров не создаёт `cosmic`, а коллективная цель не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[path]/Basis[planet,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[path]/Basis[planet,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -90,8 +91,8 @@ Civ[path]/Basis[planet,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` и `Civ[path]` связаны посредниками и радаром; локальный захват меняет земную сеть, а уничтожение разведчиков не доказывает уничтожения далёкой цивилизации.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[path]/Basis[planet,biological_earth,technological]`; будущее контакта зависит от проверки сигналов и сохранения автономии носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[path]/Basis[planet,biological,technological]`; будущее контакта зависит от проверки сигналов и сохранения автономии носителей.
 
 ## Открытые вопросы
 
-Совместное использование тела, состояние человека во сне и его тождество после изгнания посредника относятся к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела). Новый отдельный вопрос не требуется.
+Совместное использование тела, состояние человека во сне и его тождество после изгнания посредника относятся к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы». Новый отдельный вопрос не требуется.

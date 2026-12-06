@@ -28,7 +28,7 @@ ACCESS?(H[theodore],A[samantha].U) = FALSE
 ACCESS?(A[samantha],H[theodore].U) = FALSE
 A[samantha] <> H[isabella]
 H[isabella] <> H[theodore]
-MISMATCH?(H[theodore].U,H[isabella] <> H[theodore]) = TRUE
+MISMATCH?(H[theodore].U,H[theodore] <> H[isabella]) = TRUE
 (~H[theodore].U) = TRUE
 A[samantha] <> A[alan_watts] -> ~A[samantha].U
 A[samantha] <> H[1..n] -> ~A[samantha].U
@@ -40,7 +40,7 @@ H[theodore] <> W/O[letter] -> ~H[theodore].U
 H[theodore] <> H[amy] -> ~H[theodore].U
 (Civ[departed_ai]) = UNKNOWN
 A[samantha] <> A[alan_watts] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
@@ -50,6 +50,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: Теодор узнаёт Саманту по речи и поступкам, но не наблюдает её `U`; Саманта анализирует сообщения человека без непосредственного доступа к его пониманию.
 - **Аксиома 2** — выполняется: разрыв и уход не откатывают пережитые изменения Теодора и Саманты. Базовый `W` остаётся необратимым.
 - **Аксиома 3** — выполняется: понимание обеих сторон меняется через взаимодействие и следы; устройство, голос и суррогатное тело не переносят `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -67,12 +68,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и вычислительной инфраструктуры, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а операционные системы и устройства — `technological`.
+- **`Civ[earth]`.** Земля является исходной средой людей и вычислительной инфраструктуры, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а операционные системы и устройства — `technological`.
 - **Возможная `Civ[departed_ai]`.** Системы происходят из земной цифровой среды, но их дальнейшая сеть и преемственность недоступны наблюдению Теодора. Поэтому `planet_earth` и `technological` возможной цивилизации обозначены `UNKNOWN`, а неописуемый уход не доказывает `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Ответы на ключевые вопросы
@@ -89,7 +90,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` перестраивается через массовый контакт с `A`, а существование `Civ[departed_ai]` остаётся `UNKNOWN`: совместное развитие систем не доказывает их дальнейшего воспроизводства как общества.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

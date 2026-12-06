@@ -38,7 +38,7 @@ H[1..n] -> !W/O[mothership] + !E[harvester][1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> Civ[harvester]
 !E[queen] -> !W/O[harvester_fleet]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 ```
 
@@ -48,6 +48,7 @@ Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 - **Аксиома 1** — выполняется: президент получает образы через взаимодействие, но не получает доступа к чужому `U`; мотивы пришельцев проверяются по действиям и следам.
 - **Аксиома 2** — выполняется: уничтожение флота не откатывает гибель городов, людей и биосферы. Самопожертвование Рассела необратимо.
 - **Аксиома 3** — выполняется: понимание Дэвида, Уитмора и коалиции меняется через сигналы, встречи и совместные действия, без передачи готового `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -65,12 +66,12 @@ Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а спутники, авиация, Зона 51 и компьютерный вирус — `technological_earth`; полёт к материнскому кораблю не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а спутники, авиация, Зона 51 и компьютерный вирус — `technological`; полёт к материнскому кораблю не создаёт `cosmic`.
 - **`Civ[harvester]`.** Пришельцы имеют планетарное происхождение без названной родной планеты, поэтому используется `planet`. Их тела обосновывают `biological_harvester`, а флот и технические системы — `technological_harvester`; последовательное истребление миров не создаёт `cosmic`, а телепатический контур не доказывает необходимой `field`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`
 
 ## Ответы на ключевые вопросы
@@ -87,7 +88,7 @@ Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` координирует выживание через общие следы и институты, а `Civ[harvester]` — через флот и королеву; гибель экспедиции не доказывает исчезновения всей цивилизации пришельцев.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`; устойчивое будущее требует прекращения ресурсного уничтожения.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`; устойчивое будущее требует прекращения ресурсного уничтожения.
 
 ## Открытые вопросы
 

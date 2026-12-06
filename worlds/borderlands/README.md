@@ -34,8 +34,8 @@ C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
 Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]
-Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]
+Civ[corporate]/Basis[planet_earth,biological,technological]
+Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -44,6 +44,7 @@ Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technologi
 - **Аксиома 1** — выполняется: видения сирен, сообщения Ангела и поведение Железяки не дают внешнего сравнения пониманий. Цели Джека и Калипсо проверяются через действия.
 - **Аксиома 2** — выполняется: смерти, разрушение Пандоры и жертвы необратимы. Открытие Хранилища и восстановление данных не откатывают `W@t`.
 - **Аксиома 3** — выполняется: эридианские записи, силы и технологии влияют через следы и взаимодействия; они не копируют понимание древних в новых носителей.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -62,14 +63,14 @@ Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technologi
 **Естественный язык.**
 
 - **`Civ[eridian]`.** Эридиане имеют планетарное происхождение без установленной в описании родной планеты, поэтому используется `planet`. Их биологическая природа обосновывает `biological_eridian`, а технологические Хранилища — `technological_eridian`.
-- **`Civ[corporate]`.** Исходной планетой корпораций и их людей является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological_earth`, а робототехника, оружие и логистика Hyperion — `technological_earth`; межпланетные экспедиции не добавляют `cosmic`.
-- **`Civ[pandora]`.** Местная сеть сформировалась на Пандоре и имеет `planet_pandora`. Люди и иная Жизнь обосновывают `biological_earth`, `biological_pandora`, а поселения, оружие, транспорт и связь — `technological_earth`.
+- **`Civ[corporate]`.** Исходной планетой корпораций и их людей является Земля, поэтому присваивается `planet_earth`. Люди обосновывают `biological`, а робототехника, оружие и логистика Hyperion — `technological`; межпланетные экспедиции не добавляют `cosmic`.
+- **`Civ[pandora]`.** Местная сеть сформировалась на Пандоре и имеет `planet_pandora`. Люди и иная Жизнь обосновывают `biological`, `biological_pandora`, а поселения, оружие, транспорт и связь — `technological`.
 
 **Термины онтологии.**
 
 - `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`
-- `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`
+- `Civ[corporate]/Basis[planet_earth,biological,technological]`
+- `Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -85,7 +86,7 @@ Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technologi
 
 **→ Ключевой вопрос 6:** Древняя `Civ[eridian]` сохраняется только следами, а корпорации и общества Пандоры образуют новые сети; использование чужих артефактов не восстанавливает прежнюю цивилизацию или понимания её создателей.
 
-**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
+**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological,technological]`; `Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
 
 ## Открытые вопросы
 

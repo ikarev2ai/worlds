@@ -41,7 +41,7 @@ E[thanos] <> W/O[infinity_gauntlet]
 ```
 H[player] <> S(W)
 REVERSIBLE?(S(W)@t[1],S(W)@t[0]) = TRUE
-REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+REVERSIBLE?(H[player].U@t[1],H[player].U@t[0]) = FALSE
 ```
 
 ## Содержание

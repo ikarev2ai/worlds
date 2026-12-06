@@ -42,7 +42,7 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]
 Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 ```
@@ -53,6 +53,7 @@ Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 - **Аксиома 1** — выполняется: взаимодействия людей, агентов и иных сущностей не дают сторонам прямого сравнения `U`; даже общая цель не гарантирует совпадения понимания.
 - **Аксиома 2** — нагружается: `V` и пережитый `~H.U` необратимы, но Камень времени, путешествия в прошлое и ветвление реальностей выходят за модель простого отката `S(...)@t[0]`.
 - **Аксиома 3** — выполняется: артефакты и следы изменяют миры и понимание через `<>`; они не копируют `U` между носителями.
+- **Аксиома 4** — выполняется: описание содержит взаимодействие различных космологических или вложенных контуров; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -74,13 +75,13 @@ Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и изменённые существа обосновывают `biological_earth`, а ИИ, корабли и техника — `technological_earth`; экспедиции и мистические искусства не добавляют `cosmic` или `field` всей сети.
+- **`Civ[earth]`.** Земля является исходной средой людей и земной сети, поэтому присваивается `planet_earth`. Люди и изменённые существа обосновывают `biological`, а ИИ, корабли и техника — `technological`; экспедиции и мистические искусства не добавляют `cosmic` или `field` всей сети.
 - **`Civ[asgard]`.** Асгард является исходной средой асгардской сети, поэтому используется `planet_asgard`. Асгардианцы обосновывают `biological_asgard`, а Биврёст, корабли и техника — `technological_asgard`; обряды и представления о Вальхалле не создают `field`.
 - **`Civ[kree]`.** Хала является исходной планетой Кри, поэтому присваивается `planet_hala`. Кри обосновывают `biological_kree`, а военная и техническая инфраструктура — `technological_kree`; межзвёздный масштаб не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`
 - `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`
 
@@ -98,8 +99,8 @@ Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 
 **→ Ключевой вопрос 6:** `Civ[earth]`, `Civ[asgard]`, `Civ[kree]` и другие общества сохраняют разные сети через артефакты и институты; щелчок вызывает массовый `!V` и `~Civ`, но не единое уничтожение всех цивилизаций.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`; `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`; `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 
-Перемещение носителей и следов назад по `W@t`, обращение событий Камнем времени и ветвление реальностей нагружают Аксиому 2. Относится к [вопросу 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt) в разделе «Открытые вопросы».
+Перемещение носителей и следов назад по `W@t`, обращение событий Камнем времени и ветвление реальностей нагружают Аксиому 2. Относится к [вопросу 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt) раздела «Открытые вопросы».

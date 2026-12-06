@@ -43,8 +43,8 @@ MISMATCH?(H[orpheus].U,H[orpheus] <> G[hades]) = TRUE -> !H[eurydice]
 (~H[orpheus].U) = UNKNOWN
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[hellenic]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -53,6 +53,7 @@ Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: пророчества и знамения не дают прямого сравнения `H.U` и `G.U`. Даже личная явка бога является взаимодействием, а не открытием его понимания; смысл сообщения проверяется через новые следы и поступки.
 - **Аксиома 2** — выполняется: смерть Эвридики, последствия нарушенного условия и деяния героев необратимы. Сезонные циклы и возвращения из Аида не объявляются общим откатом базового времени, а метаморфоза не восстанавливает прежнюю форму носителя автоматически.
 - **Аксиома 3** — выполняется: боги изменяют людей через огонь, артефакты, сны, оракулов, превращения и другие следы. Обучение Прометея и сообщения оракулов не копируют `G.U` в человека.
+- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
 
 ## Боги
 
@@ -72,13 +73,13 @@ Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Биологическое воспроизводство обосновывает `biological_earth`, а полученные от Прометея знания, ремёсла, оружие и строительство — `technological`.
-- **`Civ[hellenic]`.** Города-государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological_earth`, а ремёсла, строительство и письменные следы — `technological`; храмы, мистерии и оракулы не устанавливают необходимую `field`.
+- **`Civ[human]`.** Земля является исходной средой людей, поэтому присваивается `planet_earth`. Биологическое воспроизводство обосновывает `biological`, а полученные от Прометея знания, ремёсла, оружие и строительство — `technological`.
+- **`Civ[hellenic]`.** Города-государства существуют на Земле и имеют `planet_earth`. Люди обосновывают `biological`, а ремёсла, строительство и письменные следы — `technological`; храмы, мистерии и оракулы не устанавливают необходимую `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[hellenic]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -94,7 +95,7 @@ Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** Города-государства и культы образуют пересекающиеся `Civ[hellenic]`; мифы передают нормы между поколениями, а участие богов не создаёт единой цивилизации с людьми.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[hellenic]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

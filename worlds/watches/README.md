@@ -50,8 +50,8 @@ G[dual] -> ~H[other] + MAY?(!H) + MAY?(!V)
 H[light] + H[dark] + H[inquisition] <> G[dual]
 Civ[human] <> Civ[other]
 W/O[treaty] -> MAY?(Civ[human] <> Civ[other])
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[other]/Basis[planet_earth,biological_earth,technological,field]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[other]/Basis[planet_earth,biological,technological,field]
 ```
 
 ## Проверка применимости онтологии
@@ -60,6 +60,7 @@ Civ[other]/Basis[planet_earth,biological_earth,technological,field]
 - **Аксиома 1** — выполняется: магическое наблюдение, эмоциональное воздействие и пророчества не делают целостные `U` сравнимыми. Даже захват формы Двуединым не открывает внешнему наблюдателю понимание носителя.
 - **Аксиома 2** — выполняется: смерти, инициации и последствия магических операций необратимы. Мел Судьбы меняет дальнейшие события, а пророчество не является полным откатом `W@t`.
 - **Аксиома 3** — выполняется: заклинания, артефакты, пророчества и планы влияют через взаимодействия и следы. Фуаран меняет условия носителя, а не переносит готовое понимание; возникновение Зеркала не доказывает копирование чужого `U`.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -81,13 +82,13 @@ Civ[other]/Basis[planet_earth,biological_earth,technological,field]
 
 **Естественный язык.**
 
-- **`Civ[human]`.** Обычное человечество существует на Земле и имеет `planet_earth`. Люди обосновывают `biological_earth`, а города, оружие, записи и техника — `technological`; представления о Свете и Тьме не создают отдельной основы.
-- **`Civ[other]`.** Иные возникают среди земных людей и имеют `planet_earth`. Их биологическая природа обосновывает `biological_earth`, а Дозоры, техника и институты — `technological`; инициация, способности и развитие необходимо зависят от Сумрака, обосновывая `field`.
+- **`Civ[human]`.** Обычное человечество существует на Земле и имеет `planet_earth`. Люди обосновывают `biological`, а города, оружие, записи и техника — `technological`; представления о Свете и Тьме не создают отдельной основы.
+- **`Civ[other]`.** Иные возникают среди земных людей и имеют `planet_earth`. Их биологическая природа обосновывает `biological`, а Дозоры, техника и институты — `technological`; инициация, способности и развитие необходимо зависят от Сумрака, обосновывая `field`.
 
 **Термины онтологии.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[other]/Basis[planet_earth,biological,technological,field]`
 
 ## Ответы на ключевые вопросы
 
@@ -103,7 +104,7 @@ Civ[other]/Basis[planet_earth,biological_earth,technological,field]
 
 **→ Ключевой вопрос 6:** `Civ[human]` и `Civ[other]` пересекаются территориально и воспроизводят границы через Дозоры и договоры; Сумрак не является цивилизацией, а общие институты не создают общего `U`.
 
-**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`; будущее зависит от ограничения вмешательства, а не от самоконтроля самого по себе.
+**→ Ключевой вопрос 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[other]/Basis[planet_earth,biological,technological,field]`; будущее зависит от ограничения вмешательства, а не от самоконтроля самого по себе.
 
 ## Открытые вопросы
 

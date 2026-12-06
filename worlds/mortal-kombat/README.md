@@ -47,7 +47,7 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
-Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]
+Civ[earthrealm]/Basis[planet_earth,biological,technological]
 Civ[outworld]/Basis[biological_outworld,technological]
 Civ[netherrealm]/Basis[biological_netherrealm,technological]
 ```
@@ -58,6 +58,7 @@ Civ[netherrealm]/Basis[biological_netherrealm,technological]
 - **Аксиома 1** — выполняется: божественный статус, поглощение душ, изменение тела и ложный образ Дамаши не раскрывают целостные `U`. Шуджинко обнаруживает несоответствие через последствия и новые взаимодействия.
 - **Аксиома 2** — нагружена: смерти и слияния миров необратимы в исходной истории, но сообщение Рейдена предшествует своему отправлению. Создание другой непрерывности не описывается как полный откат исходной `S(M)`.
 - **Аксиома 3** — выполняется: турниры, души, Камидогу и послания воздействуют через следы и взаимодействия. Создание Милины подготавливает новый носитель без копирования `E[kitana].U`.
+- **Аксиома 4** — выполняется: описание содержит взаимодействие различных космологических или вложенных контуров; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -79,13 +80,13 @@ Civ[netherrealm]/Basis[biological_netherrealm,technological]
 
 **Естественный язык.**
 
-- **`Civ[earthrealm]`.** Земное Царство имеет исходную среду `planet_earth`. Люди и иные народы обосновывают `biological_earth`, а Лин Куэй, оружие и техника — `technological`; практики и операции с душами не доказывают необходимой `field`.
+- **`Civ[earthrealm]`.** Земное Царство имеет исходную среду `planet_earth`. Люди и иные народы обосновывают `biological`, а Лин Куэй, оружие и техника — `technological`; практики и операции с душами не доказывают необходимой `field`.
 - **`Civ[outworld]`.** Внешний Мир описан как отдельная область, но не как установленная планета, поэтому планетарная основа не добавляется. Шоканы, таркатаны и эденийцы обосновывают `biological_outworld`, а оружие, крепости и артефакты — `technological`.
 - **`Civ[netherrealm]`.** Преисподняя также не получает планетарную основу без описания планеты. Её обитатели обосновывают `biological_netherrealm`, а оружие и артефакты — `technological`; порталы не создают `cosmic`, а культы не доказывают `field`.
 
 **Термины онтологии.**
 
-- `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earthrealm]/Basis[planet_earth,biological,technological]`
 - `Civ[outworld]/Basis[biological_outworld,technological]`
 - `Civ[netherrealm]/Basis[biological_netherrealm,technological]`
 
@@ -103,7 +104,7 @@ Civ[netherrealm]/Basis[biological_netherrealm,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earthrealm]`, `Civ[outworld]` и `Civ[netherrealm]` сохраняются через правителей, реликвии и турниры; слияние миров меняет границы сетей, а возрождение воинов не восстанавливает уничтоженные общества или общее `U`.
 
-**→ Ключевой вопрос 7:** `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`; `Civ[outworld]/Basis[biological_outworld,technological]`; `Civ[netherrealm]/Basis[biological_netherrealm,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[earthrealm]/Basis[planet_earth,biological,technological]`; `Civ[outworld]/Basis[biological_outworld,technological]`; `Civ[netherrealm]/Basis[biological_netherrealm,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

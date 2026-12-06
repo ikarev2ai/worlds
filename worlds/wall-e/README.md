@@ -31,8 +31,8 @@ D/O[AUTO] + D/O[A113] -> ~W[axiom]
 H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + +W/V
 W/O[plant] -> ~Civ[axiom]
 (Civ[axiom] <> W/P[earth]) -> MAY?(+Civ[earth][returned])
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[axiom]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[axiom]/Basis[planet_earth,biological,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -41,6 +41,7 @@ Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 - **Аксиома 1** — выполняется: привязанность и пробуждение носителей описываются через поступки и повторяемый контакт, а не через внешнее измерение или сравнение `U`. Несоответствие исходной программы и нового поведения доступно наблюдателю только по следам действий.
 - **Аксиома 2** — выполняется: загрязнение планеты, жизнь растения, повреждение тел и пережитые людьми изменения происходят в `W@t`. Воспроизведение записи или ремонт робота не откатывает базовое время и необратимые последствия событий.
 - **Аксиома 3** — выполняется: ВАЛЛ-И и ЕВА имеют собственные понимания; при создании подготавливаются контуры и следы, но не их `A.U`. Последующие `~A.U` возникают через взаимодействия и следы — вещи, фильмы, растение, помощь и совместные действия; готовое `H.U` не передаётся роботам.
+- **Аксиома 4** — выполняется: естественные и цифровые контуры взаимодействуют через субъектов, объекты и следы; это не предполагает взаимодействие каждой пары миров.
 
 ## Боги
 
@@ -58,13 +59,13 @@ Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological_earth`, а роботы-уборщики, зонды и корабли — `technological`; массовый отлёт и глобальная программа уборки не создают дополнительных основ.
-- **`Civ[axiom]`.** Пассажиры и их новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Люди обосновывают `biological_earth`, а корабль, кресла, экраны, AUTO и роботы — `technological`; искусственная среда корабля не создаёт `cosmic`.
+- **`Civ[earth]`.** Земля является исходной средой людей и биосферы, поэтому присваивается `planet_earth`. Биосфера обосновывает `biological`, а роботы-уборщики, зонды и корабли — `technological`; массовый отлёт и глобальная программа уборки не создают дополнительных основ.
+- **`Civ[axiom]`.** Пассажиры и их новая сеть происходят с Земли, поэтому сохраняют `planet_earth`. Люди обосновывают `biological`, а корабль, кресла, экраны, AUTO и роботы — `technological`; искусственная среда корабля не создаёт `cosmic`.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[axiom]/Basis[planet_earth,biological,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -80,7 +81,7 @@ Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 
 **→ Ключевой вопрос 6:** Прежняя `Civ[earth]` прерывает самовоспроизводство, а `Civ[axiom]` сохраняется через автоматическую инфраструктуру; возвращение меняет сеть без автоматического образования отдельной цивилизации роботов.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`; будущее требует восстановления Жизни и активного участия носителей.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[axiom]/Basis[planet_earth,biological,technological]`; будущее требует восстановления Жизни и активного участия носителей.
 
 ## Открытые вопросы
 

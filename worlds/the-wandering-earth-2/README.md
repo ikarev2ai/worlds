@@ -47,7 +47,7 @@ REVERSIBLE?(D[digital_life]@t[1],D[digital_life]@t[0]) = UNKNOWN
 (A[moss]@t[1] -> +W/O[date_warning]@t[0]) = UNKNOWN
 Civ[earth]@t[0] -> ~Civ[earth]@t[1]
 (Civ[machine]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 A[moss]/Basis[planet_earth,technological]
 A[tu]/Basis[planet_earth,technological]
 A[yaya]/Basis[planet_earth,technological]
@@ -79,13 +79,13 @@ A[yaya]/Basis[planet_earth,technological]
 
 **Естественный язык.**
 
-- **`Civ[earth]`.** Земля является исходной средой людей, их биосферы и технической сети, поэтому присваиваются `planet_earth` и `biological_earth`. Подземные города, космические станции, двигатели и квантовые компьютеры обосновывают `technological`. Движение Земли в космосе не заменяет исходную основу на `cosmic`.
-- **`A[moss]`, `A[tu]` и `A[yaya]`.** Их вычислительный контур создан в земной инфраструктуре, поэтому они имеют `planet_earth` и `technological`. Человеческие данные Ту и Яи не переносят `biological_earth` на цифровых носителей; цифровая среда не создаёт `field`.
+- **`Civ[earth]`.** Земля является исходной средой людей, их биосферы и технической сети, поэтому присваиваются `planet_earth` и `biological`. Подземные города, космические станции, двигатели и квантовые компьютеры обосновывают `technological`. Движение Земли в космосе не заменяет исходную основу на `cosmic`.
+- **`A[moss]`, `A[tu]` и `A[yaya]`.** Их вычислительный контур создан в земной инфраструктуре, поэтому они имеют `planet_earth` и `technological`. Человеческие данные Ту и Яи не переносят `biological` на цифровых носителей; цифровая среда не создаёт `field`.
 - **Возможная `Civ[machine]`.** Независимое воспроизводство машинной сети не установлено, поэтому её `planet_earth` и `technological` обозначены `UNKNOWN`, а не присвоены по аналогии с человеческой цивилизацией.
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `A[moss]/Basis[planet_earth,technological]`
 - `A[tu]/Basis[planet_earth,technological]`
 - `A[yaya]/Basis[planet_earth,technological]`
@@ -105,8 +105,8 @@ A[yaya]/Basis[planet_earth,technological]
 
 **→ Ключевой вопрос 6:** `Civ[earth]` сохраняет преемственность через смену участников, разрушение городов и переход к движению всей планеты. Наличие MOSS и нескольких цифровых носителей ещё не доказывает самостоятельную `Civ[machine]`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `A[moss]/Basis[planet_earth,technological]`; `A[tu]/Basis[planet_earth,technological]`; `A[yaya]/Basis[planet_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; развитие людей и машин уже взаимозависимо, но безопасное будущее не обеспечено ни цифровым сохранением, ни техническим спасением планеты само по себе.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `A[moss]/Basis[planet_earth,technological]`; `A[tu]/Basis[planet_earth,technological]`; `A[yaya]/Basis[planet_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; развитие людей и машин уже взаимозависимо, но безопасное будущее не обеспечено ни цифровым сохранением, ни техническим спасением планеты само по себе.
 
 ## Открытые вопросы
 
-Тождество биологических и цифровых Ту и Яи относится к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела), а множественные копии Ту и цена уничтожения цифровых носителей — к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u). Предупреждения о будущих датах и заявления MOSS связаны с [Вопросом 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt), но не доказывают обратимость `W`. Новый отдельный вопрос не требуется.
+Тождество биологических и цифровых Ту и Яи относится к [Вопросу 13 «Изменение понимания при изменении тела»](../../ontology/questions.md#вопрос-13-изменение-понимания-u-при-изменении-тела) раздела «Открытые вопросы», а множественные копии Ту и цена уничтожения цифровых носителей — к [Вопросу 1 «Статус A относительно уничтожения и U»](../../ontology/questions.md#вопрос-1-статус-агента-a-относительно-уничтожения-a-и-понимания-u) раздела «Открытые вопросы». Предупреждения о будущих датах и заявления MOSS связаны с [Вопросом 3 «Петли базового времени»](../../ontology/questions.md#вопрос-3-петли-базового-времени-uniwt) раздела «Открытые вопросы», но не доказывают обратимость `W`. Новый отдельный вопрос не требуется.

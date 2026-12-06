@@ -16,7 +16,7 @@
 
 ## Контур UWI
 
-`M[dragon_age]`; `H[rook] <> E[solas][ritual] -> +E[evanuris]`; `C(E[elgarnan]) + C(E[ghilannain]) -> ~M + !V`; `H[rook] + H[veilguard][N → N]`; `H[rook] <> E[solas] -> (!M[thedas]) = FALSE + ~M/O[veil]`
+`M[dragon_age]`; `H[rook] <> E[solas][ritual] -> +E[evanuris]`; `C(E[elgarnan]) + C(E[ghilannain]) -> ~M + !V`; `H[rook] <> H[veilguard]`; `H[rook] <> E[solas] -> (!M[thedas]) = FALSE + ~M/O[veil]`
 
 ## Вклад в общий стресс-тест
 
