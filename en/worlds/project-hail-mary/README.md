@@ -32,7 +32,7 @@ MAY?(!H[grace])
 H[grace] <> E[rocky]
 (!Civ[earth]) = FALSE
 (!Civ[erid]) = FALSE
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]
 W/V[astrophage]/Basis[biological_astrophage,cosmic]
 W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
@@ -44,6 +44,7 @@ W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 - **Axiom 1** — is executed: Grace and Rocky do not compare `U` directly. Inconsistencies are found in failed translations and experiments, after which the parties create new messages, models and joint actions.
 - **Axiom 2** — is performed: scientific models allow recalculation. But the death of the crews, Experiments with real `V` Grace's memory recovery and choice occur in an irreversible `W@t`. The return of memories — is a new shift `~H.U`, not a rollback to the previous state.
 - **Axiom 3** — is executed: the understanding of the parties changes through language, schemas, tools, samples and collaborative actions. Mathematics and scientific results are traces, not copying `H.U` or `E.U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -61,13 +62,13 @@ W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and ecosystems, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while scientific institutions, the Hail Mary, and probes justify `technological_earth`; the expedition to Tau Ceti does not create `cosmic` for humanity.
+- **`Civ[earth]`.** Earth is the original environment of humans and ecosystems, so `planet_earth` is assigned. The biosphere justifies `biological`, while scientific institutions, the Hail Mary, and probes justify `technological`; the expedition to Tau Ceti does not create `cosmic` for humanity.
 - **`Civ[erid]`.** Erid is the Eridians' original planet, so `planet_erid` is assigned. Their biology justifies `biological_erid`, while materials, engineering schools, and the ship justify `technological_erid`; flying to Tau Ceti does not add `cosmic`.
 - **Astrophage and taumoeba.** Their natural environment is space without a necessary planetary connection, so both forms of Life have `cosmic`. The biological processes of astrophage and taumoeba also justify `biological_astrophage` and `biological_taumoeba`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`
 - `W/V[astrophage]/Basis[biological_astrophage,cosmic]`
 - `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`
@@ -86,8 +87,8 @@ W/V[taumoeba]/Basis[biological_taumoeba,cosmic]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[erid]` persist through different languages and institutions; joint work creates shared traces and preserves the conditions of both networks without merging understandings.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`; `W/V[astrophage]/Basis[biological_astrophage,cosmic]`; `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`; the future arises from scientific cooperation between different biological forms, not from replacing one with the other.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[erid]/Basis[planet_erid,biological_erid,technological_erid]`; `W/V[astrophage]/Basis[biological_astrophage,cosmic]`; `W/V[taumoeba]/Basis[biological_taumoeba,cosmic]`; the future arises from scientific cooperation between different biological forms, not from replacing one with the other.
 
 ## Open questions
 
-Preservation of the Earth and Eris requires suppression of the astrophage and change of the taumeba — forms `V` without the established `U`. Ontology does not specify the criteria by which such `~V` or `!V` is permissible for the sake of other forms of Life, nor does it define the limits of environmental risk in the transfer of organisms between environments. It is recorded in the section "Open questions" ([Question 9 "Conflict of forms of life without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u)).
+Preservation of the Earth and Eris requires suppression of the astrophage and change of the taumeba — forms `V` without the established `U`. Ontology does not specify the criteria by which such `~V` or `!V` is permissible for the sake of other forms of Life, nor does it define the limits of environmental risk in the transfer of organisms between environments. It is recorded in the section "Open questions" ([Question 9 "Conflict of forms of life without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) in the 'Open questions' section).

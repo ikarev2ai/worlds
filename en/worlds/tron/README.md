@@ -49,6 +49,7 @@ Civ[grid]/Basis[planet_earth,technological]
 - **Axiom 1** — is executed: Flynn and Alan interact with programs through messages, drives and behavior, but do not gain external access to their `U`.
 - **Axiom 2** — is executed: releasing the system does not roll back destroyed programs or Flynn's changes. A return to `W` is not a reversal of all `D`.
 - **Axiom 3** — is executed: Flynn, Throne and Yori are changed through joint actions. body digitization and identification disks do not transfer the finished `U` between carriers.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -93,4 +94,4 @@ Users take the place `G[user]` in the belief part of the programs, but in the ac
 
 ## Open questions
 
-CLU erasing, The absorption of MCP programs and the destruction of digital forms refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). A new separate question is not required.
+CLU erasing, The absorption of MCP programs and the destruction of digital forms refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section. A new separate question is not required.

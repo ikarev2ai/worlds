@@ -16,7 +16,7 @@ Thanos collects the Infinity Stones and destroys half of Life in the universe as
 
 ## UWI contour
 
-`M[mcu]`; `E[thanos] <> M/O[gauntlet] -> !0.5 V`; `H[strange] <> M/O[time_stone] -> S(M)[1..n][outcomes]`; `C(E[thanos]) -> ~M`
+`M[mcu]`; `E[thanos] <> M/O[gauntlet] -> !W/V[half]`; `H[strange] <> M/O[time_stone] -> S(M)[1..n][outcomes]`; `C(E[thanos]) -> ~M`
 
 ## Contribution to the overall stress test
 

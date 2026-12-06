@@ -38,7 +38,7 @@ H[1..n] -> !W/O[mothership] + !E[harvester][1..n]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> Civ[harvester]
 !E[queen] -> !W/O[harvester_fleet]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 ```
 
@@ -48,6 +48,7 @@ Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 - **Axiom 1** — is executed: the president receives images through interaction, but does not get access to someone else's `U`; Alien motives are tested by actions and tracks.
 - **Axiom 2** — is performed: the destruction of the fleet does not roll back the death of cities, people and the biosphere. Russell's self-sacrifice is irreversible.
 - **Axiom 3** — is executed: the understanding of David, Whitmore and the coalition changes through signals, meetings and joint actions, without transmitting the finished `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -65,12 +66,12 @@ Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the biosphere, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while satellites, aviation, Area 51, and the computer virus justify `technological_earth`; flying to the mothership does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the biosphere, so `planet_earth` is assigned. The biosphere justifies `biological`, while satellites, aviation, Area 51, and the computer virus justify `technological`; flying to the mothership does not create `cosmic`.
 - **`Civ[harvester]`.** The aliens have a planetary origin without a named home planet, so `planet` is used. Their bodies justify `biological_harvester`, while the fleet and technical systems justify `technological_harvester`; successive extermination of worlds does not create `cosmic`, and the telepathic contour does not prove a necessary `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`
 
 ## Answers to key questions
@@ -87,7 +88,7 @@ Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]
 
 **→ Key question 6:** `Civ[earth]` coordinates survival through shared traces and institutions, while `Civ[harvester]` does so through the fleet and queen; the expedition's destruction does not prove the disappearance of the entire alien civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`; a sustainable future requires ending resource-driven destruction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[harvester]/Basis[planet,biological_harvester,technological_harvester]`; a sustainable future requires ending resource-driven destruction.
 
 ## Open questions
 

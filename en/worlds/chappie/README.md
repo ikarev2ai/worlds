@@ -40,7 +40,7 @@ D/O[yolandi_data] -> MAY?(+A[yolandi])
 TRANSMIT?(H[yolandi].U,A[yolandi].U) = FALSE
 (Civ[machine]) = UNKNOWN
 Civ[earth] <> A[chappie]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
@@ -50,6 +50,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: Deon observes Chappie's program and behavior, but not his `U`; . It transmits signals and data without opening the comprehension to external comparison.
 - **Axiom 2** — is performed: the death of Ninza and Yolandi, the injury of Deon and the destruction of the old body are not negated by the creation of new forms. Chappie's changes are irreversible.
 - **Axiom 3** — performed: nurturing and violence change Chappie through interaction. The stored data affects new circuits, but is not copying or transferring `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -67,12 +68,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of the urban and corporate network, so `planet_earth` is assigned. Humans justify `biological_earth`, while Scouts, Moose, neural helmets, and Deon's computing systems justify `technological`.
+- **`Civ[earth]`.** Earth is the original environment of the urban and corporate network, so `planet_earth` is assigned. Humans justify `biological`, while Scouts, Moose, neural helmets, and Deon's computing systems justify `technological`.
 - **Possible `Civ[machine]`.** Chappie and digital Deon are implemented in a computational environment created on Earth but do not yet form a self-reproducing network. Therefore `planet_earth` and `technological` for a possible machine civilization remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Answers to key questions
@@ -89,8 +90,8 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[earth]` includes humans and technological infrastructure, but individual robots do not yet prove `Civ[machine]`; this requires self-reproduction and shared traces, not merely several awakened `A`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; sustainability requires recognizing new bearers and ending mutual destruction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; sustainability requires recognizing new bearers and ending mutual destruction.
 
 ## Open questions
 
-Disabling Chappie and creating new robotic media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). Transfer of Deon, Chappie, and Yolandi — to [Question 13 "Change of Understanding as Body Changes"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+Disabling Chappie and creating new robotic media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section. Transfer of Deon, Chappie, and Yolandi — to [Question 13 "Change of Understanding as Body Changes"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

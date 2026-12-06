@@ -34,8 +34,8 @@ A[gamma] <> E[amy] + V[bird] -> ~A[gamma].U
 !A[gamma] -> (!V[bird]) = FALSE
 !Civ[echidna] -> +O[emeralds,temples]
 H[robotnik] -> ~Civ[1..n]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[echidna]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[echidna]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -44,6 +44,7 @@ Civ[echidna]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — executed: Eggman's orders and machine behavior do not disclose `U` Gamma change becomes available through his choices and actions.
 - **Axiom 2** — is performed: the destruction of bodies and cities is irreversible. The use of emeralds enhances carriers, but does not roll back experienced losses and baseline time.
 - **Axiom 3** — is executed: Gamma changes through interactions with Amy and the bird, and the power of emeralds acts through objects. Neither the Eggman program nor the energy of the object copy the finished `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -61,13 +62,13 @@ Chaos is called the god of destruction and can receive the status `G` in the des
 
 **Natural language.**
 
-- **`Civ[human]`.** Humans and their network exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while Eggman's robots, flying bases, and the Death Egg justify `technological`; the orbital base does not create `cosmic`.
-- **`Civ[echidna]`.** The ancient echidnas also have the original environment `planet_earth`. Their biology justifies `biological_earth`, while temples, mechanisms, and written traces justify `technological`; rites surrounding the Master Emerald and the Emeralds' energy do not prove `field`.
+- **`Civ[human]`.** Humans and their network exist on Earth and therefore have `planet_earth`. Humans justify `biological`, while Eggman's robots, flying bases, and the Death Egg justify `technological`; the orbital base does not create `cosmic`.
+- **`Civ[echidna]`.** The ancient echidnas also have the original environment `planet_earth`. Their biology justifies `biological`, while temples, mechanisms, and written traces justify `technological`; rites surrounding the Master Emerald and the Emeralds' energy do not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[echidna]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[echidna]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -83,8 +84,8 @@ Chaos is called the god of destruction and can receive the status `G` in the des
 
 **→ Key question 6:** `Civ[human]`, `Civ[echidna]`, and local animal societies persist through temples and traces; a fleet of robots is not a civilization in itself, while artifacts do not restore previous networks.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[echidna]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[echidna]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Gamma's self-sacrifice frees animals, but the price `!A` relative to the preservation `V` is not determined. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+Gamma's self-sacrifice frees animals, but the price `!A` relative to the preservation `V` is not determined. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.

@@ -41,7 +41,7 @@ W[park]@t -> !H + ~H.U + ~A.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 A[host][1..n] <> O[memories] -> +Civ[host]
 Civ[host] <> Civ[delos] -> ~Civ[delos]
-Civ[delos]/Basis[planet_earth,biological_earth,technological]
+Civ[delos]/Basis[planet_earth,biological,technological]
 Civ[host]/Basis[planet_earth,technological]
 ```
 
@@ -51,6 +51,7 @@ Civ[host]/Basis[planet_earth,technological]
 - **Axiom 1** — is fulfilled: neither the awareness of the hosts, nor the identity of Bernard Arnold, nor the identity of the James Delos instance to a person is established by the external dimension `U`. Inconsistencies manifest themselves to the carriers themselves and are communicated through words, choices, and actions.
 - **Axiom 2** — is performed when distinguishing the environment: test `S(W)` allow rollback, While the deaths of guests and `~H.U` in the park are irreversible. It is technically possible to erase the host's memory and restore its data, but these are operations on the carrier in `W@t`, and not the cancellation of events and their consequences for other creatures.
 - **Axiom 3** — is performed: each synthetic host has its own understanding. The outline and traces are prepared in advance, but not `A.U`. Further changes occur through interactions and traces of — stories, updates, recordings and memories of experiences. The data of James Delos and Arnold create conditions for new local understandings, rather than copying `H.U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -68,12 +69,12 @@ Arnold and Ford may appear in descriptions of the hosts as the creators and limi
 
 **Natural language.**
 
-- **`Civ[delos]`.** Delos and its parks exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while the parks, laboratories, virtual tests, and body production justify `technological`.
-- **`Civ[host]`.** The hosts were created in Earth's technical environment and have `planet_earth`. Their technological bodies and digital contours justify `technological`; their biological appearance does not create `biological_earth`, and self-determination and the search for meaning do not create `field`.
+- **`Civ[delos]`.** Delos and its parks exist on Earth and therefore have `planet_earth`. Humans justify `biological`, while the parks, laboratories, virtual tests, and body production justify `technological`.
+- **`Civ[host]`.** The hosts were created in Earth's technical environment and have `planet_earth`. Their technological bodies and digital contours justify `technological`; their biological appearance does not create `biological`, and self-determination and the search for meaning do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[delos]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[delos]/Basis[planet_earth,biological,technological]`
 - `Civ[host]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
@@ -90,8 +91,8 @@ Arnold and Ford may appear in descriptions of the hosts as the creators and limi
 
 **→ Key question 6:** `Civ[delos]` maintains exploitation, while `Civ[host]` emerges through memory and resistance; restarts do not roll back `~A.U`, and the parks' disintegration distinguishes the deaths of bearers from the formation of new societies.
 
-**→ Key question 7:** `Civ[delos]/Basis[planet_earth,biological_earth,technological]`; `Civ[host]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[delos]/Basis[planet_earth,biological,technological]`; `Civ[host]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-For the masters and experimental instances of James Delos, it is not defined how to compare the price `!A` with `!V` and how to account for the re-creation of the carrier after the destruction of its shape. The presence of backup data does not prove the preservation of the previous `U`. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+For the masters and experimental instances of James Delos, it is not defined how to compare the price `!A` with `!V` and how to account for the re-creation of the carrier after the destruction of its shape. The presence of backup data does not prove the preservation of the previous `U`. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

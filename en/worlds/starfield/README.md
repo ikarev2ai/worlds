@@ -27,8 +27,8 @@ H[hunter] <> H[emissary] -> MISMATCH?(H[hunter].U,H[hunter] <> H[emissary]) = TR
 O@M/Uni[i] -> O@M/Uni[j]
 Civ[united_colonies] <> Civ[freestar]
 (Civ[1] = Civ[2]) = UNKNOWN
-Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]
-Civ[freestar]/Basis[planet_akila,biological_earth,technological]
+Civ[united_colonies]/Basis[planet_jemison,biological,technological]
+Civ[freestar]/Basis[planet_akila,biological,technological]
 (Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -38,6 +38,7 @@ Civ[freestar]/Basis[planet_akila,biological_earth,technological]
 - **Axiom 1** — is performed: alternative versions of a person do not receive direct comparison `U`; Knowledge of another version of the world is transmitted through messages and actions.
 - **Axiom 2** — is loaded: the transition through Unity is not a rollback `S(M)@t[0]`; Death and consequences within each universe are not negated by the beginning of the next cycle.
 - **Axiom 3** — executed: artifacts and temples change media through contact Knowledge and abilities are not automatically copied between alternative people.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -57,14 +58,14 @@ Unity can be given the status `G` as the limit of understanding the origin of wo
 
 **Natural language.**
 
-- **`Civ[united_colonies]`.** The United Colonies formed around New Atlantis on Jemison and therefore have `planet_jemison`. Humans justify `biological_earth`, while ships, cities, and archives justify `technological`; settlements on other worlds do not create `cosmic`.
-- **`Civ[freestar]`.** The Freestar Collective formed around Akila City and has `planet_akila`. Humans justify `biological_earth`, while ships, cities, and technical systems justify `technological`.
+- **`Civ[united_colonies]`.** The United Colonies formed around New Atlantis on Jemison and therefore have `planet_jemison`. Humans justify `biological`, while ships, cities, and archives justify `technological`; settlements on other worlds do not create `cosmic`.
+- **`Civ[freestar]`.** The Freestar Collective formed around Akila City and has `planet_akila`. Humans justify `biological`, while ships, cities, and technical systems justify `technological`.
 - **Possible `Civ[starborn]`.** The Starborn retain human bodies and use ships, but their shared original planet, self-reproducing network, and connection to the Unity are not established. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]`
-- `Civ[freestar]/Basis[planet_akila,biological_earth,technological]`
+- `Civ[united_colonies]/Basis[planet_jemison,biological,technological]`
+- `Civ[freestar]/Basis[planet_akila,biological,technological]`
 - `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -81,8 +82,8 @@ Unity can be given the status `G` as the limit of understanding the origin of wo
 
 **→ Key question 6:** `Civ[united_colonies]`, `Civ[freestar]`, and other settlements reproduce differences through spacecraft and archives; passage through the Unity does not prove that civilizations in different universes are identical.
 
-**→ Key question 7:** `Civ[united_colonies]/Basis[planet_jemison,biological_earth,technological]`; `Civ[freestar]/Basis[planet_akila,biological_earth,technological]`; `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`; a new cycle does not undo the previous one's consequences.
+**→ Key question 7:** `Civ[united_colonies]/Basis[planet_jemison,biological,technological]`; `Civ[freestar]/Basis[planet_akila,biological,technological]`; `(Civ[starborn]/Basis[planet,biological,technological,field]) = UNKNOWN`; a new cycle does not undo the previous one's consequences.
 
 ## Open questions
 
-The transition of carriers between alternate universes and the difference of the cycle from the return by `W@t` refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section.
+The transition of carriers between alternate universes and the difference of the cycle from the return by `W@t` refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open questions" section.

@@ -16,7 +16,7 @@ Fireflies scan the Earth, and Theseus is sent to the source of the signal. The c
 
 ## UWI contour
 
-`M[blindsight]`; `H[crew] <> W/O[rorschach][L[nat]] -> ~H[crew].U`; `W/V[scrambler] -> ~W + !H`; `1 → 4: W/V[james] -> H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U`; `H[crew] -> !W/O[rorschach] + !V[scrambler]`
+`M[blindsight]`; `H[crew] <> W/O[rorschach][L[nat]] -> ~H[crew].U`; `W/V[scrambler] -> ~W + !H`; `W/V[james][1 → N]; H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U`; `H[crew] -> !W/O[rorschach] + !V[scrambler]`
 
 ## Contribution to the overall stress test
 

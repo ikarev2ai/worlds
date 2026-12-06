@@ -39,7 +39,7 @@ C(H[coin]) -> +D/O[propaganda] -> !V
 H[katniss] -> !H[coin] -> MAY?(H -> +S(M)[new,games]) = FALSE
 W/O[hunger_games] -> ~Civ[panem]
 Civ[district_13] <> Civ[panem] -> ~Civ[panem]
-Civ[panem]/Basis[planet_earth,biological_earth,technological]
+Civ[panem]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,6 +48,7 @@ Civ[panem]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: broadcasting and public imagery do not reveal Katniss, Pete or viewers understanding. The parties evaluate each other through incomplete tracks and reports.
 - **Axiom 2** — is performed: editing and re-broadcasting do not cancel the death, torture and changes experienced. Destroying the arena does not bring back participants.
 - **Axiom 3** — is accomplished: power and resistance change understanding through spectacle, speech, symbols and violence. The Jay image affects masses without copying `H[katniss].U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -67,11 +68,11 @@ Civ[panem]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[panem]`.** Panem exists on Earth and has `planet_earth`. Humans in the Capitol and districts justify `biological_earth`, while controlled arenas, force fields, trains, and broadcasts justify `technological`; political rituals and media symbols do not create `field`.
+- **`Civ[panem]`.** Panem exists on Earth and has `planet_earth`. Humans in the Capitol and districts justify `biological`, while controlled arenas, force fields, trains, and broadcasts justify `technological`; political rituals and media symbols do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[panem]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[panem]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -87,7 +88,7 @@ Civ[panem]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[panem]` unites the Capitol and districts through coercion, while District 13 maintains a separate network; the uprising changes continuity, but a change of ruler alone does not create a sustainable society.
 
-**→ Key question 7:** `Civ[panem]/Basis[planet_earth,biological_earth,technological]`; repeated spectacle sustains power, but the future requires ending the destruction of bearers, not managing the Games more efficiently.
+**→ Key question 7:** `Civ[panem]/Basis[planet_earth,biological,technological]`; repeated spectacle sustains power, but the future requires ending the destruction of bearers, not managing the Games more efficiently.
 
 ## Open questions
 

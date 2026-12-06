@@ -72,11 +72,11 @@ TRANSMIT?(H[ces_ambre].U,E[cinder][1..n].U) = FALSE
 E[cinder][1..n] -> ~W/O[harvester]
 H[ces_ambre] -> +W/O[aenean_blood]
 MAY?(H[tree_ring] <> W/O[aenean_blood])
-Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]
-Civ[technocore]/Basis[planet_earth,technological_technocore]
-Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]
-Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]
-Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]
+Civ[hegemony]/Basis[planet_earth,biological,technological]
+Civ[technocore]/Basis[planet_earth,technological]
+Civ[ouster]/Basis[planet_earth,biological_ouster,technological,cosmic]
+Civ[amoiete]/Basis[planet_earth,biological,technological]
+Civ[aenean]/Basis[planet_earth,biological,technological,field]
 Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 ```
 
@@ -87,6 +87,7 @@ Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]
 - **Axiom 2 (load)** — Rachel, Coin, Tombs and the final sequence of Aeneas link different directions `W@t`. This is not a rollback of a reversible simulation. Changes in understanding persist.
 - **Axiom 2 (load)** — The real coin from the future is inside the combat `S(W)`: the simulation ceases to be isolated, and its reversibility to the real carrier does not apply.
 - **Axiom 3** — holds: Johnny and Severn are created from the same literary traces as distinct carriers; Aenea is born with her own `U`; the cruciform preserves form and memory but does not copy `U`; communion and the final message change other carriers through interaction and traces. The Ousters change the conditions of their own `V`, while Ces offers a nanotechnological trace as an opportunity for choice; neither biological adaptation nor Aenea's legacy is a transfer of ready-made understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -107,20 +108,20 @@ Shrike receives the status `G` in the legends of pilgrims as the fulfiller of wi
 
 **Natural language.**
 
-- **`Civ[hegemony]`.** The human network originates from Earth and retains `planet_earth` as it spreads across worlds. Humans justify `biological_earth`, while the fleet and farcasters justify `technological_hegemony`; using the Void Which Binds as infrastructure does not create `field`.
-- **`Civ[technocore]`.** The TechnoCore arose in Earth's computational environment and has `planet_earth`. Digital `A` and the farcaster network justify `technological_technocore`; exploiting the Void for transit and computation does not create `field`.
-- **`Civ[ouster]`.** The Ousters originate from Earth but formed as a community of open space, so they combine `planet_earth` and `cosmic`. Their biological adaptation and inherited wings justify `biological_ouster`, while ships and orbital settlements justify `technological_ouster`.
-- **`Civ[amoiete]`.** The Amoiete Spectrum has participants of earthly origin and therefore retains `planet_earth`. Biological colonists justify `biological_earth`, while digital `A` and technology justify `technological_amoiete`; artificial space settlements do not create `cosmic`, and Aenea's legacy without a necessary immaterial connection does not add `field`.
-- **`Civ[aenean]`.** The Aenean community originates from human planetary societies with Earth as their original planet and therefore has `planet_earth`. Humans justify `biological_earth`, while the nanotechnological communion trace justifies `technological_aenean`; the Void Which Binds directly forms their community and development, justifying `field`.
+- **`Civ[hegemony]`.** The human network originates from Earth and retains `planet_earth` as it spreads across worlds. Humans justify `biological`, while the fleet and farcasters justify `technological`; using the Void Which Binds as infrastructure does not create `field`.
+- **`Civ[technocore]`.** The TechnoCore arose in Earth's computational environment and has `planet_earth`. Digital `A` and the farcaster network justify `technological`; exploiting the Void for transit and computation does not create `field`.
+- **`Civ[ouster]`.** The Ousters originate from Earth but formed as a community of open space, so they combine `planet_earth` and `cosmic`. Their biological adaptation and inherited wings justify `biological_ouster`, while ships and orbital settlements justify `technological`.
+- **`Civ[amoiete]`.** The Amoiete Spectrum has participants of earthly origin and therefore retains `planet_earth`. Biological colonists justify `biological`, while digital `A` and technology justify `technological`; artificial space settlements do not create `cosmic`, and Aenea's legacy without a necessary immaterial connection does not add `field`.
+- **`Civ[aenean]`.** The Aenean community originates from human planetary societies with Earth as their original planet and therefore has `planet_earth`. Humans justify `biological`, while the nanotechnological communion trace justifies `technological`; the Void Which Binds directly forms their community and development, justifying `field`.
 - **`Civ[cinder]`.** The world inside the red giant is the inhabitants' natural cosmic environment, so `cosmic` is assigned. The living network justifies `biological_cinder`, while the harvester and gravitational language justify `technological_cinder`.
 
 **Ontology terms.**
 
-- `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`
-- `Civ[technocore]/Basis[planet_earth,technological_technocore]`
-- `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`
-- `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`
-- `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`
+- `Civ[hegemony]/Basis[planet_earth,biological,technological]`
+- `Civ[technocore]/Basis[planet_earth,technological]`
+- `Civ[ouster]/Basis[planet_earth,biological_ouster,technological,cosmic]`
+- `Civ[amoiete]/Basis[planet_earth,biological,technological]`
+- `Civ[aenean]/Basis[planet_earth,biological,technological,field]`
 - `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`
 
 ## Answers to key questions
@@ -137,14 +138,14 @@ Shrike receives the status `G` in the legends of pilgrims as the fulfiller of wi
 
 **→ Key question 6:** Later civilizations maintain continuity in different ways: the Amoiete Spectrum preserves cultural traces, the Ousters transmit biological adaptations, and Aenea's legacy offers voluntary practices without `Civ.U`. Shared origin does not make these societies a single `Civ`.
 
-**→ Key question 7:** `Civ[hegemony]/Basis[planet_earth,biological_earth,technological_hegemony]`; `Civ[technocore]/Basis[planet_earth,technological_technocore]`; `Civ[ouster]/Basis[planet_earth,biological_ouster,technological_ouster,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological_earth,technological_amoiete]`; `Civ[aenean]/Basis[planet_earth,biological_earth,technological_aenean,field]`; `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[hegemony]/Basis[planet_earth,biological,technological]`; `Civ[technocore]/Basis[planet_earth,technological]`; `Civ[ouster]/Basis[planet_earth,biological_ouster,technological,cosmic]`; `Civ[amoiete]/Basis[planet_earth,biological,technological]`; `Civ[aenean]/Basis[planet_earth,biological,technological,field]`; `Civ[cinder]/Basis[biological_cinder,technological_cinder,cosmic]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-In Keats sybrids, the body is alive and human, and the carrier — `A ∈ D`: the price of death of the body (`!V` or `!W/O`) relative to the destruction of the carrier (`!A`) remains uncertain. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u)).
+In Keats sybrids, the body is alive and human, and the carrier — `A ∈ D`: the price of death of the body (`!V` or `!W/O`) relative to the destruction of the carrier (`!A`) remains uncertain. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section).
 
-Carriers and tracks cross base time in different directions: Rachel grows younger and becomes a coin. The tombs and Shrike are going backwards. The coin comes from the future into the simulation. Aenea's final sequence links her death to Raoul's previous encounters. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).
+Carriers and tracks cross base time in different directions: Rachel grows younger and becomes a coin. The tombs and Shrike are going backwards. The coin comes from the future into the simulation. Aenea's final sequence links her death to Raoul's previous encounters. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section).
 
-A life saved without understanding: The tree of pain and the immortality of the bikur with the decay of the mind require criteria for `V`, preserved with the destruction of conditions of understanding. It is recorded in the "Open Questions" section ([Question 5 "Life Saved Without Understanding"](../../ontology/questions.md#question-5-life-preserved-v-without-understanding-u)).
+A life saved without understanding: The tree of pain and the immortality of the bikur with the decay of the mind require criteria for `V`, preserved with the destruction of conditions of understanding. It is recorded in the "Open Questions" section ([Question 5 "Life Saved Without Understanding"](../../ontology/questions.md#question-5-life-preserved-v-without-understanding-u) in the 'Open questions' section).
 
-The restoration of the body by the cruciate parasite, including the serial resurrection of de Soya, does not prove the preservation of the former. `H.U`. The identity of the carrier in the restoration of the body is recorded in the "Open questions" section ([Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes)).
+The restoration of the body by the cruciate parasite, including the serial resurrection of de Soya, does not prove the preservation of the former. `H.U`. The identity of the carrier in the restoration of the body is recorded in the "Open questions" section ([Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section).

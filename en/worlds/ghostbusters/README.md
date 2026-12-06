@@ -41,7 +41,7 @@ H[team] -> !W/O[gate]
 Civ[earth] <> E[ghost][1..n]
 (Civ[ghost]) = UNKNOWN
 M/E[ghost]/Basis[field]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -50,6 +50,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — performed: sensors, speech, and behavioral observation do not reveal a holistic understanding of the ghost or Goser. Obsession also does not allow you to compare the understanding of a person and essence outwardly or to establish the fate of the former carrier.
 - **Axiom 2** — is performed: capture and subsequent release change the conditions of entities, but do not roll back `W@t`. Destruction, obsession, and joint action persist after the transition closes.
 - **Axiom 3** — is performed: Hunter knowledge changes through observation, instrument footprints, conversations and collaborative action. The use of the body in possession and the choice of form by Goser are not described as the transmission or copying of the finished `U`.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -67,13 +68,13 @@ Goser is described as subjective `G[gozer]`: he is worshipped, he enters into co
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while sensors, proton packs, traps, and the storage facility justify `technological`; contact with ghosts does not transfer their `field` to humans.
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while sensors, proton packs, traps, and the storage facility justify `technological`; contact with ghosts does not transfer their `field` to humans.
 - **Ghosts.** Independent `E[ghost]` persist and act as immaterial entities, so their mode of existence justifies `M/E[ghost]/Basis[field]`. Technical traps merely contain manifestations; a separate `Civ[ghost]` is not established.
 
 **Ontology terms.**
 
 - `M/E[ghost]/Basis[field]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -89,8 +90,8 @@ Goser is described as subjective `G[gozer]`: he is worshipped, he enters into co
 
 **→ Key question 6:** New York remains part of `Civ[earth]`, while ghosts by themselves do not form `Civ[ghost]`; artifacts and cults preserve traces without a demonstrated self-reproducing network.
 
-**→ Key question 7:** `M/E[ghost]/Basis[field]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `M/E[ghost]/Basis[field]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The posthumous origin of the ghosts and the obsession of Dana and Louis do not allow us to establish the fate of the former `H.U` or the identity of the carrier after the change in shape. The example relates to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions"; No new question is required.
+The posthumous origin of the ghosts and the obsession of Dana and Louis do not allow us to establish the fate of the former `H.U` or the identity of the carrier after the change in shape. The example relates to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions"; No new question is required.

@@ -16,7 +16,7 @@ The five races of the Coalition interact through stations, commerce, diplomacy a
 
 ## UWI contour
 
-`M[space_rangers]`; `H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MISMATCH?(E[klissan].U,H[ranger] <> E[klissan]) = TRUE`; `(~E[klissan].U) = UNKNOWN`; `H/E <> H/E -> ~H.U + ~E.U`
+`M[space_rangers]`; `H/E[coalition] <> W/O[stations] -> +W/O[trade]`; `H[ranger] <> E[klissan] -> ~H.U + MISMATCH?(E[klissan].U,E[klissan] <> H[ranger]) = TRUE`; `(~E[klissan].U) = UNKNOWN`; `H/E <> H/E -> ~H.U + ~E.U`
 
 ## Contribution to the overall stress test
 

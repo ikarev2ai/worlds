@@ -40,6 +40,7 @@ Civ[simulated]/Basis[planet,biological_simulated,technological]
 - **Axiom 2** — is applicable: the Atlas cycles are reversible, but the stop price for the conscious `E` and the death of the Atlas itself are not covered by a list of irreversible processes.
 - **Axiom 2 (load)** — Permadef cancels rollback by the rule of mode, although the axiom postulates technical reversibility within any simulation.
 - **Axiom 3** — is executed: naming and databases transmit traces between `H` through objects of general simulation without meetings and copying `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -81,6 +82,6 @@ The Atlas can receive the status of `G` in the understanding of travelers as the
 
 ## Open questions
 
-Stop the simulation with carriers: travelers — `E` with `E.U`, which Axiom 2 declares reversible, so reset cycles are not formally `!V`. It is not determined what makes `!E` within `S` irreversible and whether it is equivalent to `!V`: the awareness of the carrier or the death of the carrier of the simulation (`!A[atlas]` without the possibility of rollback). Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+Stop the simulation with carriers: travelers — `E` with `E.U`, which Axiom 2 declares reversible, so reset cycles are not formally `!V`. It is not determined what makes `!E` within `S` irreversible and whether it is equivalent to `!V`: the awareness of the carrier or the death of the carrier of the simulation (`!A[atlas]` without the possibility of rollback). Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.
 
-Reversibility abolished by the rule: Permadeph takes away from the simulation the full rollback promised by Axiom 2. Is the irreversibility introduced by the rule within `S`, a bet in the sense of the Axiom 2 — or is the bet always only `W@t` and `~H.U`? It is recorded in the "Open questions" section ([Question 4 "Reversibility abolished by the rule"](../../ontology/questions.md#question-4-reversibility-reversible-disabled-by-a-rule)).
+Reversibility abolished by the rule: Permadeph takes away from the simulation the full rollback promised by Axiom 2. Is the irreversibility introduced by the rule within `S`, a bet in the sense of the Axiom 2 — or is the bet always only `W@t` and `~H.U`? It is recorded in the "Open questions" section ([Question 4 "Reversibility abolished by the rule"](../../ontology/questions.md#question-4-reversibility-reversible-disabled-by-a-rule) in the 'Open questions' section).

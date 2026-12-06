@@ -31,9 +31,9 @@ C(H[mule]) -> ~H.U[mass_influence] -> ~W
 H[second_foundation] <> H[hidden_traces] -> ~W
 Civ[empire]@t[0] -> !Civ[empire]@t[1]
 H[seldon] -> +O[plan,records] -> ~Civ[foundation]
-Civ[empire]/Basis[planet_trantor,biological_earth,technological]
-Civ[foundation]/Basis[planet_terminus,biological_earth,technological]
-Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
+Civ[empire]/Basis[planet_trantor,biological,technological]
+Civ[foundation]/Basis[planet_terminus,biological,technological]
+Civ[second_foundation]/Basis[planet_trantor,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -42,6 +42,7 @@ Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]
 - **Axiom 1** — performed: psychohistory describes statistical patterns, but does not objectively compare or measure `U` individuals.
 - **Axiom 2** — is performed: the model allows for recalculation and branching, but the realized history, the death of carriers and the experienced shifts `~H.U` are irreversible.
 - **Axiom 3** — is executed: Seldon acts after death through records and institutions. The Second Academy works through contacts and tracks, not through the transmission of a single `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -60,15 +61,15 @@ Seldon may acquire prophetic status or `G` in later cultural descriptions of the
 
 **Natural language.**
 
-- **`Civ[empire]`.** Trantor is the original center from which the imperial network formed, so `planet_trantor` is used. Humans justify `biological_earth`, while technical infrastructure and governance justify `technological`; interstellar scale does not add `cosmic`.
-- **`Civ[foundation]`.** The First Foundation was originally established on Terminus and has `planet_terminus`. Its specialists justify `biological_earth`, while nuclear technology and trade justify `technological`; tech-priests and missionary temples do not create `field`.
-- **`Civ[second_foundation]`.** The Second Foundation links its origin and covert network to Trantor and therefore has `planet_trantor`. Humans justify `biological_earth`, while galactic communication and technology justify `technological`; mental training does not establish `field`.
+- **`Civ[empire]`.** Trantor is the original center from which the imperial network formed, so `planet_trantor` is used. Humans justify `biological`, while technical infrastructure and governance justify `technological`; interstellar scale does not add `cosmic`.
+- **`Civ[foundation]`.** The First Foundation was originally established on Terminus and has `planet_terminus`. Its specialists justify `biological`, while nuclear technology and trade justify `technological`; tech-priests and missionary temples do not create `field`.
+- **`Civ[second_foundation]`.** The Second Foundation links its origin and covert network to Trantor and therefore has `planet_trantor`. Humans justify `biological`, while galactic communication and technology justify `technological`; mental training does not establish `field`.
 
 **Ontology terms.**
 
-- `Civ[empire]/Basis[planet_trantor,biological_earth,technological]`
-- `Civ[foundation]/Basis[planet_terminus,biological_earth,technological]`
-- `Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]`
+- `Civ[empire]/Basis[planet_trantor,biological,technological]`
+- `Civ[foundation]/Basis[planet_terminus,biological,technological]`
+- `Civ[second_foundation]/Basis[planet_trantor,biological,technological]`
 
 ## Answers to key questions
 
@@ -84,7 +85,7 @@ Seldon may acquire prophetic status or `G` in later cultural descriptions of the
 
 **→ Key question 6:** `Civ[empire]` disintegrates, while the two Foundations create distinct networks of continuity through knowledge and practices; fulfilling the Plan does not guarantee that the future civilization will be identical to the original Empire.
 
-**→ Key question 7:** `Civ[empire]/Basis[planet_trantor,biological_earth,technological]`; `Civ[foundation]/Basis[planet_terminus,biological_earth,technological]`; `Civ[second_foundation]/Basis[planet_trantor,biological_earth,technological]`; sustainability depends on bearer autonomy, not only on the forecast.
+**→ Key question 7:** `Civ[empire]/Basis[planet_trantor,biological,technological]`; `Civ[foundation]/Basis[planet_terminus,biological,technological]`; `Civ[second_foundation]/Basis[planet_trantor,biological,technological]`; sustainability depends on bearer autonomy, not only on the forecast.
 
 ## Open questions
 

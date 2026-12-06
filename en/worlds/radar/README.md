@@ -26,7 +26,7 @@ Released engineer Igor creates an audible signal, displacing the intermediaries.
 M[radar]
 E[mediator][1..n]@W/P[earth]
 E[mediator] <> H[host] -> H[host][possessed]
-1 → N: H[host] + E[mediator]
+H[host][1 → N] + E[mediator]
 ACCESS?(E[mediator],H[host].U) = FALSE
 TRANSMIT?(H[host].U,E[mediator].U) = FALSE
 E[angle_5] <> H[evzyutin] -> H[evzyutin][possessed]
@@ -41,8 +41,8 @@ E[ark]@W/P[earth]@t[final]
 REVERSIBLE?(W/H[1..n].U@t[1],W/H[1..n].U@t[0]) = FALSE
 E[mediator] <> W/O[radar] -> Civ[path] <> Civ[earth]
 (Civ[earth]@t[1]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[path]/Basis[planet,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[path]/Basis[planet,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -51,6 +51,7 @@ Civ[path]/Basis[planet,biological_earth,technological]
 - **Axiom 1** — is performed: intermediaries use memory and body speech as interaction conditions, but do not gain proven access to `H.U`; Children deduce obsession by behavior, not internal observation.
 - **Axiom 2** — is performed: expelling intermediaries does not roll back murder, trauma and fear. The arrival of the Ark does not cancel the destruction of the scout ship.
 - **Axiom 3** — is accomplished: Children change through investigation, loss and cooperation. Obsessed individuals gain new experiences through body control, but `U` is not transmitted between hosts.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -68,13 +69,13 @@ The way — is the collective principle and ultimate goal of the aliens, but the
 
 **Natural language.**
 
-- **`Civ[earth]`.** Radiogorsk and the earthly network exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while the radar, radio facility, infrasound installation, and military technology justify `technological`; the arrival of alien ships does not create `cosmic`.
-- **`Civ[path]`.** The mediators have a planetary origin without a named home planet, so `planet` is used. Their biological forms justify `biological_earth`, while scout ships, the radar, and the Ark justify `technological`; searching for worlds does not create `cosmic`, and a collective goal does not prove `field`.
+- **`Civ[earth]`.** Radiogorsk and the earthly network exist on Earth and therefore have `planet_earth`. Humans justify `biological`, while the radar, radio facility, infrasound installation, and military technology justify `technological`; the arrival of alien ships does not create `cosmic`.
+- **`Civ[path]`.** The mediators have a planetary origin without a named home planet, so `planet` is used. Their biological forms justify `biological`, while scout ships, the radar, and the Ark justify `technological`; searching for worlds does not create `cosmic`, and a collective goal does not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[path]/Basis[planet,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[path]/Basis[planet,biological,technological]`
 
 ## Answers to key questions
 
@@ -90,8 +91,8 @@ The way — is the collective principle and ultimate goal of the aliens, but the
 
 **→ Key question 6:** `Civ[earth]` and `Civ[path]` are connected through intermediaries and the radar; local seizure changes Earth's network, while destroying the scouts does not prove destruction of the distant civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[path]/Basis[planet,biological_earth,technological]`; the future of contact depends on examining signals and preserving bearer autonomy.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[path]/Basis[planet,biological,technological]`; the future of contact depends on examining signals and preserving bearer autonomy.
 
 ## Open questions
 
-Body sharing, The state of a person in a dream and his identity after the expulsion of the mediator refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+Body sharing, The state of a person in a dream and his identity after the expulsion of the mediator refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

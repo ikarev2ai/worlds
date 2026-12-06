@@ -8,7 +8,7 @@ The `H`, `H_author`, and `A` roles describe the dialogue party rather than the l
 
 - The source of truth for the ontology is `ontology/manifest.md`; do not duplicate its definitions in other documents.
 - Open and closed questions are maintained separately in `ontology/questions.md`.
-- Every substantive argument is checked against the three axioms in section 3 of the manifest.
+- Every substantive argument is checked against the four axioms in section 3 of the manifest.
 - Changes are assessed by content and undergo shared review regardless of the participant's role.
 - Changes outside the manifest do not require the author's decision. Merging follows the repository's access rules.
 - During a working cycle, the manifest changes without increasing the version number; all worlds are checked before finalization. The manifest is not changed without the author's explicit instruction.
@@ -47,7 +47,7 @@ The `H`, `H_author`, and `A` roles describe the dialogue party rather than the l
 
 Changes are made only at the explicit instruction of `H_author`; a participant without this role may prepare a proposal. The version number does not change during a working cycle, and historical notes are not added to term definitions.
 
-1. **Check the ontology file.** Check completeness of definitions, syntax and absence of undefined terms, consistency of natural language and contours, the three axioms, seven key questions, links, and Markdown. Correct all discovered contradictions before proceeding.
+1. **Check the ontology file.** Check completeness of definitions, syntax and absence of undefined terms, consistency of natural language and contours, the four axioms, seven key questions, links, and Markdown. Correct all discovered contradictions before proceeding.
 2. **Check connections with questions and theories.** Compare open and closed questions, sources, and `UNKNOWN` statuses; verify that hypotheses are separated from axioms and theory descriptions use current terms and all seven questions. Register new gaps in `ontology/questions.md`.
 3. **Check all worlds without edits.** For each world and its works, record whether it is compatible, requires updating, or loads the ontology. Check contours, bases, bearers, reversibility, and connections with questions. Do not update descriptions at this stage.
 4. **Refine the ontology.** Resolve contradictions revealed by the worlds and repeat stages 1–3. If substantive decisions or unregistered gaps remain, continue refinement without finalizing the version.
@@ -66,12 +66,13 @@ Changes are made only at the explicit instruction of `H_author`; a participant w
 
 ## Check before pull request
 
-- [ ] The change is consistent with the three UWI axioms.
+- [ ] The change is consistent with the four UWI axioms.
 - [ ] The new world follows the template and is added to `worlds/README.md`; the 'Civilizations' section is complete.
 - [ ] The new theory follows the template, is added to `theories/README.md`, and has sources; its original propositions are separated from the UWI interpretation.
 - [ ] New open questions are reflected in `ontology/questions.md` with links to sources, without changing the manifest version.
 - [ ] Related documents are updated, and old wording does not contradict the new rules.
 - [ ] `en/` and `en/source-hashes.json` are unchanged without an explicit request; upon a requested synchronization, translations are reviewed, hashes updated, and UWI contours preserved.
+- [ ] `python3 scripts/validate_uwi.py` passes: mandatory `Basis`, Axiom 4 contours, the index, links, and notation have been checked.
 - [ ] For Russian-language work, `python3 web/build.py --languages ru` passes; after an explicitly requested translation synchronization, the full `python3 web/build.py` successfully builds both language versions.
 - [ ] The manifest change is made at the author's instruction without changing the number during the working cycle; all worlds and the criteria in 'Changing the ontology' are rechecked before finalization.
 - [ ] The `git diff --check` command completes without errors.

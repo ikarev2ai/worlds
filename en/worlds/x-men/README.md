@@ -35,8 +35,8 @@ C(H[phoenix]) -> !V + ~W
 W/O[cure] -> ~H[mutant]
 MAY?(H[1] ∈ Civ[human] AND H[1] ∈ Civ[mutant])
 C(H[magneto]) -> ~Civ[human]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[mutant]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[mutant]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -45,6 +45,7 @@ Civ[mutant]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: telepathic messages do not make the whole `U` comparable. Xavier and Magneto do not have an objective measure of the good of others.
 - **Axiom 2** — performed: Xavier's death, Gene's victims and other losses are irreversible. A change in ability and body does not roll back events.
 - **Axiom 3** — is performed: learning, telepathy, machines and medicine act through interactions and traces. Ability does not copy ready-made understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,13 +63,13 @@ Civ[mutant]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is the original environment of humans and mutants, so `planet_earth` is assigned. Their biology justifies `biological_earth`, while Cerebro, Magneto's machine, Stryker's laboratories, and the cure justify `technological`.
-- **`Civ[mutant]`.** Xavier's school and Magneto's networks exist on Earth and have `planet_earth`. Inherited abilities justify `biological_earth`, while means of training, communication, and protection justify `technological`; Phoenix's abilities do not create `field`.
+- **`Civ[human]`.** Earth is the original environment of humans and mutants, so `planet_earth` is assigned. Their biology justifies `biological`, while Cerebro, Magneto's machine, Stryker's laboratories, and the cure justify `technological`.
+- **`Civ[mutant]`.** Xavier's school and Magneto's networks exist on Earth and have `planet_earth`. Inherited abilities justify `biological`, while means of training, communication, and protection justify `technological`; Phoenix's abilities do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[mutant]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[mutant]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -84,7 +85,7 @@ Civ[mutant]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** humans and mutants form overlapping `Civ[human]` and `Civ[mutant]`; registration, schools, and Genosha change the boundaries of participation without access to another's `U` and without two necessarily isolated societies.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[mutant]/Basis[planet_earth,biological_earth,technological]`; a sustainable future requires recognizing bearers, not destroying them or forcibly registering them.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[mutant]/Basis[planet_earth,biological,technological]`; a sustainable future requires recognizing bearers, not destroying them or forcibly registering them.
 
 ## Open questions
 

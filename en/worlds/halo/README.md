@@ -48,10 +48,11 @@ TRANSMIT?(A[cortana].U,A[weapon].U) = FALSE
 H[chief] + A[weapon] <> E[banished] -> (!W/P[zeta]) = FALSE
 Civ[covenant] = {E[1..n],O[1..m],τ[1..k]}
 W/O[halo] -> !V + !Civ[1..n]
-Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]
+Civ[unsc]/Basis[planet_earth,biological,technological]
+Civ[covenant]/Basis[planet,biological,technological_forerunner]
 Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]
 Civ[flood]/Basis[biological_flood]
+(Civ[flood]/Basis[cosmic,technological]) = UNKNOWN
 ```
 
 ## Ontology applicability check
@@ -60,6 +61,7 @@ Civ[flood]/Basis[biological_flood]
 - **Axiom 1** — is executed: Domain, Flood neural connections, common Cortana code and Weapons do not make `U` externally comparable. Allies are forced to test intent through action.
 - **Axiom 2** — is executed: the destruction of Reach, death, the launch or destruction of the rings and the changes of people by the Composer are irreversible. Creating a new AI does not restore the deceased carrier.
 - **Axiom 3** — performed: learning, prophecies, records of Forerunners and Domains influence through interactions and traces. Cortana, monitors and Weapons have their own understandings. When creating contours and traces are prepared, but the finished `U`. is not transferred.
+- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
 
 ## Gods
 
@@ -81,17 +83,18 @@ The Covenant describes the Forerunner as gods, and the rings — as a means of e
 
 **Natural language.**
 
-- **`Civ[unsc]`.** Earth is the original planet of humans and the UNSC, so `planet_earth` is assigned. Humans and Spartans justify `biological_earth`, while ships, AI, and military infrastructure justify `technological_earth`; colonies do not add `cosmic`.
-- **`Civ[covenant]`.** The multispecies alliance has several original planets, so `planet` is used. Its biological species justify `biological_covenant`, while the fleet and Forerunner technology justify `technological_covenant`; the Great Journey does not create a necessary `field`.
+- **`Civ[unsc]`.** Earth is the original planet of humans and the UNSC, so `planet_earth` is assigned. Humans and Spartans justify `biological`, while ships, AI, and military infrastructure justify `technological`; colonies do not add `cosmic`.
+- **`Civ[covenant]`.** The multispecies alliance has several original planets, so `planet` is used. Its biological species justify `biological`, while the fleet and Forerunner technology justify `technological_forerunner`; the Great Journey does not create a necessary `field`.
 - **`Civ[forerunner]`.** The Forerunners have a planetary origin without needing to specify the planet, so `planet` is used. Their biology justifies `biological_forerunner`, while monitors, ships, the Rings, and the Ark justify `technological_forerunner`; managing ecosystems adds no separate foundation.
-- **`Civ[flood]`.** The Flood is a biological network and therefore has `biological_flood`. Its original natural environment is not established in the description, and spreading through infected alien ships creates neither `cosmic` nor its own `technological`.
+- **`Civ[flood]`.** The Flood is a biological network and therefore has `biological_flood`. Its original natural environment is not established in the description, and spreading through infected alien ships proves neither `cosmic` nor its own `technological`: these bases remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]`
+- `Civ[unsc]/Basis[planet_earth,biological,technological]`
+- `Civ[covenant]/Basis[planet,biological,technological_forerunner]`
 - `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`
 - `Civ[flood]/Basis[biological_flood]`
+- `(Civ[flood]/Basis[cosmic,technological]) = UNKNOWN`
 
 ## Answers to key questions
 
@@ -107,8 +110,8 @@ The Covenant describes the Forerunner as gods, and the rings — as a means of e
 
 **→ Key question 6:** `Civ[unsc]`, `Civ[covenant]`, and `Civ[forerunner]` persist through different institutions and artifacts; the Covenant's schism changes the network's boundaries, while the rings can destroy civilizations without rolling back their histories.
 
-**→ Key question 7:** `Civ[unsc]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[covenant]/Basis[planet,biological_covenant,technological_covenant]`; `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`; `Civ[flood]/Basis[biological_flood]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[unsc]/Basis[planet_earth,biological,technological]`; `Civ[covenant]/Basis[planet,biological,technological_forerunner]`; `Civ[forerunner]/Basis[planet,biological_forerunner,technological_forerunner]`; `Civ[flood]/Basis[biological_flood]`; `(Civ[flood]/Basis[cosmic,technological]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The destruction of Cortana, monitors and other synthetic media raises an open question about the price `!A`, especially when the creation of the weapon looks like a replacement of a lost carrier. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+The destruction of Cortana, monitors and other synthetic media raises an open question about the price `!A`, especially when the creation of the weapon looks like a replacement of a lost carrier. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

@@ -31,10 +31,10 @@ H[ender] <> S(W)[training] -> !W/P[formic] + !V
 H[ender] <> E[formic] + E[pequenino][L,stories,philotic_traces] -> ~H.U + ~E.U
 A[jane] ∈ D[ansible] -> C(A[jane])
 V[descolada] -> ~V + !V
-aiua -> X; X.U; (aiua = X.U) = FALSE
+O[aiua] <> X; X.U; (O[aiua] = X.U) = FALSE
 !W/P[formic] -> ~Civ[formic]
 E[hivequeen] -> +Civ[formic][restored]
-Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[human]/Basis[planet_earth,biological,technological]
 Civ[formic]/Basis[planet,biological_formic,technological_formic]
 Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]
 ```
@@ -45,6 +45,7 @@ Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequeni
 - **Axiom 1** — is executed: Ender and other species cannot directly compare `U`; . Phylotic contact transmits traces and messages, but does not create an external meter of meaning.
 - **Axiom 2** — is executed: xenocide is irreversible, even if the command interface looked like a reversible `S(W)`; Changing the shape of Pekeninos and moving through `Outside` does not roll back the destroyed Life.
 - **Axiom 3** — executed: Ender stories, phylotic contours and technical traces change understanding without copying `U`; `aiua` is described as the physical base of the carrier and not as the observation or transfer of `U`. itself.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -64,13 +65,13 @@ Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequeni
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while battle schools, ansibles, ships, and Jane's computing networks justify `technological_earth`; colonization does not create `cosmic`.
+- **`Civ[human]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological`, while battle schools, ansibles, ships, and Jane's computing networks justify `technological`; colonization does not create `cosmic`.
 - **`Civ[formic]`.** Formics have a planetary origin without needing to specify the planet, so `planet` is used. Queens and biological forms justify `biological_formic`, while technical constructions and the fleet justify `technological_formic`.
 - **`Civ[pequenino]`.** Pequeninos originally live on Lusitania and have `planet_lusitania`. Their biological stages justify `biological_pequenino`, while tools and buildings justify `technological_pequenino`; rites of transition to arboreal form describe biological reproduction, not `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `Civ[formic]/Basis[planet,biological_formic,technological_formic]`
 - `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`
 
@@ -88,8 +89,8 @@ Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequeni
 
 **→ Key question 6:** `Civ[human]`, `Civ[formic]`, and `Civ[pequenino]` have different means of continuity; the preserved queen and Ender's accounts make it possible to restore conditions for the formics without bringing back destroyed `U`.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[formic]/Basis[planet,biological_formic,technological_formic]`; `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[formic]/Basis[planet,biological_formic,technological_formic]`; `Civ[pequenino]/Basis[planet_lusitania,biological_pequenino,technological_pequenino]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The change in the biological form of Pekeninos is described as `~V`, but does not prove the preservation or loss of the previous `E.U`. The criterion of identity of the carrier when changing the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+The change in the biological form of Pekeninos is described as `~V`, but does not prove the preservation or loss of the previous `E.U`. The criterion of identity of the carrier when changing the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".

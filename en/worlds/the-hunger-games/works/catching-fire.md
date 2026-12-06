@@ -16,7 +16,7 @@ After a double win, Katniss and Pete go on a winners' tour under threat from Sno
 
 ## UWI contour
 
-`M[the_hunger_games]`; `C(H[snow]) -> +S(M)[arena] -> H[victors]`; `H[katniss] + H[allies][N → N]`; `ACCESS?(H[katniss],H[allies].U) = FALSE`; `H[katniss] -> !W/O[force_field]`; `H[capitol] -> !V[district_12]`; `H[peeta]@W[1] -> H[peeta]@W[2]`
+`M[the_hunger_games]`; `C(H[snow]) -> +S(M)[arena] -> H[victors]`; `H[katniss] <> H[allies]`; `ACCESS?(H[katniss],H[allies].U) = FALSE`; `H[katniss] -> !W/O[force_field]`; `H[capitol] -> !V[district_12]`; `H[peeta]@W[1] -> H[peeta]@W[2]`
 
 ## Contribution to the overall stress test
 

@@ -16,7 +16,7 @@ The Covenant attacks Earth, and Chief and Cortana find themselves on Installatio
 
 ## UWI contour
 
-`M[halo]`; `E[prophet] -> ~E[covenant] + !E`; `E[gravemind] <> H[chief] + E[arbiter] -> +O[messages]`; `E[gravemind] <> H[chief] + E[arbiter]`; `E[arbiter] <> A[spark] + H[johnson] -> ~E[arbiter].U`; `E[covenant_civil_war] -> !E`; `!<>(E[covenant],E[gravemind])`
+`M[halo]`; `E[prophet] -> ~E[covenant] + !E`; `E[gravemind] <> H[chief] + E[arbiter] -> +O[messages]`; `E[gravemind] <> H[chief] + E[arbiter]`; `E[arbiter] <> A[spark] + H[johnson] -> ~E[arbiter].U`; `E[covenant_civil_war] -> !E`; `(E[covenant] <> E[gravemind]) = FALSE`
 
 ## Contribution to the overall stress test
 

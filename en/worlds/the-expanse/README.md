@@ -32,9 +32,9 @@ C(E[ring_builders]) -> W/O[gates] <> M/P[1]..M/P[n]
 H[duarte] <> W/O[technologies] -> C(H[duarte])
 O[protomolecule] -> ~Civ[earth] + ~Civ[mars] + ~Civ[belt]
 !Civ[ring_builders]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]
-Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[mars]/Basis[planet_mars,biological,technological]
+Civ[belt]/Basis[planet_earth,biological,technological]
 Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]
 ```
 
@@ -44,6 +44,7 @@ Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_buil
 - **Axiom 1** — is performed: Negotiations, the image of Miller, and messages of ancient systems do not provide direct comparison `U`. Holden verifies the Investigator through actions and results, rather than external similarities.
 - **Axiom 2** — is fulfilled: the destruction of Eros, wars and changes experienced are irreversible. The transformation of matter and the creation of new carriers do not roll back `W@t` and do not return the destroyed Life.
 - **Axiom 3** — is performed: the protomolecule acts through material traces, and the Investigator — through dialogue. Miller’s data and other technologies create new media conditions without proven copying `H.U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -63,16 +64,16 @@ The creators of the gates and the forces that destroyed them can have the status
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the Earthlings' original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while the fleet, technical infrastructure, and planetary systems justify `technological_earth`; settlements beyond Earth do not create `cosmic`.
-- **`Civ[mars]`.** The Martian network formed on Mars and has `planet_mars`. Humans justify `biological_earth`, while ships, domes, and the terraforming program justify `technological_earth`; terraforming creates no additional foundation.
-- **`Civ[belt]`.** Belters originate from Earth and retain `planet_earth`. Humans justify `biological_earth`, while stations, ships, and life-support systems justify `technological_earth`; artificial settlements and adaptation to low gravity do not create `cosmic`.
+- **`Civ[earth]`.** Earth is the Earthlings' original planet, so `planet_earth` is assigned. Humans justify `biological`, while the fleet, technical infrastructure, and planetary systems justify `technological`; settlements beyond Earth do not create `cosmic`.
+- **`Civ[mars]`.** The Martian network formed on Mars and has `planet_mars`. Humans justify `biological`, while ships, domes, and the terraforming program justify `technological`; terraforming creates no additional foundation.
+- **`Civ[belt]`.** Belters originate from Earth and retain `planet_earth`. Humans justify `biological`, while stations, ships, and life-support systems justify `technological`; artificial settlements and adaptation to low gravity do not create `cosmic`.
 - **`Civ[ring_builders]`.** The ring builders have a planetary origin without an established home planet, so `planet` is used. Their biology justifies `biological_ring_builders`, while the protomolecule, gates, and technical infrastructure justify `technological_ring_builders`; transforming other planets does not create `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]`
-- `Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[mars]/Basis[planet_mars,biological,technological]`
+- `Civ[belt]/Basis[planet_earth,biological,technological]`
 - `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`
 
 ## Answers to key questions
@@ -89,7 +90,7 @@ The creators of the gates and the forces that destroyed them can have the status
 
 **→ Key question 6:** `Civ[earth]`, `Civ[mars]`, and `Civ[belt]` differ in environment and institutions; traces of `Civ[ring_builders]` change all three networks, while the creators' disappearance does not stop their objects from operating.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological_earth]`; `Civ[belt]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`; the future depends on overcoming mutual destruction, not only on the gates.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; `Civ[belt]/Basis[planet_earth,biological,technological]`; `Civ[ring_builders]/Basis[planet,biological_ring_builders,technological_ring_builders]`; the future depends on overcoming mutual destruction, not only on the gates.
 
 ## Open questions
 

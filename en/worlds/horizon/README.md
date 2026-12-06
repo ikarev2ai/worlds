@@ -36,10 +36,10 @@ A[gaia] -> +H[1..n] + O[knowledge] -> +Civ[tribe]
 A[gaia] -> +W/O[gestation_system] -> +W/V[human] -> +H[aloy]
 H[aloy].U
 TRANSMIT?(A[gaia].U,H[aloy].U) = FALSE
-H[aloy]/Basis[planet_earth,biological_earth]
-Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
+H[aloy]/Basis[planet_earth,biological]
+Civ[old_ones]/Basis[planet_earth,biological,technological]
+Civ[tribe]/Basis[planet_earth,biological,technological]
+Civ[far_zenith]/Basis[planet_earth,biological,technological_far_zenith]
 ```
 
 ## Ontology applicability check
@@ -48,6 +48,7 @@ Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]
 - **Axiom 1** — is executed: the presence of `U` is not deduced from the scale of action; The destruction of the biosphere is possible without the carrier of understanding of the program.
 - **Axiom 2** — is executed: `S(W)` is reversible as a model, but the destroyed biosphere does not roll back; `+V` means the creation of a new life, not the reversibility of a previous loss.
 - **Axiom 3** — executed: GAIA changes the world through objects and environments Ruins without APOLLO give rise to a new meaning in `H.U`, that cannot be objectively compared to the original design.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -65,17 +66,17 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 **Natural language.**
 
-- **Aloy and Beta.** Both were grown on Earth and have `planet_earth`; their human bodies justify `biological_earth`. GAIA's technological foundation is not automatically transferred to them.
-- **`Civ[old_ones]`.** Ancient humans and their network originally exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while autonomous machines and GAIA justify `technological_earth`; managing the biosphere creates neither `cosmic` nor an additional planetary foundation.
-- **`Civ[tribe]`.** The new tribes arose on Earth and have `planet_earth`. Humans justify `biological_earth`, while weapons, machines, and cradle infrastructure justify `technological_earth`: the tribes use and partially reproduce inherited earthly technology but do not restore the ancients' entire technical contour. The All-Mother cult and Nora rites do not create `field`.
-- **`Civ[far_zenith]`.** These are humans from Earth, not a separate biological species: traveling to Sirius, founding a colony, and subsequently returning do not change their original planetary and biological environment, so `planet_earth` and `biological_earth` are retained. Far Zenith independently reproduces its own technical environment — interstellar ships, the colony, life extension, and means of controlling GAIA. It is designated `technological_far_zenith`, not `technological_earth`: the qualifier distinguishes independent technical environments even though they originate from the same earthly tradition. A higher technological level alone does not create a new foundation.
+- **Aloy and Beta.** Both were grown on Earth and have `planet_earth`; their human bodies justify `biological`. GAIA's technological foundation is not automatically transferred to them.
+- **`Civ[old_ones]`.** Ancient humans and their network originally exist on Earth and therefore have `planet_earth`. Humans justify `biological`, while autonomous machines and GAIA justify `technological`; managing the biosphere creates neither `cosmic` nor an additional planetary foundation.
+- **`Civ[tribe]`.** The new tribes arose on Earth and have `planet_earth`. Humans justify `biological`, while weapons, machines, and cradle infrastructure justify `technological`: the tribes use and partially reproduce inherited earthly technology but do not restore the ancients' entire technical contour. The All-Mother cult and Nora rites do not create `field`.
+- **`Civ[far_zenith]`.** These are humans from Earth, not a separate biological species: traveling to Sirius, founding a colony, and subsequently returning do not change their original planetary and biological environment, so `planet_earth` and `biological` are retained. Far Zenith independently reproduces its own technical environment — interstellar ships, the colony, life extension, and means of controlling GAIA. It is designated `technological_far_zenith`, not `technological`: the qualifier distinguishes independent technical environments even though they originate from the same earthly tradition. A higher technological level alone does not create a new foundation.
 
 **Ontology terms.**
 
-- `H[aloy]/Basis[planet_earth,biological_earth]`
-- `Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]`
+- `H[aloy]/Basis[planet_earth,biological]`
+- `Civ[old_ones]/Basis[planet_earth,biological,technological]`
+- `Civ[tribe]/Basis[planet_earth,biological,technological]`
+- `Civ[far_zenith]/Basis[planet_earth,biological,technological_far_zenith]`
 
 ## Answers to key questions
 
@@ -91,7 +92,7 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 **→ Key question 6:** `Civ[old_ones]` disappears together with the biosphere, while new `Civ[tribe]` emerge from cradles; the destruction of APOLLO breaks continuity of knowledge, so ancient objects do not prove continuation of the former society.
 
-**→ Key question 7:** `H[aloy]/Basis[planet_earth,biological_earth]`; `Civ[old_ones]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[tribe]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[far_zenith]/Basis[planet_earth,biological_earth,technological_far_zenith]`; Far Zenith's relocation changes neither its planetary nor biological origin, but its independent technical contour differs from the tribes' inherited environment; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `H[aloy]/Basis[planet_earth,biological]`; `Civ[old_ones]/Basis[planet_earth,biological,technological]`; `Civ[tribe]/Basis[planet_earth,biological,technological]`; `Civ[far_zenith]/Basis[planet_earth,biological,technological_far_zenith]`; Far Zenith's relocation changes neither its planetary nor biological origin, but its independent technical contour differs from the tribes' inherited environment; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

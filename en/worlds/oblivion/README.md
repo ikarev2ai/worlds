@@ -39,7 +39,7 @@ H[jack][52] <> W/O[human_traces] -> ~H[jack][52].U
 A[tet] -> ~Civ[human]
 !A[tet] -> ~Civ[human]
 (Civ[alien]) = UNKNOWN
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 (Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN
 ```
 
@@ -49,6 +49,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the same appearance and memories do not make understanding of clones observable or comparable. Jack discovers a discrepancy within his own description of the world and communicates it through new interactions.
 - **Axiom 2** — is performed: the destruction of the Earth, the death of clones and humans, the destruction of Theta and the changes experienced are irreversible. The appearance of another copy does not roll back the death of Jack-49.
 - **Axiom 3** — is executed: each clone has its own understanding. Bodies, contours and data are prepared in advance, but not `U`. Subsequent changes occur through people, records, places, and events. Copying body and data is not copying `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -66,12 +67,12 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is the original environment of the surviving humans and clones, so `planet_earth` is assigned. Their biology justifies `biological_earth`, while hydrostations, drones, radio communications, and shelters justify `technological`; the ancient expedition to Titan does not create `cosmic` for the remaining humans.
+- **`Civ[human]`.** Earth is the original environment of the surviving humans and clones, so `planet_earth` is assigned. Their biology justifies `biological`, while hydrostations, drones, radio communications, and shelters justify `technological`; the ancient expedition to Titan does not create `cosmic` for the remaining humans.
 - **Possible `Civ[alien]`.** The Tet reveals neither its creators' nature, their original planet, nor a self-reproducing network. Therefore `planet`, `biological`, and `technological` for a possible civilization remain `UNKNOWN`; the capabilities of one `A` are not automatically transferred to it.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`
 
 ## Answers to key questions
@@ -88,8 +89,8 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** The survivors preserve `Civ[human]`, while the clones live within the Tet's controlled contour; destroying the Tet changes the infrastructure but restores neither the original society nor the dead carriers.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`; the future depends on restoring autonomy and conditions for Life, not on mass-producing identical forms.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[alien]/Basis[planet,biological,technological]) = UNKNOWN`; the future depends on restoring autonomy and conditions for Life, not on mass-producing identical forms.
 
 ## Open questions
 
-The destruction of Theta as a carrier of `A` and the death of the created people raise the already open question of the ratio `!A`, `!H` and `!V`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+The destruction of Theta as a carrier of `A` and the death of the created people raise the already open question of the ratio `!A`, `!H` and `!V`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

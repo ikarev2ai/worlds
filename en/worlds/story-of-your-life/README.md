@@ -29,7 +29,7 @@ W@t[0] -> W@t[1][+H[daughter]] -> W@t[2][!H[daughter],!V]
 REVERSIBLE?(W@t[n],W@t[0]) = FALSE
 Civ[earth] <> Civ[heptapod]
 (H[louise] <> L[heptapod]) -> ~H[louise].U
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 ```
 
@@ -39,6 +39,7 @@ Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 - **Axiom 1** — performed: Louise deduces a different mode of perception of heptapods from language and joint actions. Not from a direct comparison of `H.U` and `E.U`. The mismatch of understanding is discovered and communicated through new interactions.
 - **Axiom 2** — is loaded: future episodes are experienced before they occur, but the carrier does not move back along `W@t` and does not roll back events. The shift of `~H[louise].U`, the birth and death of a daughter remain irreversible.
 - **Axiom 3** — is executed: writing and semagrams become traces through which `H[louise].U`; changes; Understanding heptapods is not copied to Louise. Her premonition is also not a copy. n `U` A future version of yourself.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -56,12 +57,12 @@ Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while laboratories, communications, and technical contact sessions justify `technological_earth`.
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while laboratories, communications, and technical contact sessions justify `technological`.
 - **`Civ[heptapod]`.** The heptapods have a planetary origin without a named home planet, so `planet` is used. Their biology justifies `biological_heptapod`, while ships and means of exchange justify `technological_heptapod`; arriving from another world and their perception of time create neither `cosmic` nor `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`
 
 ## Answers to key questions
@@ -78,8 +79,8 @@ Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[heptapod]` exchange traces without establishing a shared civilization; language supports continuity of contact but does not open a collective `U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[heptapod]/Basis[planet,biological_heptapod,technological_heptapod]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Experiencing future events without moving the carrier, traces from the future or a reversible simulation loads the boundary between `U`, `S(W)` and `T`. Also, the action of the carrier, to which the outcome is already known, is not formalized. It is recorded in the "Open questions" section ([Question 8](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-uniwt)).
+Experiencing future events without moving the carrier, traces from the future or a reversible simulation loads the boundary between `U`, `S(W)` and `T`. Also, the action of the carrier, to which the outcome is already known, is not formalized. It is recorded in the "Open questions" section ([Question 8](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-uniwt) in the 'Open questions' section).

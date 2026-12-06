@@ -21,7 +21,7 @@ M[thirteenth_floor]
 W/P[earth][H[real]] -> +S(W)[1][1990s,E[1]] -> +S(S(W)[1])[2][1937,E[2]]
 !S(W)[simulated] -> !Civ[simulated]
 (Civ[simulated][restored]) = UNKNOWN
-Civ[simulated]/Basis[planet_earth,biological_earth,technological]
+Civ[simulated]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -30,6 +30,7 @@ Civ[simulated]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: understanding the inhabitant of the simulation is not directly accessible to the creators and cannot be objectively compared with `H.U`.
 - **Axiom 2** — is executed: each level of the simulation allows for the rollback of states and simulated `E.U`; Irreversible shift `~H.U` refers to people in `W`, not to simulated media.
 - **Axiom 3** — is executed: the inhabitants of simulations have their own understandings, not copies of the creators `U`. Their changes occur through interactions and traces within the corresponding `S(...)`. level.
+- **Axiom 4** — satisfied: nested worlds and simulations interact with bearers in the outer contour.
 
 ## Gods
 
@@ -47,11 +48,11 @@ Civ[simulated]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[simulated]`.** The simulated society reproduces Earth and is supported by an earthly computational environment, so it has `planet_earth`. Human biological forms justify `biological_earth`, while automobiles, telephones, laboratories, and the nested simulation justify `technological`.
+- **`Civ[simulated]`.** The simulated society reproduces Earth and is supported by an earthly computational environment, so it has `planet_earth`. Human biological forms justify `biological`, while automobiles, telephones, laboratories, and the nested simulation justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[simulated]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[simulated]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -67,7 +68,7 @@ Civ[simulated]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** Nested `Civ[simulated]` preserve institutions and traces within `S(W)`; stopping the simulation destroys their conditions of existence but does not roll back the `~H.U` experienced by participants in the external world.
 
-**→ Key question 7:** `Civ[simulated]/Basis[planet_earth,biological_earth,technological]`; the possibility of restarting neither makes their development the external world's irreversible experience nor cancels the cost of destruction.
+**→ Key question 7:** `Civ[simulated]/Basis[planet_earth,biological,technological]`; the possibility of restarting neither makes their development the external world's irreversible experience nor cancels the cost of destruction.
 
 ## Open questions
 

@@ -40,6 +40,7 @@ E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]
 - **Axiom 1** — is performed: general mathematics does not make the understanding of the parties identical. The discrepancy is detected inside the carrier and verified by new interactions.
 - **Axiom 2** — is loaded: parallel narratives and alternative outcomes are not identical to the rollback of an isolated `S(M)` to `@t[0]`.
 - **Axiom 3** — Executed: Knowledge is transmitted through texts, tools, learning and collaborative action. `U` is not copied between generations or between worlds.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -88,4 +89,4 @@ E[geometer_fthos]/Basis[planet_fthos,biological_fthos,technological_fthos]
 
 ## Open questions
 
-The transition of media and traces between parallel narratives, alternative outcomes, and the identity of reality branches load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section.
+The transition of media and traces between parallel narratives, alternative outcomes, and the identity of reality branches load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open questions" section.

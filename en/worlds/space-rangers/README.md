@@ -44,6 +44,7 @@ Civ[dominator]/Basis[technological_dominator,cosmic]
 - **Axiom 1** — is executed: reputation and negotiations do not disclose `U`; The goals of the dominants and races are accessible through footprints and actions.
 - **Axiom 2** — is executed: the death of crews, the capture of systems and the destruction of centers are irreversible in the current story, although the player can restart his own simulation.
 - **Axiom 3** — Executed: Trade, technology, reputation and negotiation change media through footprints The coalition does not copy understanding between races.
+- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
 
 ## Gods
 
@@ -87,4 +88,4 @@ Civ[dominator]/Basis[technological_dominator,cosmic]
 
 ## Open questions
 
-The destruction of intelligent dominants and their centers raises the question of the ratio `!A` and `!V`, especially when the carrier is distributed. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+The destruction of intelligent dominants and their centers raises the question of the ratio `!A` and `!V`, especially when the carrier is distributed. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.

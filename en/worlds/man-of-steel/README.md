@@ -42,7 +42,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[krypton] -> !Civ[krypton]
 E[zod] -> MAY?(!Civ[earth])
 Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -51,6 +51,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 - **Axiom 1** — is executed: Clark hears the program's messages and gains knowledge, but does not compare it `U` with the understanding of the deceased father. Zod doesn't get access to Clark's understanding.
 - **Axiom 2** — is executed: the death of Krypton, Jonathan, Jor-El and Zod is irreversible. Preserving the code and program does not restore lost hosts or the planet.
 - **Axiom 3** — is executed: Clark changes through parenting, loss, discovery, and choice. The code contains the biological capabilities, not the ready-made `U` of the people.
+- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
 
 ## Gods
 
@@ -70,12 +71,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 **Natural language.**
 
 - **`Civ[krypton]`.** Krypton is the original planet of the Kryptonian network, so `planet_krypton` is assigned. Kryptonians justify `biological_krypton`, while the Codex, artificial reproduction, ships, and digital agents justify `technological_krypton`; exploring worlds and the World Engine do not add `cosmic`.
-- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while aviation, communications, and military technology justify `technological_earth`; capturing Kryptonian devices does not create a new foundation.
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while aviation, communications, and military technology justify `technological`; capturing Kryptonian devices does not create a new foundation.
 
 **Ontology terms.**
 
 - `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -91,8 +92,8 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 
 **→ Key question 6:** `Civ[krypton]` disappears with the planet, leaving the Codex and traces, while Zod's plan requires destroying `Civ[earth]` for a new network; this is new continuity, not restoration of former carriers.
 
-**→ Key question 7:** `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; terraforming does not justify destroying an existing world.
+**→ Key question 7:** `Civ[krypton]/Basis[planet_krypton,biological_krypton,technological_krypton]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; terraforming does not justify destroying an existing world.
 
 ## Open questions
 
-Erasing Jor-El's program refers to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u), a its connection with the deceased Jor-El — to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+Erasing Jor-El's program refers to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section, a its connection with the deceased Jor-El — to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

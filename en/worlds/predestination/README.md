@@ -52,7 +52,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 REVERSIBLE?(W/H[doe].U@t[1],W/H[doe].U@t[0]) = FALSE
 W/O[time_agency] -> ~Civ[earth]
 Civ[earth]@t[0] -> Civ[earth]@t[1]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -61,6 +61,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: Robertson and the Temporary Bureau manage the circumstances of the medium, but do not observe it `U`. Jane's encounter with John and the agent's encounter with the Bomber do not provide direct access to an understanding of the other state.
 - **Axiom 2 (load)** — backward transitions on `W@t` create a closed causal sequence, but not a rollback of the world. Jane and John's experiences are irreversible. Destroying the bomber's condition does not restore the victims of the explosions and does not cancel the agent's biography.
 - **Axiom 3** — is performed: the understanding of the host changes through relationships, loss, recruitment and encounters with one's own states. Operations and time travel do not copy or transmit `U`, but the loop leaves open the question of the external origin of its contour.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -79,11 +80,11 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the Temporal Bureau, so `planet_earth` is assigned. Humans, including the single Jane–John–agent bearer, justify `biological_earth`, while field kits, hospitals, and urban infrastructure justify `technological`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the Temporal Bureau, so `planet_earth` is assigned. Humans, including the single Jane–John–agent bearer, justify `biological`, while field kits, hospitals, and urban infrastructure justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -99,8 +100,8 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[earth]` reproduces itself through institutions and the Temporal Bureau, which maintains its own history through interventions; one carrier's closed cycle does not form a separate civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; controlling time can reproduce institutions at the cost of bearer autonomy, so sustainability cannot be equated with preserving a contour at any cost.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; controlling time can reproduce institutions at the cost of bearer autonomy, so sustainability cannot be equated with preserving a contour at any cost.
 
 ## Open questions
 
-The film loads the criterion of coexistence of personal sequences of the same medium: Jane and John interact and have physical contact. The burned agent gets help from his future condition. (a) the agent kills the Subversive without his earlier condition disappearing. The personal coordinate of the carrier is not separately expressed, causal origin of the body and biography in a loop without an external first event and the status of choice, proposed as a break in the cycle, but does not receive the continuation shown. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions"; A new separate question is not required.
+The film loads the criterion of coexistence of personal sequences of the same medium: Jane and John interact and have physical contact. The burned agent gets help from his future condition. (a) the agent kills the Subversive without his earlier condition disappearing. The personal coordinate of the carrier is not separately expressed, causal origin of the body and biography in a loop without an external first event and the status of choice, proposed as a break in the cycle, but does not receive the continuation shown. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section section "Open questions"; A new separate question is not required.

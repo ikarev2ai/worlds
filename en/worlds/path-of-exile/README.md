@@ -47,6 +47,7 @@ Civ[oriath]/Basis[planet,biological_path_of_exile,technological]
 - **Axiom 1** — is fulfilled: cults, visions and the power of the gods do not reveal the integral `U`. The exile receives information through speech, records and consequences of actions.
 - **Axiom 2** — is fulfilled: the death of civilizations and changes in corruption are irreversible in history. Revival of the player as a mechanic `S(M)` It does not cancel the events of the described world.
 - **Axiom 3** — is executed: stones, maps, remains and prophecies act as footprints. The power of God does not copy his understanding into the bearer of the artifact.
+- **Axiom 4** — satisfied: through the Atlas, exiles interact with the connected spaces `M[1..n]`; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -90,4 +91,4 @@ The Gods of Reclass and Oriata receive the status `G` in cults, but act as `E` w
 
 ## Open questions
 
-Undead and monstrous forms do not prove the preservation of the former `U` after the change of the body, nor the appearance of a new carrier. A form without `U` is also acceptable. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+Undead and monstrous forms do not prove the preservation of the former `U` after the change of the body, nor the appearance of a new carrier. A form without `U` is also acceptable. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".

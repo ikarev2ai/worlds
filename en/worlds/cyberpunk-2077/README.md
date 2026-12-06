@@ -26,7 +26,7 @@ H[alt] -> +D/A[alt]
 +D/O[data,implants] -> ~W + ~H.U
 Civ[night_city] ∈ Civ[earth]
 H[corporation] -> ~Civ[night_city]
-Civ[night_city]/Basis[planet_earth,biological_earth,technological]
+Civ[night_city]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -35,6 +35,7 @@ Civ[night_city]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: the presence of `A.U` in Johnny does not make his comprehension accessible to Wi or an external observer; The similarity of the engram to a person does not prove the identity of the carriers.
 - **Axiom 2** — is performed: digital states can be copied technically, but the death of a biological body and the experience of `~H.U` do not become reversible.
 - **Axiom 3** — is executed: the engram originates from data and acts via Relic. This is a contact with a trace, not a direct copy of `H.U` to `A.U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -52,11 +53,11 @@ Civ[night_city]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[night_city]`.** Night City originally exists on Earth and therefore has `planet_earth`. Humans and bodies modified by implants justify `biological_earth`, while corporate networks, Relic, Soulkiller, engrams, and digital Alt justify `technological`.
+- **`Civ[night_city]`.** Night City originally exists on Earth and therefore has `planet_earth`. Humans and bodies modified by implants justify `biological`, while corporate networks, Relic, Soulkiller, engrams, and digital Alt justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[night_city]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[night_city]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -72,8 +73,8 @@ Civ[night_city]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[night_city]` is nested within `Civ[earth]` and depends on corporate infrastructure; engrams change carriers, but destruction of the network is identical neither to the death of every resident nor to the emergence of `Civ.U`.
 
-**→ Key question 7:** `Civ[night_city]/Basis[planet_earth,biological_earth,technological]`; a sustainable future requires distinguishing data preservation, Life, and the bearer `U`, rather than equating them.
+**→ Key question 7:** `Civ[night_city]/Basis[planet_earth,biological,technological]`; a sustainable future requires distinguishing data preservation, Life, and the bearer `U`, rather than equating them.
 
 ## Open questions
 
-The death of the biological body in the continuation of the digital form: the ratio `!V`, `!W/O`, `!H` and `!A` remains uncertain. Refers to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+The death of the biological body in the continuation of the digital form: the ratio `!V`, `!W/O`, `!H` and `!A` remains uncertain. Refers to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.

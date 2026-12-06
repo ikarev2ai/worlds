@@ -57,6 +57,7 @@ Civ[1]/Basis[technological,spiritual]
 
 - **Sufficiency** — <is the ontology sufficient to describe this world; which phenomena cannot be expressed with existing concepts and formulas>;
 - **Axiom N** — <whether the axiom holds; what in this world confirms or stresses it>.
+- **Axiom 4** — <whether interaction between distinct worlds is shown; if no individual case is shown, state this without denying the existence of such contours in `Uni`>.
 
 ## Gods
 

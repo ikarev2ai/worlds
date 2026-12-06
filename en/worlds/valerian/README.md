@@ -40,6 +40,7 @@ Civ[mul]/Basis[planet_mul,biological_mul,technological_mul]
 - **Axiom 1** — performed: official history and survivor experiences cannot be verified by direct measurement `U` Nonconformity is disclosed through evidence, reports, and actions.
 - **Axiom 2** — is accomplished: the destruction of the Mule and its Life is irreversible. Restoring the environment and preserving records does not return dead media or roll back `W@t`.
 - **Axiom 3** — is performed: knowledge and memories are transmitted through records, objects, learning and interaction. Copying a substance by a converter is not copying an understanding.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 

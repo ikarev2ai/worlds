@@ -33,9 +33,9 @@ C(H[future_faction]) -> D/W/O -> ~W[stub] + MAY?(!V)
 REVERSIBLE?(W[future]@t[1],W[future]@t[0]) = FALSE
 H[future] -> +W[stub] -> +Civ[stub]
 (Civ[stub] = Civ[past]) = FALSE
-Civ[past]/Basis[planet_earth,biological_earth,technological]
-Civ[future]/Basis[planet_earth,biological_earth,technological]
-Civ[stub]/Basis[planet_earth,biological_earth,technological]
+Civ[past]/Basis[planet_earth,biological,technological]
+Civ[future]/Basis[planet_earth,biological,technological]
+Civ[stub]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -44,6 +44,7 @@ Civ[stub]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: direct sensory connection and body control do not make `U` parties observable. Murder and motives are investigated through evidence and action.
 - **Axiom 2** — is loaded: the tab is not `S(W)`, and the connection with the past generates independent irreversible events. Technical reconnection does not cancel carrier bets.
 - **Axiom 3** — Executed: The future affects the past through data, instructions, and devices created. Flynn gets a new experience through the interface without shifting her understanding to the periphery.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,15 +63,15 @@ Civ[stub]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[past]`.** Society before the Jackpot exists on Earth and has `planet_earth`. Humans justify `biological_earth`, while local technology, communications, transport, and production justify `technological`; a remote peripheral does not create `field`.
-- **`Civ[future]`.** Future humanity retains its original `planet_earth`. Humans justify `biological_earth`, while computational channels, biotechnology, and artificial bodies justify `technological`.
-- **`Civ[stub]`.** The stub reproduces the earthly environment and has `planet_earth`. Its population justifies `biological_earth`, while original technology and technology transmitted from the future justify `technological`.
+- **`Civ[past]`.** Society before the Jackpot exists on Earth and has `planet_earth`. Humans justify `biological`, while local technology, communications, transport, and production justify `technological`; a remote peripheral does not create `field`.
+- **`Civ[future]`.** Future humanity retains its original `planet_earth`. Humans justify `biological`, while computational channels, biotechnology, and artificial bodies justify `technological`.
+- **`Civ[stub]`.** The stub reproduces the earthly environment and has `planet_earth`. Its population justifies `biological`, while original technology and technology transmitted from the future justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[past]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[future]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[stub]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[past]/Basis[planet_earth,biological,technological]`
+- `Civ[future]/Basis[planet_earth,biological,technological]`
+- `Civ[stub]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -86,8 +87,8 @@ Civ[stub]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[past]`, `Civ[future]`, and `Civ[stub]` develop independently after the branch; intervention by future factions changes the stub but neither undoes the original history's `!Civ` nor makes the networks one.
 
-**→ Key question 7:** `Civ[past]/Basis[planet_earth,biological_earth,technological]`; `Civ[future]/Basis[planet_earth,biological_earth,technological]`; `Civ[stub]/Basis[planet_earth,biological_earth,technological]`; transferring technology between branches changes the future without undoing destruction that has already occurred.
+**→ Key question 7:** `Civ[past]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; `Civ[stub]/Basis[planet_earth,biological,technological]`; transferring technology between branches changes the future without undoing destruction that has already occurred.
 
 ## Open questions
 
-Information contact with the past creates an independent stable, without canceling the original future. The example is attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions" about loops and branching of base time; No new question is required.
+Information contact with the past creates an independent stable, without canceling the original future. The example is attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section section "Open questions" about loops and branching of base time; No new question is required.

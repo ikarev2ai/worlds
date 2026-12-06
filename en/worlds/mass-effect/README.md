@@ -29,7 +29,7 @@ A[geth][N → 1] <> H[quarian]
 A[catalyst] -> !Civ[1..n]
 W/O[relays,citadel] -> ~Civ[1..n]
 Civ[geth][N → 1]
-Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
+Civ[galactic]/Basis[planet,biological,technological]
 Civ[geth]/Basis[planet_rannoch,technological_geth]
 Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 ```
@@ -40,6 +40,7 @@ Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 - **Axiom 1** — is performed: the presence of `A.U` in getas cannot be determined by external measurement. The hostile actions of the parties are not evidence of the presence or absence of understanding.
 - **Axiom 2** — is executed: Life is irrevocable, the harvest cannot be rolled back. “Preservation through destruction” is a reversibility error.
 - **Axiom 3** — is performed: relays and the Citadel as traces direct the development of carriers `U` and civilizations without direct transmission of understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -58,13 +59,13 @@ Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 
 **Natural language.**
 
-- **`Civ[galactic]`.** The galactic network unites peoples from different original planets, so `planet` is used. Organic peoples justify `biological_galactic`, while the Citadel, relays, ships, and communications justify `technological_galactic`; intersystem activity does not create `cosmic`.
+- **`Civ[galactic]`.** The galactic network unites peoples from different original planets, so `planet` is used. Organic peoples justify `biological`, while the Citadel, relays, ships, and communications justify `technological`; intersystem activity does not create `cosmic`.
 - **`Civ[geth]`.** The geth arose in Rannoch's computational environment and therefore have `planet_rannoch`. Programs and platforms justify `technological_geth`; the fleet does not add `cosmic`, and quarian biology is not transferred to them.
 - **`Civ[reaper]`.** Reapers exist as synthetic beings in the open cosmic environment and therefore have `cosmic`. Processed biological Life justifies `biological_reaper`, while synthetic bodies and relays justify `technological_reaper`.
 
 **Ontology terms.**
 
-- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
 - `Civ[geth]/Basis[planet_rannoch,technological_geth]`
 - `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`
 
@@ -82,8 +83,8 @@ Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]
 
 **→ Key question 6:** The Reapers successively produce `!Civ[prothean]` and destroy later societies, while the relays direct new networks; `Civ[geth]` may have `N → 1` but is identical neither to a platform nor to a shared `A.U`.
 
-**→ Key question 7:** `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; `Civ[geth]/Basis[planet_rannoch,technological_geth]`; `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`; breaking the cycle requires ending the imposed destruction.
+**→ Key question 7:** `Civ[galactic]/Basis[planet,biological,technological]`; `Civ[geth]/Basis[planet_rannoch,technological_geth]`; `Civ[reaper]/Basis[biological_reaper,technological_reaper,cosmic]`; breaking the cycle requires ending the imposed destruction.
 
 ## Open questions
 
-Status `A` for key issue 3 and `U`: Synthetics are not `V` But if you recognize `U` the price `!A` can be equivalent to `!V`. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u)).
+Status `A` for key issue 3 and `U`: Synthetics are not `V` But if you recognize `U` the price `!A` can be equivalent to `!V`. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section).

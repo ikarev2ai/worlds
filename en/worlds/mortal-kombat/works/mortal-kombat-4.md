@@ -16,7 +16,7 @@ The fallen Elder God Shinnok emerges from the Underworld and attacks Edenia, see
 
 ## UWI contour
 
-`M[mortal_kombat]`; `C(E[shinnok]) + E[quan_chi] -> M[edenia] <> W + !E/V`; `E[quan_chi] <> E[scorpion][false_traces] -> ~E[scorpion].U`; `E[raiden] + H[liu_kang] -> !<>(E[shinnok],M[edenia])`
+`M[mortal_kombat]`; `C(E[shinnok]) + E[quan_chi] -> M[edenia] <> W + !E/V`; `E[quan_chi] <> E[scorpion][false_traces] -> ~E[scorpion].U`; `E[raiden] + H[liu_kang] -> (E[shinnok] <> M[edenia]) = FALSE`
 
 ## Contribution to the overall stress test
 

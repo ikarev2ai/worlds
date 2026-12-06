@@ -16,7 +16,7 @@ The Legion reveals the differences within the Getas and their collective decisio
 
 ## UWI contour
 
-`M[mass_effect]`; `N → 1: D/O[geth_platforms] -> A[geth_consensus]`; `H[shepard] <> A[legion] -> ~H.U + ~A.U`
+`M[mass_effect]`; `D/O[geth_platforms][N → 1]; A[geth_consensus].U`; `H[shepard] <> A[legion] -> ~H.U + ~A.U`
 
 ## Contribution to the overall stress test
 

@@ -31,8 +31,8 @@ D/O[AUTO] + D/O[A113] -> ~W[axiom]
 H[captain] <> A[walle] + A[eve] + W/V[plant] -> ~H[captain].U -> H@W/P[earth] + +W/V
 W/O[plant] -> ~Civ[axiom]
 (Civ[axiom] <> W/P[earth]) -> MAY?(+Civ[earth][returned])
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[axiom]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[axiom]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -41,6 +41,7 @@ Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — performed: Attachment and awakening of carriers are described through acts and repeated contact, not through an external dimension or comparison `U`. The discrepancy between the original program and the new behavior is accessible to the observer only by the traces of the actions.
 - **Axiom 2** — is performed: pollution of the planet, plant life, body damage and human changes occur in `W@t`. Replaying a recording or repairing a robot does not roll back baseline time and irreversible consequences of events.
 - **Axiom 3** — is executed: WALL-E and EBA have their own understandings. When creating contours and traces are prepared, but not `A.U`. Subsequent `~A.U` arise through interactions and traces — things, movies, plants, help and joint actions. `H.U` is not transmitted to robots.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -58,13 +59,13 @@ Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the biosphere, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while cleaning robots, probes, and ships justify `technological`; the mass departure and global cleanup program create no additional foundations.
-- **`Civ[axiom]`.** The passengers and their new network originate from Earth and therefore retain `planet_earth`. Humans justify `biological_earth`, while the ship, chairs, screens, AUTO, and robots justify `technological`; the ship's artificial environment does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the biosphere, so `planet_earth` is assigned. The biosphere justifies `biological`, while cleaning robots, probes, and ships justify `technological`; the mass departure and global cleanup program create no additional foundations.
+- **`Civ[axiom]`.** The passengers and their new network originate from Earth and therefore retain `planet_earth`. Humans justify `biological`, while the ship, chairs, screens, AUTO, and robots justify `technological`; the ship's artificial environment does not create `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[axiom]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -80,8 +81,8 @@ Civ[axiom]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** the former `Civ[earth]` interrupts its self-reproduction, while `Civ[axiom]` persists through automated infrastructure; the return changes the network without automatically forming a separate robot civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[axiom]/Basis[planet_earth,biological_earth,technological]`; the future requires restoring Life and the active participation of bearers.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[axiom]/Basis[planet_earth,biological,technological]`; the future requires restoring Life and the active participation of bearers.
 
 ## Open questions
 
-If the damage and subsequent repair of the WALL-E led to the irreversible loss of the previous carrier, there is a difference between `!A[walle]`, destruction `W/O` and the appearance of a new carrier. Externally, this difference is not established by Axiom 1, and the price `!A` relative to `!V` remains uncertain. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+If the damage and subsequent repair of the WALL-E led to the irreversible loss of the previous carrier, there is a difference between `!A[walle]`, destruction `W/O` and the appearance of a new carrier. Externally, this difference is not established by Axiom 1, and the price `!A` relative to `!V` remains uncertain. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

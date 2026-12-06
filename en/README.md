@@ -41,7 +41,7 @@ E[thanos] <> W/O[infinity_gauntlet]
 ```
 H[player] <> S(W)
 REVERSIBLE?(S(W)@t[1],S(W)@t[0]) = TRUE
-REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
+REVERSIBLE?(H[player].U@t[1],H[player].U@t[0]) = FALSE
 ```
 
 ## Contents
@@ -49,13 +49,24 @@ REVERSIBLE?(~H[player].U@t[1],H[player].U@t[0]) = FALSE
 - `ontology/manifest.md` — the working source of truth for the UWI ontology (all changes to the formalism are made here)
 - `ontology/questions.md` — a separate registry of open and closed questions about the ontology
 - `worlds/` — worlds used as stress tests for the ontology (each world has a separate directory; the index is `worlds/README.md`, and the templates are `worlds/template.md` and `worlds/template-work.md`; source works belonging to one world are in `works/`)
-- `theories/` — UWI theory, its questions and hypotheses, and comparisons of external theories with UWI: term sufficiency, axioms, answers, open questions, and sources (index — `theories/README.md`, template — `theories/template.md`)
+- `theories/` — the Theory of World Interaction, its questions and hypotheses, and comparisons of external theories with UWI: term sufficiency, axioms, answers, open questions, and sources (index — `theories/README.md`, template — `theories/template.md`)
 - `ontology/system-prompt.md` — the system prompt required for sessions with AI agents
 - `prompts/` — the published version history of the system prompt and its current snapshot
 - `en/` — English translations of published materials with the same logical paths
 - `scripts/export_pdf.py` — Markdown → PDF export (technical requirements: `docs/export-requirements.md`)
+- `scripts/validate_uwi.py` — automated validation of worlds, their contours, `Basis`, and the index
 - `AGENTS.md` — the contract for AI agents working on the project
 - `CONTRIBUTING.md` — rules for collaboration, checks, and submitting changes
+
+## Validation
+
+```bash
+python3 scripts/validate_uwi.py
+python3 web/build.py --languages ru
+git diff --check
+```
+
+The first command checks mandatory `Basis`, Axiom 4's correspondence to the contours, the index, and notation in every world; substantive review remains mandatory.
 
 ## Collaboration
 

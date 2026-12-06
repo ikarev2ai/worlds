@@ -41,6 +41,7 @@ Civ[mechanoid]/Basis[planet_polygon_4,technological]
 - **Axiom 1** — is performed: rating, speech and efficiency do not reveal `A.U` of another mechanoid. Super goals are only available to the player through messages and consequences.
 - **Axiom 2** — is performed: the destruction of machines, the development of generations and the choice of the finale are irreversible in the history of the world. Replacing equipment does not roll back the experience `~A.U`.
 - **Axiom 3** — is executed: each mechanoid has its own understanding. The outline and traces are prepared in advance, but not `A.U`. Further development goes through interactions, tasks, resources and footprints. The goals of humans and Supera are not copied as ready-made `U` into the next generation.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -82,4 +83,4 @@ Human creators can be given the status `G` in describing mechanoids as the sourc
 
 ## Open questions
 
-Disruption of the glider, removal of the capsule and death of the mechanoid have different costs, but the criteria `!A` for destruction `W/O` and `!V` are not defined. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+Disruption of the glider, removal of the capsule and death of the mechanoid have different costs, but the criteria `!A` for destruction `W/O` and `!V` are not defined. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.

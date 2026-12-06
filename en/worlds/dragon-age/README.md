@@ -53,6 +53,7 @@ Civ[tevinter]/Basis[planet,biological_thedas,technological]
 - **Axiom 1** — is fulfilled: dreams, indwelling, magic and divine titles do not make `U` comparable. The motives of Solas and the spirits are learned through messages and actions.
 - **Axiom 2** — is executed: The sea, the death of carriers, the destruction of the Veil and the change of the world are irreversible. The restoration of the previous era is not a rollback `S(M)`.
 - **Axiom 3** — is performed: magic, religion, lyrium and prophecies act through interactions and traces. Spirits and gods do not copy understanding into captured bodies or followers.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -103,4 +104,4 @@ The Creator, Ancient Gods, and Elf Gods occupy different places in the religious
 
 ## Open questions
 
-The traces available to the media do not distinguish the Creator's action from the action `E`, an accidental event, or late religious attribution. The example is attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) section "Open questions"; No new question is required.
+The traces available to the media do not distinguish the Creator's action from the action `E`, an accidental event, or late religious attribution. The example is attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) in the 'Open questions' section section "Open questions"; No new question is required.

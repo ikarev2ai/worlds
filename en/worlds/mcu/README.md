@@ -42,7 +42,7 @@ M/O[time_stone] -> W@t[1] -> W@t[0]
 H/E <> M/Uni[i] -> +O[trace]@M/Uni[j]
 Civ[earth] <> Civ[asgard] + Civ[kree]
 !W/V[half] -> ~Civ[1..n]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]
 Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 ```
@@ -53,6 +53,7 @@ Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]
 - **Axiom 1** — is executed: the interactions of people, agents and other entities do not give the parties a direct comparison `U`; Even a common goal does not guarantee coincidence of understanding.
 - **Axiom 2** — is loaded: `V` and the experience `~H.U` is irreversible. But the Time Stone, Traveling into the past and branching realities go beyond the simple rollback model `S(...)@t[0]`.
 - **Axiom 3** — executed: artifacts and footprints change worlds and understanding through `<>` They do not copy `U` between media.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -74,13 +75,13 @@ Asgardians and the inhabitants of the universal pantheon can receive the status 
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the earthly network, so `planet_earth` is assigned. Humans and transformed beings justify `biological_earth`, while AI, ships, and technology justify `technological_earth`; expeditions and mystical arts add neither `cosmic` nor `field` to the entire network.
+- **`Civ[earth]`.** Earth is the original environment of humans and the earthly network, so `planet_earth` is assigned. Humans and transformed beings justify `biological`, while AI, ships, and technology justify `technological`; expeditions and mystical arts add neither `cosmic` nor `field` to the entire network.
 - **`Civ[asgard]`.** Asgard is the original environment of the Asgardian network, so `planet_asgard` is used. Asgardians justify `biological_asgard`, while the Bifrost, ships, and technology justify `technological_asgard`; rites and ideas of Valhalla do not create `field`.
 - **`Civ[kree]`.** Hala is the Kree's original planet, so `planet_hala` is assigned. The Kree justify `biological_kree`, while military and technical infrastructure justifies `technological_kree`; interstellar scale does not create `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`
 - `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`
 
@@ -98,7 +99,7 @@ Asgardians and the inhabitants of the universal pantheon can receive the status 
 
 **→ Key question 6:** `Civ[earth]`, `Civ[asgard]`, `Civ[kree]`, and other societies maintain distinct networks through artifacts and institutions; the snap causes mass `!V` and `~Civ`, but not a single destruction of all civilizations.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`; `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[asgard]/Basis[planet_asgard,biological_asgard,technological_asgard]`; `Civ[kree]/Basis[planet_hala,biological_kree,technological_kree]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

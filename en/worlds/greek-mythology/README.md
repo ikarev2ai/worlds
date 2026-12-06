@@ -43,8 +43,8 @@ MISMATCH?(H[orpheus].U,H[orpheus] <> G[hades]) = TRUE -> !H[eurydice]
 (~H[orpheus].U) = UNKNOWN
 E[prometheus] -> +M/O[fire,knowledge] -> ~Civ[human]
 Civ[hellenic] = {H[1..n],O[1..m],τ[1..k]}
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[hellenic]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -53,6 +53,7 @@ Civ[hellenic]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is fulfilled: prophecies and signs do not give a direct comparison of `H.U` and `G.U`. Even the personal appearance of God is an interaction, not a revelation of his understanding. The meaning of the message is verified through new tracks and actions.
 - **Axiom 2** — is fulfilled: the death of Eurydice, the consequences of the violated condition and the deeds of the heroes are irreversible. Seasonal cycles and returns from Hades are not declared a general rollback of base time, and metamorphosis does not automatically restore the former form of the carrier.
 - **Axiom 3** — is performed: the gods change people through fire, artifacts, dreams, oracles, transformations and other traces. Prometheus training and oracle messages do not copy `G.U` into humans.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -72,13 +73,13 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Biological reproduction justifies `biological_earth`, while the knowledge, crafts, weapons, and construction received from Prometheus justify `technological`.
-- **`Civ[hellenic]`.** City-states exist on Earth and have `planet_earth`. Humans justify `biological_earth`, while crafts, construction, and written traces justify `technological`; temples, mysteries, and oracles do not establish a necessary `field`.
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Biological reproduction justifies `biological`, while the knowledge, crafts, weapons, and construction received from Prometheus justify `technological`.
+- **`Civ[hellenic]`.** City-states exist on Earth and have `planet_earth`. Humans justify `biological`, while crafts, construction, and written traces justify `technological`; temples, mysteries, and oracles do not establish a necessary `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[hellenic]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -94,12 +95,12 @@ The presence of a name, a temple, a myth of origin and ability to act makes it p
 
 **→ Key question 6:** City-states and cults form intersecting `Civ[hellenic]`; myths transmit norms between generations, while divine participation does not create a single civilization with humans.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[hellenic]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[hellenic]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The metamorphoses of Daphne and Arachna preserve or create `V`, but do not determine the fate of the former carrier `H.U`. It is not ascertained whether this saving of Life is sufficient or how to assess the loss of the conditions of understanding. Attached to [Question 5 "Saved Life Without Understanding"](../../ontology/questions.md#question-5-life-preserved-v-without-understanding-u) of the "Open Questions" section.
+The metamorphoses of Daphne and Arachna preserve or create `V`, but do not determine the fate of the former carrier `H.U`. It is not ascertained whether this saving of Life is sufficient or how to assess the loss of the conditions of understanding. Attached to [Question 5 "Saved Life Without Understanding"](../../ontology/questions.md#question-5-life-preserved-v-without-understanding-u) in the 'Open questions' section of the "Open Questions" section.
 
-A change of body during metamorphosis does not prove either the preservation of the former `H.U`, or the emergence of a new carrier. The criterion of identity refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) of the "Open questions" section.
+A change of body during metamorphosis does not prove either the preservation of the former `H.U`, or the emergence of a new carrier. The criterion of identity refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section of the "Open questions" section.
 
-Signs, diseases, victories and natural phenomena are attributed to the action of specific gods, however, `G.U` is not available, and one event can receive different religious explanations. The external method of attribution of the action `G`. is not defined. Attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) section "Open questions"; No new question is required.
+Signs, diseases, victories and natural phenomena are attributed to the action of specific gods, however, `G.U` is not available, and one event can receive different religious explanations. The external method of attribution of the action `G`. is not defined. Attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) in the 'Open questions' section section "Open questions"; No new question is required.

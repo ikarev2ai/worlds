@@ -28,7 +28,7 @@ H[povlov] <> H[posse][infosphere,L] -> ~H.U + ~W
 E[alien] <> H[artifacts,messages]
 (Civ[alien]) = UNKNOWN
 W/O[crystal] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -38,6 +38,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: the message "Join us" does not open `E.U` of the sender; Different parties detect a discrepancy within themselves and test it with new interactions rather than an external meter.
 - **Axiom 2** — is performed: modeling instructions and scripts is reversible. But the implementation of an unknown technology in `W` creates irreversible consequences for `V` and media.
 - **Axiom 3** — performed: alien influence comes through artifacts and the infosphere Collective verification changes understanding through traces without copying `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -55,12 +56,12 @@ Alien sources may receive statuses `G` or demons in human descriptions because o
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and dolphins, so `planet_earth` is assigned. Biological participants justify `biological_earth`, while Gerald's orbital work, the infosphere, and distributed technical means justify `technological`; orbital work does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and dolphins, so `planet_earth` is assigned. Biological participants justify `biological`, while Gerald's orbital work, the infosphere, and distributed technical means justify `technological`; orbital work does not create `cosmic`.
 - **Possible `Civ[alien]`.** The traces reveal neither original bearers, their planet, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -77,8 +78,8 @@ Alien sources may receive statuses `G` or demons in human descriptions because o
 
 **→ Key question 6:** `Civ[earth]` may change or disappear after adopting foreign instructions, while the existence of `Civ[alien]` is inferred only from artifacts and remains `UNKNOWN`; traces do not prove continuity between the parties.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; adopting alien technology without testing it can destroy a civilization.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; adopting alien technology without testing it can destroy a civilization.
 
 ## Open questions
 
-The nature of the carrier inside the artifact and the status of its possible `A.U`: are not established: an independent subject, a sender's track or a program without `U`. Refers to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+The nature of the carrier inside the artifact and the status of its possible `A.U`: are not established: an independent subject, a sender's track or a program without `U`. Refers to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.

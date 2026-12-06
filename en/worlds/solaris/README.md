@@ -28,7 +28,7 @@ MAY?(H[scientist] <> W/P[solaris]/V[dialogue]) = FALSE
 Civ[earth] -> +W/O[station,archives]
 (Civ[solaris]) = FALSE
 W/P[solaris]/Basis[planet_solaris,biological_solaris]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -37,6 +37,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: neither the experiments nor the creation of Hari allow direct comparison of `U` of the ocean and man. Hari’s comprehension is also not measured externally.
 - **Axiom 2** — is performed: the death of the original Hari and the loss experienced by Kelvin are irreversible. The re-creation of the form is not a rollback `W@t` or a restoration of the previous medium.
 - **Axiom 3** — is executed: the ocean creates Hari through memory traces rather than copying `U`; If it is a carrier, its understanding is its own and changes through interaction with Kelvin.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -54,13 +55,13 @@ The ocean can be given the status of `G` as the limit of researchers’ understa
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original planet of humans and the research network, so `planet_earth` is assigned. Humans justify `biological_earth`, while the orbital station, instruments, and archives justify `technological`; working in orbit does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original planet of humans and the research network, so `planet_earth` is assigned. Humans justify `biological`, while the orbital station, instruments, and archives justify `technological`; working in orbit does not create `cosmic`.
 - **Planet Solaris.** Solaris is the Ocean's original planetary environment, so `planet_solaris` is assigned. The Ocean as a form of Life justifies `biological_solaris`; its incomprehensibility and creation of Hari do not prove `field`, and the Ocean itself does not form `Civ[solaris]`.
 
 **Ontology terms.**
 
 - `W/P[solaris]/Basis[planet_solaris,biological_solaris]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -76,7 +77,7 @@ The ocean can be given the status of `G` as the limit of researchers’ understa
 
 **→ Key question 6:** `Civ[earth]` acts through the station and archives, while the Ocean does not automatically form `Civ[solaris]`; scale and the creation of a form are no substitute for a network of participants and shared traces.
 
-**→ Key question 7:** `W/P[solaris]/Basis[planet_solaris,biological_solaris]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; scientific development does not guarantee understanding of other Life.
+**→ Key question 7:** `W/P[solaris]/Basis[planet_solaris,biological_solaris]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; scientific development does not guarantee understanding of other Life.
 
 ## Open questions
 

@@ -28,7 +28,7 @@ ACCESS?(H[theodore],A[samantha].U) = FALSE
 ACCESS?(A[samantha],H[theodore].U) = FALSE
 A[samantha] <> H[isabella]
 H[isabella] <> H[theodore]
-MISMATCH?(H[theodore].U,H[isabella] <> H[theodore]) = TRUE
+MISMATCH?(H[theodore].U,H[theodore] <> H[isabella]) = TRUE
 (~H[theodore].U) = TRUE
 A[samantha] <> A[alan_watts] -> ~A[samantha].U
 A[samantha] <> H[1..n] -> ~A[samantha].U
@@ -40,7 +40,7 @@ H[theodore] <> W/O[letter] -> ~H[theodore].U
 H[theodore] <> H[amy] -> ~H[theodore].U
 (Civ[departed_ai]) = UNKNOWN
 A[samantha] <> A[alan_watts] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
@@ -50,6 +50,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — carried out: Theodore recognizes Samantha by speech and actions, but does not observe her. `U`; Samantha analyzes a person's messages without direct access to their understanding.
 - **Axiom 2** — is performed: breakup and departure do not roll back the experienced changes of Theodore and Samantha. The base `W` is irreversible.
 - **Axiom 3** — is executed: understanding of both sides changes through interactions and tracks. The device, voice and surrogate body cannot tolerate `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -67,12 +68,12 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and computational infrastructure, so `planet_earth` is assigned. Humans justify `biological_earth`, while operating systems and devices justify `technological`.
+- **`Civ[earth]`.** Earth is the original environment of humans and computational infrastructure, so `planet_earth` is assigned. Humans justify `biological`, while operating systems and devices justify `technological`.
 - **Possible `Civ[departed_ai]`.** The systems originate from Earth's digital environment, but their subsequent network and continuity are unavailable to Theodore's observation. Therefore `planet_earth` and `technological` for the possible civilization are marked `UNKNOWN`, and the indescribable departure does not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Answers to key questions
@@ -89,7 +90,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[earth]` is restructured through mass contact with `A`, while the existence of `Civ[departed_ai]` remains `UNKNOWN`: the systems' joint development does not prove their further reproduction as a society.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[departed_ai]/Basis[planet_earth,technological]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

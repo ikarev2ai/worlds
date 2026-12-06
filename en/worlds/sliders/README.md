@@ -35,7 +35,7 @@ H[traveler] <> E[kromagg] -> MISMATCH?(H[traveler].U,H[traveler] <> E[kromagg]) 
 (!H[traveler]) = UNKNOWN
 Civ[kromagg] <> Civ[earth][1..n] -> ~Civ[earth][1..n]
 (Civ[earth][1] = Civ[earth][2]) = FALSE
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]
 ```
 
@@ -45,6 +45,7 @@ Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]
 - **Axiom 1** — is performed: the external similarity of the twins and memories of a parallel history do not give a comparison of integral `U`. Travelers test each other through messages and actions.
 - **Axiom 2** — is executed: the other Earth is not a rollback of the original `S(W)`. Deaths, conquests, and changes experienced remain events of the respective worlds, even if the traveler leaves them.
 - **Axiom 3** — is executed: the timer creates a material channel, and knowledge about the worlds acts through records, language and interactions. Sliding does not convey ready-made understanding to the double.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,12 +63,12 @@ Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** People from parallel Earths have the original foundation `planet_earth`. Their biology justifies `biological_earth`, while the timer, records, transport, and weapons justify `technological`; sliding between `Uni` does not create `cosmic`.
+- **`Civ[earth]`.** People from parallel Earths have the original foundation `planet_earth`. Their biology justifies `biological`, while the timer, records, transport, and weapons justify `technological`; sliding between `Uni` does not create `cosmic`.
 - **`Civ[kromagg]`.** The Kromaggs originate from a parallel Earth and have `planet_earth`. Their biology justifies `biological_kromagg`, while sliding devices, fleets, and suppression systems justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]`
 
 ## Answers to key questions
@@ -84,7 +85,7 @@ Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]
 
 **→ Key question 6:** Parallel Earths contain variants of `Civ[earth]` with different institutions and traces; shared origin does not establish identity, while `Civ[kromagg]` expansion changes boundaries through war.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]`; sliding multiplies possible trajectories but guarantees neither sustainable contact nor merged understanding between doubles.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]`; sliding multiplies possible trajectories but guarantees neither sustainable contact nor merged understanding between doubles.
 
 ## Open questions
 

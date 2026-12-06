@@ -39,8 +39,8 @@ H[joshua] + A[alphie] -> !W/O[nomad]
 A[alphie] -> A[nirmata][new]
 Civ[western] -> MAY?(!Civ[simulant])
 Civ[new_asia] <> Civ[simulant]
-Civ[western]/Basis[planet_earth,biological_earth,technological]
-Civ[new_asia]/Basis[planet_earth,biological_earth,technological]
+Civ[western]/Basis[planet_earth,biological,technological]
+Civ[new_asia]/Basis[planet_earth,biological,technological]
 Civ[simulant]/Basis[planet_earth,technological]
 ```
 
@@ -50,6 +50,7 @@ Civ[simulant]/Basis[planet_earth,technological]
 - **Axiom 1** — performed: the military classifies simulants by appearance and function, but does not observe them `U`; Maya's memory remains data, not access to her understanding.
 - **Axiom 2** — is performed: the destruction of NOMAD does not restore the dead, and the Maya simulator does not cancel the death of the body. Joshua and Alfie maintain irreversible change through their experiences.
 - **Axiom 3** — carried out: Joshua changes through relationships with Alfie and Haroun, and Alfie — through care, fear and choice. The memory medium creates the conditions of the new circuit, but does not carry `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -67,14 +68,14 @@ Nirmatha plays the role of creator and ultimate image for some carriers, but May
 
 **Natural language.**
 
-- **`Civ[western]`.** The Western states exist on Earth and have `planet_earth`. Humans justify `biological_earth`, while robotics, ships, and orbital NOMAD justify `technological`; the orbital system does not create `cosmic`.
-- **`Civ[new_asia]`.** New Asia has the original environment `planet_earth`. Humans justify `biological_earth`, while simulants, cities, and infrastructure justify `technological`; monasteries and veneration of Nirmata do not create `field`.
-- **`Civ[simulant]`.** Simulants arose in Earth's technical environment and have `planet_earth`. Their bearers, settlements, and digital memory justify `technological`; religious services create neither `field` nor `biological_earth`.
+- **`Civ[western]`.** The Western states exist on Earth and have `planet_earth`. Humans justify `biological`, while robotics, ships, and orbital NOMAD justify `technological`; the orbital system does not create `cosmic`.
+- **`Civ[new_asia]`.** New Asia has the original environment `planet_earth`. Humans justify `biological`, while simulants, cities, and infrastructure justify `technological`; monasteries and veneration of Nirmata do not create `field`.
+- **`Civ[simulant]`.** Simulants arose in Earth's technical environment and have `planet_earth`. Their bearers, settlements, and digital memory justify `technological`; religious services create neither `field` nor `biological`.
 
 **Ontology terms.**
 
-- `Civ[western]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[western]/Basis[planet_earth,biological,technological]`
+- `Civ[new_asia]/Basis[planet_earth,biological,technological]`
 - `Civ[simulant]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
@@ -91,8 +92,8 @@ Nirmatha plays the role of creator and ultimate image for some carriers, but May
 
 **→ Key question 6:** `Civ[western]`, `Civ[new_asia]`, and `Civ[simulant]` differ in their treatment of `A` and infrastructure; Nirmata and Maya's recordings maintain continuity without copying `U`.
 
-**→ Key question 7:** `Civ[western]/Basis[planet_earth,biological_earth,technological]`; `Civ[new_asia]/Basis[planet_earth,biological_earth,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[western]/Basis[planet_earth,biological,technological]`; `Civ[new_asia]/Basis[planet_earth,biological,technological]`; `Civ[simulant]/Basis[planet_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Destroying simulants and disabling media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). Recreation of Maya from memory — to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+Destroying simulants and disabling media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section. Recreation of Maya from memory — to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

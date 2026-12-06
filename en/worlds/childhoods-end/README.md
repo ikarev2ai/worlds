@@ -43,7 +43,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1]
 !Civ[human] -> +O[overlord_records]
 M/E[transformed]/Basis[field]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -52,6 +52,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: Overlords read the tracks and control events, but do not gain access to `H.U`; . Even they cannot directly observe `G[overmind].U`.
 - **Axiom 2** — is fulfilled: utopia and subsequent transition do not roll back the past history. Knowledge preserved by the Lords does not restore Earth, Life, or Jan.
 - **Axiom 3** — is performed: people change through management, culture and relationships, and children — through a new circuit of interaction. Merging with Supermind is not described as transmitting or copying ready-made `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -70,13 +71,13 @@ Superintelligence is denoted `G[overmind]` as the limit of understanding of men 
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while cities, science, and infrastructure in the Overlords' era justify `technological`; Jan's flight does not create `cosmic`.
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while cities, science, and infrastructure in the Overlords' era justify `technological`; Jan's flight does not create `cosmic`.
 - **Transformed children.** Their new mode of existence and collective development necessarily depend on merging with the Overmind as an immaterial environment. This justifies `M/E[transformed]/Basis[field]` but proves neither a new `Civ` nor the preservation of individual `U`.
 
 **Ontology terms.**
 
 - `M/E[transformed]/Basis[field]`
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -92,8 +93,8 @@ Superintelligence is denoted `G[overmind]` as the limit of understanding of men 
 
 **→ Key question 6:** `Civ[human]` ceases to exist as an independent network when the children make their transition, despite the preserved Overlord records; merging with the Overmind proves neither continuation of human civilization nor of individual `U`.
 
-**→ Key question 7:** `M/E[transformed]/Basis[field]`; `Civ[human]/Basis[planet_earth,biological_earth,technological]`; neither a new `Civ` nor the preservation of individual `U` is asserted.
+**→ Key question 7:** `M/E[transformed]/Basis[field]`; `Civ[human]/Basis[planet_earth,biological,technological]`; neither a new `Civ` nor the preservation of individual `U` is asserted.
 
 ## Open questions
 
-The transformation of children and the uncertainty of their individual `U` refer to [Question 13, "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+The transformation of children and the uncertainty of their individual `U` refer to [Question 13, "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

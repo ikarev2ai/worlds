@@ -51,7 +51,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[cybertron] = {E[autobot][1..n],E[decepticon][1..m],τ[1..k]}
 C(E[megatron]) -> MAY?(!Civ[earth])
 Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -60,6 +60,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
 - **Axiom 1** — is performed: people and cyberthrones learn each other's goals through speech and actions. Allspark, scanning and body control do not reveal `U` for external comparison.
 - **Axiom 2** — is performed: the restoration of Optimus does not cancel his death and the events experienced by the allies; The destruction of the Fallen and Cybertron device is irreversible.
 - **Axiom 3** — is executed: Sam, Michaela and the Autobots change through trust and collaborative action. Symbols and the Matrix are traces and conditions of the circuit, not copies of `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -80,12 +81,12 @@ Allspark serves as the source of forms and ultimate myth of cybertrons, but in e
 **Natural language.**
 
 - **`Civ[cybertron]`.** Cybertron is the Cybertronians' original planet, so `planet_cybertron` is assigned. Mechanical bearers, bodies, ships, and technical infrastructure justify `technological_cybertron`; interstellar war and the space bridge do not create `cosmic`.
-- **`Civ[earth]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while transport, weapons, communications, and lunar research justify `technological_earth`; research on the Moon does not create `cosmic`.
+- **`Civ[earth]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological`, while transport, weapons, communications, and lunar research justify `technological`; research on the Moon does not create `cosmic`.
 
 **Ontology terms.**
 
 - `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -101,8 +102,8 @@ Allspark serves as the source of forms and ultimate myth of cybertrons, but in e
 
 **→ Key question 6:** `Civ[cybertron]` is divided into factions, while `Civ[earth]` becomes a resource for restoring it; the AllSpark creates conditions for new carriers without shared `U`, while survivors maintain the network after their planet's destruction.
 
-**→ Key question 7:** `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; saving one civilization at another's expense is not sustainable development.
+**→ Key question 7:** `Civ[cybertron]/Basis[planet_cybertron,technological_cybertron]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; saving one civilization at another's expense is not sustainable development.
 
 ## Open questions
 
-The restoration of Optimus and Megatron after the destruction of the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+The restoration of Optimus and Megatron after the destruction of the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

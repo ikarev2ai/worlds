@@ -31,7 +31,7 @@ C(H[party]) -> D/W/O[surveillance] <> H -> ~H.U + MAY?(!H)
 H[party] -> +W/O[big_brother] -> G[big_brother]
 Civ[oceania] -> +O[rewritten_history] + L[newspeak]
 O[rewritten_history] -> ~Civ[oceania]
-Civ[oceania]/Basis[planet_earth,biological_earth,technological]
+Civ[oceania]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -40,6 +40,7 @@ Civ[oceania]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: observation and recognition do not reveal the integral `U`. The party must receive and coerce messages. Winston discovers a discrepancy within himself.
 - **Axiom 2** — is performed: rewriting documents does not roll back `W@t`, and the destruction of relationships, bodily harm and changes experienced are irreversible.
 - **Axiom 3** — is executed: The party changes understanding through records, language, surveillance and violence. Neither newspeak nor torture is direct copying. n `U` Party to man.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -57,11 +58,11 @@ Big Brother can be described as omniscient and omnipresent `G[big_brother]`. Thi
 
 **Natural language.**
 
-- **`Civ[oceania]`.** Oceania exists on Earth and has `planet_earth`. Its population justifies `biological_earth`, while telescreens, surveillance apparatus, ministries, and production justify `technological`; political rituals and the sacralization of ideology do not create `field`.
+- **`Civ[oceania]`.** Oceania exists on Earth and has `planet_earth`. Its population justifies `biological`, while telescreens, surveillance apparatus, ministries, and production justify `technological`; political rituals and the sacralization of ideology do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[oceania]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[oceania]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -77,7 +78,7 @@ Big Brother can be described as omniscient and omnipresent `G[big_brother]`. Thi
 
 **→ Key question 6:** `Civ[oceania]` reproduces itself through the Party, Newspeak, war, and the rewriting of traces; changing archives maintains continuity of power without changing the base past.
 
-**→ Key question 7:** `Civ[oceania]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[oceania]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

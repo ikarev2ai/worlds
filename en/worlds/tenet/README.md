@@ -46,8 +46,8 @@ H[protagonist] <> H[neil] -> ~H[neil].U
 H[protagonist]@t[future] -> +W/O[tenet]
 Civ[future] <> Civ[present]
 W/O[algorithm] -> MAY?(!Civ[present])
-Civ[present]/Basis[planet_earth,biological_earth,technological]
-Civ[future]/Basis[planet_earth,biological_earth,technological]
+Civ[present]/Basis[planet_earth,biological,technological]
+Civ[future]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -56,6 +56,7 @@ Civ[future]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the encounter of the Protagonist states and the different history of Neil's friendship do not make `U` observable or comparable. Knowledge of a future event is not access to someone else’s understanding.
 - **Axiom 2 (load)** — Inverted media move backwards along `W@t`, but the base world itself does not roll back. The demise of the Nile and the changes of understanding experienced persist. The algorithm is aimed at `!W/V`, not reversible `S(W)`.
 - **Axiom 3** — is performed: temporary ticks transmit information through traces, and the relationship between the protagonist and Neal changes them `U` through interaction. Simultaneous media states are not created by transferring or copying `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -74,13 +75,13 @@ Civ[future]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[present]`.** The present-day network exists on Earth and has `planet_earth`. Humans justify `biological_earth`, while turnstiles, protective suits, capsules, and military logistics justify `technological`.
-- **`Civ[future]`.** Future humanity retains the original foundation `planet_earth`. Humans justify `biological_earth`, while the Algorithm and means of reverse causality justify `technological`.
+- **`Civ[present]`.** The present-day network exists on Earth and has `planet_earth`. Humans justify `biological`, while turnstiles, protective suits, capsules, and military logistics justify `technological`.
+- **`Civ[future]`.** Future humanity retains the original foundation `planet_earth`. Humans justify `biological`, while the Algorithm and means of reverse causality justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[present]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[future]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[present]/Basis[planet_earth,biological,technological]`
+- `Civ[future]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -96,8 +97,8 @@ Civ[future]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[present]` and `Civ[future]` are connected through inverted objects and covert operations; shared causality proves neither identity between civilizations at different points along `W@t` nor their shared understanding.
 
-**→ Key question 7:** `Civ[present]/Basis[planet_earth,biological_earth,technological]`; `Civ[future]/Basis[planet_earth,biological_earth,technological]`; inversion expands technical capabilities, but the Algorithm makes the future destructive without a prohibition on mass `!Civ`.
+**→ Key question 7:** `Civ[present]/Basis[planet_earth,biological,technological]`; `Civ[future]/Basis[planet_earth,biological,technological]`; inversion expands technical capabilities, but the Algorithm makes the future destructive without a prohibition on mass `!Civ`.
 
 ## Open questions
 
-The film clarifies the gap in the coexistence of personal sequences in one `W@t`: several states of one medium are permissible. The defended battle of the protagonist takes place with himself. But direct contact between the normal and inverted body leads to annihilation. There is no general criterion that distinguishes safe from destructive interaction. Loop, In which the future Protagonist creates "The Argument" and recruits Neal, as well as uncertainty about the survival of the future after running the algorithm refer to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; A new separate question is not required.
+The film clarifies the gap in the coexistence of personal sequences in one `W@t`: several states of one medium are permissible. The defended battle of the protagonist takes place with himself. But direct contact between the normal and inverted body leads to annihilation. There is no general criterion that distinguishes safe from destructive interaction. Loop, In which the future Protagonist creates "The Argument" and recruits Neal, as well as uncertainty about the survival of the future after running the algorithm refer to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open Questions" section; A new separate question is not required.

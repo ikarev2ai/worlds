@@ -24,8 +24,8 @@ E[portia] <> H[biological,trace] -> ~H.U
 Civ[human] <> Civ[portia]
 (Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
 Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]
-Civ[human]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[joint]/Basis[planet_earth,planet_portia,biological,biological_portia,technological,technological_portia]
 ```
 
 ## Ontology applicability check
@@ -33,6 +33,7 @@ Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,t
 - **Sufficiency** — `A/E` `D`, `V`, `C`, `G` and traces are sufficient to distinguish Kern's actual role, Its status in understanding spiders and biological effects on humans.
 - **Axiom 1** — performed: no observation Kern, No biological contact makes `A.U`, . `E.U` or `H.U` available for direct comparison.
 - **Axiom 3** — is performed: the shift in understanding of people occurs through the biological footprint and `<>`, not through transmission or copying `E[portia].U`; `L` is not required.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -52,14 +53,14 @@ Kern can receive the status `G` in the description of spiders as the creator and
 **Natural language.**
 
 - **`Civ[portia]`.** Portia is the spiders' original planet, so `planet_portia` is assigned. Their biology and inherited memory justify `biological_portia`, while vibrational tools and buildings justify `technological_portia`; reaching orbit does not add `cosmic`.
-- **`Civ[human]`.** The surviving humans originate from Earth and retain `planet_earth` despite relocation. Their nature justifies `biological_earth`, while archives and ship infrastructure justify `technological_earth`.
-- **`Civ[joint]`.** The shared network connects the original environments of humans and spiders and therefore has `planet_earth` and `planet_portia`. Biological participants on both sides justify `biological_earth` and `biological_portia`, while their shared technical knowledge justifies `technological_earth` and `technological_portia`.
+- **`Civ[human]`.** The surviving humans originate from Earth and retain `planet_earth` despite relocation. Their nature justifies `biological`, while archives and ship infrastructure justify `technological`.
+- **`Civ[joint]`.** The shared network connects the original environments of humans and spiders and therefore has `planet_earth` and `planet_portia`. Biological participants on both sides justify `biological` and `biological_portia`, while their shared technical knowledge justifies `technological` and `technological_portia`.
 
 **Ontology terms.**
 
 - `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`
-- `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[joint]/Basis[planet_earth,planet_portia,biological,biological_portia,technological,technological_portia]`
 
 ## Answers to key questions
 
@@ -75,7 +76,7 @@ Kern can receive the status `G` in the description of spiders as the creator and
 
 **→ Key question 6:** `Civ[portia]` reproduces itself through inherited memory and technology, while `Civ[human]` does so through archives and survivors; their contact may create `Civ[joint]` with new continuity rather than a simple merging of previous understandings.
 
-**→ Key question 7:** `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`; `Civ[human]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological_earth,biological_portia,technological_earth,technological_portia]`; sustainability arises from recognizing other Life, not from assimilation or destruction.
+**→ Key question 7:** `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`; `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological,biological_portia,technological,technological_portia]`; sustainability arises from recognizing other Life, not from assimilation or destruction.
 
 ## Open questions
 

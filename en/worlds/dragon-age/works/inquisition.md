@@ -16,7 +16,7 @@ The explosion at the meeting creates a breach and breaks into the Shadow, and th
 
 ## UWI contour
 
-`M[dragon_age]`; `C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas] + !V`; `H[inquisitor] <> M/O[anchor] -> !<>(M[fade],M[thedas])`; `H[inquisition] -> H[1..n] <>`; `E[solas] -> MAY?(!M/O[veil])`
+`M[dragon_age]`; `C(E[corypheus]) -> M/O[sfera] -> M[fade] <> M[thedas] + !V`; `H[inquisitor] <> M/O[anchor] -> (M[fade] <> M[thedas]) = FALSE`; `H[inquisition] <> H[1..n]`; `E[solas] -> MAY?(!M/O[veil])`
 
 ## Contribution to the overall stress test
 

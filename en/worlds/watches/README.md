@@ -50,8 +50,8 @@ G[dual] -> ~H[other] + MAY?(!H) + MAY?(!V)
 H[light] + H[dark] + H[inquisition] <> G[dual]
 Civ[human] <> Civ[other]
 W/O[treaty] -> MAY?(Civ[human] <> Civ[other])
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[other]/Basis[planet_earth,biological_earth,technological,field]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[other]/Basis[planet_earth,biological,technological,field]
 ```
 
 ## Ontology applicability check
@@ -60,6 +60,7 @@ Civ[other]/Basis[planet_earth,biological_earth,technological,field]
 - **Axiom 1** — is performed: magical observation, emotional impact and prophecies do not make whole `U` comparable. Even the capture of the form by the Two-One does not reveal to the external observer the understanding of the carrier.
 - **Axiom 2** — is performed: death, initiation and consequences of magical operations are irreversible. The chalk of Destiny changes further events, and prophecy is not a complete rollback. `W@t`.
 - **Axiom 3** — is executed: spells, artifacts, prophecies and plans affect through interactions and footprints. Fuaran changes the conditions of the carrier, and does not tolerate ready-made understanding; The appearance of a mirror does not prove the copying of someone else's `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -81,13 +82,13 @@ Light and Darkness are the ultimate bases in the descriptions of the Others, but
 
 **Natural language.**
 
-- **`Civ[human]`.** Ordinary humanity exists on Earth and has `planet_earth`. Humans justify `biological_earth`, while cities, weapons, records, and technology justify `technological`; ideas of Light and Darkness do not create a separate foundation.
-- **`Civ[other]`.** The Others arise among earthly humans and have `planet_earth`. Their biological nature justifies `biological_earth`, while the Watches, technology, and institutions justify `technological`; initiation, abilities, and development necessarily depend on the Twilight, justifying `field`.
+- **`Civ[human]`.** Ordinary humanity exists on Earth and has `planet_earth`. Humans justify `biological`, while cities, weapons, records, and technology justify `technological`; ideas of Light and Darkness do not create a separate foundation.
+- **`Civ[other]`.** The Others arise among earthly humans and have `planet_earth`. Their biological nature justifies `biological`, while the Watches, technology, and institutions justify `technological`; initiation, abilities, and development necessarily depend on the Twilight, justifying `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[other]/Basis[planet_earth,biological,technological,field]`
 
 ## Answers to key questions
 
@@ -103,8 +104,8 @@ Light and Darkness are the ultimate bases in the descriptions of the Others, but
 
 **→ Key question 6:** `Civ[human]` and `Civ[other]` overlap territorially and reproduce their boundaries through the Watches and treaties; the Twilight is not a civilization, and shared institutions do not create a shared `U`.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[other]/Basis[planet_earth,biological_earth,technological,field]`; the future depends on limiting intervention, not on self-control alone.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[other]/Basis[planet_earth,biological,technological,field]`; the future depends on limiting intervention, not on self-control alone.
 
 ## Open questions
 
-Prophets receive information about the future by staying in the current tact and not creating a proven time loop. An example of Kesha and later predictions is attached to [Question 8 "Foreshadowing without a time loop"](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-uniwt) of the "Open questions" section; No new question is required.
+Prophets receive information about the future by staying in the current tact and not creating a proven time loop. An example of Kesha and later predictions is attached to [Question 8 "Foreshadowing without a time loop"](../../ontology/questions.md#question-8-foreknowledge-without-a-base-time-loop-uniwt) in the 'Open questions' section of the "Open questions" section; No new question is required.

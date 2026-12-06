@@ -34,9 +34,9 @@ H[murph] -> (!W/P[earth]/H) = FALSE
 H[brand] -> +V[W/P[edmunds]]
 !V[crops] -> ~Civ[earth]
 H[cooper] -> +O[quantum_data] -> +Civ[cooper_station]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]
-Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[cooper_station]/Basis[planet_earth,biological,technological]
+Civ[edmundo]/Basis[planet_edmunds,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -45,6 +45,7 @@ Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]
 - **Axiom 1** — is executed: messages, robot settings and gravitational signs do not allow comparison `U`. Murph must recognize the meaning of the trail herself, and Cooper has no proof of understanding of future creators.
 - **Axiom 2** — loaded: relativistic time differences are irreversible. a tesseract returns the impact to the past `W@t`, without being `S(W)`. Such a rollback is not covered by a guarantee of the reversibility of the simulation.
 - **Axiom 3** — performed: Quantum data and coordinates affect Murph through clocks, books and gravitational tracks. The finished `H[cooper].U` is not transferred to it. TARS and CASE have their own understanding: the creation of their outlines and traces, not copies. `U` creators.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,15 +63,15 @@ Future creators of the wormhole and tesseract may be perceived by humans as `G`,
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the disappearing cultures, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while NASA, TARS, CASE, and the ships justify `technological`; traveling through the wormhole does not create `cosmic`.
-- **`Civ[cooper_station]`.** Humans and the new network originate from Earth and therefore retain `planet_earth`. Biological humans justify `biological_earth`, while technical reproduction of living conditions in orbit justifies `technological`; the artificial station does not create `cosmic`.
-- **`Civ[edmundo]`.** The colony forms a new network on Edmunds's planet and therefore has `planet_edmunds`. Humans and embryos justify `biological_earth`, while ship equipment and the permanent settlement justify `technological`; landing alone does not add `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the disappearing cultures, so `planet_earth` is assigned. The biosphere justifies `biological`, while NASA, TARS, CASE, and the ships justify `technological`; traveling through the wormhole does not create `cosmic`.
+- **`Civ[cooper_station]`.** Humans and the new network originate from Earth and therefore retain `planet_earth`. Biological humans justify `biological`, while technical reproduction of living conditions in orbit justifies `technological`; the artificial station does not create `cosmic`.
+- **`Civ[edmundo]`.** The colony forms a new network on Edmunds's planet and therefore has `planet_edmunds`. Humans and embryos justify `biological`, while ship equipment and the permanent settlement justify `technological`; landing alone does not add `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[cooper_station]/Basis[planet_earth,biological,technological]`
+- `Civ[edmundo]/Basis[planet_edmunds,biological,technological]`
 
 ## Answers to key questions
 
@@ -86,8 +87,8 @@ Future creators of the wormhole and tesseract may be perceived by humans as `G`,
 
 **→ Key question 6:** `Civ[earth]` disintegrates as its conditions of reproduction deteriorate, while Cooper Station and Edmunds's colony form new contours; saving some humans does not prove that the future civilization is identical to the previous one.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[cooper_station]/Basis[planet_earth,biological_earth,technological]`; `Civ[edmundo]/Basis[planet_edmunds,biological_earth,technological]`; the future depends on preserving the conditions of Life, not merely overcoming gravity.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[cooper_station]/Basis[planet_earth,biological,technological]`; `Civ[edmundo]/Basis[planet_edmunds,biological,technological]`; the future depends on preserving the conditions of Life, not merely overcoming gravity.
 
 ## Open questions
 
-NASA's coordinates and quantum data are getting a source in the future that is itself made possible by these tracks. This is attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section on base time loops; No new question is required.
+NASA's coordinates and quantum data are getting a source in the future that is itself made possible by these tracks. This is attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open questions" section on base time loops; No new question is required.

@@ -33,7 +33,7 @@ REVERSIBLE?(W/H[cage].U@t[1],W/H[cage].U@t[0]) = FALSE
 H[cage] + H[rita] -> !E[omega] -> (W@t[1] -> W@t[0]) = FALSE
 Civ[human] <> Civ[mimic][N → 1]
 REVERSIBLE?(Civ[human]@t[1],Civ[human]@t[0]) = UNKNOWN
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 Civ[mimic]/Basis[planet,biological_mimic]
 ```
 
@@ -43,6 +43,7 @@ Civ[mimic]/Basis[planet,biological_mimic]
 - **Axiom 1** — is performed: Cage's precognition does not reveal his understanding of Rita and does not give an objective comparison `U` with facial expressions. Each attempt requires new interaction and verification of messages.
 - **Axiom 2** — is loaded: discharges do not occur in `S(W)`, but in the natural world. The restoration of external circumstances coexists with the preservation of the experience `~H[cage].U`, so events cannot be considered a complete rollback of the simulation.
 - **Axiom 3** — is performed: learning is through combat, speech and replay tracks. Cage doesn't copy understanding into Rita. Alpha blood exposure creates the conditions of ability, not tolerate ready-made `E.U` man.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -61,12 +62,12 @@ Civ[mimic]/Basis[planet,biological_mimic]
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while exoskeletons, aviation, communications, and military infrastructure justify `technological`; repetitions of the day do not create a new environment.
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while exoskeletons, aviation, communications, and military infrastructure justify `technological`; repetitions of the day do not create a new environment.
 - **`Civ[mimic]`.** Mimics have a planetary origin without a named home planet, so `planet` is used. Alphas, Omega, and subordinate forms justify `biological_mimic`; invading from space does not add `cosmic`, and the ability to alter time is connected to their organisms.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `Civ[mimic]/Basis[planet,biological_mimic]`
 
 ## Answers to key questions
@@ -83,8 +84,8 @@ Civ[mimic]/Basis[planet,biological_mimic]
 
 **→ Key question 6:** `Civ[human]` and `Civ[mimic]` maintain different contours of reproduction; time resets change their states, but Cage's preserved experience makes neither one shared history nor shared `U` of the two civilizations.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[mimic]/Basis[planet,biological_mimic]`; victory requires ending the contour of destruction, not merely technical superiority.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[mimic]/Basis[planet,biological_mimic]`; victory requires ending the contour of destruction, not merely technical superiority.
 
 ## Open questions
 
-Reset base time restores peace, but retains `~H[cage].U` The final reset after the destruction of the Omega is also not explained by the simulation rule. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; No new question is required.
+Reset base time restores peace, but retains `~H[cage].U` The final reset after the destruction of the Omega is also not explained by the simulation rule. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open Questions" section; No new question is required.

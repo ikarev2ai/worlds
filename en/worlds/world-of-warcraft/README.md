@@ -42,6 +42,7 @@ Civ[horde]/Basis[planet_azeroth,planet_draenor,biological_azeroth,biological_dra
 - **Axiom 1** — performed: NPC behavior does not prove `U` Character attribution occurs in the player's understanding through interaction with tracks and does not measure the internal state of the program.
 - **Axiom 2** — is executed: the states of the avatars and the simulated world are reversible. but time Relationships and experiences of `~H.U` in `W` are not rolled back by a patch.
 - **Axiom 3** — is executed: the simulation event becomes `+D/O`, which changes the understanding of epidemiologists in `W`; The meme is a shared footprint of the community.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 

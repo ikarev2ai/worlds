@@ -18,7 +18,7 @@ The environment of the natural world is divided into physical zones with differe
 
 ```
 M[fire_upon_the_deep]
-V[1..n] -> E[tines].U
+E[tines][N → 1]; E[tines].U
 !V[1] -> ~E[tines].U
 Civ[human] <> Civ[tines][N → 1]
 C(E[blight]) -> !Civ[1..n]
@@ -32,6 +32,7 @@ Civ[tines]/Basis[planet_tines_world,biological_tines,technological_tines]
 - **Axiom 1** — is performed: understanding the pack is an indivisible "black box" and unobservable from the outside, although its carrier is physically distributed.
 - **Axiom 2** — is performed: the death of an individual is irreversible; The resulting `~E[tines].U` follows a change in the circuit to `W@t` and is not a rollback of the simulation.
 - **Axiom 3** — is applicable: the general understanding changes through `<>` and physical traces in the media circuit, Not by copying `U` between individuals.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 

@@ -20,14 +20,14 @@ A separate circuit — Babylon-4: the station is moved from the future to the pa
 
 ```
 M[babylon_5]
-+W/O[babylon,5] -> (H + E[minbari] + E[narn] + E[centauri] + E[vorlon]) <>
++W/O[babylon_5] -> W/O[babylon_5] <> {H,E[minbari],E[narn],E[centauri],E[vorlon]}
 E[vorlon] <> E[shadows][younger,races] -> !V
-!<>(E[vorlon] + E[shadows],H + E[minbari]) -> ~H.U + ~E.U
+(E[vorlon] + E[shadows] <> H + E[minbari]) = FALSE -> ~H.U + ~E.U
 W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
+Civ[younger_races]/Basis[planet,biological,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
 Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 ```
 
@@ -37,6 +37,7 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 - **Axiom 1** — performed: Vorlons, Shadows and minor races cannot directly compare `U`; The cat interacts through rare traces without opening `E.U`.
 - **Axiom 2** — loaded: Babylon-4 and Valenus move back in base time `W@t`, and the trace of the future is in the past. This is not a rollback of the simulation and requires clarifying the boundaries of irreversibility.
 - **Axiom 3** — is executed: the station holds the interaction as `+W/O`; Questions of ancient races and the Valenian trace change understanding through contact with traces, without copying `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -54,12 +55,12 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 
 **Natural language.**
 
-- **`Civ[younger_races]`.** This network unites peoples from different original planets, so the generalized `planet` is used. Humans, Minbari, Narns, and Centauri justify `biological_earth`, `biological_minbari`, `biological_narn`, and `biological_centauri`, while ships and stations justify `technological_younger_races`; travel between worlds does not add `cosmic`.
+- **`Civ[younger_races]`.** This network unites peoples from different original planets, so the generalized `planet` is used. Humans, Minbari, Narns, and Centauri justify `biological`, `biological_minbari`, `biological_narn`, and `biological_centauri`, while ships and stations justify `technological_younger_races`; travel between worlds does not add `cosmic`.
 - **`Civ[vorlon]`.** The Vorlons have a planetary origin without needing to specify the planet, so `planet` is used. Their living form justifies `biological_vorlon`, while encounter suits and ships justify `technological_vorlon`.
 
 **Ontology terms.**
 
-- `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
+- `Civ[younger_races]/Basis[planet,biological,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
 - `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`
 
 ## Answers to key questions
@@ -76,8 +77,8 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 
 **→ Key question 6:** Humans, Minbari, Narn, and Centauri maintain distinct `Civ` through institutions and shared traces; diplomacy creates intersecting networks, while ancient races change trajectories without merging `U`.
 
-**→ Key question 7:** `Civ[younger_races]/Basis[planet,biological_earth,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[younger_races]/Basis[planet,biological,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Base Time Loop (Babylon-4 → Valenum): moving the object and carrier back along `W@t`, a trail preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).
+Base Time Loop (Babylon-4 → Valenum): moving the object and carrier back along `W@t`, a trail preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section).

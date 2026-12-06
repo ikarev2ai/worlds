@@ -22,7 +22,7 @@ The Brotherhood of the Ring unites beings with conflicting understandings to des
 M[lord_of_the_rings]
 E[sauron] -> +M/O[one_ring] -> H/E <> O -> ~H.U + ~E.U
 H[fellowship] <> E[fellowship][L,joint_action] -> !M/O[ring] -> ~M
-E[valar] <> M[carriers,traces]
+E[valar] <> H/E + M/O[traces]
 Civ[gondor] <> Civ[rohan]
 !E[sauron] -> ~Civ[middle_earth]
 Civ[gondor]/Basis[planet_arda,biological_arda,technological]
@@ -36,6 +36,7 @@ Civ[elf]/Basis[planet_arda,biological_arda,technological]
 - **Axiom 1** — is executed: The ring does not directly compare its `U` with `E[sauron].U`; . The distortion is detected inside and can be reported via `<>`.
 - **Axiom 2** — is performed: the death of carriers and the destruction of the Ring are not rolled back; The return of Gandalf is not a technical rollback `S(M)` and requires a separate description.
 - **Axiom 3** — is executed: the will of Sauron acts through the material trail, and stories and joint actions change the understanding of the members of the Brotherhood without copying `U`.
+- **Axiom 4** — no individual case is shown: the Valar's interaction with bearers and traces of `M` does not establish a connection between distinct worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -83,6 +84,6 @@ The Iluvatar era is described as the one Creator and ultimate foundation of the 
 
 ## Open questions
 
-The attribution of the actions of the Valar and Eru is available only within a specific description. Refers to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) section "Open questions".
+The attribution of the actions of the Valar and Eru is available only within a specific description. Refers to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) in the 'Open questions' section section "Open questions".
 
-The return of Gandalf after his death and the restoration of his body do not allow externally to establish the preservation of the former. `E[gandalf].U`. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+The return of Gandalf after his death and the restoration of his body do not allow externally to establish the preservation of the former. `E[gandalf].U`. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".

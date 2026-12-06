@@ -32,11 +32,11 @@ G[chaos] <> H/E[cults,demons,traces] -> ~H.U + ~E.U + !V
 E[necrontyr] + E[ctan] -> +E[necron]
 E[necron].U
 H -> +A[men_of_iron]
-N → 1[E[tyranid],E[hive_mind]]
+E[hive_mind][N → 1]
 C(H[emperor]) -> +W/O[astronomicon] -> W/P[1] <> W/P[n]
 Civ[tyranid][N → 1]
 C(E[1..n]) -> !Civ[1..n]
-Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]
+Civ[imperium]/Basis[planet_earth,biological,technological_imperium]
 Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]
 Civ[ork]/Basis[planet,biological_ork,technological_ork,field]
 Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]
@@ -50,6 +50,7 @@ Civ[tyranid]/Basis[biological_tyranid,cosmic,field]
 - **Axiom 1** — is performed: psychic contacts, faith, engrams and swarm behavior do not reveal integral `U`. Even contact with `G` remains the outline of a specific description, not a dimension of divine understanding.
 - **Axiom 2** — is performed: exterminatus, absorption of biospheres, the death of civilizations and the changes experienced are irreversible. The metal body or the transfer of the shape does not guarantee the preservation of the former carrier.
 - **Axiom 3** — is executed: warp, psychic messages, artifacts and cults leave traces and create interactions. Biotransfer and production of Iron People create carrier conditions without proven copying `U`.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -71,7 +72,7 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 
 **Natural language.**
 
-- **`Civ[imperium]`.** The Imperium originates from Earth and retains `planet_earth`. Humans and Space Marines justify `biological_earth`, while the fleet, servitors, and the Mechanicum justify `technological_imperium`; transforming worlds does not create `cosmic`, and using the Warp as navigational infrastructure does not create `field`.
+- **`Civ[imperium]`.** The Imperium originates from Earth and retains `planet_earth`. Humans and Space Marines justify `biological`, while the fleet, servitors, and the Mechanicum justify `technological_imperium`; transforming worlds does not create `cosmic`, and using the Warp as navigational infrastructure does not create `field`.
 - **`Civ[eldar]`.** The Eldar have a planetary origin without needing to specify the planet, so `planet` is used. Their biology justifies `biological_eldar`, while ships and craftworlds justify `technological_eldar`; the Warp, soul stones, and protection from Slaanesh necessarily support the bearers' and network's existence, justifying `field`.
 - **`Civ[ork]`.** Orks have a planetary origin without an established home planet, so `planet` is used. Their biology and spore reproduction justify `biological_ork`, while weapons and ships justify `technological_ork`; the collective Waaagh! field necessarily organizes hierarchy and mass campaigns, justifying `field`.
 - **`Civ[tau]`.** The planet Tau is the network's original environment, so `planet_tau` is assigned. Tau and allied species justify `biological_tau`, while battlesuits, drones, and the fleet justify `technological_tau`; the Greater Good does not create `field`.
@@ -80,7 +81,7 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 
 **Ontology terms.**
 
-- `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`
+- `Civ[imperium]/Basis[planet_earth,biological,technological_imperium]`
 - `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`
 - `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`
 - `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`
@@ -101,8 +102,8 @@ The gods of Chaos have cults, followers, and subject descriptions, so allow `G[c
 
 **→ Key question 6:** the Imperium, Eldar, Orks, Tau, Necrons, and Tyranids reproduce themselves in different ways; exterminatus connects `!V` with `!Civ`, while the Hive Mind is not identified with the entire civilization network.
 
-**→ Key question 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological_imperium]`; `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`; `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`; `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`; `Civ[necron]/Basis[planet,technological_necron]`; `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[imperium]/Basis[planet_earth,biological,technological_imperium]`; `Civ[eldar]/Basis[planet,biological_eldar,technological_eldar,field]`; `Civ[ork]/Basis[planet,biological_ork,technological_ork,field]`; `Civ[tau]/Basis[planet_tau,biological_tau,technological_tau]`; `Civ[necron]/Basis[planet,technological_necron]`; `Civ[tyranid]/Basis[biological_tyranid,cosmic,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Attribution of Warpa signs and events to specific Chaos gods or Emperors cannot be verified through access to `G.U`; . The example is attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) section "Open questions". The destruction of the Iron People refers to [Question 1](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) about the price `!A`; No new questions have been added.
+Attribution of Warpa signs and events to specific Chaos gods or Emperors cannot be verified through access to `G.U`; . The example is attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) in the 'Open questions' section section "Open questions". The destruction of the Iron People refers to [Question 1](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section about the price `!A`; No new questions have been added.

@@ -50,10 +50,10 @@ H[kirk] -> !E[krall]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !W/P[vulcan] -> ~Civ[vulcan]
 Civ[federation]@t[1][kelvin] <> Civ[romulan]
-Civ[federation]/Basis[planet,biological_federation,technological_federation]
-Civ[klingon]/Basis[planet_qos,biological_klingon,technological_klingon]
-Civ[romulan]/Basis[planet_romulus,biological_romulan,technological_romulan]
-Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]
+Civ[federation]/Basis[planet,biological,technological]
+Civ[klingon]/Basis[planet_qos,biological_klingon,technological]
+Civ[romulan]/Basis[planet_romulus,biological_romulan,technological]
+Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological]
 ```
 
 ## Ontology applicability check
@@ -62,6 +62,7 @@ Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]
 - **Axiom 1** — carried out: Spock from the original story doesn't watch `U` young Spock; Khan's blood, telepathy, and life-extension technologies do not make the understanding of carriers seemingly comparable.
 - **Axiom 2** — is executed: the Kelvin branch does not roll back the original story. Kirk's recovery does not undo the deaths of Vulcan and Pike, and a victory over the Krall does not restore the Enterprise and the dead.
 - **Axiom 3** — executed: Kirk and Spock change through loss and collaboration Edison changes through isolation and alien technology, and Khan's blood acts on the body without passing it on. `U`.
+- **Axiom 4** — satisfied: Nero's and Spock's transitions connect `M[prime]` and `M[kelvin]`; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -81,17 +82,17 @@ Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]
 
 **Natural language.**
 
-- **`Civ[federation]`.** The Federation unites peoples from different original planets, so `planet` is used. Biological peoples justify `biological_federation`, while ships, stations, and medicine justify `technological_federation`; integrating worlds does not create `cosmic`.
-- **`Civ[klingon]`.** The Klingons originate from Qo'noS and have `planet_qos`. Their biology justifies `biological_klingon`, while the fleet and military technology justify `technological_klingon`; rites of honor and ideas of Sto-vo-kor do not create `field`.
-- **`Civ[romulan]`.** The Romulan network formed on Romulus and has `planet_romulus`. Romulans justify `biological_romulan`, while ships and technical infrastructure justify `technological_romulan`.
-- **`Civ[vulcan]`.** Vulcan is the Vulcans' original planet, so `planet_vulcan` is assigned. Their biology justifies `biological_vulcan`, while ships and technology justify `technological_vulcan`; meditation, telepathy, and katra do not prove a necessary `field` for the entire network.
+- **`Civ[federation]`.** The Federation unites peoples from different original planets, so `planet` is used. Biological peoples justify `biological`, while ships, stations, and medicine justify `technological`; integrating worlds does not create `cosmic`.
+- **`Civ[klingon]`.** The Klingons originate from Qo'noS and have `planet_qos`. Their biology justifies `biological_klingon`, while the fleet and military technology justify `technological`; rites of honor and ideas of Sto-vo-kor do not create `field`.
+- **`Civ[romulan]`.** The Romulan network formed on Romulus and has `planet_romulus`. Romulans justify `biological_romulan`, while ships and technical infrastructure justify `technological`.
+- **`Civ[vulcan]`.** Vulcan is the Vulcans' original planet, so `planet_vulcan` is assigned. Their biology justifies `biological_vulcan`, while ships and technology justify `technological`; meditation, telepathy, and katra do not prove a necessary `field` for the entire network.
 
 **Ontology terms.**
 
-- `Civ[federation]/Basis[planet,biological_federation,technological_federation]`
-- `Civ[klingon]/Basis[planet_qos,biological_klingon,technological_klingon]`
-- `Civ[romulan]/Basis[planet_romulus,biological_romulan,technological_romulan]`
-- `Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]`
+- `Civ[federation]/Basis[planet,biological,technological]`
+- `Civ[klingon]/Basis[planet_qos,biological_klingon,technological]`
+- `Civ[romulan]/Basis[planet_romulus,biological_romulan,technological]`
+- `Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological]`
 
 ## Answers to key questions
 
@@ -107,8 +108,8 @@ Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]
 
 **→ Key question 6:** `Civ[federation]`, `Civ[klingon]`, `Civ[romulan]`, and the Vulcans maintain distinct networks; the alternative timeline changes their trajectories, while Vulcan's destruction does not prove the disappearance of every survivor and trace.
 
-**→ Key question 7:** `Civ[federation]/Basis[planet,biological_federation,technological_federation]`; `Civ[klingon]/Basis[planet_qos,biological_klingon,technological_klingon]`; `Civ[romulan]/Basis[planet_romulus,biological_romulan,technological_romulan]`; `Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological_vulcan]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[federation]/Basis[planet,biological,technological]`; `Civ[klingon]/Basis[planet_qos,biological_klingon,technological]`; `Civ[romulan]/Basis[planet_romulus,biological_romulan,technological]`; `Civ[vulcan]/Basis[planet_vulcan,biological_vulcan,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The transition of Nero and Spock, the branching of history and the status of the original reality refer to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt). Kirk's Restoration and Edison's Transformation — to [Question 13, "Change of Understanding as Body Changes"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+The transition of Nero and Spock, the branching of history and the status of the original reality refer to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section. Kirk's Restoration and Edison's Transformation — to [Question 13, "Change of Understanding as Body Changes"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

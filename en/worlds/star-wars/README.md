@@ -31,9 +31,9 @@ H[luke] <> H[anakin] -> ~H[anakin].U
 ACCESS?(H[luke],H[anakin].U) = FALSE
 Civ[republic]@t[0] -> Civ[empire]@t[1]
 !W/P[alderaan] -> ~Civ[1..n]
-Civ[republic]/Basis[planet,biological_galactic,technological]
-Civ[empire]/Basis[planet,biological_galactic,technological]
-Civ[jedi]/Basis[planet,biological_galactic,technological,field]
+Civ[republic]/Basis[planet,biological,technological]
+Civ[empire]/Basis[planet,biological,technological]
+Civ[jedi]/Basis[planet,biological,technological,field]
 ```
 
 ## Ontology applicability check
@@ -42,6 +42,7 @@ Civ[jedi]/Basis[planet,biological_galactic,technological,field]
 - **Axiom 1** — is executed: Force does not create an external meter of meaning. Intents and inconsistencies are discovered by the side within and verified by new interactions.
 - **Axiom 2** — is accomplished: the destruction of the planet and its Life is irreversible. Postmortem manifestations of carriers are not technical rollback `W@t`.
 - **Axiom 3** — is performed: Force training and relationship change occur through instruction, joint action and footprints, not through copying `U`.
+- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
 
 ## Gods
 
@@ -62,15 +63,15 @@ Force can be understood as an impersonal ultimate foundation binding Life, — `
 
 **Natural language.**
 
-- **`Civ[republic]`.** The Republic unites species from many original planets, so `planet` is used. Biological species justify `biological_galactic`, while droids, ships, and institutions justify `technological`; interstellar scale does not create `cosmic`.
-- **`Civ[empire]`.** The Empire inherits the multiplanetary environment `planet`. Biological participants justify `biological_galactic`, while ships, technology, and the Death Star justify `technological`.
-- **`Civ[jedi]`.** The order unites bearers from different planets and has the generalized `planet`. Their biology justifies `biological_galactic`, while swords, ships, and technology justify `technological`; the Force necessarily determines abilities, mentorship, and preservation of the order, justifying `field`.
+- **`Civ[republic]`.** The Republic unites species from many original planets, so `planet` is used. Biological species justify `biological`, while droids, ships, and institutions justify `technological`; interstellar scale does not create `cosmic`.
+- **`Civ[empire]`.** The Empire inherits the multiplanetary environment `planet`. Biological participants justify `biological`, while ships, technology, and the Death Star justify `technological`.
+- **`Civ[jedi]`.** The order unites bearers from different planets and has the generalized `planet`. Their biology justifies `biological`, while swords, ships, and technology justify `technological`; the Force necessarily determines abilities, mentorship, and preservation of the order, justifying `field`.
 
 **Ontology terms.**
 
-- `Civ[republic]/Basis[planet,biological_galactic,technological]`
-- `Civ[empire]/Basis[planet,biological_galactic,technological]`
-- `Civ[jedi]/Basis[planet,biological_galactic,technological,field]`
+- `Civ[republic]/Basis[planet,biological,technological]`
+- `Civ[empire]/Basis[planet,biological,technological]`
+- `Civ[jedi]/Basis[planet,biological,technological,field]`
 
 ## Answers to key questions
 
@@ -86,7 +87,7 @@ Force can be understood as an impersonal ultimate foundation binding Life, — `
 
 **→ Key question 6:** `Civ[republic]` is transformed into `Civ[empire]`, while the rebels maintain alternative continuity; the change of order transforms the network without shared `Civ.U` and without necessarily killing every local society.
 
-**→ Key question 7:** `Civ[republic]/Basis[planet,biological_galactic,technological]`; `Civ[empire]/Basis[planet,biological_galactic,technological]`; `Civ[jedi]/Basis[planet,biological_galactic,technological,field]`; the Force alone does not guarantee sustainability amid political destruction.
+**→ Key question 7:** `Civ[republic]/Basis[planet,biological,technological]`; `Civ[empire]/Basis[planet,biological,technological]`; `Civ[jedi]/Basis[planet,biological,technological,field]`; the Force alone does not guarantee sustainability amid political destruction.
 
 ## Open questions
 

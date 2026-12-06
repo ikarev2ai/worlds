@@ -37,8 +37,8 @@ REVERSIBLE?(W@t[future],W@t[past]) = FALSE
 REVERSIBLE?(W/H[taylor].U@t[1],W/H[taylor].U@t[0]) = FALSE
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[ape]@t[2]
 O[forbidden_zone] -> ~Civ[ape]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[ape]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[ape]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,6 +47,7 @@ Civ[ape]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — performed: Zira and Cornelius draw conclusions from Taylor's speech and actions, but do not compare it `U` with their own. Silent people are not deprived of inner understanding because of the external classification of monkeys.
 - **Axiom 2** — is fulfilled: arrival in the future does not roll back the destruction of human civilization, and knowledge of the past does not restore the world automatically.
 - **Axiom 3** — is executed: understanding of Taylor and his allies changes through interactions, artifacts and hidden records, without transmitting the finished `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -64,13 +65,13 @@ The religious teaching of orangutans contains `G` as a limit to the description 
 
 **Natural language.**
 
-- **`Civ[human]`.** Ancient humanity originates from Earth and has `planet_earth`. Humans justify `biological_earth`, while ships, hibernation, and recovered technical artifacts justify `technological`; Taylor's flight does not create `cosmic`.
-- **`Civ[ape]`.** Ape society arose on Earth and has `planet_earth`. Evolved apes justify `biological_earth`, while weapons, clothing, writing, and urban infrastructure justify `technological`; the religious caste and rites do not create `field`.
+- **`Civ[human]`.** Ancient humanity originates from Earth and has `planet_earth`. Humans justify `biological`, while ships, hibernation, and recovered technical artifacts justify `technological`; Taylor's flight does not create `cosmic`.
+- **`Civ[ape]`.** Ape society arose on Earth and has `planet_earth`. Evolved apes justify `biological`, while weapons, clothing, writing, and urban infrastructure justify `technological`; the religious caste and rites do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[ape]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[ape]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -86,7 +87,7 @@ The religious teaching of orangutans contains `G` as a limit to the description 
 
 **→ Key question 6:** The former `Civ[human]` disappears as the dominant network, while `Civ[ape]` reproduces itself through castes and laws; ancient artifacts connect epochs but restore neither previous societies nor understandings.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[ape]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[ape]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

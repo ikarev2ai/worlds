@@ -16,7 +16,7 @@ Shang Zong offers Shao Kahn a new tournament in the Outer World, and an attack o
 
 ## UWI contour
 
-`M[mortal_kombat]`; `C(E[shao_kahn]) + E[shang_tsung] -> M[outworld] <> W/P[earth] + !H/E`; `E[mileena] <> E[kitana] -> MISMATCH?(E[mileena].U,E[mileena] <> E[kitana]) = TRUE`; `(~E[mileena].U) = UNKNOWN`; `TRANSMIT?(E[kitana].U,E[mileena].U) = FALSE`; `H[liu_kang] -> !<>(E[shao_kahn],W/P[earth])`; `E[shang_tsung] <> E[quan_chi] -> +E[sindel]`
+`M[mortal_kombat]`; `C(E[shao_kahn]) + E[shang_tsung] -> M[outworld] <> W/P[earth] + !H/E`; `E[mileena] <> E[kitana] -> MISMATCH?(E[mileena].U,E[mileena] <> E[kitana]) = TRUE`; `(~E[mileena].U) = UNKNOWN`; `TRANSMIT?(E[kitana].U,E[mileena].U) = FALSE`; `H[liu_kang] -> (E[shao_kahn] <> W/P[earth]) = FALSE`; `E[shang_tsung] <> E[quan_chi] -> +E[sindel]`
 
 ## Contribution to the overall stress test
 

@@ -28,15 +28,15 @@ M[dune]
 W/P[arrakis]/V -> +M/O[spice] -> ~H.U + C(H)
 +W/O[myths] -> H/E <> O -> ~H.U + ~E.U
 H[paul] -> C(H[paul]) + G[muad_dib] -> !V[jihad]
-H[alia]; 1 → N[ancestors]
+H[alia][1 → N]; H[ancestors].U
 (H[alia] = H[ancestors]) = UNKNOWN
 H[leto2] -> C(H[leto2])[golden_path]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[imperium] <> Civ[fremen]
 H[leto_2] -> ~Civ[imperium] -> +Civ[scattering]
-Civ[imperium]/Basis[planet_earth,biological_earth,technological]
-Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]
-Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
+Civ[imperium]/Basis[planet_earth,biological,technological]
+Civ[fremen]/Basis[planet_arrakis,biological,technological]
+Civ[bene_gesserit]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -45,6 +45,7 @@ Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — performed: foresight and training of Bene Gesserit do not create an external meter `U`; Motives and discrepancies remain available to the parties only through internal detection and new `<>`.
 - **Axiom 2** — is loaded: visions allow for alternative outcomes, but jihad, death and the changes experienced are irreversible. Choosing the Golden Way is not a rollback of a simulation.
 - **Axiom 3** — performed: spices and myths act as material and cultural traces; ancestral identity is not proven by direct copying `U` to Aliya.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -64,15 +65,15 @@ Paul and Summer II receive status `G` religious descriptions of the Freemen and 
 
 **Natural language.**
 
-- **`Civ[imperium]`.** The human empire originates from Earth and retains `planet_earth` as it spreads to other worlds. Humans justify `biological_earth`, while ships, weapons, and the Houses' infrastructure justify `technological`; numerous colonies do not add `cosmic`.
-- **`Civ[fremen]`.** The Fremen network formed on Arrakis and therefore has `planet_arrakis`. Humans justify `biological_earth`, while stillsuits and water infrastructure justify `technological`; transforming the planet and participating in interstellar events create no additional foundations.
-- **`Civ[bene_gesserit]`.** The order has earthly human origins, so `planet_earth` is used. Its members justify `biological_earth`, while technical means and schools justify `technological`; bodily discipline and Missionaria Protectiva do not create `field`.
+- **`Civ[imperium]`.** The human empire originates from Earth and retains `planet_earth` as it spreads to other worlds. Humans justify `biological`, while ships, weapons, and the Houses' infrastructure justify `technological`; numerous colonies do not add `cosmic`.
+- **`Civ[fremen]`.** The Fremen network formed on Arrakis and therefore has `planet_arrakis`. Humans justify `biological`, while stillsuits and water infrastructure justify `technological`; transforming the planet and participating in interstellar events create no additional foundations.
+- **`Civ[bene_gesserit]`.** The order has earthly human origins, so `planet_earth` is used. Its members justify `biological`, while technical means and schools justify `technological`; bodily discipline and Missionaria Protectiva do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`
-- `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[imperium]/Basis[planet_earth,biological,technological]`
+- `Civ[fremen]/Basis[planet_arrakis,biological,technological]`
+- `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -88,10 +89,10 @@ Paul and Summer II receive status `G` religious descriptions of the Freemen and 
 
 **→ Key question 6:** `Civ[imperium]`, `Civ[fremen]`, and the Bene Gesserit reproduce themselves through spice, selection, and practices; the Scattering creates new societies whose continuity with the Imperium does not follow from origin alone.
 
-**→ Key question 7:** `Civ[imperium]/Basis[planet_earth,biological_earth,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological_earth,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[imperium]/Basis[planet_earth,biological,technological]`; `Civ[fremen]/Basis[planet_arrakis,biological,technological]`; `Civ[bene_gesserit]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Anticipating alternative outcomes and choosing one branch loads the time model. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).
+Anticipating alternative outcomes and choosing one branch loads the time model. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section).
 
-The transformation of the body of Summer II does not outwardly prove the preservation of the former `H[leto2].U`. The identity of the carrier when changing the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) of the "Open questions" section.
+The transformation of the body of Summer II does not outwardly prove the preservation of the former `H[leto2].U`. The identity of the carrier when changing the body refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section of the "Open questions" section.

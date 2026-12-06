@@ -43,8 +43,8 @@ H[deckard] <> H[ana]
 MAY?(!H[k])
 H[replicant][1..n] <> O[underground] -> MAY?(+Civ[replicant])
 Civ[earth] -> +H[replicant][1..n]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[replicant]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[replicant]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -53,6 +53,7 @@ Civ[replicant]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: tests, commands and memories do not make `U` externally observable. Wallace controls bodies and production, but does not gain access to understanding replicants.
 - **Axiom 2** — performed: injuries and death of carriers are irreversible; Advertising Joy does not roll back the destruction of the former copy, and the memory does not cancel the past events.
 - **Axiom 3** — is executed: K and Joy change through relationships, choices and footprints. The implanted memory does not copy the `U` of Ana, and the mass image of Joy does not convey the understanding of a particular carrier.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -70,13 +71,13 @@ Civ[replicant]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and replicants, so `planet_earth` is assigned. Their biological origin justifies `biological_earth`, while the Wallace Corporation, implanted memories, and digital Joi justify `technological`.
-- **`Civ[replicant]`.** The underground network arose on Earth and has `planet_earth`. Biological replicants justify `biological_earth`, while covert communications and technical means justify `technological`.
+- **`Civ[earth]`.** Earth is the original environment of humans and replicants, so `planet_earth` is assigned. Their biological origin justifies `biological`, while the Wallace Corporation, implanted memories, and digital Joi justify `technological`.
+- **`Civ[replicant]`.** The underground network arose on Earth and has `planet_earth`. Biological replicants justify `biological`, while covert communications and technical means justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[replicant]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[replicant]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -92,8 +93,8 @@ Civ[replicant]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[earth]` reproduces itself through replicant production, while their underground network may become `Civ[replicant]`; shared memories prove neither shared `U` nor the identity of two civilizations.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[replicant]/Basis[planet_earth,biological_earth,technological]`; the future depends on recognizing replicant autonomy and ending their use as replaceable forms, not merely on increasing production.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[replicant]/Basis[planet_earth,biological,technological]`; the future depends on recognizing replicant autonomy and ending their use as replaceable forms, not merely on increasing production.
 
 ## Open questions
 
-The destruction of the local Joy instance and the uncertainty of subsequent products refer to [Question 1 Status A relative to destruction and U](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). Influence of implanted memory on K — identity to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+The destruction of the local Joy instance and the uncertainty of subsequent products refer to [Question 1 Status A relative to destruction and U](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section. Influence of implanted memory on K — identity to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

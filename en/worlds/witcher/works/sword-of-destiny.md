@@ -16,7 +16,7 @@ Geralt meets Ciri at Broquilon and later reconnects with her after the destructi
 
 ## UWI contour
 
-`M[witcher]`; `H[geralt] <> H[ciri] -> ~H[geralt].U`; `(!H[ciri]) = FALSE`; `E[dryad] <> H[ciri] -> MAY?(~H[ciri]) + ~E[dryad]`; `H[geralt] + H[yennefer] <> H[ciri][N → N]`
+`M[witcher]`; `H[geralt] <> H[ciri] -> ~H[geralt].U`; `(!H[ciri]) = FALSE`; `E[dryad] <> H[ciri] -> MAY?(~H[ciri]) + ~E[dryad]`; `H[geralt] + H[yennefer] <> H[ciri]`
 
 ## Contribution to the overall stress test
 

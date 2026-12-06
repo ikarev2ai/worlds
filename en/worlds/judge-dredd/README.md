@@ -31,7 +31,7 @@ TRANSMIT?(H[fargo].U,H[rico].U) = FALSE
 H[dredd] -> !H[1..n]
 H[rico] <> W/O[lawgiver][dredd_dna] -> !H[reporter]
 H[judge][1..n] -> H[dredd][convicted]
-H[rico] + A[abc] -> !H[judge][1..n]
+H[rico] <> A[abc] -> !H[judge][1..n]
 H[rico] -> !H[fargo]
 H[rico] -> MAY?(+H[clone][1..n])
 TRANSMIT?(H[rico].U,H[clone][1..n].U) = FALSE
@@ -41,7 +41,7 @@ H[dredd] -> !A[abc]
 REVERSIBLE?(W/H[dredd].U@t[1],W/H[dredd].U@t[0]) = FALSE
 H[rico] -> ~Civ[mega_city_one]
 W/O[justice_system] -> ~Civ[mega_city_one]
-Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]
+Civ[mega_city_one]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -50,6 +50,7 @@ Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — performed: genetic profile identifies body and weapon, but does not measure `U` The court decides on traces that can be forged.
 - **Axiom 2** — performed: cloning does not roll back the death of Fargo, judges or Rico. Changing Dredd's view of the law is irreversible.
 - **Axiom 3** — is executed: Dredd and Rico evolve through different interactions and events. A shared source of DNA does not replicate Fargo's understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -67,11 +68,11 @@ Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[mega_city_one]`.** Mega-City One exists on Earth and therefore has `planet_earth`. Residents, judges, and clones justify `biological_earth`, while urban infrastructure, the Lawgiver, the ABC robot, and genetic laboratories justify `technological`; the ideology of law does not create `field`.
+- **`Civ[mega_city_one]`.** Mega-City One exists on Earth and therefore has `planet_earth`. Residents, judges, and clones justify `biological`, while urban infrastructure, the Lawgiver, the ABC robot, and genetic laboratories justify `technological`; the ideology of law does not create `field`.
 
 **Ontology terms.**
 
-- `Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[mega_city_one]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -87,8 +88,8 @@ Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[mega_city_one]` reproduces itself through justice and production; Project Janus aims to replace carriers and control continuity, not merely to change the ruler.
 
-**→ Key question 7:** `Civ[mega_city_one]/Basis[planet_earth,biological_earth,technological]`; cloning and automation do not guarantee sustainability if law is reproduced by destroying bearer autonomy.
+**→ Key question 7:** `Civ[mega_city_one]/Basis[planet_earth,biological,technological]`; cloning and automation do not guarantee sustainability if law is reproduced by destroying bearer autonomy.
 
 ## Open questions
 
-The ABC's involvement in the killings and its subsequent destruction relate to [Question 1 Status A with respect to destruction and U](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). A new separate question is not required.
+The ABC's involvement in the killings and its subsequent destruction relate to [Question 1 Status A with respect to destruction and U](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section. A new separate question is not required.

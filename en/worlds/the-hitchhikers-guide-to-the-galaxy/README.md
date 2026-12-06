@@ -40,9 +40,9 @@ TRANSMIT?(H[arthur].U,H[human][new].U) = FALSE
 REVERSIBLE?(W/P[earth][new]@t[1],W/P[earth][original]@t[0]) = FALSE
 !W/P[earth] -> !Civ[earth]
 O[guide] -> ~Civ[earth][survivors]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]
-Civ[galactic]/Basis[planet,biological_galactic,technological]
+Civ[galactic]/Basis[planet,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -51,6 +51,7 @@ Civ[galactic]/Basis[planet,biological_galactic,technological]
 - **Axiom 1** — performed: mice examine the brain and behavior of people, but do not get access to `U`; Deep Thought communicates the answer as a trail, without revealing an understanding of the universe.
 - **Axiom 2** — is accomplished: the construction of a new Earth does not negate the destruction of the original and the destruction of its Life. The journey of the heroes and their changes are irreversible.
 - **Axiom 3** — is executed: Arthur changes through encounters, loss, and travel guide information. A computer program does not copy people’s understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -69,15 +70,15 @@ Deep Thought and the creators of the planets are not `G`They answer questions an
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and earthly Life, so `planet_earth` is assigned. Biological participants justify `biological_earth`, while cities, transport, and Deep Thought's program justify `technological`; Arthur's rescue on an alien ship does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and earthly Life, so `planet_earth` is assigned. Biological participants justify `biological`, while cities, transport, and Deep Thought's program justify `technological`; Arthur's rescue on an alien ship does not create `cosmic`.
 - **`Civ[vogon]`.** Vogsphere is the Vogons' original planet, so `planet_vogsphere` is assigned. Vogons justify `biological_vogsphere`, while bureaucratic institutions, ships, and construction justify `technological`; interstellar work does not create `cosmic`.
-- **`Civ[galactic]`.** The galactic network unites species from different planets, so `planet` is used. Biological species justify `biological_galactic`, while `A`, ships, and Magrathean industry justify `technological`; building planets and the answer “42” create no additional foundations.
+- **`Civ[galactic]`.** The galactic network unites species from different planets, so `planet` is used. Biological species justify `biological`, while `A`, ships, and Magrathean industry justify `technological`; building planets and the answer “42” create no additional foundations.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`
-- `Civ[galactic]/Basis[planet,biological_galactic,technological]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
 
 ## Answers to key questions
 
@@ -93,7 +94,7 @@ Deep Thought and the creators of the planets are not `G`They answer questions an
 
 **→ Key question 6:** `Civ[earth]` disappears for a galactic bypass, while galactic institutions continue; the Guide and new Earth preserve traces and conditions without identity with the original civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`; `Civ[galactic]/Basis[planet,biological_galactic,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[vogon]/Basis[planet_vogsphere,biological_vogsphere,technological]`; `Civ[galactic]/Basis[planet,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -45,7 +45,7 @@ H[professor] <> W/O[letter] -> MAY?(!H[professor]@t[2124][saved]) = FALSE
 W/O[tree_drawing]@t[2024] -> W/O[tree_drawing]@t[2124]
 Civ[earth]@t[0] -> Civ[earth]@t[1][changed]
 W/O[signal] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -54,6 +54,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: Glot controls Kohli's actions, but does not gain access to his `U`; The meeting of two Glot states does not make his understanding externally observable or comparable.
 - **Axiom 2 (load)** — the carriers and the cosmion move along the irreversible `W@t`, and the signal interception creates a new branch. The return to the Federation does not constitute a rollback `S(W)` and does not prove the reversibility of the events experienced.
 - **Axiom 3** — is performed: the relationship between Kohli and Alice changes their understanding through interaction. Two Glot states do not receive `U` by transferring or copying, and the writing and drawing act as traces.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -72,11 +73,11 @@ The Glot associates the cosmion with an undiscovered cosmic force and speaks of 
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while the cosmion, communications, ships, and future institutions justify `technological`; joining the Cosmic Federation does not create `cosmic`, and Glot's rhetoric does not prove `field`.
+- **`Civ[earth]`.** Earth is humanity's original planet, so `planet_earth` is assigned. Humans justify `biological`, while the cosmion, communications, ships, and future institutions justify `technological`; joining the Cosmic Federation does not create `cosmic`, and Glot's rhetoric does not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -92,8 +93,8 @@ The Glot associates the cosmion with an undiscovered cosmic force and speaks of 
 
 **→ Key question 6:** States of `Civ[earth]` depend on possession of the cosmion and alien signals; the new branch changes institutions and conditions without identity among all states of society and without rolling back experienced consequences.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; the cosmion opens new trajectories, but sustainability depends on choosing contact, not on the artifact itself.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; the cosmion opens new trajectories, but sustainability depends on choosing contact, not on the artifact itself.
 
 ## Open questions
 
-The film directly loads the criterion for the coexistence of personal sequences of one carrier in one `W@t`: two Glot states may be in 2024, but their direct contact causes `!E[glot]`. The general conditions for such a ban and the difference between self-contact and safe revisiting of the era are not defined. Also, the branching mechanism after the signal interception and the restoration of the Federation branch have not been formalized. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions"; A new separate question is not required.
+The film directly loads the criterion for the coexistence of personal sequences of one carrier in one `W@t`: two Glot states may be in 2024, but their direct contact causes `!E[glot]`. The general conditions for such a ban and the difference between self-contact and safe revisiting of the era are not defined. Also, the branching mechanism after the signal interception and the restoration of the Federation branch have not been formalized. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section section "Open questions"; A new separate question is not required.

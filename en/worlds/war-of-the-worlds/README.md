@@ -21,7 +21,7 @@ M[war_of_the_worlds]
 E[mars] ∈ W/P[mars] -> E[mars] ∈ W/P[earth] -> !H + !W/P[earth]/V
 E[mars] <> W/P[earth]/V[bacteria] -> !E[mars]
 Civ[martian] <> Civ[earth] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]
 ```
 
@@ -30,6 +30,7 @@ Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]
 - **Sufficiency** — `W/P` `H/E`, `V`, `<>` and `C` are sufficient to describe an invasion. Detrimental impact and biological response of the environment.
 - **Axiom 1** — is applicable: the parties do not create a contour for detecting and reporting semantic discrepancy; The death of Martians is a physical consequence, not an alien dimension. `U`.
 - **Axiom 3** — is performed: the impact on people and the environment occurs through physical operations and traces. The biological contact with `W/V` also does not require the transmission of `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -47,12 +48,12 @@ Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and microorganisms, so `planet_earth` is assigned. Biological Life justifies `biological_earth`, while railways, artillery, the telegraph, and cities justify `technological_earth`.
+- **`Civ[earth]`.** Earth is the original environment of humans and microorganisms, so `planet_earth` is assigned. Biological Life justifies `biological`, while railways, artillery, the telegraph, and cities justify `technological`.
 - **`Civ[martian]`.** Mars is the Martians' original planet, so `planet_mars` is assigned. Martians justify `biological_martian`, while tripods, the heat ray, and projectiles justify `technological_martian`; the invasion and spread of the red weed create neither `cosmic` nor an additional planetary foundation.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]`
 
 ## Answers to key questions
@@ -69,7 +70,7 @@ Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[martian]` collide as different networks; the expedition's death does not prove `!Civ[martian]` on the home planet, while Earth's survival preserves its previous continuity.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]`; biological vulnerability changes the invasion's outcome but does not create sustainable contact.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[martian]/Basis[planet_mars,biological_martian,technological_martian]`; biological vulnerability changes the invasion's outcome but does not create sustainable contact.
 
 ## Open questions
 

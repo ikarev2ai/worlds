@@ -39,8 +39,8 @@ H[gray] -> +W/O[completed_wave] -> ~W/V[phantom]
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !Civ[alien] -> +V[phantoms]
 V[phantoms] -> ~Civ[earth]
-W/P[earth]/Basis[planet_earth,biological_earth,field]
-Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
+W/P[earth]/Basis[planet_earth,biological,field]
+Civ[earth]/Basis[planet_earth,biological,technological,field]
 (Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -50,6 +50,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological,field]
 - **Axiom 1** — is performed: dreams, energy patterns and Phantom behavior do not allow external comparison of understandings or to prove their absence. Hayne's error arises from attributing Aki to someone else's control without watching her. `U`.
 - **Axiom 2** — is executed: the death of the squad, the city, Hayne and Gray is irreversible. The neutralization of Phantoms and the restoration of the conditions of earthly life do not return the destroyed carriers.
 - **Axiom 3** — is performed: infection, dreams and spiritual patterns act as material traces. The eighth pattern changes Aki’s capabilities and the outcome of contact without copying the alien’s understanding.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -68,14 +69,14 @@ Gaia receives the status `G[gaia]` as the ultimate image of the unity of Life in
 
 **Natural language.**
 
-- **Earthly Gaia.** Earth is the described planetary environment, so `planet_earth` is assigned; planetary Life justifies `biological_earth`. Gaia as an immaterial environment is necessary for its preservation and restoration, adding `field`.
-- **`Civ[earth]`.** The earthly network has the original foundation `planet_earth`. Humans justify `biological_earth`, while barrier cities, Deep Eyes, and the Zeus cannon justify `technological`; the cannon's orbital placement does not create `cosmic`. Survival and restoration necessarily depend on Gaia, justifying `field`.
+- **Earthly Gaia.** Earth is the described planetary environment, so `planet_earth` is assigned; planetary Life justifies `biological`. Gaia as an immaterial environment is necessary for its preservation and restoration, adding `field`.
+- **`Civ[earth]`.** The earthly network has the original foundation `planet_earth`. Humans justify `biological`, while barrier cities, Deep Eyes, and the Zeus cannon justify `technological`; the cannon's orbital placement does not create `cosmic`. Survival and restoration necessarily depend on Gaia, justifying `field`.
 - **Vanished `Civ[alien]`.** The Phantoms and alien Gaia reveal neither the original planet, bearers, technology, nor the nature of the immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `W/P[earth]/Basis[planet_earth,biological_earth,field]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`
+- `W/P[earth]/Basis[planet_earth,biological,field]`
+- `Civ[earth]/Basis[planet_earth,biological,technological,field]`
 - `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -92,10 +93,10 @@ Gaia receives the status `G[gaia]` as the ultimate image of the unity of Life in
 
 **→ Key question 6:** The remnant of `Civ[earth]` survives in fortress cities, while the vanished `Civ[alien]` is represented by energetic traces; these traces restore neither its carriers nor a shared `U`.
 
-**→ Key question 7:** `W/P[earth]/Basis[planet_earth,biological_earth,field]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological,field]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `W/P[earth]/Basis[planet_earth,biological,field]`; `Civ[earth]/Basis[planet_earth,biological,technological,field]`; `(Civ[alien]/Basis[planet,biological,technological,field]) = UNKNOWN`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-People initially seek to destroy the Phantoms, whose `U` is not confirmed, and the final offers neutralization without total extermination. The criterion for the permissible `!V` remains uncertain. The example is attached to [Question 9 "Conflict of Life Forms Without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) of the "Open Questions" section, no new question is required.
+People initially seek to destroy the Phantoms, whose `U` is not confirmed, and the final offers neutralization without total extermination. The criterion for the permissible `!V` remains uncertain. The example is attached to [Question 9 "Conflict of Life Forms Without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) in the 'Open questions' section of the "Open Questions" section, no new question is required.
 
-Preservation of the spirit after death does not determine whether the former carrier `U` continues or whether a new form arises without `U`. Refers to [Question 12 "Identity of the Soul and the vehicle in rebirth and operations with it"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) of the "Open questions" section.
+Preservation of the spirit after death does not determine whether the former carrier `U` continues or whether a new form arises without `U`. Refers to [Question 12 "Identity of the Soul and the vehicle in rebirth and operations with it"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) in the 'Open questions' section of the "Open questions" section.

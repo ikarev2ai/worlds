@@ -41,8 +41,8 @@ H[institute] -> +A[synth][1..n]
 H <> A[synth] -> ~H.U + ~A.U + MAY?(!A[synth])
 !W/V -> !Civ[prewar]
 H[survivor] + O[prewar_traces] -> +Civ[1..n]
-Civ[postwar]/Basis[planet_earth,biological_earth,technological]
-Civ[institute]/Basis[planet_earth,biological_earth,technological]
+Civ[postwar]/Basis[planet_earth,biological,technological]
+Civ[institute]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -51,6 +51,7 @@ Civ[institute]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the behavior of gulls, mutants and synths does not give an external measurement `U`; Factions learn motives through messages and actions.
 - **Axiom 2** — is accomplished: war, death and ecosystem changes are irreversible. The restart of the game remains `S(M)` for the player and does not cancel the events of the described world.
 - **Axiom 3** — Executed: Learning, propaganda, and memories operate through recordings and interactions. The creation of synths and the personality of Nick arise through prepared contours without copying the finished human `U`.
+- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
 
 ## Gods
 
@@ -71,13 +72,13 @@ Wasteland religions and faction cultures may describe atoms, technologies, or le
 
 **Natural language.**
 
-- **`Civ[postwar]`.** Postwar societies exist on Earth and have `planet_earth`. Humans, ghouls, and super mutants justify `biological_earth`, while vaults, water systems, robots, and weapons justify `technological`; religious communities do not create a necessary immaterial connection.
-- **`Civ[institute]`.** The Institute arose and operates on Earth and therefore has `planet_earth`. Its scientists justify `biological_earth`, while synth production, teleportation, and underground infrastructure justify `technological`.
+- **`Civ[postwar]`.** Postwar societies exist on Earth and have `planet_earth`. Humans, ghouls, and super mutants justify `biological`, while vaults, water systems, robots, and weapons justify `technological`; religious communities do not create a necessary immaterial connection.
+- **`Civ[institute]`.** The Institute arose and operates on Earth and therefore has `planet_earth`. Its scientists justify `biological`, while synth production, teleportation, and underground infrastructure justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[postwar]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[institute]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[postwar]/Basis[planet_earth,biological,technological]`
+- `Civ[institute]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -93,8 +94,8 @@ Wasteland religions and faction cultures may describe atoms, technologies, or le
 
 **→ Key question 6:** The Great War produces `!Civ[prewar]`, after which factions create new intersecting networks; preserving people and technology does not automatically restore the previous society.
 
-**→ Key question 7:** `Civ[postwar]/Basis[planet_earth,biological_earth,technological]`; `Civ[institute]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[postwar]/Basis[planet_earth,biological,technological]`; `Civ[institute]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The pursuit and destruction of synths raises the question of price `!A`, including media created in human footprints. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+The pursuit and destruction of synths raises the question of price `!A`, including media created in human footprints. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

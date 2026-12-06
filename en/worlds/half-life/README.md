@@ -39,12 +39,12 @@ H[gordon] <> E[nihilanth] -> !E[nihilanth]
 C(E[combine]) -> ~W/P[earth] + ~V + !H/E
 H[resistance] <> E[vortigaunt] -> ~H.U + ~E.U
 C(E[gman]) -> H@t[1] -> H@t[0]
-C(E[gman]) -> !<>
+C(E[gman]) -> (E[gman] <> H[gordon]) = FALSE
 H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
-Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]
 Civ[combine]/Basis[planet,biological_combine,technological_combine]
 ```
 
@@ -53,7 +53,8 @@ Civ[combine]/Basis[planet,biological_combine,technological_combine]
 - **Sufficiency** — `H/E`, `M[xen]`, `V`, `O`, `C` and `@t` describe invasion and resistance. The mechanism for selecting and modifying G-Man outcomes is not limited to simulation or conventional movement.
 - **Axiom 1** — performed: Vortigont telepathy, visions and G-Man demonstrations transmit traces, but do not make understanding mutually observable. Alix doesn't get access to G-Man motifs.
 - **Axiom 2** — is loaded: war, the death of carriers and the transformation of bodies are irreversible, but Eli's salvation changes the already experienced outcome in `W@t`. Such an operation does not receive the automatic status of a reversible simulation.
-- **Axiom 3** — is executed: messages, portals, crystals and G-Man actions act through traces and interactions. Demonstrating the future changes `Alyx.U` without transmitting `E[gman].U`.
+- **Axiom 3** — is executed: messages, portals, crystals and G-Man actions act through traces and interactions. Demonstrating the future changes `H[alyx].U` without transmitting `E[gman].U`.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -74,12 +75,12 @@ G-Man and its employers may be the limit of human description due to an unknown 
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the earthly network, so `planet_earth` is assigned. Humans and vortigaunts justify `biological_earth` and `biological_vortigaunt`, while Black Mesa laboratories, weapons, and Resistance communications justify `technological_earth`; launching a rocket does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the earthly network, so `planet_earth` is assigned. Humans and vortigaunts justify `biological` and `biological_vortigaunt`, while Black Mesa laboratories, weapons, and Resistance communications justify `technological`; launching a rocket does not create `cosmic`.
 - **`Civ[combine]`.** The Combine unites species from different planets, so the generalized `planet` is used. Biological and synthetically modified forms justify `biological_combine`, while portals, armies, and machine infrastructure justify `technological_combine`; subjugating worlds and draining resources do not create `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`
 - `Civ[combine]/Basis[planet,biological_combine,technological_combine]`
 
 ## Answers to key questions
@@ -96,8 +97,8 @@ G-Man and its employers may be the limit of human description due to an unknown 
 
 **→ Key question 6:** `Civ[combine]` reproduces itself through assimilation, while Earth's `Civ[earth]` does so through occupation and resistance networks; changing participants' forms creates no shared `Civ.U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,biological_vortigaunt,technological_earth]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; assimilation without preserving bearers destroys civilization.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; assimilation without preserving bearers destroys civilization.
 
 ## Open questions
 
-G-Man shows Alix the future death of Eli and then allows him to change the already known outcome. This is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section on base time loops and branching; No new question is required.
+G-Man shows Alix the future death of Eli and then allows him to change the already known outcome. This is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open Questions" section on base time loops and branching; No new question is required.

@@ -24,13 +24,13 @@ M[the_matrix]
 H <> S(W)
 A[architect] ∈ D; A[architect] <> S(W)
 E[smith] ∈ S(W)
-!<>(H[neo],S(W)) -> ~H[neo].U
+(H[neo] <> S(W)) = FALSE -> ~H[neo].U
 H[neo] ∈ W
 Civ[zion] <> Civ[machine]
 S(W)[matrix] -> ~Civ[matrix]
-Civ[zion]/Basis[planet_earth,biological_earth,technological]
+Civ[zion]/Basis[planet_earth,biological,technological]
 Civ[machine]/Basis[planet_earth,technological]
-Civ[matrix]/Basis[planet_earth,biological_earth,technological]
+Civ[matrix]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -39,6 +39,7 @@ Civ[matrix]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the inhabitant cannot objectively measure the substitution of the world from the inside; discrepancy is found in its own understanding when the usual circuit fails.
 - **Axiom 2** — is performed: the simulation states are reversible for the system, but the human-experienced shift `~H.U` upon awakening is irreversible.
 - **Axiom 3** — is performed: the change of understanding occurs through interaction with the simulation environment and breaking its contour, and not through copying someone else's `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -56,15 +57,15 @@ Civ[matrix]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[zion]`.** Zion and the free humans originate from Earth and have `planet_earth`. Humans justify `biological_earth`, while ships, pods, weapons, and digital connections justify `technological`.
-- **`Civ[machine]`.** The machine network arose on Earth and has `planet_earth`. Digital agents and the infrastructure of the pods and Matrix justify `technological`; using human bodies does not add `biological_earth`.
-- **`Civ[matrix]`.** The simulated society reproduces the earthly environment and is supported by earthly infrastructure, so it has `planet_earth`. Biological humans justify `biological_earth`, while digital bearers and objects justify `technological`; the prophecy of the One does not create `field`.
+- **`Civ[zion]`.** Zion and the free humans originate from Earth and have `planet_earth`. Humans justify `biological`, while ships, pods, weapons, and digital connections justify `technological`.
+- **`Civ[machine]`.** The machine network arose on Earth and has `planet_earth`. Digital agents and the infrastructure of the pods and Matrix justify `technological`; using human bodies does not add `biological`.
+- **`Civ[matrix]`.** The simulated society reproduces the earthly environment and is supported by earthly infrastructure, so it has `planet_earth`. Biological humans justify `biological`, while digital bearers and objects justify `technological`; the prophecy of the One does not create `field`.
 
 **Ontology terms.**
 
-- `Civ[zion]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[zion]/Basis[planet_earth,biological,technological]`
 - `Civ[machine]/Basis[planet_earth,technological]`
-- `Civ[matrix]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[matrix]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -80,7 +81,7 @@ Civ[matrix]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[zion]`, `Civ[machine]`, and `Civ[matrix]` distinguish the free city, machine network, and simulated society; restarting the Matrix changes the network without rolling back carriers' accumulated experience.
 
-**→ Key question 7:** `Civ[zion]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; `Civ[matrix]/Basis[planet_earth,biological_earth,technological]`; Neo's agreement opens coexistence without merging `U` and without requiring the destruction of either network.
+**→ Key question 7:** `Civ[zion]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; `Civ[matrix]/Basis[planet_earth,biological,technological]`; Neo's agreement opens coexistence without merging `U` and without requiring the destruction of either network.
 
 ## Open questions
 

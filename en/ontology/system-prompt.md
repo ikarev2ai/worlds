@@ -134,6 +134,9 @@ AXIOMS:
   3. Change of U over time: each bearer has its own U; it is neither transmitted nor copied.
      Over time, U may change independently or through <> and traces in the world (~M[i], including +O).
      A synthetic being's contour and traces can be prepared, but not its U.
+  4. Existence of world interaction: distinct M[i],M[j] exist in Uni
+     for which M[i] <> M[j] occurs; this is not a claim about every pair of worlds.
+     Understanding of this interaction by a subject within a world is not postulated.
 TEXT_INTERACTION_PROTOCOL:
   No speculation about the internal structure of H.U (no “atoms” or “vectors” within consciousness).
   X is the author of the current response, Y the interlocutor; X,Y ∈ {H,A,E}. Roles are reversed

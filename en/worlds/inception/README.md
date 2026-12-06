@@ -39,7 +39,7 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 (W/O[top] -> W@t[reality]) = UNKNOWN
 (Civ[dream_team]) = FALSE
 Civ[earth] <> S(D)[shared_dream]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -48,6 +48,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: Cobb sees Fisher's behavior and projections, but doesn't observe their understanding. Even full scene control does not give access to someone else's `U`.
 - **Axiom 2** — performed: awakening completes the level of sleep, but does not roll back the experience `~U`; Mole's death and Fischer's decision are irreversible `W`.
 - **Axiom 3** — is performed: the introduction of thought occurs through interaction and Fisher's own interpretation. Projections are built from memory traces and do not copy `U` dead people.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -65,11 +66,11 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and their technical network, so `planet_earth` is assigned. Humans justify `biological_earth`, while shared-dream equipment, Yusuf's sedatives, communications, and transport justify `technological`; a shared dream creates neither `field` nor a shared `U`.
+- **`Civ[earth]`.** Earth is the original environment of humans and their technical network, so `planet_earth` is assigned. Humans justify `biological`, while shared-dream equipment, Yusuf's sedatives, communications, and transport justify `technological`; a shared dream creates neither `field` nor a shared `U`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -85,7 +86,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[earth]` includes corporations and the dream market, but the temporary team does not satisfy the criteria for `Civ[dream_team]`; projections and brief cooperation do not form a self-reproducing society.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

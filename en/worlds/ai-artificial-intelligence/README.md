@@ -41,7 +41,7 @@ A[david] <> S(W)/O[monica] -> ~A[david].U
 !S(W)/O[monica]
 Civ[human]@t[0] -> !Civ[human]@t[1] -> +Civ[machine]@t[2]
 O[memory_traces] -> ~Civ[machine]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 Civ[machine]/Basis[planet_earth,technological]
 ```
 
@@ -51,6 +51,7 @@ Civ[machine]/Basis[planet_earth,technological]
 - **Axiom 1** — is executed: the protocol specifies behavior, but does not reveal Hobby or Monica's understanding of David. Fur reads stored tracks rather than observing `H[monica].U` directly.
 - **Axiom 2** — performed: Imprinting, destroying machines, missing people and Monica's death are not rolled back by a one-day reconstruction.
 - **Axiom 3** — is executed: David changes through acceptance, abandonment, friendship, and search. Production data and hair create scene conditions, but do not tolerate the finished `U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -68,12 +69,12 @@ The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is humanity's original environment, so the network has `planet_earth`. Birth, illness, and cryosleep justify `biological_earth`, while the production of David and Joe, the city of Rouge, and Monica's reconstruction justify `technological`.
+- **`Civ[human]`.** Earth is humanity's original environment, so the network has `planet_earth`. Birth, illness, and cryosleep justify `biological`, while the production of David and Joe, the city of Rouge, and Monica's reconstruction justify `technological`.
 - **`Civ[machine]`.** Advanced mecha originate from the machine environment created on Earth and therefore have `planet_earth`. Their artificial bearers, infrastructure, and restoration of David justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `Civ[machine]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
@@ -90,8 +91,8 @@ The Blue Fairy — `G[blue_fairy]` as the ultimate image of David's desire and a
 
 **→ Key question 6:** The disappearance of `Civ[human]` and emergence of `Civ[machine]` do not create continuity of carriers: the new network reproduces itself technologically even when it uses human traces.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; a machine future is possible without humans, but reconstructing the past restores neither destroyed civilizations nor `U`.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; a machine future is possible without humans, but reconstructing the past restores neither destroyed civilizations nor `U`.
 
 ## Open questions
 
-Destruction of machines and the status of disabled media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u). Imprinting, mass bodies and re-creation of Monica load [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+Destruction of machines and the status of disabled media refer to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section. Imprinting, mass bodies and re-creation of Monica load [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

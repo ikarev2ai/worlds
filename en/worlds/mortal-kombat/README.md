@@ -47,7 +47,7 @@ C(E[blaze]) -> ~E + MAY?(!M/W)
 E[raiden]@t[1] -> +O[message]@t[0]
 Civ[earthrealm] <> Civ[outworld]
 C(E[shao_kahn]) -> ~Civ[earthrealm]
-Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]
+Civ[earthrealm]/Basis[planet_earth,biological,technological]
 Civ[outworld]/Basis[biological_outworld,technological]
 Civ[netherrealm]/Basis[biological_netherrealm,technological]
 ```
@@ -58,6 +58,7 @@ Civ[netherrealm]/Basis[biological_netherrealm,technological]
 - **Axiom 1** — is fulfilled: the divine status, soul absorption, body change and false image of the Lady do not reveal the integral `U`. Shujinko discovers inconsistency through consequences and new interactions.
 - **Axiom 2** — is loaded: Deaths and mergers of worlds are irreversible in the original story, but Raiden's message precedes its departure. Creating another continuity is not described as a complete rollback of the original `S(M)`.
 - **Axiom 3** — is performed: Tournaments, souls, Kamidogu and messages act through tracks and interactions. The creation of Milina prepares a new medium without copying `E[kitana].U`.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -79,13 +80,13 @@ The One Being can be described as the source of worlds without obligatory subjec
 
 **Natural language.**
 
-- **`Civ[earthrealm]`.** Earthrealm has the original environment `planet_earth`. Humans and other peoples justify `biological_earth`, while the Lin Kuei, weapons, and technology justify `technological`; practices and operations on souls do not prove a necessary `field`.
+- **`Civ[earthrealm]`.** Earthrealm has the original environment `planet_earth`. Humans and other peoples justify `biological`, while the Lin Kuei, weapons, and technology justify `technological`; practices and operations on souls do not prove a necessary `field`.
 - **`Civ[outworld]`.** Outworld is described as a separate realm, but not as an established planet, so no planetary foundation is added. Shokans, Tarkatans, and Edenians justify `biological_outworld`, while weapons, fortresses, and artifacts justify `technological`.
 - **`Civ[netherrealm]`.** The Netherrealm likewise receives no planetary foundation without a described planet. Its inhabitants justify `biological_netherrealm`, while weapons and artifacts justify `technological`; portals do not create `cosmic`, and cults do not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earthrealm]/Basis[planet_earth,biological,technological]`
 - `Civ[outworld]/Basis[biological_outworld,technological]`
 - `Civ[netherrealm]/Basis[biological_netherrealm,technological]`
 
@@ -103,12 +104,12 @@ The One Being can be described as the source of worlds without obligatory subjec
 
 **→ Key question 6:** `Civ[earthrealm]`, `Civ[outworld]`, and `Civ[netherrealm]` persist through rulers, relics, and tournaments; the merging of worlds changes network boundaries, while resurrecting warriors restores neither destroyed societies nor shared `U`.
 
-**→ Key question 7:** `Civ[earthrealm]/Basis[planet_earth,biological_earth,technological]`; `Civ[outworld]/Basis[biological_outworld,technological]`; `Civ[netherrealm]/Basis[biological_netherrealm,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earthrealm]/Basis[planet_earth,biological,technological]`; `Civ[outworld]/Basis[biological_outworld,technological]`; `Civ[netherrealm]/Basis[biological_netherrealm,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The Raiden message creates a trace that precedes its source and connects the original line to a different continuity. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; No new question is required.
+The Raiden message creates a trace that precedes its source and connects the original line to a different continuity. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open Questions" section; No new question is required.
 
-Resurrections and Undead: Restoring the Bodies of Sindel, Scorpio, Nuba Saibot and the Dragon King's Army Does Not Prove Preservation `U`; A new carrier is possible in the restored form. Attached to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+Resurrections and Undead: Restoring the Bodies of Sindel, Scorpio, Nuba Saibot and the Dragon King's Army Does Not Prove Preservation `U`; A new carrier is possible in the restored form. Attached to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".
 
-The identity of the Soul and the vehicle: absorbed, withdrawn or returned `An` does not prove the preservation of the former `U` in either the resurrected or the undead. Attached to [Question 12 "Identity of the Soul and the Carrier in Rebirth and Operations with It"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) section "Open questions".
+The identity of the Soul and the vehicle: absorbed, withdrawn or returned `An` does not prove the preservation of the former `U` in either the resurrected or the undead. Attached to [Question 12 "Identity of the Soul and the Carrier in Rebirth and Operations with It"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) in the 'Open questions' section section "Open questions".

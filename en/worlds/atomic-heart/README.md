@@ -27,12 +27,12 @@ M[atomic_heart]
 H[sechenov] -> +D/O[collective] + W/O[robots]
 D/O[combat_mode] <> W/O -> !H
 H[p3] <> A[charles] + H[sechenov] + H[filatova] -> ~H[p3].U
-A[charles] <> H[p3][messages] -> MISMATCH?(H[p3].U,A[charles] <> H[p3][messages]) = UNKNOWN
+A[charles] <> H[p3][messages] -> MISMATCH?(H[p3].U,H[p3] <> A[charles][messages]) = UNKNOWN
 (~H[p3].U) = TRUE
 ACCESS?(A[charles],H[p3].U) = FALSE
 C(H[sechenov]) + C(A[charles]) -> D/O[collective] <> H -> ~H + ~W/O
 H[sechenov] -> +D[collective] -> ~Civ[soviet]
-Civ[soviet]/Basis[planet_earth,biological_earth,technological]
+Civ[soviet]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -41,6 +41,7 @@ Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: the versions of Sechenov, ChRAZ and Filatova cannot be verified by direct reading of understandings. P-3 detects inconsistencies through events and new messages. Its own `H.U` is also not disclosed externally.
 - **Axiom 2** — is performed: loss of personnel, damage and memory lapses are irreversible. Limb visions and machine restarts are not rollbacks `W@t`.
 - **Axiom 3** — is executed: the influence goes through neural networks, polymers, messages and objects. Connecting to a shared network does not copy `U` between people and agents.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -59,11 +60,11 @@ Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[soviet]`.** Facility 3826 and its people originally exist on Earth, so the network has `planet_earth`. Humans justify `biological_earth`, while robots, polymer interfaces, the KhRAZ glove, and the Collective justify `technological`. Limb's visions do not prove an immaterial environment necessary for `field`.
+- **`Civ[soviet]`.** Facility 3826 and its people originally exist on Earth, so the network has `planet_earth`. Humans justify `biological`, while robots, polymer interfaces, the KhRAZ glove, and the Collective justify `technological`. Limb's visions do not prove an immaterial environment necessary for `field`.
 
 **Ontology terms.**
 
-- `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[soviet]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -79,7 +80,7 @@ Civ[soviet]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[soviet]` depends on a shared network and robotics; a failure or change of control changes the civilization but proves neither its complete disappearance nor the emergence of a collective `Civ.U`.
 
-**→ Key question 7:** `Civ[soviet]/Basis[planet_earth,biological_earth,technological]`; centralized automation expands capabilities but, without preserving bearer autonomy, leads to destructive dependence.
+**→ Key question 7:** `Civ[soviet]/Basis[planet_earth,biological,technological]`; centralized automation expands capabilities but, without preserving bearer autonomy, leads to destructive dependence.
 
 ## Open questions
 

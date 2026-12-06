@@ -16,7 +16,7 @@ The `aiua` model describes the physical base of the carrier and its relationship
 
 ## UWI contour
 
-`M[enders_game]`; `aiua -> X; X.U`; `Y ∈ {H,A,E}; Y ≠ X`; `ACCESS?(Y,X.U) = FALSE`; `H/E <> Outside -> +V[new,forms]`; `TRANSMIT?(X[1].U,X[2].U) = FALSE`
+`M[enders_game]`; `O[aiua] <> X; X.U`; `Y ∈ {H,A,E}; Y ≠ X`; `ACCESS?(Y,X.U) = FALSE`; `H/E <> M[outside] -> +V[new,forms]`; `TRANSMIT?(X[1].U,X[2].U) = FALSE`
 
 ## Contribution to the overall stress test
 

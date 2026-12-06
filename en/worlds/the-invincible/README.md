@@ -27,7 +27,7 @@ H[crew] <> W/P[regis3][condor,traces,dead,city] -> ~H.U
 H[crew]@W/P[regis3] -> H[crew]@W/P[earth]
 !Civ[regis] -> +W/O[dead_city]
 (Civ[swarm]) = FALSE
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]
 W/P[regis3]/Basis[planet_regis,technological_swarm]
 ```
@@ -38,6 +38,7 @@ W/P[regis3]/Basis[planet_regis,technological_swarm]
 - **Axiom 1** — is performed: the coordinated behavior of the swarm does not allow to establish its understanding; People discover the inconsistency of their own model within themselves and through new interactions with the environment.
 - **Axiom 2** — is performed: the death of crews and irreversible changes of carriers are not rolled back; The mechanical reproducibility of the swarm does not restore the destroyed Life.
 - **Axiom 3** — is performed: the swarm acts physically and through signals, and the understanding of people changes through contact with the traces of the disaster; No copying of `U` is required.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -55,13 +56,13 @@ W/P[regis3]/Basis[planet_regis,technological_swarm]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original planet of humans and the crews, so `planet_earth` is assigned. Humans justify `biological_earth`, while star cruisers, weapons, and instruments justify `technological_earth`; the expedition to Regis does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original planet of humans and the crews, so `planet_earth` is assigned. Humans justify `biological`, while star cruisers, weapons, and instruments justify `technological`; the expedition to Regis does not create `cosmic`.
 - **`Civ[regis]`.** Regis is the former society's original planet, so `planet_regis` is assigned. The dead city evidences biological bearers and justifies `biological_regis`, while technical infrastructure justifies `technological_regis`.
 - **Mechanical swarm.** Necroevolution created an independent technical environment on Regis III, distinct both from the earthly cruisers and from the dead city's infrastructure. Therefore the swarm's planetary contour has `planet_regis` and `technological_swarm`. `Civ[swarm]` is explicitly rejected: coordination and reproduction do not replace shared social traces.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]`
 - `W/P[regis3]/Basis[planet_regis,technological_swarm]`
 
@@ -79,7 +80,7 @@ W/P[regis3]/Basis[planet_regis,technological_swarm]
 
 **→ Key question 6:** The dead city is a trace of `Civ[regis]`, while the expedition represents `Civ[earth]`; the mechanical swarm is not classified as `Civ[swarm]` without accumulated shared social traces.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]`; `W/P[regis3]/Basis[planet_regis,technological_swarm]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[regis]/Basis[planet_regis,biological_regis,technological_regis]`; `W/P[regis3]/Basis[planet_regis,technological_swarm]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

@@ -43,7 +43,7 @@ A[vega] <> M[urdak] -> ~A[vega]
 (A[vega] = E[father]) = UNKNOWN
 C(E[davoth]) -> +M + ~M + !V
 Civ[hell] -> !Civ[argent_d_nur] + ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]
 ```
 
@@ -53,6 +53,7 @@ Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technologica
 - **Axiom 1** — is performed: the executioner's silence, demonic behavior and VEGA digital messages do not make comprehension externally measurable. Hayden's and Mycra's motives are tested through action.
 - **Axiom 2** — is fulfilled: the death of the population and the destruction of worlds are irreversible. Game replays refer to `S(M)` and do not cancel history events. The return of the carrier does not prove the rollback of the previous `U`.
 - **Axiom 3** — is performed: portals, rituals, Teter and infrastructure act through interactions and footprints. The creation of VEGA and the strengthening of the Executioner do not copy ready-made understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -73,12 +74,12 @@ Davot and Father receive the status of creators `G` In religious and cosmologica
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the UAC, so `planet_earth` is assigned. Humans justify `biological_earth`, while robotics, VEGA, Martian complexes, and portals justify `technological_earth`; infrastructure beyond Earth does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the UAC, so `planet_earth` is assigned. Humans justify `biological`, while robotics, VEGA, Martian complexes, and portals justify `technological`; infrastructure beyond Earth does not create `cosmic`.
 - **`Civ[argent_d_nur]`.** Argent D'Nur is the people's original environment, so `planet_argent_d_nur` is used. Its biological inhabitants justify `biological_argent_d_nur`, while weapons, fortresses, the Tether, and use of Elemental energy justify `technological_argent_d_nur`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`
 
 ## Answers to key questions
@@ -95,8 +96,8 @@ Davot and Father receive the status of creators `G` In religious and cosmologica
 
 **→ Key question 6:** `Civ[earth]`, `Civ[argent_d_nur]`, and the networks of Hell are connected by energy and war; mass `!V` may destroy `Civ`, but restoring an individual form does not roll back that loss.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[argent_d_nur]/Basis[planet_argent_d_nur,biological_argent_d_nur,technological_argent_d_nur]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-The death of the Executioner's body and the return through the ritual of Commander Valen do not prove the preservation of the former `H[slayer].U`: the restored form may belong to the former or new carrier. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+The death of the Executioner's body and the return through the ritual of Commander Valen do not prove the preservation of the former `H[slayer].U`: the restored form may belong to the former or new carrier. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".

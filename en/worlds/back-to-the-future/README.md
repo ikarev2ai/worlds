@@ -52,7 +52,7 @@ H[marty]@t[1885] -> H[marty]@t[1985]
 H[marty] <> H[needles] -> ~H[marty].U
 ~W/O[fax]
 W/O[almanac]@t[1] -> W/O[almanac]@t[0] -> ~Civ[hill_valley]
-Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]
+Civ[hill_valley]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -61,6 +61,7 @@ Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: changes in someone else's life are known through actions and traces, but not through external comparison `U`; The vanishing photograph is not a measurement of understanding or media.
 - **Axiom 2 (load)** — base `W@t` receives new branches after transferring carriers and objects back. It's not `S(W)`: Marty's experiences persist in his understanding, and George's death remains a real alternate branch event.
 - **Axiom 3** — is performed for media: the understanding of George, Biff, Marty and Doc changes through interactions and tracks. Saving the memory of travelers when changing a branch does not require transferring or copying someone else's `U`, but loads the base time model.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -78,11 +79,11 @@ Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[hill_valley]`.** Hill Valley originally exists on Earth and therefore has `planet_earth`. The town's families justify `biological_earth`, while electricity, automobiles, the railroad, and Doc's inventions justify `technological`. Time travel does not create another natural environment.
+- **`Civ[hill_valley]`.** Hill Valley originally exists on Earth and therefore has `planet_earth`. The town's families justify `biological`, while electricity, automobiles, the railroad, and Doc's inventions justify `technological`. Time travel does not create another natural environment.
 
 **Ontology terms.**
 
-- `Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[hill_valley]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -98,8 +99,8 @@ Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** Alternative states of `Civ[hill_valley]` arise from changed traces and decisions; restoring the familiar branch neither returns society to an identical state nor erases the carriers' experienced history.
 
-**→ Key question 7:** `Civ[hill_valley]/Basis[planet_earth,biological_earth,technological]`; the time machine changes the conditions of development but replaces neither humanity's biological nature nor the need for responsibility for consequences to achieve a sustainable future.
+**→ Key question 7:** `Civ[hill_valley]/Basis[planet_earth,biological,technological]`; the time machine changes the conditions of development but replaces neither humanity's biological nature nor the need for responsibility for consequences to achieve a sustainable future.
 
 ## Open questions
 
-Marty's transfer, Doca, Biffa, DeLorean and the almanac back at `W@t` preservation of the memory of travelers when changing their biographies, The repeated visit of one year and the uncertain rate of renewal of the world load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) section "Open questions"; A new separate question is not required.
+Marty's transfer, Doca, Biffa, DeLorean and the almanac back at `W@t` preservation of the memory of travelers when changing their biographies, The repeated visit of one year and the uncertain rate of renewal of the world load the base time model. Refers to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section section "Open questions"; A new separate question is not required.

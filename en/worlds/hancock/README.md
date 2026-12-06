@@ -40,9 +40,9 @@ E[hancock] <> H[ray] -> ~E[hancock].U
 REVERSIBLE?(W/E[hancock].U@t[1],W/E[hancock].U@t[0]) = FALSE
 (Civ[superhuman]) = FALSE
 H[hancock] <> H[1..n] -> ~Civ[earth]
-E[hancock]/Basis[planet_earth,biological_earth]
-E[mary]/Basis[planet_earth,biological_earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+E[hancock]/Basis[planet_earth,biological]
+E[mary]/Basis[planet_earth,biological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -51,6 +51,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — carried out: Mary knows the common past, but she doesn't observe or copy. `U` Hancock? Ray recognizes him through his actions and conversations.
 - **Axiom 2** — is performed: healing does not roll back trauma, memory loss, and relationship changes. The basic story remains irreversible.
 - **Axiom 3** — is executed: Hancock changes through Ray's help, conflict with Mary, and choice of distance. The story of the past acts as a trail, not a transference. `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -68,14 +69,14 @@ Hancock and Mary were formerly called gods and angels, but in the actual outline
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while urban technology, transport, communications, and medicine justify `technological`.
-- **Hancock and Mary.** Earth is their original environment, so both have `planet_earth`. Bleeding, healing, and mortality when close together justify `biological_earth`; longevity and superpowers alone do not create `field`.
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while urban technology, transport, communications, and medicine justify `technological`.
+- **Hancock and Mary.** Earth is their original environment, so both have `planet_earth`. Bleeding, healing, and mortality when close together justify `biological`; longevity and superpowers alone do not create `field`.
 
 **Ontology terms.**
 
-- `E[hancock]/Basis[planet_earth,biological_earth]`
-- `E[mary]/Basis[planet_earth,biological_earth]`
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `E[hancock]/Basis[planet_earth,biological]`
+- `E[mary]/Basis[planet_earth,biological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -91,7 +92,7 @@ Hancock and Mary were formerly called gods and angels, but in the actual outline
 
 **→ Key question 6:** `Civ[earth]` remains the only established civilization, while Hancock and Mary do not form `Civ[superhuman]`; individual carriers and their stories do not create a self-reproducing network.
 
-**→ Key question 7:** `E[hancock]/Basis[planet_earth,biological_earth]`; `E[mary]/Basis[planet_earth,biological_earth]`; `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; individual beings' abilities define no new path for humanity, while sustainability depends on their responsible inclusion in society.
+**→ Key question 7:** `E[hancock]/Basis[planet_earth,biological]`; `E[mary]/Basis[planet_earth,biological]`; `Civ[earth]/Basis[planet_earth,biological,technological]`; individual beings' abilities define no new path for humanity, while sustainability depends on their responsible inclusion in society.
 
 ## Open questions
 

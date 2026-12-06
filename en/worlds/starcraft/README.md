@@ -34,7 +34,7 @@ E[amon] -> !V[hybrids,swarms]
 +M/O[kel_morian_artifact] -> ~E[kerrigan]
 Civ[zerg][N → 1]
 Civ[terran] <> Civ[protoss] <> Civ[zerg]
-Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]
+Civ[terran]/Basis[planet_earth,biological,technological_terran]
 Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]
 Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 ```
@@ -45,6 +45,7 @@ Civ[zerg]/Basis[planet_zerus,biological_zerus,field]
 - **Axiom 1** — is performed: telepathy and swarm control do not give an external comparison `U`; The understanding of Supermind, Kerrigan, and individuals remains local.
 - **Axiom 2** — is performed: infection, species death and changes experienced are irreversible; Kerrigan's shape change is not a simulation rollback.
 - **Axiom 3** — is fulfilled: prophecies, artifacts and telepathic contours act through traces; swarm control does not mean copying a single `U` into each individual.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -65,13 +66,13 @@ Zel'nagas can be given the status `G` in descriptions of protoss and other speci
 
 **Natural language.**
 
-- **`Civ[terran]`.** Terrans are descendants of earthly expeditions and retain `planet_earth`. Their biology justifies `biological_earth`, while ships, weapons, and colonies justify `technological_terran`; settlement does not create `cosmic`.
+- **`Civ[terran]`.** Terrans are descendants of earthly expeditions and retain `planet_earth`. Their biology justifies `biological`, while ships, weapons, and colonies justify `technological_terran`; settlement does not create `cosmic`.
 - **`Civ[protoss]`.** Aiur is the protoss' original planet, so `planet_aiur` is assigned. Their biology justifies `biological_aiur`, while technology and the fleet justify `technological_protoss`; the Khala and the Void necessarily support community, training, and the branches' development, justifying `field`.
 - **`Civ[zerg]`.** Zerus is the zerg's original planet, so `planet_zerus` is assigned. Their biological swarm forms justify `biological_zerus`; the psionic connection of the Overmind, cerebrates, or Kerrigan necessarily determines the controlled swarm, justifying `field`, while interstellar spread does not create `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]`
+- `Civ[terran]/Basis[planet_earth,biological,technological_terran]`
 - `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`
 - `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`
 
@@ -89,8 +90,8 @@ Zel'nagas can be given the status `G` in descriptions of protoss and other speci
 
 **→ Key question 6:** `Civ[terran]`, `Civ[protoss]`, and `Civ[zerg]` persist through states, clans, and swarm contours; assimilation and alliance change boundaries differently without identifying the entire network with one `U`.
 
-**→ Key question 7:** `Civ[terran]/Basis[planet_earth,biological_earth,technological_terran]`; `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`; `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[terran]/Basis[planet_earth,biological,technological_terran]`; `Civ[protoss]/Basis[planet_aiur,biological_aiur,technological_protoss,field]`; `Civ[zerg]/Basis[planet_zerus,biological_zerus,field]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Infection and subsequent changes in Kerrigan's shape do not allow externally to establish the identity of its former and subsequent `U`. Conservation of the carrier when changing the body refers to [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) of the "Open questions" section.
+Infection and subsequent changes in Kerrigan's shape do not allow externally to establish the identity of its former and subsequent `U`. Conservation of the carrier when changing the body refers to [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section of the "Open questions" section.

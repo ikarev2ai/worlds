@@ -46,8 +46,8 @@ H[original] <> A[copy]
 TRANSMIT?(H[original].U,A[copy].U) = FALSE
 Civ[earth] <> Civ[oasis]
 !D[oasis] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[oasis]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[oasis]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -56,6 +56,7 @@ Civ[oasis]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: archive, sensation recording and neural data do not make comprehension comparable. Samantha and Wade must report their own inconsistencies, and a digital copy does not prove identity to the original person.
 - **Axiom 2** — is performed: the reversibility of the avatar does not negate the irreversibility of synaptic damage, Og's death and the changes experienced. ARC@DIA saves the simulated world, but does not roll back Earth events.
 - **Axiom 3** — is performed: Easter eggs, recordings and neurodata act through traces. Anornak, Levkozia and `A[copy]` gain local understanding when creating the finished `H.U`. without transferring.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -76,13 +77,13 @@ Halliday can derive the features `G` as the creator of OASIS, and Anornac has al
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the technical network, so `planet_earth` is assigned. Humans justify `biological_earth`, while OASIS, ONI, robots, and the Fonnegat justify `technological`; the ARC@DIA mission does not create `cosmic`.
-- **`Civ[oasis]`.** OASIS is implemented on earthly computational infrastructure and therefore has `planet_earth`. Biological users justify `biological_earth`, while technological `A`, servers, avatars, the school, and the economy justify `technological`; the names “Soul Shards” and “Wand of Resurrection” do not create `field`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the technical network, so `planet_earth` is assigned. Humans justify `biological`, while OASIS, ONI, robots, and the Fonnegat justify `technological`; the ARC@DIA mission does not create `cosmic`.
+- **`Civ[oasis]`.** OASIS is implemented on earthly computational infrastructure and therefore has `planet_earth`. Biological users justify `biological`, while technological `A`, servers, avatars, the school, and the economy justify `technological`; the names “Soul Shards” and “Wand of Resurrection” do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[oasis]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[oasis]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -98,8 +99,8 @@ Halliday can derive the features `G` as the creator of OASIS, and Anornac has al
 
 **→ Key question 6:** `Civ[earth]` and `Civ[oasis]` overlap through the economy, school, and culture; Halliday's legacy controls the infrastructure, while new `A` guarantee no continuity of previous humans or their `U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[oasis]/Basis[planet_earth,biological_earth,technological]`; sustainability depends on human conditions and the autonomy of new `A`, not on ownership of the simulation.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[oasis]/Basis[planet_earth,biological,technological]`; sustainability depends on human conditions and the autonomy of new `A`, not on ownership of the simulation.
 
 ## Open questions
 
-The destruction of Anornac and the possible destruction of the digital media created raise the issue of the price `!A` separately from the deletion of the form or copy of the data. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+The destruction of Anornac and the possible destruction of the digital media created raise the issue of the price `!A` separately from the deletion of the form or copy of the data. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

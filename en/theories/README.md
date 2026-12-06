@@ -1,8 +1,8 @@
 # Theories
 
-A catalog of theoretical descriptions of UWI: its own research program and comparisons with external philosophical, scientific, and interdisciplinary theories. Questions and hypotheses are recorded here; the sufficiency of terms, axioms, and answers is tested; and external theories' original propositions and their interpretation through UWI are presented separately.
+A catalog of theoretical descriptions: the separate Theory of World Interaction and comparisons with external philosophical, scientific, and interdisciplinary theories. Each theory's original propositions, questions, and hypotheses are recorded here, followed by checks of its mapping to UWI and the sufficiency of terms, axioms, and answers.
 
-Describing an external theory does not make it part of UWI or imply agreement with its claims. The hypotheses of any theory, including UWI theory itself, do not automatically become canonical axioms. An external theory's original propositions are separated from their UWI interpretation. Any expansion of the alphabet or axioms is made only by changing `ontology/manifest.md` under the general versioning rules.
+Describing a theory does not make it part of UWI or imply that the ontology accepts its claims. The hypotheses of any theory, including the Theory of World Interaction, do not automatically become canonical axioms. Each theory's original propositions are separated from their UWI interpretation. Any expansion of the alphabet or axioms is made only by changing `ontology/manifest.md` under the general versioning rules.
 
 ## Catalog
 
@@ -10,7 +10,7 @@ Each theory is placed in a separate `theories/<slug>/README.md` directory using 
 
 | Theory | Directory | Description version | Scope | Main result |
 |--------|------------|-----------------|---------|--------------------|
-| [UWI](uwi/README.md) | `uwi/` | UWI v1.26 | Understanding, interaction of worlds and civilizations | Seven key questions; Hypothesis 1 on changing `U` through interaction between different `Basis` |
+| [Theory of World Interaction](world-interaction/README.md) | `world-interaction/` | UWI v1.26 | Coordination of actions across different environments and forms of existence | Three research hypotheses; mapping to UWI; real confirmations and limitations |
 | [Ken Wilber's integral approach](integral-theory/README.md) | `integral-theory/` | UWI v1.26 | Quadrants, development, body, mind, soul, spirit, and Shadow | AQAL's five elements as an external map of description; partial mapping without dividing `U` |
 | [Integral Life Practice](integral-life-practice/README.md) | `integral-life-practice/` | UWI v1.26 | Body, mind, spirit, and Shadow in human development | Partial mapping of four modules to `H`, `V/O`, `L/τ`, `~H.U`; the Spirit module alone does not create `Basis[field]` |
 | [Michio Kaku. The God Equation](god-equation/README.md) | `god-equation/` | UWI v1.26 | Unification of fundamental interactions, string theory, and the multiverse | The quest for a physical theory is distinguished from explanations of `U`, `V`, `Civ`, and proof of `G` |
@@ -20,7 +20,7 @@ Each theory is placed in a separate `theories/<slug>/README.md` directory using 
 - the description is self-contained: it explains the theory's original concepts and propositions without assuming familiarity with it;
 - primary and verifiable secondary sources are cited explicitly; the UWI interpretation is not presented as the source's content;
 - concept correspondences are recorded in a table and through UWI contours; incompatible concepts are not replaced by the nearest metaphor;
-- alphabet sufficiency, compliance with the three axioms, and answers to the seven key questions are checked;
+- alphabet sufficiency, compliance with the four axioms, and answers to the seven key questions are checked;
 - the theory's own answer, an answer obtained after translation into UWI, and the absence of an answer are distinguished;
 - discovered ontology gaps are added to section 5, 'Open questions,' of `ontology/questions.md` with a link to the theory description;
 - adding and refining theory descriptions does not change the manifest version while its concepts, questions, and axioms remain unchanged;

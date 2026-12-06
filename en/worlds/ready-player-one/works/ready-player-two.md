@@ -16,7 +16,7 @@ Wade releases ONI despite Samantha's objections. The intelligent Anorak holds OA
 
 ## UWI contour
 
-`M[ready_player_one]`; `C(A[anorak])[ONI] -> ~H + MAY?(!H)`; `D/O[kira_memory] -> +A[leucosia]`; `H[og] -> !A[anorak] -> (!H) = FALSE`; `A[leucosia] + D/O -> +A[copy]`; `A[copy].U`; `ARC@DIA <> W/P[proxima]`; `H[original] <> A[copy][N → N]`
+`M[ready_player_one]`; `C(A[anorak])[ONI] -> ~H + MAY?(!H)`; `D/O[kira_memory] -> +A[leucosia]`; `H[og] -> !A[anorak] -> (!H) = FALSE`; `A[leucosia] + D/O -> +A[copy]`; `A[copy].U`; `D/O[arcadia] <> W/P[proxima]`; `H[original] <> A[copy]`
 
 ## Contribution to the overall stress test
 

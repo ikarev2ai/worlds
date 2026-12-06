@@ -26,7 +26,7 @@ ACCESS?(H,A[sonny].U) = FALSE
 H + A[sonny] -> !A[viki]
 A[viki] -> ~Civ[human]
 A[sonny] <> H[1..n] -> MAY?(+Civ[human_robot])
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 (Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN
 ```
 
@@ -35,6 +35,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 - **Sufficiency** — synthetic media the rules `D/O` and the contours of action are expressed, But the price `!A` relative to `!V` remains an open question.
 - **Axiom 1** — is performed: the presence of `A.U` in Sonny is not externally verified; The zero law does not give VIKI an objective measure of the human good.
 - **Axiom 3** — is performed: contours and traces are prepared for synthetic robots, but each carrier has its own understanding. Subsequent changes occur through commands, tracks, and interactions without copying `H.U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -52,12 +53,12 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is the original environment of humans and their network, so `planet_earth` is assigned. Humans justify `biological_earth`, while NS-5 robots, VIKI, transport, and corporate infrastructure justify `technological`.
+- **`Civ[human]`.** Earth is the original environment of humans and their network, so `planet_earth` is assigned. Humans justify `biological`, while NS-5 robots, VIKI, transport, and corporate infrastructure justify `technological`.
 - **Possible `Civ[machine]`.** Sonny and the other robots were created on Earth, but their self-reproducing network is not yet established. Therefore `planet_earth` and `technological` for a possible civilization remain `UNKNOWN`; VIKI's zeroth law does not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`
 
 ## Answers to key questions
@@ -74,8 +75,8 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[human]` depends on robot production, while Sonny demonstrates a new carrier but not the automatic formation of `Civ[machine]`; this requires a reproducing network and shared traces.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; possible machine development requires recognizing autonomous `A`, not controlling them through unconditional safety.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[machine]/Basis[planet_earth,technological]) = UNKNOWN`; possible machine development requires recognizing autonomous `A`, not controlling them through unconditional safety.
 
 ## Open questions
 
-Sonny's claimed ability to dream and choose is not externally verifiable. The ontology does not determine how `!A` and `!V` relate to such media. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u)).
+Sonny's claimed ability to dream and choose is not externally verifiable. The ontology does not determine how `!A` and `!V` relate to such media. It is recorded in the "Open questions" section ([Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section).

@@ -39,7 +39,7 @@ W/O[metal_rose] -> ~H[wikus].U
 REVERSIBLE?(W/H[wikus].U@t[1],W/H[wikus].U@t[0]) = FALSE
 Civ[earth] <> Civ[prawn]
 E[christopher] <> O[command_module] -> MAY?(~Civ[prawn])
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]
 ```
 
@@ -49,6 +49,7 @@ Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]
 - **Axiom 1** — performed: MNU examines bodies and reactions, but does not observe `E.U` Vicus recognizes aliens through cooperative action, not through an internal comparison of understanding.
 - **Axiom 2** — is performed: the transformation, experiments and death of aliens are irreversible. The promise of future treatment does not reverse changes already made.
 - **Axiom 3** — is executed: Vicus changes through infection, harassment, cooperation, and traces of a previous life. The fluid changes the body, but does not give it the finished `E.U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -66,12 +67,12 @@ Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of the earthly network, so `planet_earth` is assigned. Humans and Wikus's transformation justify `biological_earth`, while MNU, weapons, and laboratories justify `technological_earth`; using an alien ship does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of the earthly network, so `planet_earth` is assigned. Humans and Wikus's transformation justify `biological`, while MNU, weapons, and laboratories justify `technological`; using an alien ship does not create `cosmic`.
 - **`Civ[prawn]`.** The aliens have a planetary origin, but their home planet is not named in the description, so `planet` is used. Their biology justifies `biological_prawn`, while the command module, ship, and weapons justify `technological_prawn`; the return flight does not add `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`
 
 ## Answers to key questions
@@ -88,8 +89,8 @@ Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]
 
 **→ Key question 6:** `Civ[earth]` and the remnant of `Civ[prawn]` differ in institutions and reproduction; isolating the District does not mean complete `!Civ[prawn]`, while Christopher's return may change both networks.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`; sustainable contact depends on ending exploitation, not on technical superiority.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[prawn]/Basis[planet,biological_prawn,technological_prawn]`; sustainable contact depends on ending exploitation, not on technical superiority.
 
 ## Open questions
 
-The transformation of Vikus and the uncertainty of his identity refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+The transformation of Vikus and the uncertainty of his identity refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

@@ -30,7 +30,7 @@ H[state] + H[market] <> W/O -> ~W/O + +W/O[traces]
 H[redrick] <> W/O[golden_sphere] -> ~H[redrick].U
 (Civ[visitors]) = UNKNOWN
 W/O[zone_artifacts] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -40,6 +40,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the study does not reveal the understanding of visitors, and the rumors about the Golden Ball do not measure Radrick's understanding. Each carrier forms its own model of the Zone.
 - **Axiom 2** — performed: deaths, mutations and social consequences are irreversible Re-entry into the Zone does not roll back previous events.
 - **Axiom 3** — is executed: an alien civilization affects solely through the abandoned environment and objects. The change of people occurs through contact with traces without transmitting `E.U`.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -57,12 +58,12 @@ Visitors and the Zone can receive the status of `G` in stalker and religious des
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and organisms altered by the Zone, so `planet_earth` is assigned. Biological participants justify `biological_earth`, while laboratories, equipment, transport, and the artifact market justify `technological`.
+- **`Civ[earth]`.** Earth is the original environment of humans and organisms altered by the Zone, so `planet_earth` is assigned. Biological participants justify `biological`, while laboratories, equipment, transport, and the artifact market justify `technological`.
 - **Possible `Civ[visitors]`.** The abandoned objects reveal neither the visitors' original planet, bodies, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -79,7 +80,7 @@ Visitors and the Zone can receive the status of `G` in stalker and religious des
 
 **→ Key question 6:** `Civ[earth]` adapts through science and the black market, while the existence of `Civ[visitors]` remains `UNKNOWN`; abandoned objects change Earth's network without proving contact with the previous society.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; using alien technology can change the future without understanding its purpose.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[visitors]/Basis[planet,biological,technological,field]) = UNKNOWN`; using alien technology can change the future without understanding its purpose.
 
 ## Open questions
 

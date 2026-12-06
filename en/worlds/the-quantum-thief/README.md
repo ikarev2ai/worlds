@@ -34,7 +34,7 @@ A[sobornost][network,<>]
 C(A[sobornost])
 A[gogol][1..n] <> D/O[memory] -> ~Civ[sobornost]
 Civ[oubliette] <> D/O[privacy,memory]
-Civ[oubliette]/Basis[planet_mars,biological_earth,technological]
+Civ[oubliette]/Basis[planet_mars,biological,technological]
 Civ[sobornost]/Basis[planet_earth,technological]
 ```
 
@@ -44,6 +44,7 @@ Civ[sobornost]/Basis[planet_earth,technological]
 - **Axiom 1** — is executed: the matching of the initial data does not compare the integral `U`. Prison and privacy control access to tracks rather than providing an objective measure of identity.
 - **Axiom 2** — performed: simulated prison states allow rollback, but the creation of new media and events in `W@t` do not make all gogols interchangeable.
 - **Axiom 3** — is performed: Jean's training and memory exchange occur through simulation, interactions and digital footprints. Creating a gogol prepares the outline and traces of the new carrier, but not its own `U` and not a copy of the understanding of the original person.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,12 +63,12 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 
 **Natural language.**
 
-- **`Civ[oubliette]`.** Oubliette is a Martian network and has `planet_mars`. Residents' biological bodies justify `biological_earth`, while digital memory, privacy protocols, and the city's infrastructure justify `technological`; communication with orbit does not create `cosmic`.
+- **`Civ[oubliette]`.** Oubliette is a Martian network and has `planet_mars`. Residents' biological bodies justify `biological`, while digital memory, privacy protocols, and the city's infrastructure justify `technological`; communication with orbit does not create `cosmic`.
 - **`Civ[sobornost]`.** Sobornost originates from Earth's digital environment and retains `planet_earth`. Gogols and computational institutions justify `technological`; interplanetary operations and the Dilemma Prison do not create `cosmic`, while shared data and copying bearers do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[oubliette]/Basis[planet_mars,biological_earth,technological]`
+- `Civ[oubliette]/Basis[planet_mars,biological,technological]`
 - `Civ[sobornost]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
@@ -84,8 +85,8 @@ The founders of Catholicity and other posthumans may be described as gods becaus
 
 **→ Key question 6:** `Civ[oubliette]` reproduces itself through memory protocols, while `Civ[sobornost]` does so through gogols; multiple `A` do not prove `N → 1` or shared understanding, and the networks have different continuity.
 
-**→ Key question 7:** `Civ[oubliette]/Basis[planet_mars,biological_earth,technological]`; `Civ[sobornost]/Basis[planet_earth,technological]`; the future depends on privacy and autonomy, not on the number of copies.
+**→ Key question 7:** `Civ[oubliette]/Basis[planet_mars,biological,technological]`; `Civ[sobornost]/Basis[planet_earth,technological]`; the future depends on privacy and autonomy, not on the number of copies.
 
 ## Open questions
 
-Destroying individual gogols and using the remaining ones as replacements raises the question of price `!A`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+Destroying individual gogols and using the remaining ones as replacements raises the question of price `!A`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

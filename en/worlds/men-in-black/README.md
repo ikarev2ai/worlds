@@ -53,8 +53,8 @@ H[k][young] -> !E[boris][past]
 REVERSIBLE?(W@t[2012][protected],W@t[2012][without_k]) = FALSE
 Civ[earth] <> Civ[galactic]
 W/O[neuralyzer] -> ~Civ[earth][knowledge]
-Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]
-Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[galactic]/Basis[planet,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -63,6 +63,7 @@ Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
 - **Axiom 1** — is executed: agents control memory traces but do not observe `U` Griffin reports possible outcomes without access to understanding other media.
 - **Axiom 2 (load)** — Boris and J jumps change history, but do not roll back their experience. The death of father J is irreversible, and the neutralizer is not the restoration or destruction of the carrier.
 - **Axiom 3** — is executed: J and K are changed through partnership, loss and traces. Memory recovery K occurs through technical impact, and not through the transfer of `H[j].U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -82,13 +83,13 @@ Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the earthly MIB network, so `planet_earth` is assigned. Humans and settled aliens justify `biological_earth` and `biological_galactic`, while neuralyzers, transport, the lunar prison, and ArcNet justify `technological_earth`; contact beyond Earth does not create `cosmic`.
-- **`Civ[galactic]`.** The galactic network unites species from different planets, so `planet` is used. Biological species justify `biological_galactic`, while ships, artifacts, and settlements justify `technological_galactic`; interstellar travel does not add `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the earthly MIB network, so `planet_earth` is assigned. Humans and settled aliens justify `biological`, while neuralyzers, transport, the lunar prison, and ArcNet justify `technological`; contact beyond Earth does not create `cosmic`.
+- **`Civ[galactic]`.** The galactic network unites species from different planets, so `planet` is used. Biological species justify `biological`, while ships, artifacts, and settlements justify `technological`; interstellar travel does not add `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]`
-- `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[galactic]/Basis[planet,biological,technological]`
 
 ## Answers to key questions
 
@@ -104,8 +105,8 @@ Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]
 
 **→ Key question 6:** `Civ[earth]` and `Civ[galactic]` intersect through settlements and the MIB; neuralyzers change access to traces, while changing the past changes the network without undoing the societies' actual participation in each other.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,biological_galactic,technological_earth]`; `Civ[galactic]/Basis[planet,biological_galactic,technological_galactic]`; a sustainable future requires responsible management of traces and destruction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[galactic]/Basis[planet,biological,technological]`; a sustainable future requires responsible management of traces and destruction.
 
 ## Open questions
 
-The jumps of Boris and J, the coexistence of carrier states, the preservation of J memory and the change of the 2012 branch belong to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt). A new separate question is not required.
+The jumps of Boris and J, the coexistence of carrier states, the preservation of J memory and the change of the 2012 branch belong to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section. A new separate question is not required.

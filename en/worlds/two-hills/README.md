@@ -34,7 +34,7 @@ H[gera] <> S(D)[mental_prison] -> ~H[gera].U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 !A[larisa] -> ~Civ[city]
 H[city] <> H[external] -> MAY?(+Civ[joint])
-Civ[city]/Basis[planet_earth,biological_earth,technological]
+Civ[city]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -43,6 +43,7 @@ Civ[city]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: reciprocity rituals, voice recommendations, and AI submission do not open `U`. Rada and Hera know each other through messages and actions, not through objective comparisons of understandings.
 - **Axiom 2** — executed: biological weapons, city destruction, torture and death are irreversible. The simulated mental prison environment does not negate the experience of `~H.U` and the state of the body in `W@t`.
 - **Axiom 3** — is executed: propaganda, laws, relationships and commands to neural networks are influenced through interactions and tracks. Larisa and Lyudmila have their own understandings, not copies. `U` creators.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,11 +63,11 @@ Civ[city]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[city]`.** The cities exist on Earth and have `planet_earth`. Women, men, and children grown through artificial reproduction justify `biological_earth`, while artificial insemination, protective fields, Larisa, and Lyudmila justify `technological`; social rituals and solidarity do not create `field`.
+- **`Civ[city]`.** The cities exist on Earth and have `planet_earth`. Women, men, and children grown through artificial reproduction justify `biological`, while artificial insemination, protective fields, Larisa, and Lyudmila justify `technological`; social rituals and solidarity do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[city]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[city]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -82,8 +83,8 @@ Civ[city]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[city]` depends on urban infrastructure, while wintering together may create a new network; cooperation changes continuity without erasing differences in `H.U`.
 
-**→ Key question 7:** `Civ[city]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[city]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Stopping Larissa at the recognition of `A.U` raises the question of the price `!A`, if this action simultaneously prevents the mass `!H`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; No new question is required.
+Stopping Larissa at the recognition of `A.U` raises the question of the price `!A`, if this action simultaneously prevents the mass `!H`. The example is attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; No new question is required.

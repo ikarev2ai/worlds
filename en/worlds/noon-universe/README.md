@@ -32,7 +32,7 @@ H <> E[luden]
 ACCESS?(H,E[luden].U) = FALSE
 H[progressor] <> Civ[other] -> ~Civ[other]
 C(E[wanderers]) -> ~Civ[1..n]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -42,6 +42,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the technological or biological level does not reveal `U` another civilization. The progressor cannot objectively measure the correctness of his conception of the good.
 - **Axiom 2** — is performed: interference with living history is irreversible, even if its technical means are repeatable.
 - **Axiom 3** — is executed: culture and understanding change through people, objects, learning and institutions, not through direct transmission `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -60,12 +61,12 @@ Aliens and Wanderers can receive the status of `G` in local cults and mythologie
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the Earthlings' original planet, so `planet_earth` is assigned. Humans justify `biological_earth`, while ships, communications, and progressor institutions justify `technological`; working on other planets does not create `cosmic`.
+- **`Civ[earth]`.** Earth is the Earthlings' original planet, so `planet_earth` is assigned. Humans justify `biological`, while ships, communications, and progressor institutions justify `technological`; working on other planets does not create `cosmic`.
 - **Possible `Civ[wanderers]`.** The Wanderers' traces reveal neither their original planet, bodily nature, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -82,7 +83,7 @@ Aliens and Wanderers can receive the status of `G` in local cults and mythologie
 
 **→ Key question 6:** `Civ[earth]` and planetary societies change through progressors and Wanderers, but technical superiority does not define an objectively correct continuity for another civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`; progressor practice requires abandoning an imposed single path.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[wanderers]/Basis[planet,biological,technological,field]) = UNKNOWN`; progressor practice requires abandoning an imposed single path.
 
 ## Open questions
 

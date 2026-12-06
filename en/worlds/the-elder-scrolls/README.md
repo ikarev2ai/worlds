@@ -44,6 +44,7 @@ Civ[dwemer]/Basis[planet_nirn,biological_nirn,technological_dwemer]
 - **Axiom 2** — is performed for downloads: the simulated states and `E.U` are reversible. The experience of the player `~H.U` is irreversible. CHIM describes the awareness of this asymmetry from within, not the transformation of `E` into `G` per se.
 - **Axiom 2 (load)** — Dragon rupture will branch the base time, not being the usual rollback of a local simulation.
 - **Axiom 3** — is executed: The heart as a trace changes carriers through contact; Disappeared two dimensions continue to influence through the ruins and Numidium without copying `U`.
+- **Axiom 4** — satisfied: nested worlds and simulations interact with bearers in the outer contour.
 
 ## Gods
 
@@ -89,4 +90,4 @@ The dead Lorhan and the inhabitants of the Tribunal are given the status `G` in 
 
 ## Open questions
 
-Branching of base time (Dragon Rupture): Several contradictory outcomes of a single bar `W@t` — are related to time loops, but without moving media. Attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open questions" section as an extension of the case.
+Branching of base time (Dragon Rupture): Several contradictory outcomes of a single bar `W@t` — are related to time loops, but without moving media. Attached to [Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open questions" section as an extension of the case.

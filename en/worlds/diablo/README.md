@@ -49,6 +49,7 @@ Civ[sanctuary]/Basis[biological_sanctuary,technological]
 - **Axiom 1** — is fulfilled: prophecies, visions of Lilith and body capture do not reveal integral `U`. Heroes test promises through actions and consequences.
 - **Axiom 2** — is performed: the destruction of the Stone of the World Creation, the death of carriers and mass casualties are irreversible. The return of the demon does not restore the dead.
 - **Axiom 3** — is performed: artifacts, blood, rituals and sermons act through traces and interactions. The creation of Sanctuary does not copy the understanding of Lilith or Inaria into residents.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -93,4 +94,4 @@ Anu and Tatamet can be described as the primary `G` in the origin myth, and the 
 
 ## Open questions
 
-Enclosing the soul of the demon in stone and its return to a new form do not establish the identity of the carrier: the preservation of `E[diablo]` and non-return of `H[leah]` are not externally measured. Refers to [Question 12 "Identity of the Soul and the vehicle in rebirth and operations with it"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) of the "Open questions" section.
+Enclosing the soul of the demon in stone and its return to a new form do not establish the identity of the carrier: the preservation of `E[diablo]` and non-return of `H[leah]` are not externally measured. Refers to [Question 12 "Identity of the Soul and the vehicle in rebirth and operations with it"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) in the 'Open questions' section of the "Open questions" section.

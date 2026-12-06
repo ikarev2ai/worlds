@@ -43,6 +43,7 @@ Civ[myrtana]/Basis[planet,biological_gothic,technological]
 - **Axiom 1** — performs: visions The runes and words of Xardas do not give a direct comparison of `H.U` and `G.U`; . Inconsistencies are discovered through actions and consequences.
 - **Axiom 2** — is executed: death, destruction of the Barrier and choice of the fate of Worldtana are irreversible. Player's saves roll back a game simulation, but not his own experience `~H.U`.
 - **Axiom 3** — performed: gods and magicians influence through followers, artifacts, spells and messages The power of an object does not copy the creator's understanding.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -84,6 +85,6 @@ Innos, Adanos, and Beliar form `G[1..3]` with different descriptions of order, b
 
 ## Open questions
 
-The choice of hero is attributed to the will of Innos, Beliaar or Adanos, but the immediate `G.U` is not available. There is no way to confirm that the action and outcome belong to a particular `G`. Attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) section "Open questions".
+The choice of hero is attributed to the will of Innos, Beliaar or Adanos, but the immediate `G.U` is not available. There is no way to confirm that the action and outcome belong to a particular `G`. Attached to [Question 6 "Attribution of action `G`"](../../ontology/questions.md#question-6-attribution-of-an-action-to-god-g-refined-in-v110) in the 'Open questions' section section "Open questions".
 
-The undead is described as `E[undead_dragon]`: the subject with understanding in dead form. Modification and restoration of the body do not establish the identity of this `U` understanding of the carrier before death. Attached to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+The undead is described as `E[undead_dragon]`: the subject with understanding in dead form. Modification and restoration of the body do not establish the identity of this `U` understanding of the carrier before death. Attached to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".

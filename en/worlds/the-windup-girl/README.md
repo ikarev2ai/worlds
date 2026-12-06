@@ -33,9 +33,9 @@ H[kanya] <> H[corporation] -> !H
 C(H[kanya]) -> W/O[dams] -> ~W + !V
 H[kanya] -> !W/O[dams] -> !Civ[bangkok]
 O[seed_bank] -> MAY?(+Civ[future])
-Civ[thailand]/Basis[planet_earth,biological_earth,technological]
-Civ[bangkok]/Basis[planet_earth,biological_earth,technological]
-Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
+Civ[thailand]/Basis[planet_earth,biological,technological]
+Civ[bangkok]/Basis[planet_earth,biological,technological]
+Civ[calorie_company]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -44,6 +44,7 @@ Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is fulfilled: Emiko's legal status and external behavior do not make her `U` observable. Carriers communicate their own inconsistencies through actions and interactions.
 - **Axiom 2** — performed: epidemics, destruction of Bangkok and deaths are irreversible. Saved seeds allow a new `+V`, but do not return an destroyed life.
 - **Axiom 3** — is executed: Emiko is formed through the created circuit and subsequent interactions, not through copying `U` creators. Corporations influence people through seeds, laws, and material dependency.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -62,15 +63,15 @@ Religious claims about the souls of new people are descriptions of faith in `H.U
 
 **Natural language.**
 
-- **`Civ[thailand]`.** Thailand exists on Earth and has `planet_earth`. Humans and created organisms justify `biological_earth`, while generators, factories, and genetic laboratories justify `technological`; temples and ideas of karma do not create `field`.
-- **`Civ[bangkok]`.** Bangkok has the original environment `planet_earth`. Its residents justify `biological_earth`, while energy systems, dams, and transport justify `technological`; destroying the dams does not change these foundations.
-- **`Civ[calorie_company]`.** The calorie corporations arose on Earth and have `planet_earth`. Humans justify `biological_earth`, while genetic engineering, patents, and logistics justify `technological`; changing other countries' biospheres creates no additional foundation.
+- **`Civ[thailand]`.** Thailand exists on Earth and has `planet_earth`. Humans and created organisms justify `biological`, while generators, factories, and genetic laboratories justify `technological`; temples and ideas of karma do not create `field`.
+- **`Civ[bangkok]`.** Bangkok has the original environment `planet_earth`. Its residents justify `biological`, while energy systems, dams, and transport justify `technological`; destroying the dams does not change these foundations.
+- **`Civ[calorie_company]`.** The calorie corporations arose on Earth and have `planet_earth`. Humans justify `biological`, while genetic engineering, patents, and logistics justify `technological`; changing other countries' biospheres creates no additional foundation.
 
 **Ontology terms.**
 
-- `Civ[thailand]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[bangkok]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[thailand]/Basis[planet_earth,biological,technological]`
+- `Civ[bangkok]/Basis[planet_earth,biological,technological]`
+- `Civ[calorie_company]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -86,8 +87,8 @@ Religious claims about the souls of new people are descriptions of faith in `H.U
 
 **→ Key question 6:** `Civ[thailand]`, `Civ[bangkok]`, and the calorie companies struggle over the reproduction of food; destroying the city does not automatically destroy every connected network, while the seed bank supports only the conditions of future continuity.
 
-**→ Key question 7:** `Civ[thailand]/Basis[planet_earth,biological_earth,technological]`; `Civ[bangkok]/Basis[planet_earth,biological_earth,technological]`; `Civ[calorie_company]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[thailand]/Basis[planet_earth,biological,technological]`; `Civ[bangkok]/Basis[planet_earth,biological,technological]`; `Civ[calorie_company]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Created pathogens and agricultural forms can be `V` without `U`, but their destruction or preservation determines the survival of carriers and biospheres. The example is attached to [Question 9 "Conflict of Life Forms Without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) "Open Questions" section. No new question is required.
+Created pathogens and agricultural forms can be `V` without `U`, but their destruction or preservation determines the survival of carriers and biospheres. The example is attached to [Question 9 "Conflict of Life Forms Without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) in the 'Open questions' section "Open Questions" section. No new question is required.

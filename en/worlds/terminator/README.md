@@ -28,7 +28,7 @@ H[reese] <> H[sarah] -> +H[john]
 +W/O[chip] -> +D/A[skynet]
 Civ[human] <> Civ[machine]
 A[skynet] -> !V + ~Civ[human]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 Civ[machine]/Basis[planet_earth,technological]
 ```
 
@@ -38,6 +38,7 @@ Civ[machine]/Basis[planet_earth,technological]
 - **Axiom 1** — is performed: external similarity to a person does not allow to establish the presence or absence of `U`; Understanding remains inaccessible to the external dimension.
 - **Axiom 2** — is loaded: carriers move backwards along the irreversible `W@t`, and the past already contains traces of the future; It's not a pullback inside `S(...)`.
 - **Axiom 3** — runs on the mechanism of the track, but loads time: `+W/O[chip]` affects the creation of Skynet, although it precedes its source.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -55,12 +56,12 @@ Civ[machine]/Basis[planet_earth,technological]
 
 **Natural language.**
 
-- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while production, weapons, computer networks, and cybernetic bodies justify `technological`.
+- **`Civ[human]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while production, weapons, computer networks, and cybernetic bodies justify `technological`.
 - **`Civ[machine]`.** Skynet and its production network arose on Earth and therefore have `planet_earth`. Computational and production contours justify `technological`; the T-800's biological shell does not make the entire network biological.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `Civ[machine]/Basis[planet_earth,technological]`
 
 ## Answers to key questions
@@ -77,8 +78,8 @@ Civ[machine]/Basis[planet_earth,technological]
 
 **→ Key question 6:** `Civ[human]` experiences Judgment Day as infrastructural collapse, while Skynet forms a machine network only through reproducing contours; temporal interventions change trajectories without rolling back experienced losses.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; a sustainable future is impossible amid mutual destruction of bearers regardless of computational power.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[machine]/Basis[planet_earth,technological]`; a sustainable future is impossible amid mutual destruction of bearers regardless of computational power.
 
 ## Open questions
 
-Base Time Loops: Axiom 2 declares `W@t` irreversible, but does not cover backward movement of media and traces preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt)).
+Base Time Loops: Axiom 2 declares `W@t` irreversible, but does not cover backward movement of media and traces preceding its source. Fixed in the "Open questions" section ([Question 3 "Hinges of base time"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section).

@@ -36,7 +36,7 @@ H <> M/Uni[mini][i] -> ((!H) = FALSE OR ~W/Uni[main])
 M/Uni[mini][i] -> +W/Uni[main][mass]
 Civ[earth] <> Civ[trisolaris]
 +W/O[coordinates] -> !Civ[1]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]
 ```
 
@@ -45,6 +45,7 @@ Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_tris
 - **Sufficiency** — the description requires to distinguish between the openness of the transmitted traces and the inaccessibility of the `U`; Then the contours of the Trisolarians and the Dark Forest are expressed by existing concepts.
 - **Axiom 1** — is performed: understanding of people and trisolarians cannot be directly compared, trust cannot be objectively measured. The discrepancy can be detected by the party within itself and communicated via the new `<>`.
 - **Axiom 3** — is executed: intentions and information are transmitted through contours and traces with a delay `dT`; `U` is not copied even in open thought transmission.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -62,12 +63,12 @@ Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_tris
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original planet of humans and earthly Life, so `planet_earth` is assigned. The biosphere justifies `biological_earth`, while sophons, the fleet, deterrence systems, and mini-universes justify `technological_earth`; cosmic settlements do not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original planet of humans and earthly Life, so `planet_earth` is assigned. The biosphere justifies `biological`, while sophons, the fleet, deterrence systems, and mini-universes justify `technological`; cosmic settlements do not create `cosmic`.
 - **`Civ[trisolaris]`.** Trisolaris is the Trisolarans' original planet, so `planet_trisolaris` is assigned. Their biology justifies `biological_trisolaris`, while sophons and the fleet justify `technological_trisolaris`; interstellar operations and open transmission of thoughts create neither `cosmic` nor `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`
 
 ## Answers to key questions
@@ -84,7 +85,7 @@ Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_tris
 
 **→ Key question 6:** `Civ[earth]`, `Civ[trisolaris]`, and cosmic societies reproduce themselves under dark forest conditions; the coordinate signal can destroy a network without direct access to another's `U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`; development without trust leads to mutual destruction, while mini-universes do not guarantee continuity of the greater Universe.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[trisolaris]/Basis[planet_trisolaris,biological_trisolaris,technological_trisolaris]`; development without trust leads to mutual destruction, while mini-universes do not guarantee continuity of the greater Universe.
 
 ## Open questions
 

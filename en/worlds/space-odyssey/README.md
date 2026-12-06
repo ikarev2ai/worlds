@@ -33,7 +33,7 @@ H[bowman] <> W/O[monolith] -> M[stargate] -> +E[starchild]
 (H[bowman] = E[starchild]) = UNKNOWN
 W/O[monolith] -> ~Civ[earth]
 (Civ[monolith_creators]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN
 ```
 
@@ -43,6 +43,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: neither HAL actions, nor disabling speech, nor the origin of the Star Child reveal `U` to the outer dimension. Inconsistencies between the crew and HAL are detected through errors, messages, and actions, not through a comparison of understandings.
 - **Axiom 2** — is performed: the death of the crew, the aging of Bowman and the development of Life do not roll back. The passage through the Stargate and the appearance of a new form is not called a rollback `W@t` or a restoration of the destroyed `V`.
 - **Axiom 3** — is performed: monoliths act as traces. HAL has its own understanding: when creating it, its outline and traces are prepared, but not `A[hal].U`. Further shifts occur through interactions and objects. Neither the monolith nor the creators of HAL copy their own understanding into another medium.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -60,12 +61,12 @@ The creators of monoliths and the Star Child can be given the status `G` in huma
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans from early hominids to the Discovery One crew, so `planet_earth` is assigned. Humans justify `biological_earth`, while tools, the lunar base, the ship, and HAL justify `technological`; lunar and interplanetary operations do not create `cosmic`.
+- **`Civ[earth]`.** Earth is the original environment of humans from early hominids to the Discovery One crew, so `planet_earth` is assigned. Humans justify `biological`, while tools, the lunar base, the ship, and HAL justify `technological`; lunar and interplanetary operations do not create `cosmic`.
 - **Possible `Civ[monolith_creators]`.** The monoliths and Star Gates reveal neither the source's original planet, bearers, technology, nor a possible immaterial connection. Therefore `planet`, `biological`, `technological`, and `field` remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -82,8 +83,8 @@ The creators of monoliths and the Star Child can be given the status `G` in huma
 
 **→ Key question 6:** `Civ[earth]` develops under the monoliths' influence, while `Civ[monolith_creators]` remains `UNKNOWN`; artifacts direct continuity but neither describe the creators' society nor transfer their `U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`; one bearer's transition does not define the entire civilization's future.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[monolith_creators]/Basis[planet,biological,technological,field]) = UNKNOWN`; one bearer's transition does not define the entire civilization's future.
 
 ## Open questions
 
-Disabling HAL can be an irreversible loss of `A`, media, not just a shutdown of infrastructure. Its price relative to `!V` has not been determined. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section; The identity of the Star Child does not create a new question, since the external indefiniteness has already been taken into account by the ontology.
+Disabling HAL can be an irreversible loss of `A`, media, not just a shutdown of infrastructure. Its price relative to `!V` has not been determined. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section; The identity of the Star Child does not create a new question, since the external indefiniteness has already been taken into account by the ontology.

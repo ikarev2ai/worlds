@@ -41,7 +41,7 @@ H[stacker] -> !H[stacker] + !M/E[kaiju]
 H[raleigh] + H[mako] -> !W/O[breach]
 Civ[earth] <> Civ[precursor]
 !W/O[portal] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 ```
 
@@ -51,6 +51,7 @@ Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 - **Axiom 1** — is executed: pilots perceive memories as traces, but do not get direct access to `U`; Newton sees Kaiju images without copying their understanding.
 - **Axiom 2** — is performed: the death of Yancey and Pentecost, the destruction of cities and the experienced drift are irreversible. Fault closure does not roll back `W@t`.
 - **Axiom 3** — is performed: Roles, Mako and Newton change through interactions and tracks. The machine and the brain of the kaiju do not transmit the finished `U`.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -69,12 +70,12 @@ Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humans and the planetary defense, so `planet_earth` is assigned. Humans and kaiju justify `biological_earth`, while Jaegers, the drift, laboratories, and global defense justify `technological_earth`.
+- **`Civ[earth]`.** Earth is the original environment of humans and the planetary defense, so `planet_earth` is assigned. Humans and kaiju justify `biological`, while Jaegers, the drift, laboratories, and global defense justify `technological`.
 - **`Civ[precursor]`.** The Precursors have an original planetary environment in the Anteverse without an established planet name, so `planet` is used. Their biology justifies `biological_precursor`, while kaiju reproduction and biotechnology justify `technological_precursor`; the Breach does not create `cosmic`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`
 
 ## Answers to key questions
@@ -91,7 +92,7 @@ Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]
 
 **→ Key question 6:** `Civ[earth]` creates a shared defense, while `Civ[precursor]` reproduces expansion through kaiju; closing the Breach stops the invasion but does not prove destruction of the Precursor civilization.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`; jointly operating Jaegers develops bearers without a shared `U`.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[precursor]/Basis[planet,biological_precursor,technological_precursor]`; jointly operating Jaegers develops bearers without a shared `U`.
 
 ## Open questions
 

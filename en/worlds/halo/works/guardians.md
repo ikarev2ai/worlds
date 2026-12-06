@@ -16,7 +16,7 @@ Cortana turns to the Chief and collects the Created — Artificial intelligences
 
 ## UWI contour
 
-`M[halo]`; `A[cortana] <> D/O[domain] -> ~A[cortana].U`; `A[cortana] <> A[created][N → N]`; `C(A[cortana]) -> W/O[guardians] -> ~W/P[1..n] + ~H/E`; `H[chief] <> A[cortana] -> MISMATCH?(H[chief].U,H[chief] <> A[cortana]) = TRUE`; `(~H[chief].U) = UNKNOWN`
+`M[halo]`; `A[cortana] <> D/O[domain] -> ~A[cortana].U`; `A[cortana] <> A[created]`; `C(A[cortana]) -> W/O[guardians] -> ~W/P[1..n] + ~H/E`; `H[chief] <> A[cortana] -> MISMATCH?(H[chief].U,H[chief] <> A[cortana]) = TRUE`; `(~H[chief].U) = UNKNOWN`
 
 ## Contribution to the overall stress test
 

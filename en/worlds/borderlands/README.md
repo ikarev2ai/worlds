@@ -34,8 +34,8 @@ C(H[lilith]) -> (!W/P[pandora]) = FALSE
 !Civ[eridian] -> +O[vaults]
 O[vaults] -> ~Civ[pandora]
 Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]
-Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]
-Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]
+Civ[corporate]/Basis[planet_earth,biological,technological]
+Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]
 ```
 
 ## Ontology applicability check
@@ -44,6 +44,7 @@ Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technologi
 - **Axiom 1** — is performed: Siren visions, Angel messages and Zheleziaka's behavior do not give an external comparison of understandings. Jack and Calypso's goals are tested through action.
 - **Axiom 2** — is accomplished: death, destruction of Pandora and sacrifice are irreversible. Opening the Warehouse and restoring the data do not roll back `W@t`.
 - **Axiom 3** — executed: Eridian records, forces and technologies influence through traces and interactions They do not copy the understanding of the ancients into new carriers.
+- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
 
 ## Gods
 
@@ -62,14 +63,14 @@ Calypso and other carriers of `C` can receive the status `G` in the cults of fol
 **Natural language.**
 
 - **`Civ[eridian]`.** The Eridians have a planetary origin, but their home planet is not established in the description, so `planet` is used. Their biological nature justifies `biological_eridian`, while the technological Vaults justify `technological_eridian`.
-- **`Civ[corporate]`.** Earth is the original planet of the corporations and their humans, so `planet_earth` is assigned. Humans justify `biological_earth`, while robotics, weapons, and Hyperion's logistics justify `technological_earth`; interplanetary expeditions do not add `cosmic`.
-- **`Civ[pandora]`.** The local network formed on Pandora and has `planet_pandora`. Humans and other Life justify `biological_earth` and `biological_pandora`, while settlements, weapons, transport, and communications justify `technological_earth`.
+- **`Civ[corporate]`.** Earth is the original planet of the corporations and their humans, so `planet_earth` is assigned. Humans justify `biological`, while robotics, weapons, and Hyperion's logistics justify `technological`; interplanetary expeditions do not add `cosmic`.
+- **`Civ[pandora]`.** The local network formed on Pandora and has `planet_pandora`. Humans and other Life justify `biological` and `biological_pandora`, while settlements, weapons, transport, and communications justify `technological`.
 
 **Ontology terms.**
 
 - `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`
-- `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`
-- `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`
+- `Civ[corporate]/Basis[planet_earth,biological,technological]`
+- `Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]`
 
 ## Answers to key questions
 
@@ -85,8 +86,8 @@ Calypso and other carriers of `C` can receive the status `G` in the cults of fol
 
 **→ Key question 6:** Ancient `Civ[eridian]` survives only in traces, while Pandora's corporations and societies form new networks; using others' artifacts restores neither the previous civilization nor its creators' understandings.
 
-**→ Key question 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[pandora]/Basis[planet_pandora,biological_earth,biological_pandora,technological_earth]`; the future depends on preventing a repetition of war, not on the scale of ancient technology.
+**→ Key question 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological,technological]`; `Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]`; the future depends on preventing a repetition of war, not on the scale of ancient technology.
 
 ## Open questions
 
-The destruction of Zheleziaka and other mass robots raises the question of the price `!A`, if each instance is assigned a local `U`. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) of the "Open questions" section.
+The destruction of Zheleziaka and other mass robots raises the question of the price `!A`, if each instance is assigned a local `U`. Attached to [Question 1 "Status A relative to destruction and U"](../../ontology/questions.md#question-1-status-of-the-agent-a-in-relation-to-destruction-a-and-understanding-u) in the 'Open questions' section of the "Open questions" section.

@@ -50,6 +50,7 @@ Civ[thern]/Basis[planet_barsoom,biological_barsoom,technological]
 - **Axiom 1** — is performed: the terns control events and assume appearances, but do not observe `U` other media; Carter recognizes allies through his actions.
 - **Axiom 2** — performed: The return of the medallion does not roll back war, death, and a change in Carter's relationship. Body transfer is not a reversible rollback `W`.
 - **Axiom 3** — performed: Carter's understanding changes through attachment and responsibility. The medallion creates contour conditions rather than transferring ready-made understanding between carriers.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -94,4 +95,4 @@ Issi — `G[issa]` as a religious limit in the understanding of the inhabitants 
 
 ## Open questions
 
-Simultaneous existence of the earthly and barsum body, The return of the medallion and the uncertainty of identity refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes). A new separate question is not required.
+Simultaneous existence of the earthly and barsum body, The return of the medallion and the uncertainty of identity refer to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section. A new separate question is not required.

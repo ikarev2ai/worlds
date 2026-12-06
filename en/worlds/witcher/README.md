@@ -59,6 +59,7 @@ Civ[elder_races]/Basis[planet,biological_witcher,technological]
 - **Axiom 1** — performed: magical observation, prophecies, kinship and telepathic contacts do not create an objective comparison `U`. Characters discover the inconsistency of plans through their own decisions and messages.
 - **Axiom 2** — is performed: the movement of Qiri between worlds and times does not make war, death and changes experienced reversible simulation. The return of the carrier does not cancel the events that occurred.
 - **Axiom 3** — Executed: Learning, Purpose, Magic and Political Plans work through interactions, artifacts and footprints. Witches’ mutations and Ciri’s abilities do not replicate the ready-made understanding of ancestors or creators.
+- **Axiom 4** — satisfied: the description contains interaction between distinct cosmological or nested contours; this does not imply interaction between every pair of worlds.
 
 ## Gods
 

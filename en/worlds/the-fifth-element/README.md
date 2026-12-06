@@ -36,7 +36,7 @@ C(E[leeloo]) + W/O[four,stones] -> !W/O[great_evil]
 (!V) = FALSE
 Civ[earth] <> Civ[mondoshawan]
 O[elements] -> ~Civ[earth]
-Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]
+Civ[earth]/Basis[planet_earth,biological,technological]
 Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 ```
 
@@ -46,6 +46,7 @@ Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]
 - **Axiom 1** — is fulfilled: neither Lilu's origin nor her power makes her understanding accessible to people. Doubt is found inside and communicated through interaction. Corben does not measure it `U`, but responds with a new contact.
 - **Axiom 2** — is performed: the death of Mondoshavans, divas and other beings, the destruction of bodies and the changes of understanding experienced are irreversible. The repeated cycle of the return of the Great Evil is not a rollback `W@t`, and the re-creation of the Lilu form does not negate the destruction of the former.
 - **Axiom 3** — is executed: Lilu has his own understanding. When creating, its outline and traces are prepared, but not `E[leeloo].U`. Further shifts are driven by language, digital recordings, collaboration and personal contact. Biological traces and data do not copy ready-made understanding.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -63,12 +64,12 @@ Lilu is called a "supreme being" and can receive the status `G` in the descripti
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while the laboratory recreating Leeloo, transport, and the space resort justify `technological_earth`; the resort does not create `cosmic`, and Vito Cornelius's order does not prove `field` for the entire network.
+- **`Civ[earth]`.** Earth is humanity's original environment, so `planet_earth` is assigned. Humans justify `biological`, while the laboratory recreating Leeloo, transport, and the space resort justify `technological`; the resort does not create `cosmic`, and Vito Cornelius's order does not prove `field` for the entire network.
 - **`Civ[mondoshawan]`.** The Mondoshawans have a planetary origin without a named home planet, so `planet` is used. Their biology justifies `biological_mondoshawan`, while ships, sarcophagi, and stones justify `technological_mondoshawan`; expeditions and temple rites create neither `cosmic` nor `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`
 
 ## Answers to key questions
@@ -85,8 +86,8 @@ Lilu is called a "supreme being" and can receive the status `G` in the descripti
 
 **→ Key question 6:** `Civ[earth]` and `Civ[mondoshawan]` preserve defense across generations through language and artifacts; restoring Leeloo restores neither previous civilizations nor another's `U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological_earth]`; `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mondoshawan]/Basis[planet,biological_mondoshawan,technological_mondoshawan]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Lilu is recreated from the preserved part of the body, but biological traces and the restored form do not prove the continuation of the previous `E.U` or the emergence of a new carrier. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+Lilu is recreated from the preserved part of the body, but biological traces and the restored form do not prove the continuation of the previous `E.U` or the emergence of a new carrier. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".

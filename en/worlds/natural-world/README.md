@@ -34,7 +34,7 @@ H[1].U -> +O[gesture] -> H[2] <> O -> ~H[2].U
 H[n]@t[k] <> W/O -> ~H[n].U
 Civ[earth] = {H[1..n],O[1..m],τ[1..k]}
 Civ[earth] -> +D + ~W
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -42,6 +42,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Sufficiency** — the existing concepts suffice to describe all seven groups of interactions and religious descriptions of `G`, including contact between `W` and `M` through an object and interaction without language.
 - **Axiom 1** — is executed: the meaning of the trace is not measured from the outside. The discrepancy is detected by the carrier itself and reported via a new `<>`.
 - **Axiom 3** — is performed: the shift of understanding occurs through `<>` or a trail (`+O`, ). `~W`); `L` is optional, `U` is not copied.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -81,12 +82,12 @@ General outline: `+W/O[scripture,temple,icon,rite] -> H <> O -> H <> G` (within 
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth is the original environment of humanity and other species, so `planet_earth` is assigned. Biological Life justifies `biological_earth`, while machines, books, computational environments, and urban infrastructure justify `technological`; satellites, stations, agriculture, and climate management create no additional foundations.
+- **`Civ[earth]`.** Earth is the original environment of humanity and other species, so `planet_earth` is assigned. Biological Life justifies `biological`, while machines, books, computational environments, and urban infrastructure justify `technological`; satellites, stations, agriculture, and climate management create no additional foundations.
 - **Spiritual practices.** Prayer, meditation, rites, and monastic disciplines are transmitted through texts, teaching, and institutions. Without a necessary immaterial environment or connection, they do not create `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -102,7 +103,7 @@ General outline: `+W/O[scripture,temple,icon,rite] -> H <> O -> H <> G` (within 
 
 **→ Key question 6:** `Civ[earth]` reproduces itself through education, institutions, and objects as carriers change; shared traces provide continuity without `Civ.U` and without merging understandings.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 

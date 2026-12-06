@@ -30,8 +30,8 @@ C(H[nova]) -> (D/O + W/O[zalem]) <> H -> ~H
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[zalem] <> Civ[iron_city]
 H[corporation] -> ~Civ[iron_city]
-Civ[zalem]/Basis[planet_earth,biological_earth,technological]
-Civ[iron_city]/Basis[planet_earth,biological_earth,technological]
+Civ[zalem]/Basis[planet_earth,biological,technological]
+Civ[iron_city]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -40,6 +40,7 @@ Civ[iron_city]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the human brain, memories and ability to fight do not give others a direct measurement `H.U` Alita. Ido and Hugo recognize her through actions and interactions.
 - **Axiom 2** — is performed: the death of Hugo, the destruction of bodies and the loss experienced are irreversible. Replacing cybernetic parts does not roll back base time, and restoring a memory does not cancel the event.
 - **Axiom 3** — is performed: Alita's understanding changes through relationships, combat, objects and traces of the past. Creating a new body does not copy `H[ido].U`, and retrieved memories are not transmitted directly between carriers.
+- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
 
 ## Gods
 
@@ -57,13 +58,13 @@ Civ[iron_city]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[zalem]`.** Earth is the inhabitants' original environment, justifying `planet_earth`. Humans retain `biological_earth`, while the floating city, implants, and Nova's control justify `technological`; the war's cosmic past does not create a separate foundation.
-- **`Civ[iron_city]`.** The city arose and exists on Earth and therefore has `planet_earth`. Residents' biological brains and organs justify `biological_earth`, while Ido's clinic, motorball, and body production justify `technological`.
+- **`Civ[zalem]`.** Earth is the inhabitants' original environment, justifying `planet_earth`. Humans retain `biological`, while the floating city, implants, and Nova's control justify `technological`; the war's cosmic past does not create a separate foundation.
+- **`Civ[iron_city]`.** The city arose and exists on Earth and therefore has `planet_earth`. Residents' biological brains and organs justify `biological`, while Ido's clinic, motorball, and body production justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[zalem]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[iron_city]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[zalem]/Basis[planet_earth,biological,technological]`
+- `Civ[iron_city]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -79,8 +80,8 @@ Civ[iron_city]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[zalem]` and `Civ[iron_city]` demonstrate nested and interdependent urban networks; changing carriers and losing memory break continuity without necessarily eliminating every object.
 
-**→ Key question 7:** `Civ[zalem]/Basis[planet_earth,biological_earth,technological]`; `Civ[iron_city]/Basis[planet_earth,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[zalem]/Basis[planet_earth,biological,technological]`; `Civ[iron_city]/Basis[planet_earth,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
-Preservation of the brain and replacement of cybernetic body parts do not provide external proof of the identity of all states. `H[alita].U`. Conservation of the carrier when changing the body refers to [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) of the "Open questions" section.
+Preservation of the brain and replacement of cybernetic body parts do not provide external proof of the identity of all states. `H[alita].U`. Conservation of the carrier when changing the body refers to [Question 13 "Changing understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section of the "Open questions" section.

@@ -17,7 +17,7 @@ Two Rain of Fire novels explore the unconscious mind: language. Learning and com
 
 After scanning the Earth with “fireflies”, the expedition “Theseus” meets “Rorschach” and scramblers. Their language, learning and concerted actions do not require consciousness: scramblers are described as `W/V` without `U`, not as `E`. A parallel expedition of the Crown of Thorns discovers Portia, associated with the Rorschach station, who reconstructs the technical environment and the body of Daniel Brukes also without his own understanding.
 
-The unusual organization of subjects does not deprive them of `U`. Vampires Sarasti and Valerie act as carriers with inhuman thinking. The body of Susan James is associated with four complete personalities in the topology `1 → 4`. Bicamerals combine mental resources in the network `H <> H`, but this does not prove the emergence of a single collective carrier `N → 1`.
+The unusual organization of subjects does not deprive them of `U`. Vampires Sarasti and Valerie act as carriers with inhuman thinking. The body of Susan James is associated with four complete personalities in the topology `1 → N`. Bicamerals combine mental resources in the network `H <> H`, but this does not prove the emergence of a single collective carrier `N → 1`.
 
 In both novels, people go into the virtual worlds of Paradise. These `S(M)` are reversible as models, but the experience of `~H.U` and his life in `W@t` are irreversible. Complex systems without understanding are able to change media through radio exchange, damage and infection: a trace is enough to act, not a `U`. transmission.
 
@@ -27,14 +27,14 @@ In both novels, people go into the virtual worlds of Paradise. These `S(M)` are 
 M[blindsight]
 H[crew] <> W/O[rorschach][L[nat]] -> ~H[crew].U
 W/V[scrambler] + W/V[portia] -> ~W + !H + ~H.U
-1 → 4: W/V[james] -> H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U
+W/V[james][1 → N]; H[susan].U + H[michelle].U + H[sascha].U + H[cruncher].U
 H[bicameral][1] <> H[bicameral][2] <> H[bicameral][n]
 (N → 1) = UNKNOWN
 H <> S(M)[heaven] -> ~H.U
 REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 Civ[earth] <> W/O[rorschach]
 (Civ[scrambler]) = UNKNOWN
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
 (Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN
 ```
 
@@ -44,6 +44,7 @@ Civ[earth]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is executed: language and effective actions do not provide a direct measurement of `U`; The hypothesis of the absence of consciousness is the content of the description, not a universal external test. James' personalities do not become mutually observable understandings.
 - **Axiom 2** — is executed: "Paradise" is reversible as `S(M)`, but the losses suffered, loss of crew, Radiation damage and contamination of Brux occur in irreversible `W@t`.
 - **Axiom 3** — is executed: "Rorschach", scramblers and Portia change the world and understanding of people through interactions and traces, without possessing `U` and without transmitting it.
+- **Axiom 4** — satisfied: nested worlds and simulations interact with bearers in the outer contour.
 
 ## Gods
 
@@ -61,12 +62,12 @@ Bicamerals describe scientific revelation through religious imagery and allow th
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earth remains the original environment of humans, vampires, and bicamerals, so `planet_earth` is assigned. Their nature justifies `biological_earth`, while Theseus, the Crown of Thorns, the Icarus station, and digital Heavens justify `technological`; work beyond Earth does not create `cosmic`.
+- **`Civ[earth]`.** Earth remains the original environment of humans, vampires, and bicamerals, so `planet_earth` is assigned. Their nature justifies `biological`, while Theseus, the Crown of Thorns, the Icarus station, and digital Heavens justify `technological`; work beyond Earth does not create `cosmic`.
 - **Possible `Civ[scrambler]`.** Scramblers are described as Life, and Rorschach demonstrates technology, but their self-reproducing network and original planet are not established. Therefore `planet`, `biological`, and `technological` for a possible civilization remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
 - `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`
 
 ## Answers to key questions
@@ -83,8 +84,8 @@ Bicamerals describe scientific revelation through religious imagery and allow th
 
 **→ Key question 6:** `Civ[earth]` includes biological and digital participants, while the status of `Civ[scrambler]` remains `UNKNOWN`: technical and linguistic abilities without demonstrated reproduction of shared traces are insufficient.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`; development without preserving the conditions of `U` may destroy subjectivity.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `(Civ[scrambler]/Basis[planet,biological,technological]) = UNKNOWN`; development without preserving the conditions of `U` may destroy subjectivity.
 
 ## Open questions
 
-Scramblers — forms `V` without `U`, capable of complex adaptive behavior. Their destruction protects people, but ontology does not specify the criteria for the admissibility of such `!V` and the dependence of evaluation on the behavioral complexity of Life. Attached to [Question 9 "Conflict of forms of life without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) section "Open questions"; No new question is required.
+Scramblers — forms `V` without `U`, capable of complex adaptive behavior. Their destruction protects people, but ontology does not specify the criteria for the admissibility of such `!V` and the dependence of evaluation on the behavioral complexity of Life. Attached to [Question 9 "Conflict of forms of life without `U`"](../../ontology/questions.md#question-9-conflict-between-forms-of-life-v-without-understanding-u) in the 'Open questions' section section "Open questions"; No new question is required.

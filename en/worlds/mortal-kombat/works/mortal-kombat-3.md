@@ -16,7 +16,7 @@ Sindel is resurrected in the Earth Kingdom, allowing Shao Kahn to cross the bord
 
 ## UWI contour
 
-`M[mortal_kombat]`; `E[sindel][altered_contour] -> M/O[shao_kahn_channel]`; `C(E[shao_kahn]) -> W/P[earth] <> M[outworld] + !V + An[1]..An[n]`; `H[liu_kang] + H[survivors] -> !<>(W/P[earth],M[outworld])`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
+`M[mortal_kombat]`; `E[sindel][altered_contour] -> M/O[shao_kahn_channel]`; `C(E[shao_kahn]) -> W/P[earth] <> M[outworld] + !V + An[1]..An[n]`; `H[liu_kang] + H[survivors] -> (W/P[earth] <> M[outworld]) = FALSE`; `REVERSIBLE?(W@t[1],W@t[0]) = FALSE`
 
 ## Contribution to the overall stress test
 

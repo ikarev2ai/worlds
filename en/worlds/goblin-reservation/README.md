@@ -21,7 +21,7 @@ M[goblin_reservation]
 W/P[earth] <> [H,E[goblin][M],E[alien][W/P[x]]] <> O[artifact]
 Civ[human] <> Civ[reservation] -> ~Civ[human]
 O[books,research] -> Civ[human] <> Civ[reservation]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
 (Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN
 ```
 
@@ -30,6 +30,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 - **Sufficiency** — existing concepts `W/P`, `M`, `H/E`, `O` and `<>` are sufficient to describe a common contact space without additional assumptions about the nature of entities.
 - **Axiom 1** — is executed: the general outline does not give the parties a direct comparison `U`; Interaction is built through messages and tracks.
 - **Axiom 3** — is executed: artifacts serve as traces through which the sides of different worlds change understanding of each other without copying `U`.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -47,12 +48,12 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[human]`.** Humans and the reservation organization exist on Earth and therefore have `planet_earth`. Humans justify `biological_earth`, while research institutions, books, and instruments justify `technological`; the aliens' arrival does not create `cosmic`.
+- **`Civ[human]`.** Humans and the reservation organization exist on Earth and therefore have `planet_earth`. Humans justify `biological`, while research institutions, books, and instruments justify `technological`; the aliens' arrival does not create `cosmic`.
 - **Communities of `Civ[reservation]`.** The reservation is located on Earth, but neither a self-reproducing network of inhabitants nor its necessary immaterial connection is established. Therefore `planet_earth` and `field` in the possible civilization's formula remain `UNKNOWN`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
 - `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`
 
 ## Answers to key questions
@@ -69,7 +70,7 @@ Civ[human]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** `Civ[human]` and the reservation communities maintain separate contours through books and institutions; sustainable contact changes them without creating a shared `Civ.U`.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`; development through interaction is possible without reducing beings to a single nature.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `(Civ[reservation]/Basis[planet_earth,field]) = UNKNOWN`; development through interaction is possible without reducing beings to a single nature.
 
 ## Open questions
 

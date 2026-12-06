@@ -36,9 +36,9 @@ REVERSIBLE?(W@t[1],W@t[0]) = FALSE
 H[traveller] -> +W/O/L[story] -> ~H[listener].U
 Civ[human]@t[0] -> (Civ[eloi] + Civ[morlock])@t[future]
 Civ[eloi] <> Civ[morlock]
-Civ[human]/Basis[planet_earth,biological_earth,technological]
-Civ[eloi]/Basis[planet_earth,biological_earth]
-Civ[morlock]/Basis[planet_earth,biological_earth,technological]
+Civ[human]/Basis[planet_earth,biological,technological]
+Civ[eloi]/Basis[planet_earth,biological]
+Civ[morlock]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,6 +47,7 @@ Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: the observation of the Eloi and Morlocks does not directly compare their understanding with the understanding of the traveler. His conclusions depend on the traces and his own model.
 - **Axiom 2** — is loaded: moving along `W@t` is not `S(W)`. The return of the traveler does not roll back the death of Guilt, the evolution of species and the experience `~H.U`.
 - **Axiom 3** — is executed: the future affects contemporaries through the return of the medium and its story. Travel does not copy the understanding of future people into the past.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -64,15 +65,15 @@ Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 
 **Natural language.**
 
-- **`Civ[human]`.** The Traveller's contemporaries have the original environment `planet_earth`. Their biology justifies `biological_earth`, while the time machine, written traces, and infrastructure justify `technological`; moving through `W@t` creates no new foundation.
-- **`Civ[eloi]`.** The Eloi are descendants of earthly humans and have `planet_earth`. Their biology justifies `biological_earth`; the absence of reproducible complex technology does not add `technological`.
-- **`Civ[morlock]`.** The Morlocks also have `planet_earth` and `biological_earth` as descendants of humans. Their underground machines and hidden infrastructure justify `technological`.
+- **`Civ[human]`.** The Traveller's contemporaries have the original environment `planet_earth`. Their biology justifies `biological`, while the time machine, written traces, and infrastructure justify `technological`; moving through `W@t` creates no new foundation.
+- **`Civ[eloi]`.** The Eloi are descendants of earthly humans and have `planet_earth`. Their biology justifies `biological`; the absence of reproducible complex technology does not add `technological`.
+- **`Civ[morlock]`.** The Morlocks also have `planet_earth` and `biological` as descendants of humans. Their underground machines and hidden infrastructure justify `technological`.
 
 **Ontology terms.**
 
-- `Civ[human]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[eloi]/Basis[planet_earth,biological_earth]`
-- `Civ[morlock]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[human]/Basis[planet_earth,biological,technological]`
+- `Civ[eloi]/Basis[planet_earth,biological]`
+- `Civ[morlock]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -88,8 +89,8 @@ Civ[morlock]/Basis[planet_earth,biological_earth,technological]
 
 **→ Key question 6:** The shared `Civ[human]` disintegrates, while the Eloi and Morlocks form interdependent societies with different continuity; shared origin preserves neither a single civilization nor mutual understanding.
 
-**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological_earth,technological]`; `Civ[eloi]/Basis[planet_earth,biological_earth]`; `Civ[morlock]/Basis[planet_earth,biological_earth,technological]`; division into species is not progress and does not ensure sustainable coexistence.
+**→ Key question 7:** `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[eloi]/Basis[planet_earth,biological]`; `Civ[morlock]/Basis[planet_earth,biological,technological]`; division into species is not progress and does not ensure sustainable coexistence.
 
 ## Open questions
 
-The traveler moves back and forth in base time, preserving his own experience and not canceling the events of the visited eras. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) of the "Open Questions" section; No new question is required.
+The traveler moves back and forth in base time, preserving his own experience and not canceling the events of the visited eras. The example is attached to [Question 3 "Basic Time Loops"](../../ontology/questions.md#question-3-base-time-loops-uniwt) in the 'Open questions' section of the "Open Questions" section; No new question is required.

@@ -37,8 +37,8 @@ H[sonmi] -> +W/O[interrogation] -> H[zachry] <> O -> ~H[zachry].U
 H[zachry] <> O -> G[sonmi]
 Civ[corpocracy]@t[0] -> !Civ[corpocracy]@t[1]
 O[diary,music,interrogation] -> +Civ[valley]
-Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]
-Civ[valley]/Basis[planet_earth,biological_earth,technological]
+Civ[corpocracy]/Basis[planet_earth,biological,technological]
+Civ[valley]/Basis[planet_earth,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -47,6 +47,7 @@ Civ[valley]/Basis[planet_earth,biological_earth,technological]
 - **Axiom 1** — is performed: a common sign, actor or recognizable situation does not allow comparing the understanding of heroes of different eras. The reader and the characters receive only footprints and their own inconsistencies.
 - **Axiom 2** — is accomplished: the deaths, fall and destruction of manufacturers are irreversible. Embedded stories are objects and descriptions within `W`, not reversible `S(M)`, that cancel out consequences.
 - **Axiom 3** — performed: diaries, music, movies, recordings and personal contacts change understanding through footprints. Manufacturers create conditions for local `U`, but do not copy the understanding of the creators or previous copies.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -64,13 +65,13 @@ The inhabitants of the valley venerate Sunmi as `G[sonmi]`. This is a religious 
 
 **Natural language.**
 
-- **`Civ[corpocracy]`.** Neo-Seoul and the corporate network exist on Earth and therefore have `planet_earth`. Humans and grown fabricants justify `biological_earth`, while factories, ships, and digital records justify `technological`.
-- **`Civ[valley]`.** The valley is the society's earthly living environment, so `planet_earth` is assigned. Humans justify `biological_earth`, while tools, dwellings, and preserved technical traces justify `technological`; prayers and possible reincarnation do not establish `field`.
+- **`Civ[corpocracy]`.** Neo-Seoul and the corporate network exist on Earth and therefore have `planet_earth`. Humans and grown fabricants justify `biological`, while factories, ships, and digital records justify `technological`.
+- **`Civ[valley]`.** The valley is the society's earthly living environment, so `planet_earth` is assigned. Humans justify `biological`, while tools, dwellings, and preserved technical traces justify `technological`; prayers and possible reincarnation do not establish `field`.
 
 **Ontology terms.**
 
-- `Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[valley]/Basis[planet_earth,biological_earth,technological]`
+- `Civ[corpocracy]/Basis[planet_earth,biological,technological]`
+- `Civ[valley]/Basis[planet_earth,biological,technological]`
 
 ## Answers to key questions
 
@@ -86,10 +87,10 @@ The inhabitants of the valley venerate Sunmi as `G[sonmi]`. This is a religious 
 
 **→ Key question 6:** `Civ[corpocracy]` and `Civ[valley]` are separated by infrastructure and epochs; diaries, music, and the cult of Sonmi maintain continuity of traces but prove neither identity of societies nor transfer of `U`.
 
-**→ Key question 7:** `Civ[corpocracy]/Basis[planet_earth,biological_earth,technological]`; `Civ[valley]/Basis[planet_earth,biological_earth,technological]`; the future depends on preserving bearers, not on technological growth or the strength of faith alone.
+**→ Key question 7:** `Civ[corpocracy]/Basis[planet_earth,biological,technological]`; `Civ[valley]/Basis[planet_earth,biological,technological]`; the future depends on preserving bearers, not on technological growth or the strength of faith alone.
 
 ## Open questions
 
-Reincarnation and reincarnation are confirmed by the film more than by the novel. The change of body and repeated connections do not allow to establish the continuation of the previous `U` or the appearance of a new carrier. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) section "Open questions".
+Reincarnation and reincarnation are confirmed by the film more than by the novel. The change of body and repeated connections do not allow to establish the continuation of the previous `U` or the appearance of a new carrier. Refers to [Question 13 "Change of understanding when changing the body"](../../ontology/questions.md#question-13-change-in-understanding-u-when-the-body-changes) in the 'Open questions' section section "Open questions".
 
-When reincarnated, it is not determined what to consider the same Soul and whether this means a continuation of the former carrier or a new one with a local `U`. Refers to [Question 12 "Identity of the Soul and the vehicle in rebirth and operations with it"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) of the "Open questions" section.
+When reincarnated, it is not determined what to consider the same Soul and whether this means a continuation of the former carrier or a new one with a local `U`. Refers to [Question 12 "Identity of the Soul and the vehicle in rebirth and operations with it"](../../ontology/questions.md#question-12-identity-of-the-soul-an-and-bearer-of-understanding-u-during-rebirth-and-operations-on-it-opened-in-v115-refined-in-v116) in the 'Open questions' section of the "Open questions" section.

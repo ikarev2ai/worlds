@@ -32,8 +32,8 @@ C(H[earth_corporation]) -> W/O[infrastructure] <> H[mars] -> ~H[mars]
 H[revolution] <> H[earth] -> !H + !W/O + ~W/P[mars]
 H[first_hundred] -> +W/O[settlements] -> +Civ[mars]
 Civ[earth] <> Civ[mars]
-Civ[earth]/Basis[planet_earth,biological_earth,technological]
-Civ[mars]/Basis[planet_mars,biological_earth,technological]
+Civ[earth]/Basis[planet_earth,biological,technological]
+Civ[mars]/Basis[planet_mars,biological,technological]
 ```
 
 ## Ontology applicability check
@@ -42,6 +42,7 @@ Civ[mars]/Basis[planet_mars,biological_earth,technological]
 - **Axiom 1** — is implemented: scientific models and policy programs do not reveal holistic understandings of the parties. Inconsistency becomes known through speech, decisions, and violent consequences.
 - **Axiom 2** — is performed: atmospheric change, loss of life and destruction of settlements are irreversible as events `W@t`. Creating a new `V` does not eliminate the loss of the original environment.
 - **Axiom 3** — is accomplished: the interaction goes through research, training, infrastructure, policy decisions and a changed planet. The common work does not copy the understanding between the colonists.
+- **Axiom 4** — no individual case is shown: the description does not assert interaction between every pair of worlds; the axiom states the existence of such a contour within `Uni`.
 
 ## Gods
 
@@ -61,13 +62,13 @@ Hiroko's areophany and other practices may describe Mars as `G[mars]` — the ul
 
 **Natural language.**
 
-- **`Civ[earth]`.** Earthly states and corporations have the original environment `planet_earth`. Humans justify `biological_earth`, while technical infrastructure justifies `technological`; regular communication with Mars does not create `cosmic`.
-- **`Civ[mars]`.** The Martian network forms on Mars and has `planet_mars`. Colonists and new generations justify `biological_earth`, while settlements, ships, and technical systems justify `technological`; transforming the planet creates no additional foundation, and Hiroko's areophany does not prove `field`.
+- **`Civ[earth]`.** Earthly states and corporations have the original environment `planet_earth`. Humans justify `biological`, while technical infrastructure justifies `technological`; regular communication with Mars does not create `cosmic`.
+- **`Civ[mars]`.** The Martian network forms on Mars and has `planet_mars`. Colonists and new generations justify `biological`, while settlements, ships, and technical systems justify `technological`; transforming the planet creates no additional foundation, and Hiroko's areophany does not prove `field`.
 
 **Ontology terms.**
 
-- `Civ[earth]/Basis[planet_earth,biological_earth,technological]`
-- `Civ[mars]/Basis[planet_mars,biological_earth,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,technological]`
+- `Civ[mars]/Basis[planet_mars,biological,technological]`
 
 ## Answers to key questions
 
@@ -83,7 +84,7 @@ Hiroko's areophany and other practices may describe Mars as `G[mars]` — the ul
 
 **→ Key question 6:** Permanent settlements and new generations gradually form `Civ[mars]` within the original terrestrial network; revolution changes boundaries without a moment of emergence defined by population size.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological_earth,technological]`; `Civ[mars]/Basis[planet_mars,biological_earth,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,technological]`; `Civ[mars]/Basis[planet_mars,biological,technological]`; sustainable development depends on preserving bearers, Life, and conditions of interaction.
 
 ## Open questions
 
