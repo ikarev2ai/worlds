@@ -52,6 +52,7 @@ The command `python3 scripts/validate_uwi.py` checks every world and work: manda
 | The Fifth Element | `the-fifth-element/` | UWI v1.26 | Axioms 1–4 | Key question 3 (Question 13) |
 | Greek Myths and Legends | `greek-mythology/` | UWI v1.26 | Axioms 1–4 | Key question 3 (Questions 5, 6, 13) |
 | Borderlands (1–3) | `borderlands/` | UWI v1.26 | Axioms 1–4 | Key question 3 (Question 1) |
+| Borderlands (2024 film) | `borderlands-film/` | UWI v1.26 | Axioms 1–4 | Key question 2 |
 | Valerian and the City of a Thousand Planets | `valerian/` | UWI v1.26 | Axioms 1–4 | Key question 3 |
 | Alita: Battle Angel | `alita/` | UWI v1.26 | Axioms 1–4 | Key question 3 (Question 13) |
 | Atomic Heart | `atomic-heart/` | UWI v1.26 | Axioms 1–4 | Key question 3 |
@@ -118,3 +119,5 @@ The command `python3 scripts/validate_uwi.py` checks every world and work: manda
 | Childhood's End (novel) | `childhoods-end/` | UWI v1.26 | Axioms 1–4 | Key question 3 (Question 13) |
 | The Wandering Earth 2 | `the-wandering-earth-2/` | UWI v1.26 | Axioms 1–4 | Key questions 4, 5 (Questions 1, 3, 13) |
 | Moonfall | `moonfall/` | UWI v1.26 | Axioms 1–4 | Key questions 4, 6 (Questions 1, 13) |
+| Spellbinder: Land of the Dragon Lord | `spellbinder-dragon-lord/` | UWI v1.26 | Axioms 1–4 | Key questions 1, 2 (Question 11) |
+| The 10th Kingdom | `the-10th-kingdom/` | UWI v1.26 | Axioms 1–4 | Key question 4 (Question 13) |
