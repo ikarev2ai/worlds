@@ -97,6 +97,7 @@ input:focus-visible,
 .header-layout {
   display: flex;
   align-items: center;
+  max-width: 1000px;
   flex-wrap: wrap;
   gap: 18px 28px;
   padding-block: 20px;
@@ -118,13 +119,6 @@ input:focus-visible,
   font-size: 1.8rem;
   font-weight: 800;
   letter-spacing: 0.08em;
-}
-
-.brand-caption {
-  color: #b9c7e2;
-  font-size: 0.75rem;
-  line-height: 1.25;
-  white-space: nowrap;
 }
 
 .main-nav {
