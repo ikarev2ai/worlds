@@ -27,7 +27,7 @@ W@t[now] -> W@t[past] -> +O[babylon,4,valen] -> ~E[minbari].U@dT
 Civ[earth] <> Civ[minbari]
 Civ[narn] <> Civ[centauri]
 W/O[babylon_5] -> Civ[1] <> Civ[2]
-Civ[younger_races]/Basis[planet,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
+Civ[younger_races]/Basis[planet,biological,biological_minbari,biological_narn,biological_centauri,technological_younger_races]
 Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 ```
 
@@ -60,7 +60,7 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 
 **Термины онтологии.**
 
-- `Civ[younger_races]/Basis[planet,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
+- `Civ[younger_races]/Basis[planet,biological,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`
 - `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`
 
 ## Ответы на ключевые вопросы
@@ -77,7 +77,7 @@ Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]
 
 **→ Ключевой вопрос 6:** Земляне, минбарцы, нарны и центавриане сохраняют разные `Civ` через институты и общие следы; дипломатия создаёт пересекающиеся сети, а вмешательство древних рас меняет траектории без объединения `U`.
 
-**→ Ключевой вопрос 7:** `Civ[younger_races]/Basis[planet,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `Civ[younger_races]/Basis[planet,biological,biological_minbari,biological_narn,biological_centauri,technological_younger_races]`; `Civ[vorlon]/Basis[planet,biological_vorlon,technological_vorlon]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

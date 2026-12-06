@@ -33,7 +33,7 @@ Civ[navi] <> Civ[rda]
 !W/O[home_tree] -> ~Civ[navi]
 W/P[pandora]/V[eywa]
 G[eywa]
-H[jake]/Basis[planet_earth,biological_pandora,field]
+H[jake]/Basis[planet_earth,biological,biological_pandora,field]
 W/P[pandora]/Basis[planet_pandora,biological_pandora]
 Civ[navi]/Basis[planet_pandora,biological_pandora]
 Civ[rda]/Basis[planet_earth,biological,technological]
@@ -72,7 +72,7 @@ Civ[rda]/Basis[planet_earth,biological,technological]
 
 **Термины онтологии.**
 
-- `H[jake]/Basis[planet_earth,biological_pandora,field]`
+- `H[jake]/Basis[planet_earth,biological,biological_pandora,field]`
 - `W/P[pandora]/Basis[planet_pandora,biological_pandora]`
 - `Civ[navi]/Basis[planet_pandora,biological_pandora]`
 - `Civ[rda]/Basis[planet_earth,biological,technological]`
@@ -91,7 +91,7 @@ Civ[rda]/Basis[planet_earth,biological,technological]
 
 **→ Ключевой вопрос 6:** `Civ[navi]` воспроизводится через кланы, язык и живую сеть, а `Civ[rda]` — через корпоративную инфраструктуру; разрушение Древа Дома меняет первую без слияния пониманий или автоматического `!Civ` всех кланов.
 
-**→ Ключевой вопрос 7:** `H[jake]/Basis[planet_earth,biological_pandora,field]`; `W/P[pandora]/Basis[planet_pandora,biological_pandora]`; `Civ[navi]/Basis[planet_pandora,biological_pandora]`; `Civ[rda]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
+**→ Ключевой вопрос 7:** `H[jake]/Basis[planet_earth,biological,biological_pandora,field]`; `W/P[pandora]/Basis[planet_pandora,biological_pandora]`; `Civ[navi]/Basis[planet_pandora,biological_pandora]`; `Civ[rda]/Basis[planet_earth,biological,technological]`; устойчивое развитие зависит от сохранения носителей, Жизни и условий взаимодействия.
 
 ## Открытые вопросы
 

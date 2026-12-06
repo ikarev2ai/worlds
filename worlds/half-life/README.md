@@ -44,7 +44,7 @@ H[alyx] <> E[gman][future] -> ~H[alyx].U
 C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
-Civ[earth]/Basis[planet_earth,biological_vortigaunt,technological]
+Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]
 Civ[combine]/Basis[planet,biological_combine,technological_combine]
 ```
 
@@ -80,7 +80,7 @@ G-Man и его наниматели могут быть пределом чел
 
 **Термины онтологии.**
 
-- `Civ[earth]/Basis[planet_earth,biological_vortigaunt,technological]`
+- `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`
 - `Civ[combine]/Basis[planet,biological_combine,technological_combine]`
 
 ## Ответы на ключевые вопросы
@@ -97,7 +97,7 @@ G-Man и его наниматели могут быть пределом чел
 
 **→ Ключевой вопрос 6:** `Civ[combine]` воспроизводится через ассимиляцию, а земная `Civ[earth]` — через оккупационные и сопротивленческие сети; смена форм участников не создаёт общего `Civ.U`.
 
-**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological_vortigaunt,technological]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; ассимиляция без сохранения носителей разрушает цивилизацию.
+**→ Ключевой вопрос 7:** `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; ассимиляция без сохранения носителей разрушает цивилизацию.
 
 ## Открытые вопросы
 

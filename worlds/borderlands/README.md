@@ -35,7 +35,7 @@ C(H[lilith]) -> (!W/P[pandora]) = FALSE
 O[vaults] -> ~Civ[pandora]
 Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]
 Civ[corporate]/Basis[planet_earth,biological,technological]
-Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]
+Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]
 ```
 
 ## Проверка применимости онтологии
@@ -44,7 +44,7 @@ Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]
 - **Аксиома 1** — выполняется: видения сирен, сообщения Ангела и поведение Железяки не дают внешнего сравнения пониманий. Цели Джека и Калипсо проверяются через действия.
 - **Аксиома 2** — выполняется: смерти, разрушение Пандоры и жертвы необратимы. Открытие Хранилища и восстановление данных не откатывают `W@t`.
 - **Аксиома 3** — выполняется: эридианские записи, силы и технологии влияют через следы и взаимодействия; они не копируют понимание древних в новых носителей.
-- **Аксиома 4** — отдельный случай не показан: описание не утверждает взаимодействие каждой пары миров; аксиома говорит о существовании такого контура внутри `Uni`.
+- **Аксиома 4** — выполняется: цифровые носители взаимодействуют с людьми и объектами естественного мира через созданные контуры и следы.
 
 ## Боги
 
@@ -70,7 +70,7 @@ Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]
 
 - `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`
 - `Civ[corporate]/Basis[planet_earth,biological,technological]`
-- `Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]`
+- `Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]`
 
 ## Ответы на ключевые вопросы
 
@@ -86,7 +86,7 @@ Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]
 
 **→ Ключевой вопрос 6:** Древняя `Civ[eridian]` сохраняется только следами, а корпорации и общества Пандоры образуют новые сети; использование чужих артефактов не восстанавливает прежнюю цивилизацию или понимания её создателей.
 
-**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological,technological]`; `Civ[pandora]/Basis[planet_pandora,biological_pandora,technological]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
+**→ Ключевой вопрос 7:** `Civ[eridian]/Basis[planet,biological_eridian,technological_eridian]`; `Civ[corporate]/Basis[planet_earth,biological,technological]`; `Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]`; будущее зависит от предотвращения повторения войны, а не от масштаба древней техники.
 
 ## Открытые вопросы
 

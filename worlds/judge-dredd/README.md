@@ -31,7 +31,7 @@ TRANSMIT?(H[fargo].U,H[rico].U) = FALSE
 H[dredd] -> !H[1..n]
 H[rico] <> W/O[lawgiver][dredd_dna] -> !H[reporter]
 H[judge][1..n] -> H[dredd][convicted]
-H[rico] + A[abc] -> !H[judge][1..n]
+H[rico] <> A[abc] -> !H[judge][1..n]
 H[rico] -> !H[fargo]
 H[rico] -> MAY?(+H[clone][1..n])
 TRANSMIT?(H[rico].U,H[clone][1..n].U) = FALSE

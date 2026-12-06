@@ -25,7 +25,7 @@ Civ[human] <> Civ[portia]
 (Civ[human] <> Civ[portia]) -> MAY?(+Civ[joint])
 Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]
 Civ[human]/Basis[planet_earth,biological,technological]
-Civ[joint]/Basis[planet_earth,planet_portia,biological_portia,technological,technological_portia]
+Civ[joint]/Basis[planet_earth,planet_portia,biological,biological_portia,technological,technological_portia]
 ```
 
 ## Проверка применимости онтологии
@@ -60,7 +60,7 @@ Civ[joint]/Basis[planet_earth,planet_portia,biological_portia,technological,tech
 
 - `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`
 - `Civ[human]/Basis[planet_earth,biological,technological]`
-- `Civ[joint]/Basis[planet_earth,planet_portia,biological_portia,technological,technological_portia]`
+- `Civ[joint]/Basis[planet_earth,planet_portia,biological,biological_portia,technological,technological_portia]`
 
 ## Ответы на ключевые вопросы
 
@@ -76,7 +76,7 @@ Civ[joint]/Basis[planet_earth,planet_portia,biological_portia,technological,tech
 
 **→ Ключевой вопрос 6:** `Civ[portia]` воспроизводится через наследственную память и технику, `Civ[human]` — через архивы и выживших; их контакт может создать `Civ[joint]` с новой преемственностью, а не простым слиянием прежних пониманий.
 
-**→ Ключевой вопрос 7:** `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`; `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological_portia,technological,technological_portia]`; устойчивость возникает из признания иной Жизни, а не из ассимиляции или уничтожения.
+**→ Ключевой вопрос 7:** `Civ[portia]/Basis[planet_portia,biological_portia,technological_portia]`; `Civ[human]/Basis[planet_earth,biological,technological]`; `Civ[joint]/Basis[planet_earth,planet_portia,biological,biological_portia,technological,technological_portia]`; устойчивость возникает из признания иной Жизни, а не из ассимиляции или уничтожения.
 
 ## Открытые вопросы
 
