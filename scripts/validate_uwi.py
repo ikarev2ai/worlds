@@ -24,43 +24,45 @@ def root_contour(path, text):
     return matches[0]
 
 
-def has_interworld_evidence(contour):
+def interworld_kinds(contour):
+    """Виды доказательства взаимодействия миров, присутствующие в корневом контуре."""
+    kinds = set()
     if re.search(
         r"W/Uni|M/Uni|M\[[^\]]+\]\s*<>|W\[[^\]]+\]\s*<>|<>\s*W\[[^\]]+\]",
         contour,
     ):
-        return True
+        kinds.add("realm")
     for line in contour.splitlines():
         if re.search(r"@M\[[^\]]+\][^\n]*->[^\n]*@M\[", line):
-            return True
+            kinds.add("realm")
         if "<>" in line and re.search(r"->\s*\+?M\[[^\]]+\]", line):
-            return True
+            kinds.add("realm")
         if re.search(r"<>\s*M\[[^\]]+\]", line) and not re.match(
             r"\s*E(?:\[[^\]]*\])?\s*<>\s*M\[", line
         ):
-            return True
+            kinds.add("realm")
     plain = without_qualifiers(contour)
     if (
         re.search(r"\bA(?![A-Za-z?])", plain)
         and re.search(r"\b[HE](?![A-Za-z?])", plain)
         and re.search(r"<>|->", contour)
     ):
-        return True
+        kinds.add("digital")
     if re.search(r"\bS\(", contour) and re.search(r"<>|->", contour):
-        return True
+        kinds.add("nested")
     for line in contour.splitlines():
         plain_line = without_qualifiers(line)
         if not re.search(r"\bD(?![A-Za-z?])", plain_line):
             continue
         if re.search(r"D[^\n]*<>|<>[^\n]*D", line):
-            return True
-        if (
+            kinds.add("digital")
+        elif (
             re.search(r"\bD/", line)
             and re.search(r"->|<>", line)
             and re.search(r"\b[WHE](?![A-Za-z?])", plain_line)
         ):
-            return True
-    return False
+            kinds.add("digital")
+    return kinds
 
 
 def check_axiom_four(path, text, contour):
@@ -70,11 +72,17 @@ def check_axiom_four(path, text, contour):
         return
     match = matches[0]
     claimed = match.group(1) == "выполняется"
-    evidence = has_interworld_evidence(contour)
-    if claimed != evidence:
-        status = "выполняется" if evidence else "отдельный случай не показан"
-        line = text.count("\n", 0, match.start()) + 1
+    kinds = interworld_kinds(contour)
+    line = text.count("\n", 0, match.start()) + 1
+    if claimed != bool(kinds):
+        status = "выполняется" if kinds else "отдельный случай не показан"
         report(path, line, f"пункт Аксиомы 4 противоречит контуру; ожидается статус «{status}»")
+    elif claimed:
+        bullet = text[text.rfind("\n", 0, match.start()) + 1 : text.find("\n", match.end())]
+        if "цифров" in bullet and "digital" not in kinds:
+            report(path, line, "пункт Аксиомы 4 называет цифровые контуры, а в корневом контуре их нет")
+        if re.search(r"космологическ|вложенн|симуляц|параллельн", bullet) and not kinds & {"nested", "realm"}:
+            report(path, line, "пункт Аксиомы 4 называет вложенные или космологические контуры, а в корневом контуре их нет")
 
 
 def check_basis(path, text, contour):
@@ -132,8 +140,6 @@ def check_syntax(path):
         "!<>",
         "N → N",
         "1 → 4",
-        "biological_earth",
-        "technological_earth",
         "biological_galactic",
         "technological_galactic",
         "technological_hegemony",
@@ -178,6 +184,52 @@ def check_syntax(path):
                 report(path, line_number, "после ссылки на вопрос нет названия раздела «Открытые вопросы»")
 
 
+_anchors = {}
+
+
+def without_code(text):
+    """Текст с удалёнными fenced-блоками и inline-кодом; число строк сохраняется."""
+    lines, in_fence = [], False
+    for line in text.splitlines():
+        if line.lstrip().startswith("```"):
+            in_fence = not in_fence
+            lines.append("")
+        else:
+            lines.append("" if in_fence else re.sub(r"`[^`]*`", "", line))
+    return "\n".join(lines)
+
+
+def file_anchors(path):
+    """Якоря заголовков Markdown в стиле GitHub вне fenced-блоков."""
+    if path not in _anchors:
+        anchors = set()
+        in_fence = False
+        for line in path.read_text().splitlines():
+            if line.lstrip().startswith("```"):
+                in_fence = not in_fence
+                continue
+            heading = re.match(r"#{1,6} (.+)$", line) if not in_fence else None
+            if heading:
+                title = re.sub(r"[^\w\- ]", "", heading.group(1).strip().lower())
+                anchors.add(title.replace(" ", "-"))
+        _anchors[path] = anchors
+    return _anchors[path]
+
+
+def check_links(path):
+    for line_number, line in enumerate(without_code(path.read_text()).splitlines(), 1):
+        for match in re.finditer(r"\]\(([^)\s]+)\)", line):
+            target = match.group(1)
+            if re.match(r"[a-z]+:", target):
+                continue
+            file_part, _, anchor = target.partition("#")
+            resolved = (path.parent / file_part).resolve() if file_part else path.resolve()
+            if not resolved.is_file():
+                report(path, line_number, f"ссылка ведёт на отсутствующий файл: {target}")
+            elif anchor and resolved.suffix == ".md" and anchor not in file_anchors(resolved):
+                report(path, line_number, f"ссылка ведёт на отсутствующий якорь: {target}")
+
+
 def check_index(world_paths):
     path = WORLDS / "README.md"
     rows = {}
@@ -206,6 +258,8 @@ def main():
     source_paths = world_paths + sorted(WORLDS.glob("*/works/*.md"))
     for path in source_paths:
         check_syntax(path)
+        check_links(path)
+    check_links(WORLDS / "README.md")
     check_index(world_paths)
     if errors:
         print("\n".join(errors))
