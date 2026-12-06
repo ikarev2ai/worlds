@@ -51,7 +51,7 @@ Civ[institute]/Basis[planet_earth,biological,technological]
 - **Axiom 1** — is performed: the behavior of gulls, mutants and synths does not give an external measurement `U`; Factions learn motives through messages and actions.
 - **Axiom 2** — is accomplished: war, death and ecosystem changes are irreversible. The restart of the game remains `S(M)` for the player and does not cancel the events of the described world.
 - **Axiom 3** — Executed: Learning, propaganda, and memories operate through recordings and interactions. The creation of synths and the personality of Nick arise through prepared contours without copying the finished human `U`.
-- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
+- **Axiom 4** — satisfied: synths `A[synth]` interact with humans `H` and objects of the natural world through created contours and traces.
 
 ## Gods
 

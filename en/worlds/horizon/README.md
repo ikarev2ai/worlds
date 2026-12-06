@@ -82,7 +82,7 @@ Descendants may include GAIA and the forces of the ancient world in mythology as
 
 **→ Key question 1:** Digital programs can irreversibly change `W/V` through the physical infrastructure. Simulation and recovery require a chain of material footprints.
 
-**→ Key question 2:** Creating a new carrier `H` does not copy its creator; the loss of `APOLLO` shows that the meaning of ancient traces arises anew in descendants' understanding. Without APOLLO, ruins generate a new mythology among humans independently of the original design.
+**→ Key question 2:** Creating a new carrier `H` does not copy its creator; the loss of APOLLO shows that the meaning of ancient traces arises anew in descendants' understanding. Without APOLLO, ruins generate a new mythology among humans independently of the original design.
 
 **→ Key question 3:** the same planetary infrastructure supports `!V` and `+V` What is critical is the direction of the contour and the preservation of the conditions of Life, not the scale itself.
 

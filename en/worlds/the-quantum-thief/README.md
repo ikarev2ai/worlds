@@ -14,7 +14,7 @@ Posthumans create multiple digital versions of themselves and manage memory thro
 
 Jean le Flambert is represented by many gogols — digital media created on human footprints. In the orbital Dilemma Prison, they go through repeatable scenarios that should change their ability to cooperate. Mieli extracts one Jean and loads it into the body for the mission of Catholicity.
 
-Each gogol is described as a synthetic `A[gogol]` with local `U`. Common source, memories, and name do not make instances one `Jean.U`. The carrier sent with Miely is different from those left in prison. Neither the external observer nor the Gogol himself receives an automatic objective proof of the identity of the original Jean.
+Each gogol is described as a synthetic `A[gogol]` with local `U`. Common source, memories, and name do not make instances one `A[jean].U`. The carrier sent with Miely is different from those left in prison. Neither the external observer nor the Gogol himself receives an automatic objective proof of the identity of the original Jean.
 
 On Mars, the city of Ubliett uses privacy and shared memory protocols. Access to memories is determined by digital footprints and consent, not by direct reading of the whole `U`. Isidor, Mieli, Jean and other media interact through ulterior motives, masks, investigations, and data sharing.
 

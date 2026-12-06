@@ -30,7 +30,7 @@ Civ[simulated]/Basis[planet_earth,biological,technological]
 - **Axiom 1** — is executed: understanding the inhabitant of the simulation is not directly accessible to the creators and cannot be objectively compared with `H.U`.
 - **Axiom 2** — is executed: each level of the simulation allows for the rollback of states and simulated `E.U`; Irreversible shift `~H.U` refers to people in `W`, not to simulated media.
 - **Axiom 3** — is executed: the inhabitants of simulations have their own understandings, not copies of the creators `U`. Their changes occur through interactions and traces within the corresponding `S(...)`. level.
-- **Axiom 4** — satisfied: nested worlds and simulations interact with bearers in the outer contour.
+- **Axiom 4** — satisfied: humans in the natural world create a simulation `S(W)`, within which a second `S(S(W))` is built; three levels are nested inside one another.
 
 ## Gods
 

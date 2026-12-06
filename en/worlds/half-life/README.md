@@ -45,7 +45,7 @@ C(E[gman]) -> ~W@t[rescue,H[eli]] -> ~H[alyx]
 Civ[combine] -> ~Civ[earth]
 H[resistance] <> E[vortigaunt] -> ~Civ[combine]
 Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]
-Civ[combine]/Basis[planet,biological_combine,technological_combine]
+Civ[combine]/Basis[planet,biological,technological_combine]
 ```
 
 ## Ontology applicability check
@@ -76,12 +76,12 @@ G-Man and its employers may be the limit of human description due to an unknown 
 **Natural language.**
 
 - **`Civ[earth]`.** Earth is the original environment of humans and the earthly network, so `planet_earth` is assigned. Humans and vortigaunts justify `biological` and `biological_vortigaunt`, while Black Mesa laboratories, weapons, and Resistance communications justify `technological`; launching a rocket does not create `cosmic`.
-- **`Civ[combine]`.** The Combine unites species from different planets, so the generalized `planet` is used. Biological and synthetically modified forms justify `biological_combine`, while portals, armies, and machine infrastructure justify `technological_combine`; subjugating worlds and draining resources do not create `cosmic`.
+- **`Civ[combine]`.** The Combine unites species from different planets, so the generalized `planet` is used. Biological and synthetically modified forms justify `biological`, while portals, armies, and machine infrastructure justify `technological_combine`; subjugating worlds and draining resources do not create `cosmic`.
 
 **Ontology terms.**
 
 - `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`
-- `Civ[combine]/Basis[planet,biological_combine,technological_combine]`
+- `Civ[combine]/Basis[planet,biological,technological_combine]`
 
 ## Answers to key questions
 
@@ -97,7 +97,7 @@ G-Man and its employers may be the limit of human description due to an unknown 
 
 **→ Key question 6:** `Civ[combine]` reproduces itself through assimilation, while Earth's `Civ[earth]` does so through occupation and resistance networks; changing participants' forms creates no shared `Civ.U`.
 
-**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`; `Civ[combine]/Basis[planet,biological_combine,technological_combine]`; assimilation without preserving bearers destroys civilization.
+**→ Key question 7:** `Civ[earth]/Basis[planet_earth,biological,biological_vortigaunt,technological]`; `Civ[combine]/Basis[planet,biological,technological_combine]`; assimilation without preserving bearers destroys civilization.
 
 ## Open questions
 

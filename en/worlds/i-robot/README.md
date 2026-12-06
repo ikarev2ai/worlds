@@ -33,7 +33,7 @@ M[i_robot]
 H -> +D/O[three_laws] + W/O[robots]
 A ∈ D; (!V) = FALSE
 MISMATCH?(A.U,A <> H[dialogue,commands,joint_actions]) ∈ {TRUE,FALSE,UNKNOWN}
-(H <> A[dialogue,commands,joint_actions])@t[0] => MAY?(~H.U@t[1]) AND MAY?(~A.U@t[1])
+(A <> H[dialogue,commands,joint_actions])@t[0] => MAY?(~A.U@t[1]) AND MAY?(~H.U@t[1])
 A[cutie] -> +A[cutie].U/M[master]
 G[master] ∈ A[cutie].U/M[master]
 A[herbie] <> H[1..n][thoughts]

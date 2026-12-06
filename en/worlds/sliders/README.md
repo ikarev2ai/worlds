@@ -45,7 +45,7 @@ Civ[kromagg]/Basis[planet_earth,biological_kromagg,technological]
 - **Axiom 1** — is performed: the external similarity of the twins and memories of a parallel history do not give a comparison of integral `U`. Travelers test each other through messages and actions.
 - **Axiom 2** — is executed: the other Earth is not a rollback of the original `S(W)`. Deaths, conquests, and changes experienced remain events of the respective worlds, even if the traveler leaves them.
 - **Axiom 3** — is executed: the timer creates a material channel, and knowledge about the worlds acts through records, language and interactions. Sliding does not convey ready-made understanding to the double.
-- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
+- **Axiom 4** — satisfied: the timer opens parallel Earths `W/Uni[1..n]`, and travelers `H[traveler]` interact with their doubles; this does not imply interaction between every pair of worlds.
 
 ## Gods
 

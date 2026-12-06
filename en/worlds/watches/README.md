@@ -60,7 +60,7 @@ Civ[other]/Basis[planet_earth,biological,technological,field]
 - **Axiom 1** — is performed: magical observation, emotional impact and prophecies do not make whole `U` comparable. Even the capture of the form by the Two-One does not reveal to the external observer the understanding of the carrier.
 - **Axiom 2** — is performed: death, initiation and consequences of magical operations are irreversible. The chalk of Destiny changes further events, and prophecy is not a complete rollback. `W@t`.
 - **Axiom 3** — is executed: spells, artifacts, prophecies and plans affect through interactions and footprints. Fuaran changes the conditions of the carrier, and does not tolerate ready-made understanding; The appearance of a mirror does not prove the copying of someone else's `U`.
-- **Axiom 4** — satisfied: natural and digital contours interact through subjects, objects, and traces; this does not imply interaction between every pair of worlds.
+- **Axiom 4** — satisfied: the Others `H[other]` interact with the Twilight `M[twilight]` and through it change the material world `W`; this does not imply interaction between every pair of worlds.
 
 ## Gods
 

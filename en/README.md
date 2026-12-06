@@ -1,6 +1,6 @@
 # Understanding of World's Interaction
 
-Understanding of World's Interaction: a formalism for interactions between worlds, the evolution of understanding, and engagement with other Life. The core of the project is the **UWI (Understanding of World's Interaction)** language.
+A study of worlds and their interactions: how beings understand what happens, change through contact, and coexist with other forms of Life and civilizations. The project develops the **UWI (Understanding of World's Interaction)** language to describe these processes and test the ontology against fictional worlds, theories, and real-world examples.
 
 **Current version:** UWI v1.26
 

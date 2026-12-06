@@ -34,7 +34,7 @@ H[ranger] <> A[dominator][combat,research,messages] -> ~H.U + ~A.U
 C(A[dominator]) -> ~W/P[x] + !V
 Civ[coalition] = {Civ[1..5],τ[1..m]}
 Civ[coalition] <> Civ[dominator][1..3]
-Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]
+Civ[coalition]/Basis[planet,biological,technological_coalition]
 Civ[dominator]/Basis[technological_dominator,cosmic]
 ```
 
@@ -44,7 +44,7 @@ Civ[dominator]/Basis[technological_dominator,cosmic]
 - **Axiom 1** — is executed: reputation and negotiations do not disclose `U`; The goals of the dominants and races are accessible through footprints and actions.
 - **Axiom 2** — is executed: the death of crews, the capture of systems and the destruction of centers are irreversible in the current story, although the player can restart his own simulation.
 - **Axiom 3** — Executed: Trade, technology, reputation and negotiation change media through footprints The coalition does not copy understanding between races.
-- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
+- **Axiom 4** — satisfied: `A[dominator]` interacts with `H[ranger]` through combat, research, and messages in the natural world, changing both parties’ understanding.
 
 ## Gods
 
@@ -62,12 +62,12 @@ Civ[dominator]/Basis[technological_dominator,cosmic]
 
 **Natural language.**
 
-- **`Civ[coalition]`.** The Coalition unites five races from different original planets, so `planet` is used. The biological races justify `biological_coalition`, while stations, markets, ships, and diplomatic institutions justify `technological_coalition`; trade between systems does not create `cosmic`.
+- **`Civ[coalition]`.** The Coalition unites five races from different original planets, so `planet` is used. The biological races justify `biological`, while stations, markets, ships, and diplomatic institutions justify `technological_coalition`; trade between systems does not create `cosmic`.
 - **`Civ[dominator]`.** The Dominators reproduce as machine networks in the open cosmic environment and therefore have `cosmic`. Machine `A`, fleets, and planetary centers justify `technological_dominator`; their creators' biology is not automatically transferred.
 
 **Ontology terms.**
 
-- `Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]`
+- `Civ[coalition]/Basis[planet,biological,technological_coalition]`
 - `Civ[dominator]/Basis[technological_dominator,cosmic]`
 
 ## Answers to key questions
@@ -84,7 +84,7 @@ Civ[dominator]/Basis[technological_dominator,cosmic]
 
 **→ Key question 6:** `Civ[coalition]` unites five biological civilizations, while the Dominators form different machine networks; shared machine origin creates neither a single civilization nor shared `U`.
 
-**→ Key question 7:** `Civ[coalition]/Basis[planet,biological_coalition,technological_coalition]`; `Civ[dominator]/Basis[technological_dominator,cosmic]`; peace requires changing the contours of mutual destruction.
+**→ Key question 7:** `Civ[coalition]/Basis[planet,biological,technological_coalition]`; `Civ[dominator]/Basis[technological_dominator,cosmic]`; peace requires changing the contours of mutual destruction.
 
 ## Open questions
 

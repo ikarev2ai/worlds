@@ -44,7 +44,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 - **Axiom 1** — is executed: language and effective actions do not provide a direct measurement of `U`; The hypothesis of the absence of consciousness is the content of the description, not a universal external test. James' personalities do not become mutually observable understandings.
 - **Axiom 2** — is executed: "Paradise" is reversible as `S(M)`, but the losses suffered, loss of crew, Radiation damage and contamination of Brux occur in irreversible `W@t`.
 - **Axiom 3** — is executed: "Rorschach", scramblers and Portia change the world and understanding of people through interactions and traces, without possessing `U` and without transmitting it.
-- **Axiom 4** — satisfied: nested worlds and simulations interact with bearers in the outer contour.
+- **Axiom 4** — satisfied: humans `H` interact with the nested virtual Heaven `S(M)[heaven]`, and their understanding changes.
 
 ## Gods
 

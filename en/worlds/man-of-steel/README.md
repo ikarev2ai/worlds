@@ -51,7 +51,7 @@ Civ[earth]/Basis[planet_earth,biological,technological]
 - **Axiom 1** — is executed: Clark hears the program's messages and gains knowledge, but does not compare it `U` with the understanding of the deceased father. Zod doesn't get access to Clark's understanding.
 - **Axiom 2** — is executed: the death of Krypton, Jonathan, Jor-El and Zod is irreversible. Preserving the code and program does not restore lost hosts or the planet.
 - **Axiom 3** — is executed: Clark changes through parenting, loss, discovery, and choice. The code contains the biological capabilities, not the ready-made `U` of the people.
-- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
+- **Axiom 4** — satisfied: the program `A[jor_el_ai]` interacts with `E[clark]` and helps him and Lois in the natural world through created contours and traces.
 
 ## Gods
 

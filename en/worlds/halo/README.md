@@ -61,7 +61,7 @@ Civ[flood]/Basis[biological_flood]
 - **Axiom 1** — is executed: Domain, Flood neural connections, common Cortana code and Weapons do not make `U` externally comparable. Allies are forced to test intent through action.
 - **Axiom 2** — is executed: the destruction of Reach, death, the launch or destruction of the rings and the changes of people by the Composer are irreversible. Creating a new AI does not restore the deceased carrier.
 - **Axiom 3** — performed: learning, prophecies, records of Forerunners and Domains influence through interactions and traces. Cortana, monitors and Weapons have their own understandings. When creating contours and traces are prepared, but the finished `U`. is not transferred.
-- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
+- **Axiom 4** — satisfied: digital bearers `A[cortana]` and `A[weapon]` interact with `H[chief]` and objects of the natural world through created contours and traces.
 
 ## Gods
 

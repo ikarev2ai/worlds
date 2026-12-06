@@ -44,7 +44,7 @@ Civ[pandora]/Basis[planet_pandora,biological,biological_pandora,technological]
 - **Axiom 1** — is performed: Siren visions, Angel messages and Zheleziaka's behavior do not give an external comparison of understandings. Jack and Calypso's goals are tested through action.
 - **Axiom 2** — is accomplished: death, destruction of Pandora and sacrifice are irreversible. Opening the Warehouse and restoring the data do not roll back `W@t`.
 - **Axiom 3** — executed: Eridian records, forces and technologies influence through traces and interactions They do not copy the understanding of the ancients into new carriers.
-- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
+- **Axiom 4** — satisfied: `A[claptrap]` interacts with bearers `H/E` and objects of the natural world through created contours and traces.
 
 ## Gods
 

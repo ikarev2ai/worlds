@@ -42,7 +42,7 @@ Civ[jedi]/Basis[planet,biological,technological,field]
 - **Axiom 1** — is executed: Force does not create an external meter of meaning. Intents and inconsistencies are discovered by the side within and verified by new interactions.
 - **Axiom 2** — is accomplished: the destruction of the planet and its Life is irreversible. Postmortem manifestations of carriers are not technical rollback `W@t`.
 - **Axiom 3** — is performed: Force training and relationship change occur through instruction, joint action and footprints, not through copying `U`.
-- **Axiom 4** — satisfied: digital bearers interact with humans and objects of the natural world through created contours and traces.
+- **Axiom 4** — satisfied: droids `A[droid]` interact with bearers `H/E` and objects of the natural world through language, joint actions, and traces.
 
 ## Gods
 

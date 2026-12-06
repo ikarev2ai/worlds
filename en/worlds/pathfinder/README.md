@@ -44,7 +44,7 @@ Civ[stolen_lands]/Basis[planet_golarion,biological_golarion,technological]
 - **Axiom 1** — performed: visions and mythical power do not give a direct comparison `U`; The decisions of gods and companions are accessible through messages and deeds.
 - **Axiom 2** — is performed when distinguishing between the player and the world: saves are reversible for a game simulation, but death and decisions within the story and the experience `~H[player].U` are not canceled.
 - **Axiom 3** — is performed: magic, curses, laws and learning operate through traces and interactions. The mythical force does not copy `G.U` into the Commander.
-- **Axiom 4** — satisfied: nested worlds and simulations interact with bearers in the outer contour.
+- **Axiom 4** — satisfied: the external player `H[player]` interacts with the simulation `S(M)` through saves and loads while retaining their own change of understanding.
 
 ## Gods
 
