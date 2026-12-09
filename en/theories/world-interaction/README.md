@@ -158,6 +158,115 @@ No example tests the cycle itself for `H <> A` pairs. Closed-loop communication,
 
 No direct refutation of the current formulations has been found; the limitations concern universality and guaranteed effects.
 
+## Finding interaction
+
+This section collects ways to discover actual chains of interaction between worlds and understandings. A source need not describe such a chain as a whole or use UWI: the chain is reconstructed as an interpretation, but each link and the sequence of events must be documented. A missing connection is marked `UNKNOWN`. The examples below are research candidates and do not change hypothesis statuses without a separate assessment.
+
+### Approaches
+
+1. **Technological chain.** Look for the sequence “world in understanding — its expression in a trace — creation of a digital world or simulation — action in another contour — feedback.” Search signals include `externalize`, `sketch`, `describe`, `co-create`, `user-authored`, `patient-specific`, `guided intervention`, `biofeedback`, `closed-loop`, `real-world outcome`.
+2. **Object provenance.** The initial question is “How can we tell that an object or trace before an observer came from another world?” Independent evidence of the source, testing local origin, and distinguishing established provenance from disputed interpretation are required. Search signals include `provenance`, `origin confirmed`, `independent evidence`, `isotopic signature`, `attribution`, `reconstruction`.
+3. **Reconstructability of a world from a work.** Detail is tested through consistency among maps, chronology, language, customs, actions, and internal documents. A strong trace lets readers derive connections not explicitly explained by the author. Consistency alone proves neither the existence of the described world, identity between the author's and reader's worlds, nor transfer of understanding.
+
+### Selection rules
+
+- Every link must belong to the same actual case; independent studies cannot be joined into a chain that supposedly occurred.
+- Methods, system diagrams, and results matter more than promises in an abstract; proposals using `could`, `potential`, and `future work` without an actual deployment are not accepted.
+- Chronology, causation, and inspiration are distinct. A work's influence does not prove that a subsequent system was created because of it.
+- Behavior, self-reports, and physiology do not measure `U`; a change in understanding is written through `MAY?(~X.U)` when the description allows it.
+- Novelty is limited to the checked scope: absence from the project or retrieved sources does not mean that a case has never been described anywhere.
+
+### ASafePlace: a personal world, digital environment, and breathing
+
+In [ASafePlace, CHI 2026](https://arxiv.org/html/2602.01579v1), a participant imagines a safe place based on autobiographical memories, sketches it, and discusses it with an art therapist. A generative model uses the sketch and description to create a 360° panorama, which the participant iteratively corrects. Another LLM creates personalized audio guidance from the conversation. During immersion, a breathing sensor controls particle motion in the virtual environment.
+
+```text
+H[user].U/M[safe_place]
+H[user] -> +O[safe_place_sketch]
+H[user] -> +O[safe_place_description]
+(H[user] <> A[image_generator]) -> +D/O[panorama]
+(H[user] <> A[image_generator]) -> ~D/O[panorama]
+H[user] <> D/O[panorama]
+H[user] <> W/O[breath_sensor]
+W/O[breath_sensor] -> +D/τ[breathing]
+D/τ[breathing] -> ~D/O[particle_motion]
+(H[user] <> D/O[particle_motion]) => MAY?(~H[user].U)
+```
+
+The digital world is created from traces rather than copied from `H.U`. In the study of 52 participants, the authors recorded reduced anxiety, increased presence, and, when personalization was combined with biofeedback, improved heart rate variability and respiration. Participants were a non-clinical group, and the result was tested in one ten-minute session; long-term change outside the laboratory remains `UNKNOWN`.
+
+### CUVIA: virtual and real heart ablation
+
+In [CUVIA-PRR, ESC 2025](https://www.escardio.org/news/press/press-releases/Digital-twin-technology-helps-reduce-the-recurrence-of-atrial-arrhythmias-after-catheter-ablation-for-persistent-atrial-fibrillation/), a personalized digital twin of the heart was used to locate stable phase-singularity points in simulation before a physician performed real ablation. Among 304 patients, freedom from recurrent arrhythmia at 18 months was 77.9% in the digital-guidance group and 59.5% in the control group.
+
+```text
+H[researcher] <> W/O[patient_data]
+H[researcher] -> +D/O[heart_model]
+H[clinician] <> S(W/V[patient_heart])
+H[clinician] -> +O[ablation_targets]
+(H[surgeon] <> W/O[catheter]) -> !W/V[heart_tissue]
+```
+
+An earlier [randomized study from 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5641589/) directly describes five virtual ablation options for each personalized model and application of the selected option to the actual patient. This chain is strong in its irreversible change to `W/V`, but its digital world is created from clinical data rather than from the patient's personal world in understanding.
+
+### VR neurofeedback: thoughts, EEG, and an underwater world
+
+In a [Frontiers in Virtual Reality study, 2025](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2025.1499413/full), participants were asked to clean up trash in a virtual underwater world with their own thoughts. In fact, the amount of trash depended on frontal-midline theta power measured by real-time EEG. Among 29 participants, 70% increased and sustained these oscillations by the end of the first block.
+
+```text
+H[participant] <> W/O[eeg_sensor]
+W/O[eeg_sensor] -> +D/τ[theta_power]
+D/τ[theta_power] -> ~D/O[underwater_trash]
+(H[participant] <> D/O[underwater_trash]) => MAY?(~H[participant].U)
+```
+
+The bidirectional contour between neurophysiological traces and the digital world is confirmed. The authors leave transfer to cognitive abilities beyond the task and lasting clinical changes to future research, so both remain `UNKNOWN`.
+
+### Martian meteorites: object provenance and the dispute over life
+
+A [PNAS review of cosmochemistry](https://pmc.ncbi.nlm.nih.gov/articles/PMC3228445/) describes how unusually young volcanic meteorites were first linked to a differentiated planet, before their Martian origin was confirmed in 1983 by the match between gases trapped in them and Viking measurements of the Martian atmosphere.
+
+```text
+Uni/W/P[mars]/O[rock] -> Uni/W/P[earth]/O[meteorite]
+H[scientist] <> O[meteorite]
+(H[scientist] <> O[trapped_gases]) => MAY?(+H[scientist].U/M[mars])
+```
+
+For ALH84001, the object's provenance and the inference of possible traces of ancient life have different statuses: the former is supported by independent evidence, while the latter remains disputed. The 1996 controversy nevertheless influenced NASA's Mars exploration program. The chain includes not only the object's transfer but also subsequent changes to research on Earth.
+
+### The Antikythera mechanism: a model of the cosmos inside an object
+
+A [Scientific Reports study, 2021](https://www.nature.com/articles/s41598-021-84310-w) reconstructs the ancient Greek model of the cosmos from 82 fragments, 30 surviving gears, X-ray computed tomography, and inscriptions describing planetary cycles and the cosmos display.
+
+```text
+H[designer].U/M[cosmos]
+H[designer] -> +O[antikythera_mechanism]
+H[researcher] <> O[antikythera_mechanism]
+H[researcher] -> +O[computational_reconstruction]
+```
+
+The modern model is not the creator's recovered `U`: it is a new reconstruction from traces. The authors distinguish confirmed elements from hypothetical additions, such as the lunar-node pointer. The example shows how strict constraints from surviving evidence reduce the number of admissible reconstructions without opening another's understanding.
+
+### Le Guin's Kesh: a fictional world generates real music
+
+*Always Coming Home* presents the invented Kesh people through Stone Telling's story, field notes, maps, illustrations of instruments and tools, recipes, poems, a glossary, and a constructed alphabet. Different parts of the work act as traces of the culture from within and check one another.
+
+According to [Le Guin's official description](https://www.ursulakleguin.com/kesh-music), she wanted to hear the people she had imagined and created the cassette *Music and Poetry of the Kesh* with composer Todd Barton. In 2025, Barton performed these works again using field recordings made in Le Guin's actual Napa Valley home.
+
+```text
+H[le_guin].U/M[kesh]
+H[le_guin] -> +O[always_coming_home]
+H[barton] <> O[always_coming_home]
+(H[le_guin] <> H[barton]) -> +O[music_and_poetry_of_the_kesh]
+(H[listener] <> O[music_and_poetry_of_the_kesh]) => MAY?(+H[listener].U/M[kesh])
+```
+
+Real sounds from `W` become material for traces of an invented civilization, while the invented world generates new actual works and performances. The Kesh people do not move into `W`; each participant creates their own world in understanding through the available `O`.
+
+### Negative control: Snow Crash and Second Life
+
+Second Life creator Philip Rosedale [directly explained](https://freakonomics.com/2007/12/philip-rosedale-answers-your-second-life-questions/) that his idea for a virtual world and early experiments preceded his reading of *Snow Crash*, although the novel gave him an inspiring picture of a possible world. The simplified causal chain `O[snow_crash] -> +D[second_life]` is therefore unwarranted. Influence on the developer's conception is confirmed, but the origin of the idea solely in the work is not.
+
 ## Open questions
 
 ### Questions of the theory
