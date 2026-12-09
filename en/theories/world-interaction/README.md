@@ -4,7 +4,7 @@
 
 **Type:** AI-native interdisciplinary research theory
 
-**Comparison version:** UWI v1.26
+**Description version:** UWI v1.26
 
 **Status:** A separate theory outside the UWI ontology. Its propositions and hypotheses are not canonical axioms; the ontology is applied to them as an external language of description and verification.
 
@@ -24,11 +24,9 @@ The theory proceeds from five propositions:
 
 The theory offers no external test of consciousness, does not determine a participant's identity when their body or data is copied, and does not describe the physical mechanism of every contact. Fiction supplies counterexamples and scenarios for testing formulations, not empirical evidence.
 
-### Hypothesis 1. Change of understanding across different environments
+### Hypothesis 1. Interaction and change of understanding with different bases
 
-**Different initial environments and forms of existence are not an absolute barrier to changing participants' understanding through interaction.**
-
-Change is optional, may affect only one party, and may take different forms; it guarantees neither coordination nor shared understanding. The theory investigates conditions under which contact, language, objects, and joint action facilitate such change.
+**Interaction and change of beings' understanding are possible with different bases of beings and worlds.**
 
 ### Hypothesis 2. Verification cycles and reliability of joint action
 
@@ -55,7 +53,7 @@ A subject can form understanding through events, messages, objects, and environm
 | Locally detected mismatch | `MISMATCH?(X.U,X <> Y)` | Full |
 | Civilization and its continuity | `Civ` | Full |
 | Reversible check and irreversible consequence | `REVERSIBLE?`, `T`, `S(...)` | Full |
-| Change of understanding across different environments | `(X <> Y)@t[0] => MAY?(~X.U@t[1])` | Supported by examples |
+| Interaction and change of understanding with different bases | `(X <> Y)@t[0] => MAY?(~X.U@t[1])` | Supported by examples |
 | Understanding interworld interaction from within | `(X <> τ[interworld])@t[0] => MAY?(~X.U@t[1])` | Applies to fictional, simulated, and digital contours of `Uni/W`; independent physical universes — `UNKNOWN` |
 | Cycle of verifiable actions | `MISMATCH?(...) = TRUE => (Y -> τ[clarification])` | Conditionally supported by examples |
 
@@ -87,12 +85,12 @@ MISMATCH?(Y.U,Y <> τ[check,expected_result])@t[1] = UNKNOWN => (Y -> τ[clarifi
 (X <> τ[clarification])@t[3] => MAY?(~X.U@t[4])
 ```
 
-`M[1] <> M[2]` applies Axiom 4; `X <> Y` expresses Hypothesis 1; `τ[interworld]` and `MAY?(~X.U)` express Hypothesis 3. The `check — clarification — new_check` cycle expresses Hypothesis 2; `MISMATCH? = FALSE` does not assert correspondence between understandings. The reversibility of game simulations and irreversibility of `Uni/W@t` are defined by Axiom 2.
+`M[1] <> M[2]` applies Axiom 4; `X <> Y` expresses Hypothesis 1; `τ[interworld]` and `MAY?(~X.U)` express Hypothesis 3. The `check — clarification — new_check` cycle expresses Hypothesis 2; `MISMATCH? = FALSE` does not assert correspondence between understandings. The difference of bases `(B[1] = B[2]) = FALSE` and the membership of `X` and `Y` in different `Civ` set the condition of Hypothesis 1 and remain the investigated case of the Hypothesis 2 cycle. For the `τ[interworld]` line, a bearer `Y` in the second world is not required.
 
 ## Ontology applicability check
 
 - **Sufficiency** — UWI expresses the contour without new terms; the empirical measures of Hypothesis 2 remain outside the ontology. Concepts are used in their full UWI sense, while bearer identity and continuity of `Civ` remain research questions rather than partial correspondences.
-- **Axiom 1** — participants exchange traces without opening `U`; local understanding and mismatch reports do not create an external measurement of understandings.
+- **Axiom 1** — participants exchange traces without opening `U`; local understanding and mismatch reports do not create an external measurement of understandings. A direct brain-to-brain channel, BrainNet, transmits only signals between people: three participants solved a shared task through EEG and magnetic stimulation of the cortex with 81.25% accuracy ([Scientific Reports, 2019](https://pubmed.ncbi.nlm.nih.gov/30992474/)).
 - **Axiom 2** — games and other `S(M[i])` are reversible, `D` does not inherit this reversibility, and `Uni/W@t` is irreversible. Rolling back a simulation does not cancel interaction in the base world; the theory adds no rules of time.
 - **Axiom 3** — `U` changes through contact and traces without transfer or copying; no hypothesis requires change in every subject or interaction.
 - **Axiom 4** — `M[1] <> M[2]` applies the axiom; Hypothesis 3 investigates only local understanding of such contact.
@@ -102,7 +100,7 @@ MISMATCH?(Y.U,Y <> τ[check,expected_result])@t[1] = UNKNOWN => (Y -> τ[clarifi
 
 **→ Key question 1:** Axiom 4 defines `M[1] <> M[2]`, while Hypothesis 3 concerns the possibility of understanding it through `τ[interworld]`; criteria for the emergence and identity of worlds remain open.
 
-**→ Key question 2:** the hypotheses investigate `~X.U` and `~Y.U` through different environments, verification cycles, and contact between worlds without access, transfer, or a mandatory identical result.
+**→ Key question 2:** the hypotheses investigate `~X.U` and `~Y.U` with different bases, in verification cycles, and on contact between worlds without access, transfer, or a mandatory identical result.
 
 **→ Key question 3:** the practical criterion is preserving participants, the possibility of dissent, and delays before irreversible actions; it does not exhaust the preservation of `V`, `Civ`, and worlds.
 
@@ -123,28 +121,51 @@ The studies examine behavioral and material traces, not measurements of `U` or m
 ### Testing Hypothesis 1
 
 - **Supports — Go players learning after AlphaGo.** Analysis of more than 5.8 million decisions found increased quality and novelty of moves after superhuman AI appeared; the observational result is consistent with strategies changing through machine traces ([PNAS, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10041097/)).
-- **Supports — beliefs changing in dialogues with AI.** In two controlled experiments with 2,190 participants, dialogues with GPT-4 Turbo reduced belief in a selected conspiracy theory by about 20%; the effect persisted for two months ([Science, 2024](https://www.science.org/doi/10.1126/science.adq1814)).
+- **Supports — beliefs changing in dialogues with AI.** In two controlled experiments with 2,044 participants, dialogues with GPT-4 Turbo reduced belief in a selected conspiracy theory by about 20%; the effect persisted for two months. The participant count follows a 2026 correction that replaced an editorial expression of concern; the original publication reported 2,190 ([Science, 2024](https://www.science.org/doi/10.1126/science.adq1814); [correction, 2026](https://www.science.org/doi/10.1126/science.aem1178)).
+- **Supports — new algorithms from agents.** FunSearch (an LLM with an automatic evaluator) found new constructions for the cap set problem, and AlphaEvolve reduced the multiplication of complex 4×4 matrices to 48 multiplications: mathematicians examine the ready-made programs as traces `A -> +O[algorithm]` without receiving the agent's understanding ([Nature, 2024](https://pubmed.ncbi.nlm.nih.gov/38096900/); [arXiv, 2025](https://arxiv.org/abs/2506.13131)).
+- **Supports — Cicero in Diplomacy.** The agent negotiated with people in natural language and, over 40 games of an online league, scored more than twice the players' average and placed in the top 10%: `H <> A` coordination through `L[nat]` without access to another's understanding ([Science, 2022](https://pubmed.ncbi.nlm.nih.gov/36413172/)).
+- **Supports — the bonobo Kanzi.** A bonobo raised amid spoken language and lexigrams understood 660 novel instructions at roughly the level of a two-year-old child: `H <> E` with a different body and set of signals proceeds through traces, and the parties' understandings are incomparable ([Monographs of the SRCD, 1993](https://pubmed.ncbi.nlm.nih.gov/8366872/)).
+- **Limits — Clever Hans and facilitated communication.** A horse responded to a person's unconscious signals, and reviews of controlled tests of facilitated communication found proponents' claims largely unsupported: consistent behavior through traces does not prove understanding on the other side, and only a new check revealed the mismatch ([an account of Pfungst's work, 1907](https://en.wikipedia.org/wiki/Clever_Hans); [Mostert, 2001](https://pubmed.ncbi.nlm.nih.gov/11518483/)).
+- **Limits — AI ideas in stories.** In an experiment with 293 writers, stories written with LLM ideas were rated more creative but were more similar to one another: influence through `A` can bring the `~H.U` of different people closer and reduce diversity ([Science Advances, 2024](https://pubmed.ncbi.nlm.nih.gov/38996021/)).
+- **Limits — fabricated precedents in Mata v. Avianca.** Lawyers submitted ChatGPT-generated citations to nonexistent cases in court and were fined $5,000: `A -> +O` changed `H.U`, and the mismatch was found by the other side's check of the citations ([S.D.N.Y., 2023](https://www.ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf)).
 
 ### Testing Hypothesis 2
 
-- **Supports — closed-loop communication in medicine.** In pediatric trauma care, 387 orders were completed 3.6 times faster on average ([Journal of Surgical Education, 2018](https://pubmed.ncbi.nlm.nih.gov/28780315/)); in another study, errors fell from 19 to 5, but the sample included only 9 patients before and 9 after ([American Journal of Medical Quality, 2020](https://pubmed.ncbi.nlm.nih.gov/32204598/)).
-- **Limits — uncertainty about the training effect.** A review of four RCTs with 197 participants found no significant overall improvement; confidence in the results is very low, so the effect is not guaranteed ([UiT, 2024](https://munin.uit.no/handle/10037/33922)).
+- **Supports — closed-loop communication in medicine.** In pediatric trauma care, closed-loop orders (101 of 387) were completed 3.6 times faster than open-loop orders in an observational study ([Journal of Surgical Education, 2018](https://pubmed.ncbi.nlm.nih.gov/28780315/)); in another study, errors fell from 19 to 5, but the sample included only 9 patients before and 9 after ([American Journal of Medical Quality, 2020](https://pubmed.ncbi.nlm.nih.gov/32204598/)).
+- **Supports — the surgical safety checklist.** In eight hospitals, mortality fell from 1.5% to 0.8% and complications from 11% to 7% after a 19-item checklist was introduced ([NEJM, 2009](https://pubmed.ncbi.nlm.nih.gov/19144931/)).
+- **Supports — a geopolitical forecasting tournament.** Training, teamwork, and selection of the best by verifiable outcomes improved forecasting accuracy ([Psychological Science, 2014](https://pubmed.ncbi.nlm.nih.gov/24659192/)).
+- **Limits — uncertainty about the training effect.** A systematic review (a master's thesis) of four RCTs with 197 participants found more frequent use of the cycle in most studies and fewer communication errors in two, but no significant improvement in task performance; confidence in the results is very low, so the effect is not guaranteed ([UiT, 2024](https://hdl.handle.net/10037/33922)).
 - **Limits — no automatic human–AI advantage.** A meta-analysis of 106 experiments found the combination performed worse on average than the best participant alone (`g = -0,23`). This refutes automatic benefit but not the cycle, which was not tested in every study ([Nature Human Behaviour, 2024](https://pubmed.ncbi.nlm.nih.gov/39468277/)).
 - **Limits — a formally unclosed loop.** In aviation, a controller may fail to notice an erroneous readback: the procedure does not guarantee mismatch detection or make `MISMATCH? = FALSE` proof of agreement ([SKYbrary](https://skybrary.aero/articles/air-ground-voice-communications)).
 - **Limits — the cost of checking an explanation.** In five experiments with 731 participants, complex AI explanations did not reduce overreliance, while explanations easy to verify reduced it on difficult tasks: the effect depends on verification cost ([PACMHCI, 2023](https://arxiv.org/html/2212.06823v2)).
+- **Limits — the mandatory checklist in Ontario.** Across 101 hospitals in the province, mandatory checklist adoption was not associated with a significant reduction in mortality or complications: the formal presence of checks does not guarantee an effect ([NEJM, 2014](https://pubmed.ncbi.nlm.nih.gov/24620866/)).
+- **Limits — erroneous advice to radiologists.** Inaccurate advice worsened the diagnosis regardless of whether it was labeled “AI” or “human”: advice that is not checked is accepted from any source ([npj Digital Medicine, 2021](https://pubmed.ncbi.nlm.nih.gov/33608629/)).
+- **Limits — alarm fatigue in intensive care.** In 31 days, the monitors of 461 patients produced 2,558,760 alarms, and 88.8% of the annotated arrhythmia alarms were false positives: an automated mismatch report stops being noticed ([PLoS ONE, 2014](https://pubmed.ncbi.nlm.nih.gov/25338067/)).
+- **Limits — developers' own sense of working with AI.** In an RCT, 16 experienced developers expected a 24% saving in time and after the work estimated it at 20%, but the time actually increased by 19%: self-report does not replace a measured result ([arXiv, 2025](https://arxiv.org/abs/2507.09089)).
+
+No example tests the cycle itself for `H <> A` pairs. Closed-loop communication, checklists, the forecasting tournament, and aviation concern `H <> H` within one `Civ`; in the explanation experiment and in the advice experiment with radiologists, the “AI” was simulated; the meta-analysis and the developers' RCT did not introduce the cycle. These examples support the structure of the cycle, not its condition of different initial environments.
 
 ### Testing Hypothesis 3
 
 - **Supports — Apollo 13.** Procedures were tested in a ground simulator and transmitted to the crew: telemetry and commands allowed an applicable understanding of events to form ([NASA](https://www.nasa.gov/missions/apollo/apollo-13-mission-details/)).
-- **Supports — spacecraft.** Orion executes commands from Earth and returns telemetry, connecting physical and digital contours through traces available to operators ([NASA](https://www.nasa.gov/reference/orion-components/)).
+- **Supports — spacecraft.** Orion executes commands from Earth and returns telemetry, connecting physical and digital contours through traces available to operators ([NASA](https://www.nasa.gov/missions/artemis/orion/artemis-i-mission-control-at-a-glance)).
 - **Supports — xenobots.** Designs created in silico were assembled from living cells and their predicted behavior tested: a digital design acquired biological realization rather than moving as the same entity ([PNAS, 2020](https://pubmed.ncbi.nlm.nih.gov/31932426/)).
 - **Supports — Minecraft in urban planning.** In Block by Block, digital neighborhood models are used to build public spaces `W/O[public_space]` ([Minecraft / UN-Habitat](https://www.minecraft.net/it-it/article/block-block)).
 - **Supports — Corrupted Blood in epidemic research.** The digital epidemic in World of Warcraft was used by epidemiologists to analyze behavior and risk: an event in `D` changed scientific understanding without a pathogen crossing into `W` ([Lofgren and Fefferman, 2007 / Wired](https://www.wired.com/story/real-world-lessons-from-a-world-of-warcraft-virtual-outbreak/)).
 - **Supports — quadball.** Fictional Quidditch became a real sport in 2005 and acquired international federations: `O[work]` influenced `W` through new rules and objects, not by transferring magic ([Quadball Australia](https://quadball.org.au/what-is-quadball)).
 - **Supports — Re-Mission.** In a randomized trial with 375 patients, the game improved objectively measured treatment adherence and knowledge of the disease, but not self-reported stress or quality of life ([Pediatrics, 2008](https://pubmed.ncbi.nlm.nih.gov/18676516/)).
-- **Supports — Slender Man as a negative result.** In a 2014 case, the attackers said they intended to appease the character: digital folklore may have influenced real actions, but this proves neither independent action by the character nor simple causation ([Associated Press](https://apnews.com/article/c9cd4cf79ce648ebaefef8cc4725efa4)).
-- **Supports — the bidirectional Pokémon GO contour.** Real weather affects the appearance and strength of Pokémon ([Niantic](https://nianticweb-pokemongo.eng.nianticlabs.com/news/decdevupdate-weather?hl=pt_BR)); during the first week, players walked an average of 955 more steps, but the effect disappeared after six weeks ([BMJ, 2016](https://pubmed.ncbi.nlm.nih.gov/27965211/)).
+- **Supports — Slender Man as a negative result.** In a 2014 case, the attackers said they were trying to appease the character, and one of them later stated having feigned delusions about him: digital folklore may have influenced real actions, but this proves neither independent action by the character nor simple causation ([Associated Press, 2025](https://apnews.com/article/morgan-geyser-slender-man-stabbing-release-24cd776824b4c0e4b4a3346d936f5329)).
+- **Supports — the bidirectional Pokémon GO contour.** Real weather affects the appearance and strength of Pokémon ([Niantic](https://pokemongo.com/news/decdevupdate-weather)); during the first week, players walked an average of 955 more steps, but the effect disappeared after six weeks ([BMJ, 2016](https://pubmed.ncbi.nlm.nih.gov/27965211/)).
 - **Supports — Microsoft Flight Simulator.** Weather data and FlightAware traffic change the simulator: `W/O[sensors] -> D/τ -> ~D` ([Microsoft Developer](https://developer.microsoft.com/en-us/games/articles/2021/07/microsoft-flight-simulator-the-future-of-game-development/)).
+- **Supports — Foldit.** Players of an online game built models from which the structure of the M-PMV protease was determined after molecular replacement had failed, and their proposed remodeling of another enzyme increased its activity more than 18-fold: `H <> D/O[game]` yielded verified results in `W` ([Nature Structural & Molecular Biology, 2011](https://pubmed.ncbi.nlm.nih.gov/21926992/); [Nature Biotechnology, 2012](https://pubmed.ncbi.nlm.nih.gov/22267011/)).
+- **Supports — EteRNA.** Over dozens of cycles of real synthesis, 37,000 participants derived RNA design rules that were converted into an algorithm: alternating the model in `D` and the experiment in `W` changed both ([PNAS, 2014](https://pubmed.ncbi.nlm.nih.gov/24469816/)).
+- **Supports — EyeWire and Sea Hero Quest.** EyeWire players reconstructed neurons for a study of how the retina recognizes the direction of motion, and data from 2.5 million Sea Hero Quest players produced a global map of navigation ability: traces of games in `D` became knowledge about `W` ([Nature, 2014](https://pubmed.ncbi.nlm.nih.gov/24805243/); [Current Biology, 2018](https://pubmed.ncbi.nlm.nih.gov/30100340/)).
+- **Supports — a VR surgical simulator.** In a randomized blinded study of 16 residents, simulator training made gallbladder dissection 29% faster and stalls without progress 9 times less frequent: the skill from the simulation carried over to actions in `W` ([Annals of Surgery, 2002](https://pubmed.ncbi.nlm.nih.gov/12368674/)).
+- **Supports — DishBrain.** A culture of neurons in vitro in a closed loop with the digital game Pong showed apparent learning within five minutes; the article's title speaks of sentience, but from the activity traces the culture's understanding remains `UNKNOWN` ([Neuron, 2022](https://pubmed.ncbi.nlm.nih.gov/36228614/)).
+- **Supports — Stuxnet and the flash crash.** IAEA inspectors noticed centrifuge failures at Natanz, and the cause remained a mystery until analysis of malicious files uncovered the worm; the SEC and CFTC reconstructed the sale of 75,000 S&P 500 futures for $4.1 billion on 6 May 2010 from the order records: both effects `D -> ~W` were understood from within through traces ([Wired, 2014](https://www.wired.com/2014/11/countdown-to-zero-day-stuxnet/); [SEC/CFTC, 2010](https://www.sec.gov/files/news/studies/2010/marketevents-report.pdf)).
+- **Supports — virtual items in law and economics.** In 2012 the Supreme Court of the Netherlands recognized the theft of an amulet and a mask in RuneScape as real theft, citing the time and effort the player had invested, and the economist Castronova placed the GNP of EverQuest's Norrath between those of Russia and Bulgaria: the institutions of `W` describe the objects of `D` through their traces ([Associated Press, 2012](https://www.cbsnews.com/news/teen-steals-virtual-items-gets-real-punishment); [CESifo, 2001](https://ideas.repec.org/p/ces/ceswps/_618.html)).
+- **Limits — the Spirit rover.** After it became stuck in sand in 2009, ground tests and eight months of attempts failed to free it: understanding of `Uni/W/P[mars]` through simulation and telemetry remained insufficient for action ([NASA](https://science.nasa.gov/mission/mer-spirit/); [NTRS, 2015](https://ntrs.nasa.gov/citations/20160001767)).
+- **Limits — Qantas 72.** Two uncommanded pitch-downs of an A330 on 7 October 2008 were analyzed from records and code, but the cause of the ADIRU failure could not be established: understanding of the `W/D[j]` contour from within remained partial ([an account of the ATSB report AO-2008-070, 2011](https://en.wikipedia.org/wiki/Qantas_Flight_72)).
 - **Does not determine — independent physical universes.** No confirmed understanding of such contact by a subject exists; Planck has not confirmed cosmic microwave background anomalies as traces of interacting worlds ([ESA, 2019](https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_finds_no_new_evidence_for_cosmic_anomalies)).
 
 No direct refutation of the current formulations has been found; the limitations concern universality and guaranteed effects.
