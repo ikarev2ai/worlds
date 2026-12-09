@@ -6,21 +6,13 @@
 
 **Description version:** UWI v1.26
 
-**Status:** A separate theory outside the UWI ontology. Its propositions and hypotheses are not canonical axioms; the ontology is applied to them as an external language of description and verification.
+**Status:** A separate theory outside the UWI ontology. Its hypotheses are not canonical axioms; the ontology is applied to them as an external language of description and verification.
 
 ## Original theory
 
 The theory investigates influence and joint action among participants with different environments of existence, bodies, languages, and forms of organization without direct access to another's understanding.
 
 **World** — an environment and the range of actions, signals, and consequences available to a participant. Worlds differ in physical conditions, implementation, perception, and organization; external similarity or a common language does not eliminate these differences.
-
-The theory proceeds from five propositions:
-
-1. **Contact does not require identical understanding.** Participants coordinate actions while retaining different views of events, goals, and one another.
-2. **Influence occurs through available bearers and events.** Messages, objects, and actions create conditions for understanding to change but do not transfer it.
-3. **Mismatch is detected locally.** A participant reports a mismatch with their own expectations; an observer sees traces but does not measure the parties' understandings.
-4. **Verifiable actions matter more than presumed mutual understanding.** Before a consequential action, participants record the expected result, report mismatches, and create new checks.
-5. **Sustainability includes preserving participants and the possibility of dissent.** A result is insufficient if achieved by destroying participants or eliminating their ability to report a mismatch or postpone an irreversible action.
 
 The theory offers no external test of consciousness, does not determine a participant's identity when their body or data is copied, and does not describe the physical mechanism of every contact. Fiction supplies counterexamples and scenarios for testing formulations, not empirical evidence.
 
@@ -32,15 +24,9 @@ The theory offers no external test of consciousness, does not determine a partic
 
 **An explicit cycle of “verifiable action — local mismatch report — clarification — new verifiable action” reduces the frequency of errors and rework in a joint task among participants with different initial environments compared with interaction without such a cycle.**
 
-The result is tested, not another's understanding. A mismatch or lack of data is grounds to postpone an irreversible operation; the absence of a report proves neither agreement, safety, nor mutual understanding.
-
-The hypothesis can be tested by comparing human–agent pairs performing identical tasks with ambiguous requirements and reversible trial actions. The experimental group uses the described cycle, while the control group uses ordinary dialogue. Measurements include the share of erroneous final actions, amount of rework, time to detect mismatches, and number of clarifications. For the selected class of tasks, the hypothesis is falsified if the cycle consistently fails to reduce errors and rework at a comparable time cost.
-
 ### Hypothesis 3. Understanding interworld interaction from within
 
 **Subjects within a world can understand the interaction of worlds.**
-
-A subject can form understanding through events, messages, objects, and environmental changes without encompassing another world or another's understanding. Such understanding need not arise in every subject or interaction and provides no external criterion of reliability.
 
 ## Concept correspondences
 
@@ -102,7 +88,7 @@ MISMATCH?(Y.U,Y <> τ[check,expected_result])@t[1] = UNKNOWN => (Y -> τ[clarifi
 
 **→ Key question 2:** the hypotheses investigate `~X.U` and `~Y.U` with different bases, in verification cycles, and on contact between worlds without access, transfer, or a mandatory identical result.
 
-**→ Key question 3:** the practical criterion is preserving participants, the possibility of dissent, and delays before irreversible actions; it does not exhaust the preservation of `V`, `Civ`, and worlds.
+**→ Key question 3:** the theory formulates no criteria for sustainable coexistence; Hypothesis 2 investigates only the reliability of joint action.
 
 **→ Key question 4:** behavior and data preservation do not establish bearer identity when a contour changes or is copied; identity may remain `UNKNOWN`.
 
@@ -110,7 +96,7 @@ MISMATCH?(Y.U,Y <> τ[check,expected_result])@t[1] = UNKNOWN => (Y -> τ[clarifi
 
 **→ Key question 6:** `Civ` influences language, traces, and contact, but the theory does not determine its emergence, destruction, or continuity and does not introduce `Civ.U`.
 
-**→ Key question 7:** Hypothesis 2 proposes verifiable `H <> A` cooperation but does not predict future civilizations; a result achieved by destroying participants is not considered sustainable.
+**→ Key question 7:** Hypothesis 2 proposes verifiable `H <> A` cooperation, but the theory neither predicts the development of civilizations nor defines permissible trajectories.
 
 ## Real confirmations and refutations
 
@@ -130,6 +116,8 @@ The studies examine behavioral and material traces, not measurements of `U` or m
 - **Limits — fabricated precedents in Mata v. Avianca.** Lawyers submitted ChatGPT-generated citations to nonexistent cases in court and were fined $5,000: `A -> +O` changed `H.U`, and the mismatch was found by the other side's check of the citations ([S.D.N.Y., 2023](https://www.ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf)).
 
 ### Testing Hypothesis 2
+
+For a direct test, human–agent pairs can perform identical tasks with ambiguous requirements and reversible trial actions. The experimental group uses the described cycle, while the control group uses ordinary dialogue. Measurements include the share of erroneous final actions, amount of rework, time to detect mismatches, and number of clarifications. For the selected class of tasks, the hypothesis is falsified if the cycle consistently fails to reduce errors and rework at a comparable time cost.
 
 - **Supports — closed-loop communication in medicine.** In pediatric trauma care, closed-loop orders (101 of 387) were completed 3.6 times faster than open-loop orders in an observational study ([Journal of Surgical Education, 2018](https://pubmed.ncbi.nlm.nih.gov/28780315/)); in another study, errors fell from 19 to 5, but the sample included only 9 patients before and 9 after ([American Journal of Medical Quality, 2020](https://pubmed.ncbi.nlm.nih.gov/32204598/)).
 - **Supports — the surgical safety checklist.** In eight hospitals, mortality fell from 1.5% to 0.8% and complications from 11% to 7% after a 19-item checklist was introduced ([NEJM, 2009](https://pubmed.ncbi.nlm.nih.gov/19144931/)).
