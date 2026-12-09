@@ -22,7 +22,7 @@ The theory offers no external test of consciousness, does not determine a partic
 
 ### Hypothesis 2. Verification cycles and reliability of joint action
 
-**An explicit cycle of “verifiable action — local mismatch report — clarification — new verifiable action” reduces the frequency of errors and rework in a joint task among participants with different initial environments compared with interaction without such a cycle.**
+**Checking traces and new interactions in response to locally detected mismatches can improve the coordination of joint actions between worlds without access to another's understanding.**
 
 ### Hypothesis 3. Understanding interworld interaction from within
 
@@ -131,7 +131,7 @@ For a direct test, human–agent pairs can perform identical tasks with ambiguou
 - **Limits — alarm fatigue in intensive care.** In 31 days, the monitors of 461 patients produced 2,558,760 alarms, and 88.8% of the annotated arrhythmia alarms were false positives: an automated mismatch report stops being noticed ([PLoS ONE, 2014](https://pubmed.ncbi.nlm.nih.gov/25338067/)).
 - **Limits — developers' own sense of working with AI.** In an RCT, 16 experienced developers expected a 24% saving in time and after the work estimated it at 20%, but the time actually increased by 19%: self-report does not replace a measured result ([arXiv, 2025](https://arxiv.org/abs/2507.09089)).
 
-No example tests the cycle itself for `H <> A` pairs. Closed-loop communication, checklists, the forecasting tournament, and aviation concern `H <> H` within one `Civ`; in the explanation experiment and in the advice experiment with radiologists, the “AI” was simulated; the meta-analysis and the developers' RCT did not introduce the cycle. These examples support the structure of the cycle, not its condition of different initial environments.
+No example tests the cycle itself for `H <> A` pairs. Closed-loop communication, checklists, the forecasting tournament, and aviation concern `H <> H` within one `Civ`; in the explanation experiment and in the advice experiment with radiologists, the “AI” was simulated; the meta-analysis and the developers' RCT did not introduce the cycle. These examples support the structure of the cycle but do not show its effect in the interaction of worlds.
 
 ### Testing Hypothesis 3
 
