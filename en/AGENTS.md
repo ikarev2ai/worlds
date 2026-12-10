@@ -7,6 +7,7 @@ The project **Understanding of World's Interaction** is a formalism of interworl
 - **UWI ontology** (alphabet, key questions, axioms, protocol) — **`ontology/manifest.md`**. All work on the formalism is done only there.
 - **Registry of open and closed questions** — **`ontology/questions.md`** (sections 5–6).
 - **Worlds** (examples, stress tests) — **`worlds/`** (each world is a separate directory with `README.md`).
+- **World origins** (creation histories, creators, traces, and reconstructions in UWI terms) — **`origins/`** (each case is a separate directory with `README.md`; documents only, not published on the site).
 - **Theories** (the separate Theory of World Interaction, its questions and hypotheses, and comparisons of external theories with UWI) — **`theories/`** (each theory is a separate directory with `README.md`).
 - **System prompt for agents** — **`ontology/system-prompt.md`** (see below, mandatory).
 - **History of system prompts** — **`prompts/`**; the current snapshot matches the mandatory prompt, and previous versions are preserved without overwriting.
@@ -40,6 +41,9 @@ The agent helps develop UWI notation, check examples against axioms, analyze ont
 - `worlds/<slug>/works/<work-slug>.md` — a description of an individual source work
 - `worlds/template.md` — the new-world template
 - `worlds/template-work.md` — the work template for `works/`
+- `origins/README.md` — the catalog of world-origin studies
+- `origins/<slug>/README.md` — a self-contained study of a specific world's creation
+- `origins/template.md` — the universal template for studying world origins
 - `theories/README.md` — the catalog of theories, questions, and hypotheses (index)
 - `theories/<slug>/README.md` — a self-contained description of a theory, its questions, and hypotheses
 - `theories/template.md` — the theory description template
@@ -69,10 +73,11 @@ Site development is managed through OpenSpec in `openspec/`; implementation is i
 - The canonical language of the project and documentation is Russian; English translations are in `en/` and do not create an independent ontology. UWI formulas are written in Latin according to the manifest notation and remain unchanged in every translation.
 - Descriptions are maintained in two consistent parts: natural language and UWI terms; metaphorical words must not replace ontology concepts. UWI contours use only Latin letters, digits, and ontology special characters; `[]` denotes qualifiers and lists, `{}` sets; `_` is allowed only inside `[]` in place of a space.
 - New concepts are introduced only by expanding the alphabet in `ontology/manifest.md`; historical version notes are not added to term definitions or headings.
-- **Adding worlds, works, theory descriptions, and edits outside the manifest does not require the author role.** Participants of any role work through the shared contribution and review process in `CONTRIBUTING.md`.
+- **Adding worlds, works, theory descriptions, world-origin studies, and edits outside the manifest does not require the author role.** Participants of any role work through the shared contribution and review process in `CONTRIBUTING.md`.
 - **Changes to `ontology/manifest.md` are made only at the explicit instruction of the author (`USER_ROLE: H_author`, section 4 of the manifest).** The version number does not change during a working cycle and increases once at finalization after checking the ontology, questions, theories, and all worlds. Without the author's instruction, the manifest must not be changed; other participants may prepare proposals.
 - Every new example from a fictional world is documented as a stress test in a separate `worlds/<slug>/README.md` directory using `worlds/template.md`: the description is self-contained (without references to other worlds), the main part contains natural language + a UWI contour + an ontology check, the 'Civilizations' section explains specific `Civ` and their influence, the 'Bases of development (`Basis`)' section justifies their development bases, the answers section contains all seven key questions in order, and open questions are separated. The new world is added to `worlds/README.md`.
 - Several works of one continuous history are described within one world in `works/` using `worlds/template-work.md`; each work includes the author when known, type, description version, events, UWI contour, and contribution to the shared stress test. The root description remains a self-contained synthesis of sources. Reboots and alternative continuities are separate worlds.
+- Each world-origin study is documented in `origins/<slug>/README.md` using the universal `origins/template.md` and added to `origins/README.md`. The template contains no specific worlds or creators and supports individual and collaborative creation. Each case documents chronology, roles, and traces, separates sources from UWI interpretation, marks unknowns as `UNKNOWN`, and links to an existing description in `worlds/` without identifying different continuities. This section exists only in documents; the site is not changed without a separate decision.
 - Each theory is documented in `theories/<slug>/README.md` using `theories/template.md` and added to `theories/README.md`. For every theory, original propositions are separated from UWI interpretation, with sources, concept correspondences, sufficiency, axioms, answers, and open questions. The Theory of World Interaction contains its own hypotheses and answers to the UWI key questions; all hypotheses are explicitly separated from canonical axioms. Describing a theory does not change the manifest version unless the ontology itself changes.
 - Examples from worlds and theory comparisons are related to the key questions (section 2 of the manifest).
 - During a working cycle, all worlds are checked without edits first. After the ontology stabilizes, all world and work descriptions are updated; the version is not finalized until this check is complete.

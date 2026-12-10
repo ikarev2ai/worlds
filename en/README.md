@@ -50,6 +50,7 @@ REVERSIBLE?(H[player].U@t[1],H[player].U@t[0]) = FALSE
 - `ontology/questions.md` — a separate registry of open and closed questions about the ontology
 - `worlds/` — worlds used as stress tests for the ontology (each world has a separate directory; the index is `worlds/README.md`, and the templates are `worlds/template.md` and `worlds/template-work.md`; source works belonging to one world are in `works/`)
 - `theories/` — the Theory of World Interaction, its questions and hypotheses, and comparisons of external theories with UWI: term sufficiency, axioms, answers, open questions, and sources (index — `theories/README.md`, template — `theories/template.md`)
+- `origins/` — studies of how worlds emerge in understanding and through material traces: creators, chronology, sources, and UWI contours (index — `origins/README.md`, universal template — `origins/template.md`; each case has a separate directory)
 - `ontology/system-prompt.md` — the system prompt required for sessions with AI agents
 - `prompts/` — the published version history of the system prompt and its current snapshot
 - `en/` — English translations of published materials with the same logical paths
@@ -70,7 +71,7 @@ The first command checks mandatory `Basis`, Axiom 4's correspondence to the cont
 
 ## Collaboration
 
-Any participant may add worlds, works, and theory descriptions, correct documentation, and prepare ontology changes; the `H_author` role is not required to prepare a contribution. Changes undergo shared review. Changes to the manifest are made only at the author's explicit instruction. The version number does not change during a working cycle and increases once at finalization after checking the ontology, questions, theories, and all worlds.
+Any participant may add worlds, works, theory descriptions, and studies of world origins, correct documentation, and prepare ontology changes; the `H_author` role is not required to prepare a contribution. Changes undergo shared review. Changes to the manifest are made only at the author's explicit instruction. The version number does not change during a working cycle and increases once at finalization after checking the ontology, questions, theories, and all worlds.
 
 Work is conducted only in Russian sources. English translations and `en/source-hashes.json` are synchronized separately and only upon an explicit user request.
 

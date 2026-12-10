@@ -1,6 +1,6 @@
 # Participation in the project
 
-The project is developed collaboratively. Any participant may add worlds, works, and theory descriptions, correct documentation, and propose and prepare changes to the ontology. The `H_author` role is not required to prepare a contribution.
+The project is developed collaboratively. Any participant may add worlds, works, theory descriptions, and studies of world origins, correct documentation, and propose and prepare changes to the ontology. The `H_author` role is not required to prepare a contribution.
 
 The `H`, `H_author`, and `A` roles describe the dialogue party rather than the level of access to substantive work. The only role limitation is that changes to the manifest are made only at the explicit instruction of the author (`H_author`); the version number increases once when the working cycle is finalized.
 
@@ -43,6 +43,14 @@ The `H`, `H_author`, and `A` roles describe the dialogue party rather than the l
 5. Record new ontology gaps in section 5 of `ontology/questions.md` with a link to the source theory. Adding a theory does not itself change the manifest version.
 6. The English counterpart in `en/theories/` and the hashes are updated after review only upon an explicit translation synchronization request.
 
+## Adding a world-origin study
+
+1. Create `origins/<slug>/README.md` using the universal `origins/template.md`; do not add specific creators or worlds to the template itself.
+2. Collect sources on chronology, participants, their roles, and material traces of creation. Do not reconstruct intent solely from the work's content; distinguish recollections, facts, inferences, and UWI interpretation, and mark unknowns as `UNKNOWN`.
+3. Use the contour variant for individual, collaborative, or mixed creation. Do not attribute a collaboratively created world to one person and do not introduce `Civ.U`.
+4. If the subject is already described in `worlds/`, add a relative link and distinguish continuities. The link does not replace a self-contained creation history.
+5. Add the case to the `origins/README.md` index. This section exists only in documents: do not change `web/`, `dist/`, or `en/` without a separate explicit request.
+
 ## Changing the ontology
 
 Changes are made only at the explicit instruction of `H_author`; a participant without this role may prepare a proposal. The version number does not change during a working cycle, and historical notes are not added to term definitions.
@@ -69,6 +77,7 @@ Changes are made only at the explicit instruction of `H_author`; a participant w
 - [ ] The change is consistent with the four UWI axioms.
 - [ ] The new world follows the template and is added to `worlds/README.md`; the 'Civilizations' section is complete.
 - [ ] The new theory follows the template, is added to `theories/README.md`, and has sources; its original propositions are separated from the UWI interpretation.
+- [ ] The new world-origin study follows the universal template, is added to `origins/README.md`, has sources, and links to an existing description in `worlds/` when available; `web/` and `dist/` are unchanged.
 - [ ] New open questions are reflected in `ontology/questions.md` with links to sources, without changing the manifest version.
 - [ ] Related documents are updated, and old wording does not contradict the new rules.
 - [ ] `en/` and `en/source-hashes.json` are unchanged without an explicit request; upon a requested synchronization, translations are reviewed, hashes updated, and UWI contours preserved.

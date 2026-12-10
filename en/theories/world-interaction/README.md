@@ -40,7 +40,7 @@ The theory offers no external test of consciousness, does not determine a partic
 | Civilization and its continuity | `Civ` | Full |
 | Reversible check and irreversible consequence | `REVERSIBLE?`, `T`, `S(...)` | Full |
 | Interaction and change of understanding with different bases | `(X <> Y)@t[0] => MAY?(~X.U@t[1])` | Supported by examples |
-| Understanding interworld interaction from within | `(X <> τ[interworld])@t[0] => MAY?(~X.U@t[1])` | Applies to fictional, simulated, and digital contours of `Uni/W`; independent physical universes — `UNKNOWN` |
+| Understanding interworld interaction from within | `(X <> τ[interworld])@t[0] => MAY?(~X.U@t[1])` | Applies to simulated and digital contours of `Uni/W`; independent physical universes — `UNKNOWN` |
 | Cycle of verifiable actions | `MISMATCH?(...) = TRUE => (Y -> τ[clarification])` | Conditionally supported by examples |
 
 Fullness concerns the meaning of concepts; hypothesis statuses concern the real examples below. Support from examples does not prove universal truth.
@@ -167,6 +167,7 @@ This section collects ways to discover actual chains of interaction between worl
 1. **Technological chain.** Look for the sequence “world in understanding — its expression in a trace — creation of a digital world or simulation — action in another contour — feedback.” Search signals include `externalize`, `sketch`, `describe`, `co-create`, `user-authored`, `patient-specific`, `guided intervention`, `biofeedback`, `closed-loop`, `real-world outcome`.
 2. **Object provenance.** The initial question is “How can we tell that an object or trace before an observer came from another world?” Independent evidence of the source, testing local origin, and distinguishing established provenance from disputed interpretation are required. Search signals include `provenance`, `origin confirmed`, `independent evidence`, `isotopic signature`, `attribution`, `reconstruction`.
 3. **Reconstructability of a world from a work.** Detail is tested through consistency among maps, chronology, language, customs, actions, and internal documents. A strong trace lets readers derive connections not explicitly explained by the author. Consistency alone proves neither the existence of the described world, identity between the author's and reader's worlds, nor transfer of understanding.
+4. **Closed-loop generative adaptation.** Look for the repeating cycle “nonverbal trace of the participant's state — digital data — creation or modification of a stimulus — a new participant response.” Unlike the technological chain, the participant does not specify each variant manually. The cycle may be iterative rather than continuous; stimulus adaptation does not imply recovery of `H.U` or a change in `A.U`. Search signals include `closed-loop generative`, `EEG-guided image synthesis`, `neural feedback`, `brain-state decoding`, `biometric-driven environment`.
 
 ### Selection rules
 
@@ -221,6 +222,21 @@ D/τ[theta_power] -> ~D/O[underwater_trash]
 ```
 
 The bidirectional contour between neurophysiological traces and the digital world is confirmed. The authors leave transfer to cognitive abilities beyond the task and lasting clinical changes to future research, so both remain `UNKNOWN`.
+
+### MindPilot: image generation through iterative EEG feedback
+
+In [MindPilot, arXiv 2026](https://arxiv.org/html/2602.10552v1), a diffusion model creates naturalistic images while EEG signals provide feedback for iteratively updating stimuli without textual instructions from the participant. In the mental matching task, ten participants memorized a target image and rated the similarity of the displayed stimuli to it; average ratings increased across iterations. The authors note moderate performance and a gap between the trained proxy model and participants' actual responses.
+
+```text
+(A[image_generator] -> +D/O[image])@t[0]
+(H[participant] <> D/O[image])@t[0]
+(H[participant] <> W/O[eeg_sensor])@t[0]
+W/O[eeg_sensor] -> +D/τ[eeg_response]
+(A[image_generator] <> D/τ[eeg_response]) -> ~D/O[image]@t[1]
+(H[participant] <> D/O[image])@t[1] => MAY?(~H[participant].U)
+```
+
+The system receives neurophysiological traces rather than the target image or `H.U`; the stimulus is adapted, while no change in `A.U` is demonstrated. The experiment confirms iterative optimization but not continuous real-time operation: the authors identify latency as a limitation. In the emotion-regulation task, participant ratings rather than EEG alone provided feedback. Long-term effects and any change in `H.U` remain `UNKNOWN`.
 
 ### Martian meteorites: object provenance and the dispute over life
 
@@ -288,5 +304,6 @@ The comparison revealed no new ontology gaps. Criteria for a sufficient clarifyi
 - [Blindsight](../../worlds/blindsight/README.md) — the independence of linguistic behavior and the influence of traces from understanding in their source.
 - [Anathem](../../worlds/anathem/README.md) — a common formal language and successive contacts without identical understandings.
 - [Story of Your Life](../../worlds/story-of-your-life/README.md) — perception changing through language without transferring another's understanding.
+- [World origins (Russian documents)](https://github.com/ikarev2ai/worlds/blob/main/origins/README.md) — documented studies of world creation, creators, and traces.
 - [UWI ontology](../../ontology/manifest.md) — terms, key questions, and axioms applied to the theory.
 - [UWI question registry](../../ontology/questions.md) — statuses of open and closed ontology questions.
