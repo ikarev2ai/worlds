@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Джеймс Кэмерон | Автор ранних образов, разработки и сценария, режиссёр | [Entertainment Weekly](https://ew.com/article/2007/01/15/james-cameron-talks-avatar/) | Авторские воспоминания и объяснения |
-| Уэйн Барлоу и Джорду Шелл | Разрабатывали внешний вид нави через рисунки и физические скульптуры | [Gizmodo](https://gizmodo.com/avatar-concept-designer-reveals-the-secrets-of-the-navi-5354315) | Свидетельства художников |
-| Пол Фроммер | Создал язык нави, включая фонетику и словарь; около 30 слов предложил Кэмерон | [Radio New Zealand](https://www.rnz.co.nz/national/programmes/ninetonoon/audio/2160808/avatar-language) | Профессиональная роль лингвиста |
-| Рик Картер, Роберт Стромберг и две художественные группы | Раздельно проектировали природу Пандоры и человеческую технику | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2006-aug-05-et-quick5.2-story.html) | Производственная хронология |
-| Джоди С. Холт | Консультировала исследование растений и возможные способы связи организмов Пандоры | [Los Angeles Times](https://www.latimes.com/archives/blogs/hero-complex-blog/story/2010-01-02/avatar-team-brought-in-uc-riverside-professor-to-dig-in-the-dirt-of-pandora) | Научная консультация, не авторство сценария |
-| Weta Digital и производственная команда | Создавали виртуальную среду, performance capture и вычислительную инфраструктуру | [Popular Mechanics](https://web.archive.org/web/20100126000239/http://www.popularmechanics.com/technology/industry/4339455.html?page=2) | Техническая история производства |
+| Джеймс Кэмерон | Автор ранних образов, разработки и сценария, режиссёр | [^1] | Авторские воспоминания и объяснения |
+| Уэйн Барлоу и Джорду Шелл | Разрабатывали внешний вид нави через рисунки и физические скульптуры | [^2] | Свидетельства художников |
+| Пол Фроммер | Создал язык нави, включая фонетику и словарь; около 30 слов предложил Кэмерон | [^3] | Профессиональная роль лингвиста |
+| Рик Картер, Роберт Стромберг и две художественные группы | Раздельно проектировали природу Пандоры и человеческую технику | [^4] | Производственная хронология |
+| Джоди С. Холт | Консультировала исследование растений и возможные способы связи организмов Пандоры | [^5] | Научная консультация, не авторство сценария |
+| Weta Digital и производственная команда | Создавали виртуальную среду, performance capture и вычислительную инфраструктуру | [^6] | Техническая история производства |
 
 ## Предшествующие следы и условия
 
@@ -29,25 +29,23 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1976–1977 | Синие высокие люди в неснятом сценарии и рисунках | Ранний сценарий, живопись | [Gizmodo](https://gizmodo.com/avatar-concept-designer-reveals-the-secrets-of-the-navi-5354315): воспоминания автора и художников |
-| 1994 | 80-страничная разработка «Аватара» | `W/O[treatment_80]` | [Entertainment Weekly](https://ew.com/article/2007/01/15/james-cameron-talks-avatar/) |
-| 1996–1997 | Анонс производства и последующая отсрочка из-за технологий | Планы производства | [Tampa Bay Times](https://www.tampabay.com/archive/1996/08/12/synthetic-actors-to-star-in-avatar/) |
-| 2005 | Начало создания языка нави; проверочный ролик для Fox | Языковая работа, proof of concept | [RNZ](https://www.rnz.co.nz/national/programmes/ninetonoon/audio/2160808/avatar-language), [Businessweek](https://www.bloomberg.com/news/articles/2010-01-21/king-of-the-world-again) |
-| 2006 | Развитие сценария и вселенной, временный отказ Fox и возвращение проекта | Сценарий, переговоры | [Entertainment Weekly](https://ew.com/article/2007/01/15/james-cameron-talks-avatar/) |
-| 2006–2007 | Формирование двух художественных групп и научных консультаций | Дизайн-документы, скульптуры, исследования | [Los Angeles Times](https://www.latimes.com/archives/blogs/hero-complex-blog/story/2010-01-02/avatar-team-brought-in-uc-riverside-professor-to-dig-in-the-dirt-of-pandora) |
-| 2007 | Основные съёмки и performance capture | Отснятый материал и цифровые модели | [Popular Mechanics](https://web.archive.org/web/20100126000239/http://www.popularmechanics.com/technology/industry/4339455.html?page=2) |
+| 1976–1977 | Синие высокие люди в неснятом сценарии и рисунках | Ранний сценарий, живопись | [^2]: воспоминания автора и художников |
+| 1994 | 80-страничная разработка «Аватара» | `W/O[treatment_80]` | [^1] |
+| 1996–1997 | Анонс производства и последующая отсрочка из-за технологий | Планы производства | [^7] |
+| 2005 | Начало создания языка нави; проверочный ролик для Fox | Языковая работа, proof of concept | [^3], [^8] |
+| 2006 | Развитие сценария и вселенной, временный отказ Fox и возвращение проекта | Сценарий, переговоры | [^1] |
+| 2006–2007 | Формирование двух художественных групп и научных консультаций | Дизайн-документы, скульптуры, исследования | [^5] |
+| 2007 | Основные съёмки и performance capture | Отснятый материал и цифровые модели | [^6] |
 | 2009 | Премьера и выпуск фильма | `W/O[avatar]` | Титры и дата релиза |
 | 2022 и 2025 | The Way of Water и Fire and Ash расширили последовательность фильмов | Новые произведения | Производственная библиография франшизы |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Пандора была разделена на две производственные области: одна группа создавала флору и фауну, другая — машины и инфраструктуру людей. Холт помогала связать растения с исследовательскими методами и коммуникацией между организмами. Плавучие горы опирались на карстовые формации китайских регионов Гуйлинь, Хуаншань и Чжанцзяцзе; интерьеры горной колонии изучались на нефтяной платформе Clyde Boudreaux.
 
 Нави создавались через рисунки и физические скульптуры, потому что ранние 3D-рендеры не передавали замысел Кэмерона. Язык Фроммера получил собственную фонетику, включая эъективные согласные, и словарь примерно из тысячи слов. Актёры изучали язык наряду со стрельбой из лука, верховой ездой и боевыми навыками.
 
 Performance capture позволял записывать мимику отдельной камерой, а виртуальная камера показывала цифровую среду во время работы с актёрами. Проверочный ролик 2005 года был важным доказательством не сюжета, а возможности воплощения. Он стал самостоятельным следом, повлиявшим на решение о производстве.
-
-## Восприятие и производные произведения
 
 Зритель видит единый мир, собранный из литературных образов, снов, языка, научных консультаций и цифровых технологий. Ни один из этих источников не раскрывает сам по себе окончательное понимание Пандоры Кэмероном или другими участниками.
 
@@ -64,9 +62,6 @@ H[cameron] -> +H[cameron].U/M[pandora]
 (H[1..n] <> W/O[proof_of_concept]) -> +W/O[avatar]
 (H[viewer] <> W/O[avatar]) => MAY?(+H[viewer].U/M[pandora_local])
 (H[1..n] <> W/O[avatar]) -> +W/O[avatar_sequels]
-(M[pandora] = M[pandora_local]) = UNKNOWN
-ACCESS?(H[viewer],H[cameron].U) = FALSE
-TRANSMIT?(H[cameron].U,H[viewer].U) = FALSE
 ```
 
 Снова и ранние образы не обозначены как `O`, пока не получили материальную фиксацию. Разработка, язык, проверочный ролик, фильм и продолжения являются разными следами; две художественные группы не получают общего `Civ.U`.
@@ -80,10 +75,13 @@ TRANSMIT?(H[cameron].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Entertainment Weekly, интервью Кэмерона](https://ew.com/article/2007/01/15/james-cameron-talks-avatar/) — разработка, отсрочки и решения студии.
-- [Gizmodo о дизайне нави](https://gizmodo.com/avatar-concept-designer-reveals-the-secrets-of-the-navi-5354315) — ранние образы, рисунки и скульптуры.
-- [RNZ о языке нави](https://www.rnz.co.nz/national/programmes/ninetonoon/audio/2160808/avatar-language) — работа Фроммера.
-- [Los Angeles Times о консультации Холт](https://www.latimes.com/archives/blogs/hero-complex-blog/story/2010-01-02/avatar-team-brought-in-uc-riverside-professor-to-dig-in-the-dirt-of-pandora) — исследование растений Пандоры.
-- [Popular Mechanics о технологии](https://web.archive.org/web/20100126000239/http://www.popularmechanics.com/technology/industry/4339455.html?page=2) — performance capture и виртуальная камера.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Avatar_(2009_film)) — сводная хронология и источники производства.
+[^1]: [Entertainment Weekly, интервью Кэмерона](https://ew.com/article/2007/01/15/james-cameron-talks-avatar/) — разработка, отсрочки и решения студии.
+[^2]: [Gizmodo о дизайне нави](https://gizmodo.com/avatar-concept-designer-reveals-the-secrets-of-the-navi-5354315) — ранние образы, рисунки и скульптуры.
+[^3]: [RNZ о языке нави](https://www.rnz.co.nz/national/programmes/ninetonoon/audio/2160808/avatar-language) — работа Фроммера.
+[^5]: [Los Angeles Times о консультации Холт](https://www.latimes.com/archives/blogs/hero-complex-blog/story/2010-01-02/avatar-team-brought-in-uc-riverside-professor-to-dig-in-the-dirt-of-pandora) — исследование растений Пандоры.
+[^6]: [Popular Mechanics о технологии](https://web.archive.org/web/20100126000239/http://www.popularmechanics.com/technology/industry/4339455.html?page=2) — performance capture и виртуальная камера.
+[^9]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Avatar_(2009_film)) — сводная хронология и источники производства.
+[^4]: [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2006-aug-05-et-quick5.2-story.html).
+[^7]: [Tampa Bay Times](https://www.tampabay.com/archive/1996/08/12/synthetic-actors-to-star-in-avatar/).
+[^8]: [Businessweek](https://www.bloomberg.com/news/articles/2010-01-21/king-of-the-world-again).
 - [«Аватар» в каталоге миров](../../worlds/avatar/README.md) — анализ событий, а не источник биографии создателей.

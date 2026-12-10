@@ -12,14 +12,14 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Ян-Барт ван Бик | Предложил Horizon как самую рискованную концепцию, руководил визуальным направлением | [Game Informer](https://www.gameinformer.com/b/features/archive/2015/06/26/the-origins-and-world-of-horizon-zero-dawn.aspx) | Производственная история |
-| Матхейс де Йонге и Хермен Хюльст | Выбрали риск и переход от мрачного Killzone к яркому миру | [PlayStation Blog](https://blog.playstation.com/2017/04/12/coffee-and-horizon-neil-druckmann-talks-with-hermen-hulst/) | Интервью руководства |
-| Джон Гонсалес | Нарративный директор, работал с Эшли Бёрч над формой Аслы и её реплик | [Vice](https://www.vice.com/en/article/assembling-aloy-how-horizon-zero-dawn-is-built-around-its-hero/) | Совместная сценарная работа |
-| Эшли Бёрч | Голос Аслы и влияние на сценарий Гонсалеса | [Vice](https://www.vice.com/en/article/assembling-aloy-how-horizon-zero-dawn-is-built-around-its-hero/) | Актёрская и соавторская роль исполнения |
-| Команда Thunderjaw | Создала первую машину от эскиза до рабочего состояния за 18 месяцев | [PlayStation Blog](https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/) | Производственная история |
-| Антропологи и робототехники Технического университета Делфта | Консультировали племена и экзоскелеты машин | [GamesIndustry](https://www.gamesindustry.biz/designing-the-world-of-horizon-zero-dawn), [Game Informer](https://gameinformer.com/b/features/archive/2016/09/26/creating-the-extraordinary-machines-of-horizon-zero-dawn.aspx) | Научные консультации |
-| Стюарт Сумида и команда анимации | Анатомическая работа и движения животных-машин | [PlayStation Blog](https://blog.playstation.com/2016/10/19/building-the-towering-machines-of-horizon-zero-dawn/) | Профессиональная роль |
-| Йорис де Ман, The Flight, Нильс ван дер Лест, Джонатан Уильямс и Джули Элвен | Музыка отдельными наборами для динамической сборки | [IGN](https://www.ign.com/articles/2015/06/17/e3-2015-horizon-zero-dawns-incredible-balance-of-action-and-rpg) | Авторское описание метода |
+| Ян-Барт ван Бик | Предложил Horizon как самую рискованную концепцию, руководил визуальным направлением | [^1] | Производственная история |
+| Матхейс де Йонге и Хермен Хюльст | Выбрали риск и переход от мрачного Killzone к яркому миру | [^2] | Интервью руководства |
+| Джон Гонсалес | Нарративный директор, работал с Эшли Бёрч над формой Аслы и её реплик | [^3] | Совместная сценарная работа |
+| Эшли Бёрч | Голос Аслы и влияние на сценарий Гонсалеса | [^3] | Актёрская и соавторская роль исполнения |
+| Команда Thunderjaw | Создала первую машину от эскиза до рабочего состояния за 18 месяцев | [^4] | Производственная история |
+| Антропологи и робототехники Технического университета Делфта | Консультировали племена и экзоскелеты машин | [^5], [^6] | Научные консультации |
+| Стюарт Сумида и команда анимации | Анатомическая работа и движения животных-машин | [^7] | Профессиональная роль |
+| Йорис де Ман, The Flight, Нильс ван дер Лест, Джонатан Уильямс и Джули Элвен | Музыка отдельными наборами для динамической сборки | [^8] | Авторское описание метода |
 
 ## Предшествующие следы и условия
 
@@ -33,20 +33,20 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Конец 2010 | Около сорока предложений и выбор рискованной тройной концепции | Питч Horizon | [Game Informer](https://www.gameinformer.com/b/features/archive/2015/06/26/the-origins-and-world-of-horizon-zero-dawn.aspx) |
-| После Enslaved | Шесть месяцев другого проекта и возвращение к Horizon | Изменение производственного выбора | [Game Informer](https://www.gameinformer.com/b/features/archive/2015/06/26/the-origins-and-world-of-horizon-zero-dawn.aspx) |
-| Первые прототипы | Группа 10–20 человек; Thunderjaw доказал форму за 18 месяцев | `D/O[thunderjaw_prototype]` | [PlayStation Blog](https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/) |
-| После 2013 | Основная команда и внешние студии присоединились к производству | Совместная инфраструктура | [NRC](https://www.nrc.nl/nieuws/2017/02/26/hoe-de-grootste-mediaproductie-van-nederland-is-gemaakt-6962270-a1547873) |
-| Период дизайна | Племена и их отношение к машинам, антропологические консультации и Джаред Даймонд | Материалы мира | [GamesIndustry](https://www.gamesindustry.biz/designing-the-world-of-horizon-zero-dawn) |
-| Период дизайна | Экзоскелеты машин и анатомия движений животных | Технические и анимационные решения | [PlayStation Blog](https://blog.playstation.com/2016/10/19/building-the-towering-machines-of-horizon-zero-dawn/) |
-| Период сценария | Около двадцати историй, затем выбор Гонсалеса и Аслы как изгнанницы Nora | Сценарные варианты | [Vice](https://www.vice.com/en/article/assembling-aloy-how-horizon-zero-dawn-is-built-around-its-hero/) |
-| 2014–2017 | Работа Бёрч и Гонсалеса над голосом и следующими репликами | Исполнение и сценарная переработка | [Vice](https://www.vice.com/en/article/assembling-aloy-how-horizon-zero-dawn-is-built-around-its-hero/) |
+| Конец 2010 | Около сорока предложений и выбор рискованной тройной концепции | Питч Horizon | [^1] |
+| После Enslaved | Шесть месяцев другого проекта и возвращение к Horizon | Изменение производственного выбора | [^1] |
+| Первые прототипы | Группа 10–20 человек; Thunderjaw доказал форму за 18 месяцев | `D/O[thunderjaw_prototype]` | [^4] |
+| После 2013 | Основная команда и внешние студии присоединились к производству | Совместная инфраструктура | [^9] |
+| Период дизайна | Племена и их отношение к машинам, антропологические консультации и Джаред Даймонд | Материалы мира | [^5] |
+| Период дизайна | Экзоскелеты машин и анатомия движений животных | Технические и анимационные решения | [^7] |
+| Период сценария | Около двадцати историй, затем выбор Гонсалеса и Аслы как изгнанницы Nora | Сценарные варианты | [^3] |
+| 2014–2017 | Работа Бёрч и Гонсалеса над голосом и следующими репликами | Исполнение и сценарная переработка | [^3] |
 | 28 февраля 2017 | Выпуск игры | `D/O[horizon_zero_dawn]` | Дата релиза |
 | Ноябрь 2017 | The Frozen Wilds | `D/O[frozen_wilds]` | Дата дополнения |
 | 2022 | Forbidden West | `D/O[forbidden_west]` | Дата продолжения |
 | 2024 | Ремастер Nixxes | Новая техническая форма | Дата ремастера |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Племена создавались через отношение к машинам как к обычной части среды. Nora и Carja выражают разные мировоззрения, а антропологи и книги Джареда Даймонда Guns, Germs, and Steel и Collapse помогали исследовать формирование и распад обществ. Человек перестал быть доминирующим видом, а природа стала технологической, но мир сохраняет надежду и яркость.
 
@@ -55,8 +55,6 @@
 Асла оставалась центром во всех версиях. Она стала старше и менее экспрессивной, чем вначале, чтобы расширить историю. Изгнанница Nora начинает как наименее важный человек и становится наиболее важным. Побочные квесты отвечали, почему именно ей стоит вмешаться, а порядок прохождения менял реплики NPC.
 
 Музыка поставлялась в виде stems, которые движок собирал динамически. Композиторы играли «наивно», как будто выживший нашёл инструмент и не знает правильной техники. Машины получили металлические идентификаторы, племена — голоса и песни, природа — органическую форму. Это отдельные следы, а не фиксированный саундтрек.
-
-## Восприятие и производные произведения
 
 Игрок узнаёт машины через последовательные встречи, а не через заранее выданную схему слабостей. Племена воспринимаются через повседневное присутствие механических существ, а не только через экспозицию. Изгнанница позволяет открывать мир с позиции внешнего наблюдателя.
 
@@ -71,9 +69,6 @@
 (H[burch,gonzalez] <> W/O[aloy_script]) -> ~W/O[aloy_script]
 (H[player] <> D/O[horizon_zero_dawn]) => MAY?(+H[player].U/M[horizon_local])
 (H[composer] <> D/O[horizon_zero_dawn]) -> +D/O[adaptive_score]
-(M[horizon_concept] = M[horizon_local]) = UNKNOWN
-ACCESS?(H[player],H[gonzalez].U) = FALSE
-TRANSMIT?(H[gonzalez].U,H[player].U) = FALSE
 ```
 
 Концепция, доказательный Thunderjaw, племена, машины и музыка разделены. Переработка Аслы меняет сценарий, а не `U` Бёрч или Гонсалеса напрямую. Игроки получают собственные последовательности следов.
@@ -87,10 +82,14 @@ TRANSMIT?(H[gonzalez].U,H[player].U) = FALSE
 
 ## Источники
 
-- [Game Informer, происхождение Horizon](https://www.gameinformer.com/b/features/archive/2015/06/26/the-origins-and-world-of-horizon-zero-dawn.aspx) — выбор концепции и прототипы.
-- [PlayStation Blog, создание машин](https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/) — Thunderjaw и анимация.
-- [Vice, сборка Аслы](https://www.vice.com/en/article/assembling-aloy-how-horizon-zero-dawn-is-built-around-its-hero/) — Бёрч и Гонсалес.
-- [GamesIndustry, дизайн мира](https://www.gamesindustry.biz/designing-the-world-of-horizon-zero-dawn) — племена и антропология.
-- [IGN о музыке](https://www.ign.com/articles/2015/06/17/e3-2015-horizon-zero-dawns-incredible-balance-of-action-and-rpg) — динамическая сборка.
-- [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Horizon_Zero_Dawn) — производство и выпуск.
+[^1]: [Game Informer, происхождение Horizon](https://www.gameinformer.com/b/features/archive/2015/06/26/the-origins-and-world-of-horizon-zero-dawn.aspx) — выбор концепции и прототипы.
+[^4]: [PlayStation Blog, создание машин](https://blog.playstation.com/2017/02/24/the-making-of-horizon-zero-dawns-machines/) — Thunderjaw и анимация.
+[^3]: [Vice, сборка Аслы](https://www.vice.com/en/article/assembling-aloy-how-horizon-zero-dawn-is-built-around-its-hero/) — Бёрч и Гонсалес.
+[^5]: [GamesIndustry, дизайн мира](https://www.gamesindustry.biz/designing-the-world-of-horizon-zero-dawn) — племена и антропология.
+[^8]: [IGN о музыке](https://www.ign.com/articles/2015/06/17/e3-2015-horizon-zero-dawns-incredible-balance-of-action-and-rpg) — динамическая сборка.
+[^10]: [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Horizon_Zero_Dawn) — производство и выпуск.
+[^2]: [PlayStation Blog](https://blog.playstation.com/2017/04/12/coffee-and-horizon-neil-druckmann-talks-with-hermen-hulst/).
+[^6]: [Game Informer](https://gameinformer.com/b/features/archive/2016/09/26/creating-the-extraordinary-machines-of-horizon-zero-dawn.aspx).
+[^7]: [PlayStation Blog](https://blog.playstation.com/2016/10/19/building-the-towering-machines-of-horizon-zero-dawn/).
+[^9]: [NRC](https://www.nrc.nl/nieuws/2017/02/26/hoe-de-grootste-mediaproductie-van-nederland-is-gemaakt-6962270-a1547873).
 - [Horizon в каталоге миров](../../worlds/horizon/README.md) — анализ событий, а не источник истории разработки.

@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Хироси Сакурадзака | Автор исходной лайт-новелы о повторяющихся попытках победить противника | [All You Need Is Kill](https://en.wikipedia.org/wiki/All_You_Need_Is_Kill) | Публикация исходного произведения |
-| Кристофер Маккуорри, Джез и Джон-Генри Баттеруорты | Написали адаптацию, перестроив повторы так, чтобы избежать монотонности | [Variety](https://variety.com/2014/film/reviews/film-review-edge-of-tomorrow-1201184836/) | Титры и анализ сценарной структуры |
-| Даг Лайман | Режиссёр, перестраивал съёмки в рабочем стиле мастерской | [Los Angeles Times](https://www.latimes.com/entertainment/movies/la-et-mn-ca-doug-liman-20140601-story.html) | Производственное свидетельство |
-| Джеймс Герберт и Лора Дженнингс | Монтаж, делающий последовательность повторов понятной и быстрой | [Variety](https://variety.com/2014/film/reviews/film-review-edge-of-tomorrow-1201184836/) | Анализ монтажной роли |
-| Оливер Шолль, Пьер Боанна и Кейт Хоули | Разработали функциональные экзокостюмы, прототипы и поверхности | [MPAA](https://www.mpaa.org/2014/06/building-edge-of-tomorrows-armored-exosuits/) | Профессиональная история дизайна |
-| Дион Биби | Оператор, выбрал 35-миллиметровую плёнку и избегал типичного постапокалиптического обесцвечивания | [Kodak](http://motion.kodak.com/motion/Publications/InCamera/Dion_Beebe_Frames_Edge_of_Tomorrow.htm) | Профессиональное свидетельство |
-| Девять компаний визуальных эффектов | Расширяли павильонный пляж, песок, воду и боевые элементы | [CGSociety](http://www.cgsociety.org/index.php/CGSFeatures/CGSFeatureSpecial/edge_of_tomorrow) | Техническая история |
+| Хироси Сакурадзака | Автор исходной лайт-новелы о повторяющихся попытках победить противника | [^1] | Публикация исходного произведения |
+| Кристофер Маккуорри, Джез и Джон-Генри Баттеруорты | Написали адаптацию, перестроив повторы так, чтобы избежать монотонности | [^2] | Титры и анализ сценарной структуры |
+| Даг Лайман | Режиссёр, перестраивал съёмки в рабочем стиле мастерской | [^3] | Производственное свидетельство |
+| Джеймс Герберт и Лора Дженнингс | Монтаж, делающий последовательность повторов понятной и быстрой | [^2] | Анализ монтажной роли |
+| Оливер Шолль, Пьер Боанна и Кейт Хоули | Разработали функциональные экзокостюмы, прототипы и поверхности | [^4] | Профессиональная история дизайна |
+| Дион Биби | Оператор, выбрал 35-миллиметровую плёнку и избегал типичного постапокалиптического обесцвечивания | [^5] | Профессиональное свидетельство |
+| Девять компаний визуальных эффектов | Расширяли павильонный пляж, песок, воду и боевые элементы | [^6] | Техническая история |
 
 ## Предшествующие следы и условия
 
@@ -34,24 +34,22 @@
 |-----------------|---------|------|-------------------|
 | 2004 | Публикация All You Need Is Kill | `W/O[all_you_need_is_kill]` | Viz Media |
 | 2009 | Приобретение прав и последующая продажа спекулятивного сценария Warner Bros. | Соглашение и сценарий | Производственная библиография |
-| Период сценария | Перестройка повторов и адаптация мира | Сценарий трёх авторов | [Variety](https://variety.com/2014/film/reviews/film-review-edge-of-tomorrow-1201184836/) |
-| Почти пять месяцев | Изготовление 70 жёстких и 50 мягких экзокостюмов | Прототипы и костюмы | [MPAA](https://www.mpaa.org/2014/06/building-edge-of-tomorrows-armored-exosuits/) |
-| Октябрь 2012 | Начало съёмок в Leavesden; полный пересмотр материала первого дня | Отснятый материал | [Los Angeles Times](https://www.latimes.com/entertainment/movies/la-et-mn-ca-doug-liman-20140601-story.html) |
-| Ноябрь 2012 | Съёмка на Трафальгарской площади с закрытием десятков дорог и изменением автобусных маршрутов | Локационный материал | [The Guardian](https://www.theguardian.com/film/2012/nov/26/tom-cruise-filming-halts-trafalgar-square) |
-| 2012–2013 | Пляжная декорация вместо чисто натурной съёмки, дополнительные группы и цифровое расширение | Павильон и VFX | [Los Angeles Times](https://www.latimes.com/entertainment/movies/la-et-mn-ca-doug-liman-20140601-story.html), [CGSociety](http://www.cgsociety.org/index.php/CGSFeatures/CGSFeatureSpecial/edge_of_tomorrow) |
-| Июль 2013 | Название изменено на Edge of Tomorrow; Live Die Repeat оставлено слоганом | Маркетинговое решение | [Variety](https://variety.com/2013/film/news/tom-cruise-thriller-all-you-need-is-kill-changes-to-edge-of-tomorrow-gets-comic-con-push-1200563120/) |
-| Май — июнь 2014 | Премьеры в Лондоне, Париже и Нью-Йорке в один день по аналогии с петлёй | `W/O[edge_of_tomorrow]` | [The Hollywood Reporter](https://www.hollywoodreporter.com/news/edge-tomorrow-ny-premiere-director-707986) |
+| Период сценария | Перестройка повторов и адаптация мира | Сценарий трёх авторов | [^2] |
+| Почти пять месяцев | Изготовление 70 жёстких и 50 мягких экзокостюмов | Прототипы и костюмы | [^4] |
+| Октябрь 2012 | Начало съёмок в Leavesden; полный пересмотр материала первого дня | Отснятый материал | [^3] |
+| Ноябрь 2012 | Съёмка на Трафальгарской площади с закрытием десятков дорог и изменением автобусных маршрутов | Локационный материал | [^7] |
+| 2012–2013 | Пляжная декорация вместо чисто натурной съёмки, дополнительные группы и цифровое расширение | Павильон и VFX | [^3], [^6] |
+| Июль 2013 | Название изменено на Edge of Tomorrow; Live Die Repeat оставлено слоганом | Маркетинговое решение | [^8] |
+| Май — июнь 2014 | Премьеры в Лондоне, Париже и Нью-Йорке в один день по аналогии с петлёй | `W/O[edge_of_tomorrow]` | [^9] |
 | Октябрь 2014 | Домашние издания с усилением Live. Die. Repeat. | Новая маркетинговая форма | Производственная история |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Экзокостюмы опирались на реальные разработки DARPA, но имели алюминиевый каркас и позволяли видеть актёра и бегать. Три категории — grunts, dogs и tanks — различались оснащением. Красные полосы костюма Риты обозначали пережитый ад. Средний вес составлял 39 кг, тяжёлые варианты — около 59 кг, поэтому между дублями актёров подвешивали на цепях для разгрузки.
 
 Пляж построили в павильоне и окружили зелёными экранами, а натурные планы Saunton Sands добавили позднее. Погода должна была оставаться одинаковой в пределах одного дня, но британский климат и грязь требовали цифровых исправлений. Плёнка 35 мм отсылала к документальным кадрам Второй мировой, а не к привычному постапокалиптическому обесцвечиванию.
 
 Сцена на Трафальгарской площади требовала сложного городского изменения. Она показывает, что короткий экранный след может возникать из обширной материальной перестройки среды.
-
-## Восприятие и производные произведения
 
 Повторяющиеся сцены не идентичны по монтажу и действию: зритель обнаруживает изменения вместе с Кейджем. Читатель романа может сравнивать иную форму петли, но не получает одинаковый мир восприятия.
 
@@ -66,9 +64,6 @@ H[sakurazaka] -> +W/O[all_you_need_is_kill]
 (H[1..n] <> W/O[exosuit_prototypes,beach_set]) -> +W/O[production_material]
 (H[1..n] <> W/O[production_material,repetition_montage]) -> +W/O[edge_of_tomorrow]
 (H[viewer] <> W/O[edge_of_tomorrow]) => MAY?(+H[viewer].U/M[edge_local])
-(M[edge_local] = M[all_you_need_is_kill_local]) = UNKNOWN
-ACCESS?(H[viewer],H[sakurazaka].U) = FALSE
-TRANSMIT?(H[sakurazaka].U,H[viewer].U) = FALSE
 ```
 
 Сценарий и монтаж разделены, поскольку петля создаётся обоими. `~W/O[repetition_montage]` обозначает изменение формы повторов, а не откат производственного времени или изменение понимания напрямую.
@@ -82,10 +77,14 @@ TRANSMIT?(H[sakurazaka].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Variety о сценарии и монтаже](https://variety.com/2014/film/reviews/film-review-edge-of-tomorrow-1201184836/) — решение проблемы повторов.
-- [Los Angeles Times о стиле Лаймана](https://www.latimes.com/entertainment/movies/la-et-mn-ca-doug-liman-20140601-story.html) — пересъёмки и пляжная декорация.
-- [MPAA о экзокостюмах](https://www.mpaa.org/2014/06/building-edge-of-tomorrows-armored-exosuits/) — каркасы и производство.
-- [Kodak о работе Диона Биби](http://motion.kodak.com/motion/Publications/InCamera/Dion_Beebe_Frames_Edge_of_Tomorrow.htm) — плёнка и визуальная форма.
-- [CGSociety о визуальных эффектах](http://www.cgsociety.org/index.php/CGSFeatures/CGSFeatureSpecial/edge_of_tomorrow) — расширение пляжа и среды.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Edge_of_Tomorrow) — производственная хронология.
+[^2]: [Variety о сценарии и монтаже](https://variety.com/2014/film/reviews/film-review-edge-of-tomorrow-1201184836/) — решение проблемы повторов.
+[^3]: [Los Angeles Times о стиле Лаймана](https://www.latimes.com/entertainment/movies/la-et-mn-ca-doug-liman-20140601-story.html) — пересъёмки и пляжная декорация.
+[^4]: [MPAA о экзокостюмах](https://www.mpaa.org/2014/06/building-edge-of-tomorrows-armored-exosuits/) — каркасы и производство.
+[^5]: [Kodak о работе Диона Биби](http://motion.kodak.com/motion/Publications/InCamera/Dion_Beebe_Frames_Edge_of_Tomorrow.htm) — плёнка и визуальная форма.
+[^6]: [CGSociety о визуальных эффектах](http://www.cgsociety.org/index.php/CGSFeatures/CGSFeatureSpecial/edge_of_tomorrow) — расширение пляжа и среды.
+[^10]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Edge_of_Tomorrow) — производственная хронология.
+[^1]: [All You Need Is Kill](https://en.wikipedia.org/wiki/All_You_Need_Is_Kill).
+[^7]: [The Guardian](https://www.theguardian.com/film/2012/nov/26/tom-cruise-filming-halts-trafalgar-square).
+[^8]: [Variety](https://variety.com/2013/film/news/tom-cruise-thriller-all-you-need-is-kill-changes-to-edge-of-tomorrow-gets-comic-con-push-1200563120/).
+[^9]: [The Hollywood Reporter](https://www.hollywoodreporter.com/news/edge-tomorrow-ny-premiere-director-707986).
 - [«Грань будущего» в каталоге миров](../../worlds/edge-of-tomorrow/README.md) — анализ событий, а не источник истории создания.

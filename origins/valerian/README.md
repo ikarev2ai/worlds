@@ -12,14 +12,14 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Люк Бессон | Сценарист и режиссёр, участник финансирования | [Wired](https://www.wired.com/2017/07/luc-besson-valerian/) | Авторское интервью |
+| Люк Бессон | Сценарист и режиссёр, участник финансирования | [^1] | Авторское интервью |
 | Виржини Бессон-Силла | Продюсер | Титры фильма | Организационная роль |
 | Пьер Кристен и Жан-Клод Мезьер | Авторы исходного комикса | Библиография Valérian and Laureline | Исходные следы |
 | Тьерри Арбогаст | Оператор | Титры фильма | Производственная роль |
 | Жюльен Рей | Монтажёр | Титры фильма | Производственная роль |
 | Александр Деспла | Композитор | Титры фильма | Музыкальная роль |
-| Weta Digital | Синтетические Pearls по motion capture | [VFX Voice](http://vfxvoice.com/the-pearl-the-super-alien-models-of-valerian/) | Техническая роль |
-| Fundamental Films, EuropaCorp и международные партнёры | Финансирование и распространение | [Deadline](https://deadline.com/2015/05/fundamental-europacorp-extend-output-deal-for-5-more-years-includes-50-million-investment-in-valerian-cannes-1201428894/) | Организационные роли |
+| Weta Digital | Синтетические Pearls по motion capture | [^2] | Техническая роль |
+| Fundamental Films, EuropaCorp и международные партнёры | Финансирование и распространение | [^3] | Организационные роли |
 
 ## Предшествующие следы и условия
 
@@ -34,20 +34,20 @@
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | 1967 и далее | Публикация Valérian and Laureline | `W/O[valerian_comics]` | Dargaud |
-| 1990-е | Мезьер предлагает Валериана Бессону | Разговор на «Пятом элементе» | [Wired](https://www.wired.com/2017/07/luc-besson-valerian/) |
-| После «Аватара», 2009 | Переработка сценария из-за новых технических возможностей | `W/O[valerian_screenplay]` | [Wired](https://www.wired.com/2017/07/luc-besson-valerian/) |
-| Семь месяцев | Покадровая разработка | `W/O[valerian_storyboards]` | [Wired](https://www.wired.com/2017/07/luc-besson-valerian/) |
-| 2012 | Первое публичное сообщение о проекте | Анонс | [Variety](https://variety.com/2012/film/news/luc-besson-to-write-direct-valerian-adaptation-1118056115/) |
-| Май 2015 | Fundamental Films обязалась инвестировать 50 миллионов; выбраны ДеХаан и Делевинь | Финансовые и актёрские соглашения | [Deadline](https://deadline.com/2015/05/fundamental-europacorp-extend-output-deal-for-5-more-years-includes-50-million-investment-in-valerian-cannes-1201428894/) |
-| Август 2015 | Решение о съёмках во Франции после изменения налоговых условий | Производственное решение | [France24](https://www.france24.com/en/20150826-france-director-luc-besson-threatens-film-valerian-abroad-over-tax-credits) |
+| 1990-е | Мезьер предлагает Валериана Бессону | Разговор на «Пятом элементе» | [^1] |
+| После «Аватара», 2009 | Переработка сценария из-за новых технических возможностей | `W/O[valerian_screenplay]` | [^1] |
+| Семь месяцев | Покадровая разработка | `W/O[valerian_storyboards]` | [^1] |
+| 2012 | Первое публичное сообщение о проекте | Анонс | [^4] |
+| Май 2015 | Fundamental Films обязалась инвестировать 50 миллионов; выбраны ДеХаан и Делевинь | Финансовые и актёрские соглашения | [^3] |
+| Август 2015 | Решение о съёмках во Франции после изменения налоговых условий | Производственное решение | [^5] |
 | 5 января 2016 | Начало съёмок на семи павильонах Cité du Cinéma | `D/O[film_footage]` | Производственная хронология |
-| Производство и постпроизводство | 2734 визуальных эффектных плана | `D/O[valerian_vfx]` | [Wired](https://www.wired.com/2017/07/luc-besson-valerian/) |
+| Производство и постпроизводство | 2734 визуальных эффектных плана | `D/O[valerian_vfx]` | [^1] |
 | Ноябрь 2016 | Первый тизер с элементами Ambassador of the Shadows | Публичный видеослед | Официальный трейлер |
 | Июль 2017 | Премьеры и выпуски в разных странах | `W/O[valerian_film]` | Библиография |
 | Ноябрь 2017 | Цифровые и дисковые издания | Домашние формы | Библиография |
 | 2018 | VR-опыт Europa-Park по мотивам фильма | Тематический аттракцион | Парковая история |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Семь павильонов Cité du Cinéma дали физическую базу, а 2734 эффектных плана создали большую часть народов и пространств. Альфа строится как город разных видов, а не как обычный набор декораций. Визуальная плотность требует от зрителя выбирать, что именно замечать, и не обязана совпадать с ясностью сюжета для каждого.
 
@@ -56,8 +56,6 @@ Pearls были полностью синтетическими, созданн�
 Финансирование и налоговые льготы влияли на место производства. Бессон хотел работать во Франции и дать занятость 1200 участникам, но английский язык сначала мешал получить льготы. Критерии изменили, и съёмки остались в Сен-Дени. Это производственное решение показывает, что независимость не означает изоляцию от государства и партнёров.
 
 Сюжет и облик в значительной части используют Ambassador of the Shadows: Bagoulins, Shingouz и Entertainer. Тизер дал им раннюю форму, а превью перед «Пятым элементом» связывало аудиторию двух миров. Нельзя считать все остальные элементы комикса автоматически включёнными: исследование должно различать исходный эпизод и новую структуру фильма.
-
-## Восприятие и производные произведения
 
 Зритель комиксов сравнивает выбор эпизодов и персонажей, новый зритель получает город как самостоятельное пространство. Визуальная похвала не отменяет критику сценария и кастинга. Это разные локальные оценки, а не один успех или провал.
 
@@ -74,9 +72,6 @@ VR-аттракцион Europa-Park перенёс фильм в интерак�
 (H[cast,crew,vfx_teams] <> W/O[valerian_storyboards,pearls_motion_capture]) -> +D/O[film_footage,valerian_vfx]
 (H[besson,rey] <> D/O[film_footage,valerian_vfx]) -> +W/O[valerian_film]
 (H[viewer] <> W/O[valerian_film]) => MAY?(+H[viewer].U/M[alpha_local])
-(M[alpha_besson] = M[alpha_local]) = UNKNOWN
-ACCESS?(H[viewer],H[besson].U) = FALSE
-TRANSMIT?(H[besson].U,H[viewer].U) = FALSE
 ```
 
 Motion capture — запись игры, а не `U` актёра. Независимое финансирование не отменяет распределённого создания города и народов, а цифровые существа не получают собственного понимания.
@@ -90,9 +85,10 @@ Motion capture — запись игры, а не `U` актёра. Незави
 
 ## Источники
 
-- [Wired о Бессоне и Валериане](https://www.wired.com/2017/07/luc-besson-valerian/) — происхождение и производство.
-- [VFX Voice о Pearls](http://vfxvoice.com/the-pearl-the-super-alien-models-of-valerian/) — Weta Digital и motion capture.
-- [Deadline о финансировании Fundamental Films](https://deadline.com/2015/05/fundamental-europacorp-extend-output-deal-for-5-more-years-includes-50-million-investment-in-valerian-cannes-1201428894/) — инвестиция.
-- [France24 о налоговых льготах](https://www.france24.com/en/20150826-france-director-luc-besson-threatens-film-valerian-abroad-over-tax-credits) — выбор Франции.
-- [Библиография фильма](https://en.wikipedia.org/wiki/Valerian_and_the_City_of_a_Thousand_Planets) — производство и выпуск.
+[^1]: [Wired о Бессоне и Валериане](https://www.wired.com/2017/07/luc-besson-valerian/) — происхождение и производство.
+[^2]: [VFX Voice о Pearls](http://vfxvoice.com/the-pearl-the-super-alien-models-of-valerian/) — Weta Digital и motion capture.
+[^3]: [Deadline о финансировании Fundamental Films](https://deadline.com/2015/05/fundamental-europacorp-extend-output-deal-for-5-more-years-includes-50-million-investment-in-valerian-cannes-1201428894/) — инвестиция.
+[^5]: [France24 о налоговых льготах](https://www.france24.com/en/20150826-france-director-luc-besson-threatens-film-valerian-abroad-over-tax-credits) — выбор Франции.
+[^6]: [Библиография фильма](https://en.wikipedia.org/wiki/Valerian_and_the_City_of_a_Thousand_Planets) — производство и выпуск.
+[^4]: [Variety](https://variety.com/2012/film/news/luc-besson-to-write-direct-valerian-adaptation-1118056115/).
 - [«Валериан и город тысячи планет» в каталоге миров](../../worlds/valerian/README.md) — анализ событий, а не источник истории производства.

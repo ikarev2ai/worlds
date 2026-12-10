@@ -12,8 +12,8 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Уильям Гибсон | Автор замысла и текста | [The Verge](https://www.theverge.com/2014/10/28/7083625/william-gibson-interview-time-travel-virtual-reality-and-the-peripheral) и [Business Insider](https://www.businessinsider.com/william-gibson-the-peripheral-interview-business-insider-2016-8) | Авторские интервью |
-| Льюис Шайнер и Брюс Стерлинг | Авторы Mozart in Mirrorshades, модели ветвления без парадокса | [The Verge](https://www.theverge.com/2014/10/28/7083625/william-gibson-interview-time-travel-virtual-reality-and-the-peripheral) | Документированная литературная опора |
+| Уильям Гибсон | Автор замысла и текста | [^1] и [^2] | Авторские интервью |
+| Льюис Шайнер и Брюс Стерлинг | Авторы Mozart in Mirrorshades, модели ветвления без парадокса | [^1] | Документированная литературная опора |
 | Издательство Viking/Penguin | Публикация романа | Первое издание | Публикация 2014 года |
 | Создатели телесериала Amazon | Отдельная экранная адаптация | Производственные материалы | Не соавторы книжного мира |
 
@@ -29,14 +29,14 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 2003–2010 | Pattern Recognition, Spook Country и Zero History исследовали ближайшее прошлое | `W/O[bridge_and_blue_ant]` | [Business Insider](https://www.businessinsider.com/william-gibson-the-peripheral-interview-business-insider-2016-8) |
-| До 2014 | Ближнее будущее сформировано; вторая временная структура разработана в другом сценарии | `W/O[peripheral_notes]` | [Business Insider](https://www.businessinsider.com/william-gibson-the-peripheral-interview-business-insider-2016-8) |
+| 2003–2010 | Pattern Recognition, Spook Country и Zero History исследовали ближайшее прошлое | `W/O[bridge_and_blue_ant]` | [^2] |
+| До 2014 | Ближнее будущее сформировано; вторая временная структура разработана в другом сценарии | `W/O[peripheral_notes]` | [^2] |
 | 2014 | Публикация The Peripheral | `W/O[the_peripheral]` | Первое издание |
-| Октябрь 2014 | Интервью о ветвях, прошлом и будущем | Авторское объяснение | [The Verge](https://www.theverge.com/2014/10/28/7083625/william-gibson-interview-time-travel-virtual-reality-and-the-peripheral) |
-| 2016 | Обсуждение происхождения двух будущих и концовки | Авторская ретроспекция | [Business Insider](https://www.businessinsider.com/william-gibson-the-peripheral-interview-business-insider-2016-8) |
+| Октябрь 2014 | Интервью о ветвях, прошлом и будущем | Авторское объяснение | [^1] |
+| 2016 | Обсуждение происхождения двух будущих и концовки | Авторская ретроспекция | [^2] |
 | 2022 | Телевизионная адаптация Amazon | `W/O[peripheral_series]` | Отдельное производство |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Ближнее будущее Флинн не названо географически: город и штат отсутствуют намеренно. Его бедность и техника уже частично существуют в сельской Америке. Кронуты проходят полный цикл от модной новинки до продукта глобальной сети, что делает мир датированным, а не вневременным.
 
@@ -47,8 +47,6 @@ Jackpot не похож на одиночный удар: это длитель�
 Два будущих не являются физическими соседями: они связаны информационными действиями и меняют друг друга. Вмешательство дальнего будущего в ближнее выглядит как конспирология, ставшая реальностью. Поэтому счастливое завершение с ребёнком Флинн не отменяет холод контроля над её миром.
 
 Гибсон собирал технологию из существующих и ранних следов, а не из полностью незнакомых изобретений. Он считал, что точное предсказание мобильного телефона в 1960-е было бы слишком странным для публикации. Это отличает его метод от пророчества: персонажи приходят первыми, а их мир уточняется в работе.
-
-## Восприятие и производные произведения
 
 Читатель может принять роман за пророчество неравенства, исследование времени или анализ удалённого действия. Сам Гибсон говорил, что после завершения не знал, что именно получилось, и продолжал понимать это всю жизнь. Это не отменяет смысла, но запрещает приписывать ему законченную пророческую цель.
 
@@ -63,9 +61,6 @@ Jackpot не похож на одиночный удар: это длитель�
 (H[gibson] <> W/O[peripheral_notes]) -> +W/O[the_peripheral]
 (H[reader] <> W/O[the_peripheral]) => MAY?(+H[reader].U/M[stubs_local])
 (H[series_team] <> W/O[the_peripheral]) -> +W/O[peripheral_series]
-(M[stubs_gibson] = M[stubs_local]) = UNKNOWN
-ACCESS?(H[reader],H[gibson].U) = FALSE
-TRANSMIT?(H[gibson].U,H[reader].U) = FALSE
 ```
 
 Ветви не переносят готовое будущее в прошлое физически: контур создания книги использует информационную связь как художественное правило. Локальные модели читателя могут различаться в зависимости от того, считает ли он вмешательство спасением или захватом.
@@ -79,7 +74,7 @@ TRANSMIT?(H[gibson].U,H[reader].U) = FALSE
 
 ## Источники
 
-- [The Verge, интервью Гибсона](https://www.theverge.com/2014/10/28/7083625/william-gibson-interview-time-travel-virtual-reality-and-the-peripheral) — ветви, прошлое, кронуты и метод.
-- [Business Insider, интервью 2016](https://www.businessinsider.com/william-gibson-the-peripheral-interview-business-insider-2016-8) — происхождение двух будущих и концовки.
-- [Библиография романа](https://en.wikipedia.org/wiki/The_Peripheral) — публикация и адаптация.
+[^1]: [The Verge, интервью Гибсона](https://www.theverge.com/2014/10/28/7083625/william-gibson-interview-time-travel-virtual-reality-and-the-peripheral) — ветви, прошлое, кронуты и метод.
+[^2]: [Business Insider, интервью 2016](https://www.businessinsider.com/william-gibson-the-peripheral-interview-business-insider-2016-8) — происхождение двух будущих и концовки.
+[^3]: [Библиография романа](https://en.wikipedia.org/wiki/The_Peripheral) — публикация и адаптация.
 - [«Периферийные устройства» в каталоге миров](../../worlds/the-peripheral/README.md) — анализ событий, а не источник истории написания.

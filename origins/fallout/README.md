@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Тим Кейн | Создатель, продюсер и программист; начал проект один, написал пролог и работал над SPECIAL | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout), [Shacknews](https://www.shacknews.com/article/114982/world-on-fire-the-oral-history-of-fallout-and-fallout-2) | Авторские воспоминания |
-| Кристофер Тейлор | Ведущий дизайнер, автор vision statement и проектирование SPECIAL | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) | Производственная роль |
-| Леонард Боярски | Арт-директор и формирование визуального языка | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) | Производственная роль |
-| Фергюс Уркхарт и Брайан Фарго | Расширение команды и поддержка проекта внутри Interplay; Фарго предложил название | [Shacknews](https://www.shacknews.com/article/114982/world-on-fire-the-oral-history-of-fallout-and-fallout-2) | Организационные свидетельства |
-| Марк О’Грин | Написал значительную часть разговоров | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) | Опубликованная роль |
-| Скотт Реденхайзер и актёры | Создание говорящих голов и голосовых исполнений | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) | Техническая и актёрская работа |
-| Скотт Бенни и команда квестов | Проектирование морально неоднозначных решений и финала Мастера | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) | Авторские объяснения дизайна |
+| Тим Кейн | Создатель, продюсер и программист; начал проект один, написал пролог и работал над SPECIAL | [^1], [^2] | Авторские воспоминания |
+| Кристофер Тейлор | Ведущий дизайнер, автор vision statement и проектирование SPECIAL | [^1] | Производственная роль |
+| Леонард Боярски | Арт-директор и формирование визуального языка | [^1] | Производственная роль |
+| Фергюс Уркхарт и Брайан Фарго | Расширение команды и поддержка проекта внутри Interplay; Фарго предложил название | [^2] | Организационные свидетельства |
+| Марк О’Грин | Написал значительную часть разговоров | [^1] | Опубликованная роль |
+| Скотт Реденхайзер и актёры | Создание говорящих голов и голосовых исполнений | [^1] | Техническая и актёрская работа |
+| Скотт Бенни и команда квестов | Проектирование морально неоднозначных решений и финала Мастера | [^1] | Авторские объяснения дизайна |
 
 ## Предшествующие следы и условия
 
@@ -32,19 +32,19 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Начало 1994 | Кейн начал разработку в одиночку и закончил первый прототип на GURPS | `D/O[gurps_prototype]` | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) |
-| Конец 1994 | Проект почти закрыт после новых лицензий D&D | Организационное решение | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) |
-| 1995–1996 | Рост команды до пятнадцати и затем тридцати человек | Совместная разработка | [Shacknews](https://www.shacknews.com/article/114982/world-on-fire-the-oral-history-of-fallout-and-fallout-2) |
-| Период дизайна | Отказ от 3D первого лица ради trimetric projection и ограниченной детализации | Технический выбор | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) |
-| Период дизайна | Сформированы ретрофутуризм Atomic Age, Мастер, моральная неоднозначность и 150-дневный предел | Vision statement и сценарные материалы | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) |
-| Март 1997 | Потеря GURPS и создание SPECIAL за неделю | `D/O[special]` | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) |
-| Апрель 1997 | Демоверсия с уникальным содержанием | `D/O[fallout_demo]` | [Computer Games](http://www.cdmag.com/articles/001/162/fallout_demo.html) |
-| Октябрь 1997 | Завершение разработки и выпуск после трёх с половиной лет и около $3 млн | `D/O[fallout]` | [Eurogamer](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) |
-| Ноябрь 1997 | Patch 1.1 исправил ошибки и снял 500-дневный предел | Изменённый код | [Computer Games](http://www.cdmag.com/articles/007/113/fallout_patch.html) |
+| Начало 1994 | Кейн начал разработку в одиночку и закончил первый прототип на GURPS | `D/O[gurps_prototype]` | [^1] |
+| Конец 1994 | Проект почти закрыт после новых лицензий D&D | Организационное решение | [^1] |
+| 1995–1996 | Рост команды до пятнадцати и затем тридцати человек | Совместная разработка | [^2] |
+| Период дизайна | Отказ от 3D первого лица ради trimetric projection и ограниченной детализации | Технический выбор | [^1] |
+| Период дизайна | Сформированы ретрофутуризм Atomic Age, Мастер, моральная неоднозначность и 150-дневный предел | Vision statement и сценарные материалы | [^1] |
+| Март 1997 | Потеря GURPS и создание SPECIAL за неделю | `D/O[special]` | [^1] |
+| Апрель 1997 | Демоверсия с уникальным содержанием | `D/O[fallout_demo]` | [^3] |
+| Октябрь 1997 | Завершение разработки и выпуск после трёх с половиной лет и около $3 млн | `D/O[fallout]` | [^1] |
+| Ноябрь 1997 | Patch 1.1 исправил ошибки и снял 500-дневный предел | Изменённый код | [^4] |
 | Позднее | Европейская версия 1.2 удалила детей из игры | Региональная версия | Публикационная история |
 | 1998 год и далее | Продолжения и смена владельца серии | Новые игры и организационные следы | Библиография серии |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Ретрофутуризм собрал Forbidden Planet, A Boy and His Dog, Mad Max, The City of Lost Children и оптимистичные плакаты холодной войны. Убежища опирались на подземную базу из A Boy and His Dog, а Vault Boy пародировал преуменьшение ядерной угрозы в медиа 1950-х.
 
@@ -53,8 +53,6 @@
 Говорящие головы сначала лепили из глины, определяли подвижные части, оцифровывали Faro Space Arm и VertiSketch и исправляли в LightWave 3D. Одна модель требовала примерно восемь недель. Поздно добавленные компаньоны содержали ошибки, включая стрельбу по протагонисту, поэтому реализация отличается от сценарного замысла.
 
 Финал Мастера допускает не только бой, но и убеждение. Мотивы здоровья и единства ради выживания остаются потенциально убедительными. Это воплощение общего правила моральной неоднозначности, а не система правильного ответа.
-
-## Восприятие и производные произведения
 
 Игрок может пропустить побочные задания, но тогда не получит достаточных ресурсов для завершения. Ограничение времени направляет к основной линии, а финал позволяет сравнить убеждение и уничтожение. Моральная модель возникает у игрока через выбор, а не через назначение разработчиком правильной морали.
 
@@ -69,9 +67,6 @@ H[cain] -> +D/O[gurps_prototype]
 (H[player] <> D/O[fallout]) => MAY?(+H[player].U/M[fallout_local])
 (H[player] <> D/O[master]) => MAY?(~H[player].U/M[fallout_local])
 (H[developer] -> ~D/O[fallout]) -> +D/O[patch_1_1,eu_version]
-(M[fallout] = M[fallout_local]) = UNKNOWN
-ACCESS?(H[player],H[cain].U) = FALSE
-TRANSMIT?(H[cain].U,H[player].U) = FALSE
 ```
 
 `W/O[gurps_license_conflict]` обозначает документированное ограничение, а не понимание Steve Jackson Games. Замена SPECIAL и последующие версии изменяют код, а не передают `U` игрока или разработчика.
@@ -85,9 +80,9 @@ TRANSMIT?(H[cain].U,H[player].U) = FALSE
 
 ## Источники
 
-- [Eurogamer, история Fallout](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) — GURPS, SPECIAL, визуальный стиль и сценарий.
-- [Shacknews, устная история](https://www.shacknews.com/article/114982/world-on-fire-the-oral-history-of-fallout-and-fallout-2) — команда и производство.
-- [Computer Games, демоверсия](http://www.cdmag.com/articles/001/162/fallout_demo.html) — отдельный ранний след.
-- [Computer Games, patch 1.1](http://www.cdmag.com/articles/007/113/fallout_patch.html) — изменение выпущенного кода.
-- [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Fallout_(video_game)) — титры и версии.
+[^1]: [Eurogamer, история Fallout](https://www.eurogamer.net/articles/2015-05-29-a-brief-history-of-fallout) — GURPS, SPECIAL, визуальный стиль и сценарий.
+[^2]: [Shacknews, устная история](https://www.shacknews.com/article/114982/world-on-fire-the-oral-history-of-fallout-and-fallout-2) — команда и производство.
+[^3]: [Computer Games, демоверсия](http://www.cdmag.com/articles/001/162/fallout_demo.html) — отдельный ранний след.
+[^4]: [Computer Games, patch 1.1](http://www.cdmag.com/articles/007/113/fallout_patch.html) — изменение выпущенного кода.
+[^5]: [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Fallout_(video_game)) — титры и версии.
 - [Fallout в каталоге миров](../../worlds/fallout/README.md) — анализ событий, а не источник истории разработки.

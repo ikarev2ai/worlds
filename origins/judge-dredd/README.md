@@ -12,11 +12,11 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Дэнни Кэннон | Давний читатель комикса, автор постера 1987 года, режиссёр после The Young Americans | [Den of Geek](https://www.denofgeek.com/movies/looking-back-at-judge-dredd/), [Los Angeles Times](https://www.latimes.com/archives/la-xpm-1995-06-18-ca-14236-story.html) | Авторские воспоминания |
-| Уильям Уишер и Стивен Э. де Соуза | Сценарий более тёмной сатиры | [Den of Geek](https://www.denofgeek.com/movies/steven-e-de-souza-talks-commando-2-sgt-rock-the-flash-gordon-movie-you-may-never-see-and-much-more/) | Авторское описание исходного подхода |
-| Сильвестр Сталлоне | Исполнил Дредда и потребовал больше комедии, участвовал в переработках | [Den of Geek](https://www.denofgeek.com/movies/steven-e-de-souza-talks-commando-2-sgt-rock-the-flash-gordon-movie-you-may-never-see-and-much-more/) | Разные оценки его решений |
+| Дэнни Кэннон | Давний читатель комикса, автор постера 1987 года, режиссёр после The Young Americans | [^1], [^2] | Авторские воспоминания |
+| Уильям Уишер и Стивен Э. де Соуза | Сценарий более тёмной сатиры | [^3] | Авторское описание исходного подхода |
+| Сильвестр Сталлоне | Исполнил Дредда и потребовал больше комедии, участвовал в переработках | [^3] | Разные оценки его решений |
 | Найджел Фелпс, Питер Янг и Лесли Томкинс | Производственный дизайн и оформление | Титры и производственная библиография | Опубликованные роли |
-| Джанни Версаче | Создал функциональный футуристический костюм после серии отклонённых вариантов | [Comics Alliance](http://www.comicsalliance.com/2012/08/10/parting-shot-versace-judge-dredd-movie-costume-designs-unused/) | Документированные отклонённые и принятые решения |
+| Джанни Версаче | Создал функциональный футуристический костюм после серии отклонённых вариантов | [^4] | Документированные отклонённые и принятые решения |
 | Чарльз Липпинкотт и Боу Маркс | Продюсеры и организация производства Shepperton | Титры | Опубликованные роли |
 | Эндрю Хелфер и Карлос Эскерра | Создали официальную графическую адаптацию фильма | Библиография DC Comics | Отдельная форма, не сам фильм |
 
@@ -32,25 +32,23 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1987 | Постер Кэннона опубликован в 2000 A.D. Prog 534 | Ранний визуальный замысел | [Den of Geek](https://www.denofgeek.com/movies/looking-back-at-judge-dredd/) |
-| Перед производством | Сценарные переработки и выбор режиссёра | Варианты проекта | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-1995-06-18-ca-14236-story.html) |
-| Период дизайна | Versace отклонил серию вариантов перед выбором костюма | Отклонённые и принятые эскизы | [Comics Alliance](http://www.comicsalliance.com/2012/08/10/parting-shot-versace-judge-dredd-movie-costume-designs-unused/) |
-| 1994–1995 | Съёмки в Shepperton и Исландии | Отснятый материал | [Variety](https://variety.com/1994/voices/columns/dredd-shoot-em-up-in-blighty-1117862559/) |
-| До премьеры | Пять версий для перехода NC-17 к R, затем дальнейшие требования PG-13 | Монтажные версии | [Den of Geek](https://www.denofgeek.com/movies/steven-e-de-souza-talks-commando-2-sgt-rock-the-flash-gordon-movie-you-may-never-see-and-much-more/) |
-| Монтаж | Удалены сцены убийства Хаммонда и жены, расчленения Гриффина и боя с клонами | Изменённая театральная версия | [Den of Geek](https://www.denofgeek.com/movies/steven-e-de-souza-talks-commando-2-sgt-rock-the-flash-gordon-movie-you-may-never-see-and-much-more/) |
+| 1987 | Постер Кэннона опубликован в 2000 A.D. Prog 534 | Ранний визуальный замысел | [^1] |
+| Перед производством | Сценарные переработки и выбор режиссёра | Варианты проекта | [^2] |
+| Период дизайна | Versace отклонил серию вариантов перед выбором костюма | Отклонённые и принятые эскизы | [^4] |
+| 1994–1995 | Съёмки в Shepperton и Исландии | Отснятый материал | [^5] |
+| До премьеры | Пять версий для перехода NC-17 к R, затем дальнейшие требования PG-13 | Монтажные версии | [^3] |
+| Монтаж | Удалены сцены убийства Хаммонда и жены, расчленения Гриффина и боя с клонами | Изменённая театральная версия | [^3] |
 | Июнь 1995 | Выпуск фильма | `W/O[judge_dredd]` | Дата релиза |
 | 1995 | Романы, официальная графическая адаптация и газетная версия | Новые произведения | Библиография |
 | 2012 | Dredd как другая экранная версия, не продолжение фильма 1995 года | Отдельная непрерывность | Библиография |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Кэннон и де Соуза видели мир как тёмную сатиру. Сталлоне ожидал боевую комедию и требовал изменений в этом направлении. Их конфликт показывает, что один исходный сценарий мог быть перестроен в разные жанры.
 
 Пять версий потребовались для перехода NC-17 к R. После этого Сталлоне и студия продолжали сокращать фильм ради PG-13. Убийство репортёра Хаммонда и жены стало короче, ABC Warrior потерял расчленение Гриффина, а бой Дредда с клонами исчез. Часть удалённого материала сохранилась в промо-фотографиях Judge Dredd Megazine, поэтому рекламные следы отличаются от финального фильма.
 
 Кэннон позднее говорил, что итог совершенно отличается от сценария и что он больше не хочет работать с крупными актёрами. Это его оценка конфликта, а не доказательство единственной причины всех монтажных решений.
-
-## Восприятие и производные произведения
 
 Зритель театральной версии видит комедийную форму вместо исходной сатиры. Промо-фотографии позволяют узнать об удалённых эпизодах, но не восстанавливают их в самом фильме.
 
@@ -65,9 +63,6 @@ H[wisher,desouza] -> +W/O[satirical_script]
 (H[1..n] <> W/O[production_material]) -> +W/O[judge_dredd_r]
 (H[1..n] <> W/O[judge_dredd_r]) -> +W/O[judge_dredd_pg13]
 (H[viewer] <> W/O[judge_dredd_pg13]) => MAY?(+H[viewer].U/M[judge_dredd_local])
-(M[satirical_script] = M[judge_dredd_local]) = UNKNOWN
-ACCESS?(H[viewer],H[desouza].U) = FALSE
-TRANSMIT?(H[desouza].U,H[viewer].U) = FALSE
 ```
 
 Тёмный сценарий, производственный материал и рейтинговые монтажи разделены. Графическая адаптация и фильм 2012 года — отдельные следы, а не исправления или продолжения этой версии.
@@ -81,9 +76,10 @@ TRANSMIT?(H[desouza].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Den of Geek, история фильма](https://www.denofgeek.com/movies/looking-back-at-judge-dredd/) — Кэннон и производство.
-- [Den of Geek, интервью де Соузы](https://www.denofgeek.com/movies/steven-e-de-souza-talks-commando-2-sgt-rock-the-flash-gordon-movie-you-may-never-see-and-much-more/) — сатира и монтаж.
-- [Comics Alliance о костюмах Versace](http://www.comicsalliance.com/2012/08/10/parting-shot-versace-judge-dredd-movie-costume-designs-unused/) — отклонённые дизайны.
-- [Los Angeles Times о разработке](https://www.latimes.com/archives/la-xpm-1995-06-18-ca-14236-story.html) — ранняя производственная история.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Judge_Dredd_(film)) — титры и другие версии.
+[^1]: [Den of Geek, история фильма](https://www.denofgeek.com/movies/looking-back-at-judge-dredd/) — Кэннон и производство.
+[^3]: [Den of Geek, интервью де Соузы](https://www.denofgeek.com/movies/steven-e-de-souza-talks-commando-2-sgt-rock-the-flash-gordon-movie-you-may-never-see-and-much-more/) — сатира и монтаж.
+[^4]: [Comics Alliance о костюмах Versace](http://www.comicsalliance.com/2012/08/10/parting-shot-versace-judge-dredd-movie-costume-designs-unused/) — отклонённые дизайны.
+[^2]: [Los Angeles Times о разработке](https://www.latimes.com/archives/la-xpm-1995-06-18-ca-14236-story.html) — ранняя производственная история.
+[^6]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Judge_Dredd_(film)) — титры и другие версии.
+[^5]: [Variety](https://variety.com/1994/voices/columns/dredd-shoot-em-up-in-blighty-1117862559/).
 - [«Судья Дредд» в каталоге миров](../../worlds/judge-dredd/README.md) — анализ событий, а не источник истории создания.

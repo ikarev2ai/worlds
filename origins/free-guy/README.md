@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Мэтт Либерман | Написал первый вариант спекулятивного сценария за три недели и исходную историю | [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) | Производственная хронология |
+| Мэтт Либерман | Написал первый вариант спекулятивного сценария за три недели и исходную историю | [^1] | Производственная хронология |
 | Зак Пенн | Соавтор сценария | Титры фильма | Опубликованная роль; конкретные версии требуют отдельного сравнения |
-| Шон Леви | Сначала отклонил сценарий, затем перечитал с Рейнольдсом, стал режиссёром и продюсером | [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) | Авторское интервью |
-| Райан Рейнольдс | Перечитал сценарий с Леви, исполнил главную роль и продюсировал | [Variety](https://variety.com/2021/film/news/free-guy-shawn-levy-ryan-reynolds-jodie-comer-1235028546/) | Свидетельство участника |
-| Хью Джекман | Познакомил Леви с Рейнольдсом после их предыдущей совместной работы | [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) | Обстоятельство знакомства, не авторство проекта |
-| Актёрский и производственный состав Бостона, Массачусетса и Лос-Анджелеса | Создали материальную городскую среду и игровые действия | [Boston Globe](https://www.bostonglobe.com/lifestyle/names/2019/05/14/ryan-reynolds-strikes-pose-with-free-guy-cast-filming-ramps-boston/4u8NH4R4Zrche0PruCkNoO/story.html) | Производственные публикации |
+| Шон Леви | Сначала отклонил сценарий, затем перечитал с Рейнольдсом, стал режиссёром и продюсером | [^1] | Авторское интервью |
+| Райан Рейнольдс | Перечитал сценарий с Леви, исполнил главную роль и продюсировал | [^2] | Свидетельство участника |
+| Хью Джекман | Познакомил Леви с Рейнольдсом после их предыдущей совместной работы | [^1] | Обстоятельство знакомства, не авторство проекта |
+| Актёрский и производственный состав Бостона, Массачусетса и Лос-Анджелеса | Создали материальную городскую среду и игровые действия | [^3] | Производственные публикации |
 
 ## Предшествующие следы и условия
 
@@ -31,25 +31,23 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Август 2016 | Первый вариант сценария за три недели | `W/O[free_guy_spec_script]` | [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) |
-| До 2019 | Приобретение сценария Fox и первоначальный отказ Леви | Проект в разработке | [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) |
-| После знакомства через Джекмана | Совместное перечитывание Леви и Рейнольдсом; выбор Free Guy вместо Uncharted | Новое режиссёрское и продюсерское решение | [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) |
-| Май — июль 2019 | Съёмки в Бостоне, Вустере, Фрамингеме, Уэймуте, на Revere Beach и в Лос-Анджелесе | Отснятый материал | [Boston Globe](https://www.bostonglobe.com/lifestyle/names/2019/05/14/ryan-reynolds-strikes-pose-with-free-guy-cast-filming-ramps-boston/4u8NH4R4Zrche0PruCkNoO/story.html) |
+| Август 2016 | Первый вариант сценария за три недели | `W/O[free_guy_spec_script]` | [^1] |
+| До 2019 | Приобретение сценария Fox и первоначальный отказ Леви | Проект в разработке | [^1] |
+| После знакомства через Джекмана | Совместное перечитывание Леви и Рейнольдсом; выбор Free Guy вместо Uncharted | Новое режиссёрское и продюсерское решение | [^1] |
+| Май — июль 2019 | Съёмки в Бостоне, Вустере, Фрамингеме, Уэймуте, на Revere Beach и в Лос-Анджелесе | Отснятый материал | [^3] |
 | 2019–2021 | Переход Fox к Disney и продолжение производства | Смена студийного контура | Производственная библиография |
-| 2020–2021 | Два переноса премьеры из-за пандемии | Изменённый календарь выпуска | [The Wrap](https://www.thewrap.com/black-widow-moves-to-november-as-other-mcu-films-shift-back-to-2021-2022/) |
+| 2020–2021 | Два переноса премьеры из-за пандемии | Изменённый календарь выпуска | [^4] |
 | Август 2021 | Премьера в Локарно и театральный выпуск | `W/O[free_guy]` | Дата релиза |
-| Сентябрь 2021 | Цифровой выпуск через 45 дней после кинотеатров | `D/O[digital_release]` | [Variety](https://variety.com/2021/film/news/disney-shang-chi-free-guy-45-day-window-1234972782/) |
-| 2022 | Выход на Disney+ и HBO Max | Стриминговые следы | [CNET](https://www.cnet.com/news/free-guy-comes-to-disney-plus-on-feb-23/) |
+| Сентябрь 2021 | Цифровой выпуск через 45 дней после кинотеатров | `D/O[digital_release]` | [^5] |
+| 2022 | Выход на Disney+ и HBO Max | Стриминговые следы | [^6] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Спекулятивный сценарий был исходным материальным следом, но не окончательной формой мира. Решение Леви и Рейнольдса возникло при совместном чтении, а Зак Пенн получил сценарную роль уже в окончательных титрах. Публичные данные не позволяют разделить каждую строку между Либерманом и Пенном.
 
 Бостонская финансовая часть, бывший Framingham Savings Bank, бывшая военно-морская база в Уэймуте и Revere Beach создали физическую повседневность, внутри которой появляется игровая реальность. Павильоны Paramount в Лос-Анджелесе дополнили производство. Реальные города не являются просто фоном: они позволяют противопоставить банковскую рутину Гая игровым событиям.
 
 Переносы премьеры изменили последовательность восприятия: трейлеры и промо-материалы существовали задолго до выпуска. Последующие цифровые платформы создали отдельные точки доступа, а 45-дневное кинотеатральное окно отличало фильм от одновременного стримингового выпуска.
-
-## Восприятие и производные произведения
 
 Зритель может сравнивать Гая с персонажами Ready Player One, The Truman Show и The Matrix или с NPC из Grand Theft Auto и Fortnite. Эти сопоставления создают локальные модели мира, но не делают произведения частями одной непрерывности.
 
@@ -64,9 +62,6 @@ H[lieberman] -> +W/O[free_guy_spec_script]
 (H[1..n] <> W/O[free_guy_screenplay]) -> +W/O[free_guy]
 (H[viewer] <> W/O[free_guy]) => MAY?(+H[viewer].U/M[free_guy_local])
 (H[viewer] <> D/O[digital_release]) => MAY?(~H[viewer].U/M[free_guy_local])
-(M[free_guy] = M[free_guy_local]) = UNKNOWN
-ACCESS?(H[viewer],H[lieberman].U) = FALSE
-TRANSMIT?(H[lieberman].U,H[viewer].U) = FALSE
 ```
 
 `~W/O[production_plan]` обозначает выбор нового проекта вместо Uncharted, а не изменение сценария Uncharted. Первый текст, совместное решение, сценарий и выпущенные формы различаются; стриминг не передаёт `U`.
@@ -80,9 +75,11 @@ TRANSMIT?(H[lieberman].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [The Hollywood Reporter, интервью Леви](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) — отказ, знакомство и выбор проекта.
-- [Variety о работе Леви и Рейнольдса](https://variety.com/2021/film/news/free-guy-shawn-levy-ryan-reynolds-jodie-comer-1235028546/) — вовлечение и производство.
-- [Boston Globe о съёмках](https://www.bostonglobe.com/lifestyle/names/2019/05/14/ryan-reynolds-strikes-pose-with-free-guy-cast-filming-ramps-boston/4u8NH4R4Zrche0PruCkNoO/story.html) — реальные локации.
-- [Variety о 45-дневном окне](https://variety.com/2021/film/news/disney-shang-chi-free-guy-45-day-window-1234972782/) — форма выпуска.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Free_Guy) — титры и хронология.
+[^1]: [The Hollywood Reporter, интервью Леви](https://www.hollywoodreporter.com/movies/movie-features/free-guy-filmmaker-shawn-levy-1234992187/) — отказ, знакомство и выбор проекта.
+[^2]: [Variety о работе Леви и Рейнольдса](https://variety.com/2021/film/news/free-guy-shawn-levy-ryan-reynolds-jodie-comer-1235028546/) — вовлечение и производство.
+[^3]: [Boston Globe о съёмках](https://www.bostonglobe.com/lifestyle/names/2019/05/14/ryan-reynolds-strikes-pose-with-free-guy-cast-filming-ramps-boston/4u8NH4R4Zrche0PruCkNoO/story.html) — реальные локации.
+[^5]: [Variety о 45-дневном окне](https://variety.com/2021/film/news/disney-shang-chi-free-guy-45-day-window-1234972782/) — форма выпуска.
+[^7]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Free_Guy) — титры и хронология.
+[^4]: [The Wrap](https://www.thewrap.com/black-widow-moves-to-november-as-other-mcu-films-shift-back-to-2021-2022/).
+[^6]: [CNET](https://www.cnet.com/news/free-guy-comes-to-disney-plus-on-feb-23/).
 - [«Главный герой» в каталоге миров](../../worlds/free-guy/README.md) — анализ носителей, а не источник истории создания.

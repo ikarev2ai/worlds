@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Юкито Кисиро | Автор манги Gunnm | [Battle Angel Alita](https://en.wikipedia.org/wiki/Battle_Angel_Alita) | Публикация исходного произведения |
-| Гильермо дель Торо | Обратил внимание Кэмерона на мангу | [Anime News Network](https://www.animenewsnetwork.com/news/2000-06-27/james-caeron-interestd-in-alita) | Сообщение о происхождении интереса, не соавторство фильма |
-| Джеймс Кэмерон | Инициировал экранизацию, подготовил обширный сценарий и заметки, остался продюсером и соавтором сценария | [The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/james-cameron-robert-rodriguez-teaming-832157) | Титры и современная производству публикация |
-| Лаэта Калогридис | Работала над сценарием, указана его соавтором | [MTV](http://www.mtv.com/news/2596073/avatar-producer-says-battle-angel-alita-has-a-new-name-will-follow-avatar-2/) | Титры и сообщение продюсера |
-| Роберт Родригес | Сжал материалы Кэмерона в съёмочный сценарий и снял фильм | [The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/james-cameron-robert-rodriguez-teaming-832157) | Документированная режиссёрская и редакторская роль |
-| Марк Гёрнер и команда дизайна | Разрабатывал визуальные решения; Залем был размещён в районе Панамы по физическому обоснованию космического лифта | [Syfy](https://www.syfy.com/syfywire/why-alita-battle-angel-moved-from-japan-to-latin-america-and-used-so-many-3d-printers) | Авторские объяснения дизайна |
-| Роза Салазар | Исполнила Алиту через motion capture после подготовки к боевым сценам | [Den of Geek](https://www.denofgeek.com/books/rosa-salazar-interview-seeing-myself-as-alita-was-a-phenomenal-experience/) | Свидетельство актрисы |
+| Юкито Кисиро | Автор манги Gunnm | [^1] | Публикация исходного произведения |
+| Гильермо дель Торо | Обратил внимание Кэмерона на мангу | [^2] | Сообщение о происхождении интереса, не соавторство фильма |
+| Джеймс Кэмерон | Инициировал экранизацию, подготовил обширный сценарий и заметки, остался продюсером и соавтором сценария | [^3] | Титры и современная производству публикация |
+| Лаэта Калогридис | Работала над сценарием, указана его соавтором | [^4] | Титры и сообщение продюсера |
+| Роберт Родригес | Сжал материалы Кэмерона в съёмочный сценарий и снял фильм | [^3] | Документированная режиссёрская и редакторская роль |
+| Марк Гёрнер и команда дизайна | Разрабатывал визуальные решения; Залем был размещён в районе Панамы по физическому обоснованию космического лифта | [^5] | Авторские объяснения дизайна |
+| Роза Салазар | Исполнила Алиту через motion capture после подготовки к боевым сценам | [^6] | Свидетельство актрисы |
 
 ## Предшествующие следы и условия
 
@@ -31,24 +31,22 @@
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | 1990-е | Публикация манги Gunnm | `W/O[gunnm]` | Библиография манги |
-| 2000–2001 | Интерес Кэмерона и регистрация доменов | Доменные записи | [Anime News Network](https://www.animenewsnetwork.com/news/2001-01-08/battle-angel-alita-domains) |
-| 2003 | Подтверждение режиссёрского замысла и работы над сценарием | Интервью Fuji TV | [Anime News Network](https://www.animenewsnetwork.com/news/2003-05-07/cameron%27s-alita-in-pre-production) |
-| 2005–2011 | Переносы из-за «Аватара» и других проектов; продолжение работы над сценарием | Интервью и сообщения | [Anime News Network](https://www.animenewsnetwork.com/news/2010-10-27/cameron-next-films-to-be-avatar-not-battle-angel) |
-| 2009 | Кэмерон сообщил о завершении сценария | Сценарий | [MTV](https://web.archive.org/web/20160503004904/http://www.mtv.com/news/2595652/avatar-director-offers-update-on-battle-angel-alita-adaptation/) |
-| 2010 | Выбор названия Alita: Battle Angel с расчётом на возможные продолжения | Решение о названии | [MTV](http://www.mtv.com/news/2596073/avatar-producer-says-battle-angel-alita-has-a-new-name-will-follow-avatar-2/) |
-| 2015–2016 | Родригес объединил 186 страниц сценария и около 600 страниц заметок в съёмочную версию; получил пост режиссёра | Съёмочный сценарий | [The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/james-cameron-robert-rodriguez-teaming-832157) |
-| Октябрь 2016 — февраль 2017 | Съёмки в Остине и подготовка исполнения Алиты | Отснятый материал, motion capture | [Texas Film Commission](http://gov.texas.gov/film/hotline-crew/22597), [Den of Geek](https://www.denofgeek.com/books/rosa-salazar-interview-seeing-myself-as-alita-was-a-phenomenal-experience/) |
+| 2000–2001 | Интерес Кэмерона и регистрация доменов | Доменные записи | [^7] |
+| 2003 | Подтверждение режиссёрского замысла и работы над сценарием | Интервью Fuji TV | [^8] |
+| 2005–2011 | Переносы из-за «Аватара» и других проектов; продолжение работы над сценарием | Интервью и сообщения | [^9] |
+| 2009 | Кэмерон сообщил о завершении сценария | Сценарий | [^10] |
+| 2010 | Выбор названия Alita: Battle Angel с расчётом на возможные продолжения | Решение о названии | [^4] |
+| 2015–2016 | Родригес объединил 186 страниц сценария и около 600 страниц заметок в съёмочную версию; получил пост режиссёра | Съёмочный сценарий | [^3] |
+| Октябрь 2016 — февраль 2017 | Съёмки в Остине и подготовка исполнения Алиты | Отснятый материал, motion capture | [^11], [^6] |
 | 2019 | Премьера и выпуск фильма | `W/O[alita_film]` | Титры и дата релиза |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Первый крупный след адаптации — не фильм, а массив текста и заметок Кэмерона. Родригес выполнял не механическое сокращение, а выбор и соединение материала в новую съёмочную форму. Поэтому сценарий Кэмерона, версия Родригеса и готовый фильм следует различать.
 
 Визуальный мир также изменял исходную географию. Кэмерон объяснял размещение Залема в районе Панамы тем, что космический лифт физически связан с экваториальной зоной. Отсюда возникли испанские вывески и латиноамериканская архитектура Железного города. Это самостоятельное решение адаптации, а не восстановление манги по буквальным описаниям.
 
 Алита создавалась через сочетание игры Розы Салазар, motion capture и CGI. Подготовка актрисы к боевым дисциплинам и использование техники Брюса Ли добавили телесные следы, которые нельзя свести к рисунку манги или тексту сценария.
-
-## Восприятие и производные произведения
 
 Зритель фильма взаимодействует с результатом нескольких редакторских и визуальных выборов. Читатель манги может сопоставлять два следа и создавать локальную модель их различий, но не получает доступ к пониманию Кисиро, Кэмерона или Родригеса.
 
@@ -64,9 +62,6 @@ H[cameron] -> +H[cameron].U/M[alita_cameron]
 H[rodriguez] -> +H[rodriguez].U/M[alita_rodriguez]
 (H[1..n] <> W/O[shooting_script]) -> +W/O[alita_film]
 (H[viewer] <> W/O[alita_film]) => MAY?(+H[viewer].U/M[alita_local])
-(M[alita_cameron] = M[alita_rodriguez]) = UNKNOWN
-ACCESS?(H[viewer],H[cameron].U) = FALSE
-TRANSMIT?(H[cameron].U,H[viewer].U) = FALSE
 ```
 
 Заметки, два сценарных состояния и фильм обозначены разными `O`. Переход между ними включает редакторское изменение мира, а не копирование `U` или механический перенос исходного текста.
@@ -79,9 +74,16 @@ TRANSMIT?(H[cameron].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [The Hollywood Reporter о работе Кэмерона и Родригеса](https://www.hollywoodreporter.com/heat-vision/james-cameron-robert-rodriguez-teaming-832157) — объём материалов и формирование съёмочного сценария.
-- [Anime News Network, хронология проекта](https://www.animenewsnetwork.com/news/2003-05-07/cameron%27s-alita-in-pre-production) — ранний замысел и работа над сценарием.
-- [Syfy о географии и дизайне](https://www.syfy.com/syfywire/why-alita-battle-angel-moved-from-japan-to-latin-america-and-used-so-many-3d-printers) — Залем, Панама и визуальные решения.
-- [Den of Geek, интервью Розы Салазар](https://www.denofgeek.com/books/rosa-salazar-interview-seeing-myself-as-alita-was-a-phenomenal-experience/) — исполнение и подготовка.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Alita:_Battle_Angel) — сводная хронология и библиография.
+[^3]: [The Hollywood Reporter о работе Кэмерона и Родригеса](https://www.hollywoodreporter.com/heat-vision/james-cameron-robert-rodriguez-teaming-832157) — объём материалов и формирование съёмочного сценария.
+[^8]: [Anime News Network, хронология проекта](https://www.animenewsnetwork.com/news/2003-05-07/cameron%27s-alita-in-pre-production) — ранний замысел и работа над сценарием.
+[^5]: [Syfy о географии и дизайне](https://www.syfy.com/syfywire/why-alita-battle-angel-moved-from-japan-to-latin-america-and-used-so-many-3d-printers) — Залем, Панама и визуальные решения.
+[^6]: [Den of Geek, интервью Розы Салазар](https://www.denofgeek.com/books/rosa-salazar-interview-seeing-myself-as-alita-was-a-phenomenal-experience/) — исполнение и подготовка.
+[^12]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Alita:_Battle_Angel) — сводная хронология и библиография.
+[^1]: [Battle Angel Alita](https://en.wikipedia.org/wiki/Battle_Angel_Alita).
+[^2]: [Anime News Network](https://www.animenewsnetwork.com/news/2000-06-27/james-caeron-interestd-in-alita).
+[^4]: [MTV](http://www.mtv.com/news/2596073/avatar-producer-says-battle-angel-alita-has-a-new-name-will-follow-avatar-2/).
+[^7]: [Anime News Network](https://www.animenewsnetwork.com/news/2001-01-08/battle-angel-alita-domains).
+[^9]: [Anime News Network](https://www.animenewsnetwork.com/news/2010-10-27/cameron-next-films-to-be-avatar-not-battle-angel).
+[^10]: [MTV](https://web.archive.org/web/20160503004904/http://www.mtv.com/news/2595652/avatar-director-offers-update-on-battle-angel-alita-adaptation/).
+[^11]: [Texas Film Commission](http://gov.texas.gov/film/hotline-crew/22597).
 - [«Алита» в каталоге миров](../../worlds/alita/README.md) — анализ событий, а не источник истории производства.

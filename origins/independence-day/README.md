@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Роланд Эммерих | Сформулировал публичный приход, соавтор сценария и режиссёр | [Entertainment Weekly](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july), [The Guardian](https://www.theguardian.com/film/2016/nov/08/how-we-made-independence-day-roland-emmerich) | Авторские воспоминания |
-| Дин Девлин | Соавтор сценария и продюсер, участник изменений речи и Рассела | [Entertainment Weekly](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) | Производственная история |
-| Патрик Татопулос | Дизайн знакомых и одновременно новых пришельцев и биомеханических костюмов | [Entertainment Weekly](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) | Профессиональная роль |
-| Кристофер Уивер | Научная консультация и прототип Дэвида Левинсона | [Washington Post](https://www.washingtonpost.com/archive/business/1996/12/23/at-bethesda-softworks-an-emphasis-on-cool/24d7f055-c228-4568-a674-e9c136d794e5/) | Документированная роль |
-| Билл Пуллман и Девлин | Добавили фразу «Today, we celebrate our Independence Day!» в речь президента | [CinemaBlend](https://www.cinemablend.com/news/2547380/how-bill-pullman-helped-independence-day-change-its-original-bad-title) | Авторские воспоминания |
-| Модельный и пиротехнический отделы Hughes Aircraft | Тысячи кадров практических разрушений, миниатюр кораблей и города | [Entertainment Weekly](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) | Техническая история |
+| Роланд Эммерих | Сформулировал публичный приход, соавтор сценария и режиссёр | [^1], [^2] | Авторские воспоминания |
+| Дин Девлин | Соавтор сценария и продюсер, участник изменений речи и Рассела | [^3] | Производственная история |
+| Патрик Татопулос | Дизайн знакомых и одновременно новых пришельцев и биомеханических костюмов | [^1] | Профессиональная роль |
+| Кристофер Уивер | Научная консультация и прототип Дэвида Левинсона | [^4] | Документированная роль |
+| Билл Пуллман и Девлин | Добавили фразу «Today, we celebrate our Independence Day!» в речь президента | [^5] | Авторские воспоминания |
+| Модельный и пиротехнический отделы Hughes Aircraft | Тысячи кадров практических разрушений, миниатюр кораблей и города | [^3] | Техническая история |
 
 ## Предшествующие следы и условия
 
@@ -31,19 +31,19 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1994 | Вопрос журналиста о пришельцах и идея кораблей над городами | Замысел | [Entertainment Weekly](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) |
-| Месяц в Мексике | Написание сценария о публичном масштабном вторжении | `W/O[independence_day_script]` | [Entertainment Weekly](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) |
-| Февраль 1995 | Fox принял сценарий, началась предподготовка | Производственное решение | [Entertainment Weekly](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) |
-| 1995 | Армия отказалась поддерживать из-за Area 51 | Изменение производственных условий | [Entertainment Weekly](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) |
-| Июль — октябрь 1995 | 72 дня съёмок в Нью-Йорке, Неваде, Юте и Калифорнии | Отснятый материал | [Entertainment Weekly](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) |
-| Во время съёмок | Добавлена фраза о Дне независимости в речь; права на название получены через две недели | Новая речь и название | [CinemaBlend](https://www.cinemablend.com/news/2547380/how-bill-pullman-helped-independence-day-change-its-original-bad-title) |
-| Во время съёмок | Рассел изменён с самостоятельной миссии на принятого добровольца после обучения | Переснятая линия Рассела | [Entertainment Weekly](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) |
-| 1996 | Создание эффектов и разрушения Белого дома с 40 зарядами | Миниатюры и пиротехника | [Entertainment Weekly](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) |
+| 1994 | Вопрос журналиста о пришельцах и идея кораблей над городами | Замысел | [^1] |
+| Месяц в Мексике | Написание сценария о публичном масштабном вторжении | `W/O[independence_day_script]` | [^1] |
+| Февраль 1995 | Fox принял сценарий, началась предподготовка | Производственное решение | [^1] |
+| 1995 | Армия отказалась поддерживать из-за Area 51 | Изменение производственных условий | [^1] |
+| Июль — октябрь 1995 | 72 дня съёмок в Нью-Йорке, Неваде, Юте и Калифорнии | Отснятый материал | [^3] |
+| Во время съёмок | Добавлена фраза о Дне независимости в речь; права на название получены через две недели | Новая речь и название | [^5] |
+| Во время съёмок | Рассел изменён с самостоятельной миссии на принятого добровольца после обучения | Переснятая линия Рассела | [^3] |
+| 1996 | Создание эффектов и разрушения Белого дома с 40 зарядами | Миниатюры и пиротехника | [^3] |
 | Июнь — июль 1996 | Премьера и выпуск | `W/O[independence_day]` | Дата релиза |
 | 1996 и позднее | VHS, LaserDisc, DVD, Blu-ray и расширенная версия на 154 минуты | Разные издания | Домашние издания |
 | 2016 | Resurgence и оркестровый показ к двадцатилетию | Новый фильм и форма восприятия | Производственная библиография |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Разрушения создавались физически. Городские улицы наклоняли вертикально под высокоскоростной камерой, а пламя поднималось навстречу, создавая «стену разрушения». Модель Белого дома размером 10 на 5 футов уничтожили после недели подготовки сорока зарядов.
 
@@ -52,8 +52,6 @@
 Речь президента была дополнена на месте: Пуллман и Девлин добавили финальную фразу в надежде закрепить название. Warner владел правами на другое Independence Day, и сила сцены должна была убедить Fox получить их. Название получено через две недели, что позволило выпустить фильм до Mars Attacks!.
 
 Первый Рассел должен был выполнить самоубийственную миссию на красном биплане. Пересъёмка показала принятие его добровольцем, обучение и F/A-18, чтобы зритель видел решение, а не только иронический эпизод.
-
-## Восприятие и производные произведения
 
 Публичное присутствие кораблей формирует мир как зрелище глобального входа, а не как скрытое проникновение. Речь президента связывает его с датой независимости, а не просто с технической победой.
 
@@ -68,9 +66,6 @@ H[emmerich,devlin] -> +W/O[independence_day_script]
 (H[1..n] <> W/O[original_russell]) -> ~W/O[russell]
 (H[1..n] <> W/O[miniatures,pyrotechnics,presidential_speech,russell]) -> +W/O[independence_day]
 (H[viewer] <> W/O[independence_day]) => MAY?(+H[viewer].U/M[independence_day_local])
-(M[independence_day_script] = M[independence_day_local]) = UNKNOWN
-ACCESS?(H[viewer],H[emmerich].U) = FALSE
-TRANSMIT?(H[emmerich].U,H[viewer].U) = FALSE
 ```
 
 Речь и линия Рассела изменены как отдельные следы. Модель Белого дома и повторно использованные декорации не создают общего мира с прежними фильмами. Название и форма выпуска также отличаются от содержания.
@@ -84,9 +79,10 @@ TRANSMIT?(H[emmerich].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Entertainment Weekly о замысле и эффектах](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) — приход, сценарий и модели.
-- [Entertainment Weekly, хронология съёмок](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) — локации и пересъёмка Рассела.
-- [CinemaBlend о речи и названии](https://www.cinemablend.com/news/2547380/how-bill-pullman-helped-independence-day-change-its-original-bad-title) — добавленная фраза.
-- [The Guardian, интервью Эммериха](https://www.theguardian.com/film/2016/nov/08/how-we-made-independence-day-roland-emmerich) — выпуск до Mars Attacks!.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Independence_Day_(1996_film)) — производство и издания.
+[^1]: [Entertainment Weekly о замысле и эффектах](http://www.ew.com/article/1996/05/24/1996-summer-movie-preview-july) — приход, сценарий и модели.
+[^3]: [Entertainment Weekly, хронология съёмок](http://www.ew.com/article/1996/07/12/timeline-independence-day-filmshoot) — локации и пересъёмка Рассела.
+[^5]: [CinemaBlend о речи и названии](https://www.cinemablend.com/news/2547380/how-bill-pullman-helped-independence-day-change-its-original-bad-title) — добавленная фраза.
+[^2]: [The Guardian, интервью Эммериха](https://www.theguardian.com/film/2016/nov/08/how-we-made-independence-day-roland-emmerich) — выпуск до Mars Attacks!.
+[^6]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Independence_Day_(1996_film)) — производство и издания.
+[^4]: [Washington Post](https://www.washingtonpost.com/archive/business/1996/12/23/at-bethesda-softworks-an-emphasis-on-cool/24d7f055-c228-4568-a674-e9c136d794e5/).
 - [«День независимости» в каталоге миров](../../worlds/independence-day/README.md) — анализ событий, а не источник истории создания.

@@ -12,10 +12,10 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Сьюзен Коллинз | Автор замысла и текстов трилогии, соавтор сценария и сопродюсер экранизации | [School Library Journal](http://www.slj.com/2008/09/authors-illustrators/a-killer-story-an-interview-with-suzanne-collins-author-of-the-hunger-games/) | Авторское интервью |
-| Scholastic Press | Издатель исходной трилогии | [Publishers Weekly](https://www.publishersweekly.com/pw/print/20080609/9915-a-dark-horse-breaks-out.html) | Публикация 2008–2010 годов |
+| Сьюзен Коллинз | Автор замысла и текстов трилогии, соавтор сценария и сопродюсер экранизации | [^1] | Авторское интервью |
+| Scholastic Press | Издатель исходной трилогии | [^2] | Публикация 2008–2010 годов |
 | Тим О'Брайен | Художник обложки с сойкой-пересмешницей | Первое издание | Визуальная форма |
-| Кэролин Маккормик | Чтец аудиокниги | [AudioFile](https://www.audiofilemagazine.com/dbsearch/showreview.cfm?Num=40904) | Отдельная звуковая форма |
+| Кэролин Маккормик | Чтец аудиокниги | [^3] | Отдельная звуковая форма |
 | Гэри Росс | Режиссёр экранизации 2012 года | Производственные материалы фильма | Отдельная экранная непрерывность |
 
 ## Предшествующие следы и условия
@@ -30,17 +30,17 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| До 2008 | Смешение реалити-ТВ и кадров войны; работа над миром | Замысел | [SLJ](http://www.slj.com/2008/09/authors-illustrators/a-killer-story-an-interview-with-suzanne-collins-author-of-the-hunger-games/) |
-| До 2008 | Трёхкнижное издательское соглашение на шестизначную сумму | Договор | [Publishers Weekly](https://www.publishersweekly.com/pw/print/20080609/9915-a-dark-horse-breaks-out.html) |
+| До 2008 | Смешение реалити-ТВ и кадров войны; работа над миром | Замысел | [^1] |
+| До 2008 | Трёхкнижное издательское соглашение на шестизначную сумму | Договор | [^2] |
 | 14 сентября 2008 | Публикация первой книги | `W/O[the_hunger_games]` | Scholastic Press |
 | Декабрь 2008 | Аудиокнига Маккормик | `W/O[hunger_games_audio]` | Аудиоиздание |
 | 2009 | Catching Fire | `W/O[catching_fire]` | Библиография |
 | 2010 | Mockingjay | `W/O[mockingjay]` | Библиография |
-| 2010–2012 | Рост числа переводов и продаж | Публикационные следы | [Publishers Weekly](https://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/51167-the-hunger-games-franchise-the-odds-seem-ever-in-its-favor.html) |
+| 2010–2012 | Рост числа переводов и продаж | Публикационные следы | [^4] |
 | 2012 | Экранизация Гэри Росса при участии Коллинз | `W/O[hunger_games_film]` | Отдельное производство |
 | 2020 и далее | The Ballad of Songbirds & Snakes и новые книжные истории | Расширение книжной непрерывности | Библиография автора |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Панем строится через взгляд Китнисс. Читатель узнает правила Капитолия и районов через человека, который должен выживать в них, а не через нейтральный учебник. Это позволяет сохранять несоответствие официального представления игр и личного опыта участника.
 
@@ -49,8 +49,6 @@
 Аудиокнига Маккормик создаёт другой способ переживания страха и действия. Критики по-разному оценивали драматичность чтения, что показывает несовпадение печатного и звукового восприятия. Продажи и 38 территорий издания фиксируют распространение, а не тождество интерпретаций.
 
 Экранизация при участии Коллинз является новой версией, а не просто иллюстрацией. Книжный мир продолжился позднее приквелами, поэтому анализ исходной трилогии не должен автоматически переносить решения новых книг на замысел 2008 года.
-
-## Восприятие и производные произведения
 
 Читатель может видеть Панем как политическую систему, арену как телевизионное зрелище или Китнисс как человека, сохраняющего внутреннюю независимость. Эти акценты зависят от опыта читателя и не исчерпываются мифом или античной моделью.
 
@@ -65,9 +63,6 @@
 (H[collins] <> W/O[hunger_games_draft]) -> +W/O[the_hunger_games]
 (H[collins] <> W/O[the_hunger_games]) -> +W/O[catching_fire,mockingjay]
 (H[reader] <> W/O[the_hunger_games]) => MAY?(+H[reader].U/M[panem_local])
-(M[panem_collins] = M[panem_local]) = UNKNOWN
-ACCESS?(H[reader],H[collins].U) = FALSE
-TRANSMIT?(H[collins].U,H[reader].U) = FALSE
 ```
 
 Телевизионные кадры и мифы являются внешними следами, а не готовым Панемом в их собственном понимании. Локальная модель читателя строится заново через взгляд Китнисс и не переносится из `U` Коллинз напрямую.
@@ -81,9 +76,9 @@ TRANSMIT?(H[collins].U,H[reader].U) = FALSE
 
 ## Источники
 
-- [School Library Journal, интервью Коллинз](http://www.slj.com/2008/09/authors-illustrators/a-killer-story-an-interview-with-suzanne-collins-author-of-the-hunger-games/) — источники и работа над тёмными сценами.
-- [Publishers Weekly, история публикации](https://www.publishersweekly.com/pw/print/20080609/9915-a-dark-horse-breaks-out.html) — издательский договор и первый выпуск.
-- [Publishers Weekly о развитии франшизы](https://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/51167-the-hunger-games-franchise-the-odds-seem-ever-in-its-favor.html) — распространение.
-- [AudioFile об аудиокниге](https://www.audiofilemagazine.com/dbsearch/showreview.cfm?Num=40904) — звуковая форма.
-- [Библиография романа](https://en.wikipedia.org/wiki/The_Hunger_Games_(novel)) — публикация и производные версии.
+[^1]: [School Library Journal, интервью Коллинз](http://www.slj.com/2008/09/authors-illustrators/a-killer-story-an-interview-with-suzanne-collins-author-of-the-hunger-games/) — источники и работа над тёмными сценами.
+[^2]: [Publishers Weekly, история публикации](https://www.publishersweekly.com/pw/print/20080609/9915-a-dark-horse-breaks-out.html) — издательский договор и первый выпуск.
+[^4]: [Publishers Weekly о развитии франшизы](https://www.publishersweekly.com/pw/by-topic/childrens/childrens-book-news/article/51167-the-hunger-games-franchise-the-odds-seem-ever-in-its-favor.html) — распространение.
+[^3]: [AudioFile об аудиокниге](https://www.audiofilemagazine.com/dbsearch/showreview.cfm?Num=40904) — звуковая форма.
+[^5]: [Библиография романа](https://en.wikipedia.org/wiki/The_Hunger_Games_(novel)) — публикация и производные версии.
 - [«Голодные игры» в каталоге миров](../../worlds/the-hunger-games/README.md) — анализ событий, а не источник истории написания.

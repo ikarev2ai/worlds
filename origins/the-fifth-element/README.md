@@ -12,14 +12,14 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Люк Бессон | Автор истории, режиссёр и соавтор сценария; изобрёл Divine Language | [Industry Central](https://web.archive.org/web/20121119012610/http://www.industrycentral.net/director_interviews/LB01.HTM) | Авторское интервью |
+| Люк Бессон | Автор истории, режиссёр и соавтор сценария; изобрёл Divine Language | [^1] | Авторское интервью |
 | Роберт Марк Кеймен | Соавтор сценария | Титры фильма | Сценарная роль |
 | Патрис Леду и Николя Сейду | Продюсер и ранняя поддержка Gaumont | Производственная история | Организационные роли |
-| Жан «Moebius» Жиро и Жан-Клод Мезьер | Художественное проектирование футуристического Нью-Йорка | [A.V. Club](https://www.avclub.com/article/rip-moebius-comics-legend-and-imetal-hurlant-ico-f-70686) | Художественные роли |
-| Жан-Поль Готье | Костюмы, включая 900 костюмов массовки Fhloston Paradise | [CBS News](https://www.cbsnews.com/news/jean-paul-gaultier-fashions-wild-child/) | Художественная роль |
+| Жан «Moebius» Жиро и Жан-Клод Мезьер | Художественное проектирование футуристического Нью-Йорка | [^2] | Художественные роли |
+| Жан-Поль Готье | Костюмы, включая 900 костюмов массовки Fhloston Paradise | [^3] | Художественная роль |
 | Тьерри Арбогаст | Оператор | Титры фильма | Производственная роль |
 | Эрик Серра | Композитор | Титры фильма | Музыкальная роль |
-| Милла Йовович | Лилу; изучала вымышленный язык через разговоры и письма с Бессоном | [Vogue](https://www.vogue.com/article/behind-the-moment-milla-jovovich) | Актёрская роль |
+| Милла Йовович | Лилу; изучала вымышленный язык через разговоры и письма с Бессоном | [^4] | Актёрская роль |
 
 ## Предшествующие следы и условия
 
@@ -33,20 +33,20 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Подростковый возраст Бессона | Первоначальная история о Зальтмане Блеросе и Лилу | Ранние записи | [Nerdist](https://archive.nerdist.com/luc-besson-the-fifth-element-sister-homework-interview/) |
+| Подростковый возраст Бессона | Первоначальная история о Зальтмане Блеросе и Лилу | Ранние записи | [^5] |
 | 1991 | Сценарий на 400 страниц; Gaumont взялась за проект | `W/O[fifth_element_script]` | Производственная история |
-| Ноябрь 1991 | Жиро и Мезьер привлечены к дизайну | Концепт-арт | [A.V. Club](https://www.avclub.com/article/rip-moebius-comics-legend-and-imetal-hurlant-ico-f-70686) |
-| Август 1995 | Начало производства и кастинга в Париже, Лондоне и Риме | Производственный план | [Industry Central](https://web.archive.org/web/20121119012610/http://www.industrycentral.net/director_interviews/LB01.HTM) |
-| Октябрь 1995 | Начало постройки декораций на семи павильонах Pinewood | `W/O[fifth_element_sets]` | [Pinewood Group](https://web.archive.org/web/20160807074932/http://www.pinewoodgroup.com/production/fifth-element) |
+| Ноябрь 1991 | Жиро и Мезьер привлечены к дизайну | Концепт-арт | [^2] |
+| Август 1995 | Начало производства и кастинга в Париже, Лондоне и Риме | Производственный план | [^1] |
+| Октябрь 1995 | Начало постройки декораций на семи павильонах Pinewood | `W/O[fifth_element_sets]` | [^6] |
 | 5 января 1996 | Первый пустынный кадр в Мавритании | `D/O[mauritania_footage]` | Производственная хронология |
 | Конец января 1996 | Начало актёрских съёмок | `D/O[film_footage]` | Производственная история |
 | 21 неделя | Основная съёмочная работа | Кадры и монтаж | Производственная история |
 | 7 мая 1997 | Французская премьера | `W/O[the_fifth_element]` | Библиография фильма |
 | 1997 | Новеллизация Терри Биссона | `W/O[fifth_element_novel]` | HarperPrism |
 | 1998 и 2001 | Игры The Fifth Element и New York Race | Отдельные игровые следы | Библиография адаптаций |
-| 2026 | The Fifth Element: A Visual Retrospective с концепт-артом и съёмочным сценарием | Архивная публикация | [Penguin Random House](https://www.penguinrandomhouse.com/books/790262/the-fifth-element-a-visual-retrospective-by-patrice-girod-arnaud-grunberg/) |
+| 2026 | The Fifth Element: A Visual Retrospective с концепт-артом и съёмочным сценарием | Архивная публикация | [^7] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Нью-Йорк соединял метаболистские модульные жилища 1960-х и футуристические проекты Антонио Сант'Элиа начала века. Бессон требовал снимать действие при дневном свете, противопоставляя его тёмным кораблям и планетам. Цель была не мрачный реализм, а «весело безумная» форма, хотя актёрские и критические реакции разделялись.
 
@@ -57,8 +57,6 @@ Divine Language содержала около четырёхсот слов. Б�
 Принс рассматривался для Руби Рода, но расписание Jam of the Year не позволило. Крис Такер получил роль из-за телосложения. Корбен и Зорг не встречаются на экране: Уиллис завершил работу 16 мая, Олдман начал на следующей неделе. Это производственная конструкция, а не необходимая особенность мира персонажей.
 
 Опера снималась в Royal Opera House, пустыня Египта — в Мавритании. Семь павильонов Pinewood создавали город, а дневной свет отличал фильм от преобладавшей космической темноты. Готовый образ связан с реальными пространствами и предметами, а не только с концепт-артом.
-
-## Восприятие и производные произведения
 
 Фильм вызывал крайне разные оценки, включая одновременное признание лучшим и худшим летним блокбастером. Уиллис и Йовович позитивно вспоминали работу, Олдман позднее сказал, что не выносит фильм. Это отдельные локальные восприятия участников, а не один авторский или зрительский мир.
 
@@ -75,9 +73,6 @@ Divine Language содержала около четырёхсот слов. Б�
 (H[cast,crew] <> W/O[fifth_element_script,concept_art,costumes]) -> +D/O[film_footage]
 (H[besson,landras] <> D/O[film_footage]) -> +W/O[the_fifth_element]
 (H[viewer] <> W/O[the_fifth_element]) => MAY?(+H[viewer].U/M[fifth_element_local])
-(M[fifth_element_besson] = M[fifth_element_local]) = UNKNOWN
-ACCESS?(H[viewer],H[besson].U) = FALSE
-TRANSMIT?(H[besson].U,H[viewer].U) = FALSE
 ```
 
 Концепт-арт, письма на языке и костюмы — отдельные следы производства. Модные и архитектурные источники не переносят понимание их авторов в готовый фильм автоматически.
@@ -91,10 +86,12 @@ TRANSMIT?(H[besson].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Industry Central, интервью Бессона](https://web.archive.org/web/20121119012610/http://www.industrycentral.net/director_interviews/LB01.HTM) — разработка и производство.
-- [A.V. Club о Moebius](https://www.avclub.com/article/rip-moebius-comics-legend-and-imetal-hurlant-ico-f-70686) — художественная роль комиксов.
-- [CBS News о Готье](https://www.cbsnews.com/news/jean-paul-gaultier-fashions-wild-child/) — костюмы.
-- [Pinewood Group](https://web.archive.org/web/20160807074932/http://www.pinewoodgroup.com/production/fifth-element) — павильонная работа.
-- [Vogue о Йовович](https://www.vogue.com/article/behind-the-moment-milla-jovovich) — актёрская работа и язык.
-- [Библиография фильма](https://en.wikipedia.org/wiki/The_Fifth_Element) — производство и производные произведения.
+[^1]: [Industry Central, интервью Бессона](https://web.archive.org/web/20121119012610/http://www.industrycentral.net/director_interviews/LB01.HTM) — разработка и производство.
+[^2]: [A.V. Club о Moebius](https://www.avclub.com/article/rip-moebius-comics-legend-and-imetal-hurlant-ico-f-70686) — художественная роль комиксов.
+[^3]: [CBS News о Готье](https://www.cbsnews.com/news/jean-paul-gaultier-fashions-wild-child/) — костюмы.
+[^6]: [Pinewood Group](https://web.archive.org/web/20160807074932/http://www.pinewoodgroup.com/production/fifth-element) — павильонная работа.
+[^4]: [Vogue о Йовович](https://www.vogue.com/article/behind-the-moment-milla-jovovich) — актёрская работа и язык.
+[^8]: [Библиография фильма](https://en.wikipedia.org/wiki/The_Fifth_Element) — производство и производные произведения.
+[^5]: [Nerdist](https://archive.nerdist.com/luc-besson-the-fifth-element-sister-homework-interview/).
+[^7]: [Penguin Random House](https://www.penguinrandomhouse.com/books/790262/the-fifth-element-a-visual-retrospective-by-patrice-girod-arnaud-grunberg/).
 - [«Пятый элемент» в каталоге миров](../../worlds/the-fifth-element/README.md) — анализ событий, а не источник истории создания.

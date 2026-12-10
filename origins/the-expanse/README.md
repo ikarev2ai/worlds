@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Дэниел Абрахам и Тай Франк | Авторы книг James S. A. Corey, сценаристы и продюсеры сериала | [Wired](https://www.wired.com/2017/02/expanse-authors-tv-shows/) | Авторское интервью |
-| Марк Фергус и Хоук Остби | Разработчики, авторы пилота и шоураннеры | [Variety](https://variety.com/2013/tv/news/iron-man-writers-enter-sci-fi-mystery-tv-project-for-alcon-the-expanse-1200598499/) | Производственные роли |
-| Нарен Шанкар | Шоураннер и продюсер с докторской степенью в электротехнике и прикладной физике | [Den of Geek](https://www.denofgeek.com/tv/the-expanse-showrunner-naren-shankar-teases-season-2/) | Авторское интервью |
+| Дэниел Абрахам и Тай Франк | Авторы книг James S. A. Corey, сценаристы и продюсеры сериала | [^1] | Авторское интервью |
+| Марк Фергус и Хоук Остби | Разработчики, авторы пилота и шоураннеры | [^2] | Производственные роли |
+| Нарен Шанкар | Шоураннер и продюсер с докторской степенью в электротехнике и прикладной физике | [^3] | Авторское интервью |
 | Терри Макдонаф | Режиссёр первых двух эпизодов | Производственная история | Режиссёрская роль |
 | Клинтон Шортер | Композитор | Титры сериала | Музыкальная роль |
-| Breeder и VFX-команды | Заставка и визуальные эффекты | [Stash Media](http://stashmedia.tv/breeder-opens-the-expanse-syfy/) | Технические роли |
+| Breeder и VFX-команды | Заставка и визуальные эффекты | [^4] | Технические роли |
 | Alcon Television Group, SeanDanielCo, позднее Just So, Hivemind и Amazon Studios | Производство по периодам | Титры сериала | Организационные роли |
 
 ## Предшествующие следы и условия
@@ -33,20 +33,20 @@ Leviathan Wakes вышла в 2011 году и получила номинаци
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | 2011 | Leviathan Wakes | `W/O[leviathan_wakes]` | Библиография романа |
-| 4 сентября 2013 | Alcon приобрела телевизионные права | Опцион | [Variety](https://variety.com/2013/tv/news/iron-man-writers-enter-sci-fi-mystery-tv-project-for-alcon-the-expanse-1200598499/) |
-| 11 апреля 2014 | Syfy заказала десять эпизодов | Производственное решение | [TV by the Numbers](http://tvbythenumbers.zap2it.com/2014/04/11/syfy-gives-straight-to-series-greenlight-to-the-expanse/253301/) |
+| 4 сентября 2013 | Alcon приобрела телевизионные права | Опцион | [^2] |
+| 11 апреля 2014 | Syfy заказала десять эпизодов | Производственное решение | [^5] |
 | 29 октября 2014 — 27 марта 2015 | Съёмки первого сезона в Торонто | `D/O[season_1_footage]` | Производственная хронология |
 | Июль 2015 | Показ пилота на San Diego Comic-Con | Фестивальная версия | Материалы Comic-Con |
 | 14 декабря 2015 | Премьера первого сезона на Syfy | `W/O[the_expanse_season_1]` | Библиография сериала |
-| 2016 | Второй сезон снят с углублением отношений и Марса | `D/O[season_2_footage]` | [Den of Geek](https://www.denofgeek.com/tv/the-expanse-showrunner-naren-shankar-teases-season-2/) |
-| 2017 | Третий сезон и четыре цифровых комикса Origins | Новые следы | [ComiXology](https://www.comixology.com/The-Expanse-Origins-1-of-4/digital-comic/486030) |
+| 2016 | Второй сезон снят с углублением отношений и Марса | `D/O[season_2_footage]` | [^3] |
+| 2017 | Третий сезон и четыре цифровых комикса Origins | Новые следы | [^6] |
 | 27 июня 2018 | Завершение периода Syfy | Период сети | Библиография |
 | 2018–2019 | Amazon приобрела сериал; съёмки четвёртого сезона | Смена производственного контура | Публичная история |
 | 12 декабря 2019 | Премьера четвёртого сезона на Prime Video | `W/O[the_expanse_season_4]` | Библиография |
 | 2019–2021 | Пятый и шестой сезоны с ограничениями COVID-19 | `D/O[late_seasons]` | Производственная хронология |
 | 14 января 2022 | Завершение сериала | `W/O[the_expanse_series]` | Amazon Studios |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Шанкар рассматривал космос как персонажа. Вместо повторения авианосных боёв Второй мировой войны команда использовала перегрузки, вращательную гравитацию и невесомость. Кинетические снаряды требуют расчёта скорости и времени, а лазеры и защитные поля не дают простого преимущества. Бои описывались им как сражения эпохи парусов, где ограничения порождают тактику.
 
@@ -55,8 +55,6 @@ Leviathan Wakes вышла в 2011 году и получила номинаци
 Второй сезон начался с Бобби Дрейпер и марсианской команды, чтобы сразу дать другую перспективу конфликта Земли и Марса. После установления мира стало возможно углублять отношения Амоса, Алекса, Холдена и Наоми. Так среда и персонажи развивались совместно, а физика не заменяла человеческую историю.
 
 Торонто дал производственную базу, а Breeder создала заставку. Комиксы Origins показали происхождение Холдена, Наоми, Алекса и Амоса. Они связаны с телевизионной версией, но не заменяют романы или эпизоды.
-
-## Восприятие и производные произведения
 
 Читатель книг может сравнивать перенос хронологии и раннее появление персонажей. Новый зритель строит Солнечную систему только по сериалу. Абрахам и Франк не требовали дословности: важны дух книги и крупные события. Это позволяет различать несоответствие формы и несоответствие мира, а не объявлять любую перемену ошибкой адаптации.
 
@@ -72,9 +70,6 @@ Aftershow Уэса Чатема и Франка добавляет закули�
 (H[cast,crew,vfx_teams] <> W/O[expanse_scripts]) -> +D/O[season_footage]
 (H[shankar,editors] <> D/O[season_footage]) -> +W/O[the_expanse_series]
 (H[viewer] <> W/O[the_expanse_series]) => MAY?(+H[viewer].U/M[expanse_tv_local])
-(M[expanse_books] = M[expanse_tv_local]) = UNKNOWN
-ACCESS?(H[viewer],H[abraham].U) = FALSE
-TRANSMIT?(H[abraham].U,H[viewer].U) = FALSE
 ```
 
 Книжный мир не передаётся телезрителю напрямую. Совместная работа авторов не образует единого `Civ.U`: сценарии меняются через обсуждение, научные ограничения и производственные версии.
@@ -88,9 +83,11 @@ TRANSMIT?(H[abraham].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Wired об участии Абрахама и Франка](https://www.wired.com/2017/02/expanse-authors-tv-shows/) — writers' room и адаптация.
-- [Den of Geek, интервью Шанкара](https://www.denofgeek.com/tv/the-expanse-showrunner-naren-shankar-teases-season-2/) — физика, бои и второй сезон.
-- [Variety о приобретении прав](https://variety.com/2013/tv/news/iron-man-writers-enter-sci-fi-mystery-tv-project-for-alcon-the-expanse-1200598499/) — запуск адаптации.
-- [Stash Media о заставке Breeder](http://stashmedia.tv/breeder-opens-the-expanse-syfy/) — визуальная форма.
-- [Библиография сериала](https://en.wikipedia.org/wiki/The_Expanse_(TV_series)) — производство по сезонам.
+[^1]: [Wired об участии Абрахама и Франка](https://www.wired.com/2017/02/expanse-authors-tv-shows/) — writers' room и адаптация.
+[^3]: [Den of Geek, интервью Шанкара](https://www.denofgeek.com/tv/the-expanse-showrunner-naren-shankar-teases-season-2/) — физика, бои и второй сезон.
+[^2]: [Variety о приобретении прав](https://variety.com/2013/tv/news/iron-man-writers-enter-sci-fi-mystery-tv-project-for-alcon-the-expanse-1200598499/) — запуск адаптации.
+[^4]: [Stash Media о заставке Breeder](http://stashmedia.tv/breeder-opens-the-expanse-syfy/) — визуальная форма.
+[^7]: [Библиография сериала](https://en.wikipedia.org/wiki/The_Expanse_(TV_series)) — производство по сезонам.
+[^5]: [TV by the Numbers](http://tvbythenumbers.zap2it.com/2014/04/11/syfy-gives-straight-to-series-greenlight-to-the-expanse/253301/).
+[^6]: [ComiXology](https://www.comixology.com/The-Expanse-Origins-1-of-4/digital-comic/486030).
 - [The Expanse в каталоге миров](../../worlds/the-expanse/README.md) — анализ событий, а не источник истории производства.

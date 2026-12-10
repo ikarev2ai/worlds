@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Дэн Эйкройд | Автор исходной концепции и сценария, актёр, создатель ситуаций и паранормальной терминологии | [Vanity Fair](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) | Авторские воспоминания |
-| Гарольд Рамис | Соавтор переработки, актёр, уточнял шутки, диалог и характеры | [The Hollywood Reporter](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408) | Современные свидетельства и титры |
-| Айвен Райтман | Предложил реалистичную городскую форму, участвовал в сценарии, режиссуре и финансировании | [The Hollywood Reporter](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408) | Режиссёрские воспоминания |
-| Джон Белуши | Предполагавшийся соучастник исходного замысла; его смерть изменила состав | [Vanity Fair](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) | Обстоятельство замысла, не съёмки |
-| Ричард Эдлунд и Boss Film Studios | Создание спецэффектов за ограниченные время и бюджет | [Den of Geek](https://www.denofgeek.com/movies/ghostbusters-saluting-the-effects-of-the-original-movie/) | Техническая история |
-| Стив Дэйн | Разработал протонные ранцы, ловушки и Ectomobile за шесть недель | [Tested](https://web.archive.org/web/20200810223414/https://www.tested.com/art/movies/524482-putting-together-ghostbusters-special-effects/) | Профессиональное свидетельство |
-| Стив Джонсон, Билл Брайан и команды существ | Создали Слаймера, Зефирного человека и других персонажей через скульптуру, костюмы и куклы | [Den of Geek](https://www.denofgeek.com/movies/ghostbusters-saluting-the-effects-of-the-original-movie/) | История дизайна и исполнения |
+| Дэн Эйкройд | Автор исходной концепции и сценария, актёр, создатель ситуаций и паранормальной терминологии | [^1] | Авторские воспоминания |
+| Гарольд Рамис | Соавтор переработки, актёр, уточнял шутки, диалог и характеры | [^2] | Современные свидетельства и титры |
+| Айвен Райтман | Предложил реалистичную городскую форму, участвовал в сценарии, режиссуре и финансировании | [^2] | Режиссёрские воспоминания |
+| Джон Белуши | Предполагавшийся соучастник исходного замысла; его смерть изменила состав | [^1] | Обстоятельство замысла, не съёмки |
+| Ричард Эдлунд и Boss Film Studios | Создание спецэффектов за ограниченные время и бюджет | [^3] | Техническая история |
+| Стив Дэйн | Разработал протонные ранцы, ловушки и Ectomobile за шесть недель | [^4] | Профессиональное свидетельство |
+| Стив Джонсон, Билл Брайан и команды существ | Создали Слаймера, Зефирного человека и других персонажей через скульптуру, костюмы и куклы | [^3] | История дизайна и исполнения |
 
 ## Предшествующие следы и условия
 
@@ -32,20 +32,20 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1981 | Статья о квантовой физике и парапсихологии дала идею ловли | Замысел | [Vanity Fair](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of): воспоминание Эйкройда |
-| 1981–1982 | Серьёзная межгалактическая разработка | 70–80 страниц | [The Hollywood Reporter](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408) |
-| Март 1982 | Смерть Белуши и последующий выбор Мёрри | Изменение состава | [Vanity Fair](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) |
-| 1983 | Райтман предложил реалистичный Нью-Йорк, Рамис присоединился | Новая форма мира | [The Hollywood Reporter](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408) |
-| Март 1983 | Columbia согласилась на $25–30 млн и выпуск к июню 1984 | Бюджет и сроки | [The Hollywood Reporter](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408): Райтман признавал приблизительность суммы |
-| Июнь — июль 1983 | Около двух недель переработки в подвале на Martha’s Vineyard | Новый сценарий | [Vanity Fair](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) |
-| Август 1983 | Почти окончательная версия | Третий вариант | [Vanity Fair](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) |
-| 1983 | Boss Film Studios создана для примерно 630 эффектных кадров | Новая производственная инфраструктура | [Den of Geek](https://www.denofgeek.com/movies/ghostbusters-saluting-the-effects-of-the-original-movie/) |
-| Октябрь 1983 — январь 1984 | Съёмки в Нью-Йорке и Лос-Анджелесе | Отснятый материал | [AFI](https://catalog.afi.com/Catalog/moviedetails/57089) |
-| 1984 | Покупка названия у Universal за $500 тыс. и 1% прибыли | Правовой контур | [The Atlantic](https://www.theatlantic.com/business/archive/2011/09/how-hollywood-accounting-can-make-a-450-million-movie-unprofitable/245134/) |
+| 1981 | Статья о квантовой физике и парапсихологии дала идею ловли | Замысел | [^1]: воспоминание Эйкройда |
+| 1981–1982 | Серьёзная межгалактическая разработка | 70–80 страниц | [^2] |
+| Март 1982 | Смерть Белуши и последующий выбор Мёрри | Изменение состава | [^1] |
+| 1983 | Райтман предложил реалистичный Нью-Йорк, Рамис присоединился | Новая форма мира | [^2] |
+| Март 1983 | Columbia согласилась на $25–30 млн и выпуск к июню 1984 | Бюджет и сроки | [^2]: Райтман признавал приблизительность суммы |
+| Июнь — июль 1983 | Около двух недель переработки в подвале на Martha’s Vineyard | Новый сценарий | [^1] |
+| Август 1983 | Почти окончательная версия | Третий вариант | [^1] |
+| 1983 | Boss Film Studios создана для примерно 630 эффектных кадров | Новая производственная инфраструктура | [^3] |
+| Октябрь 1983 — январь 1984 | Съёмки в Нью-Йорке и Лос-Анджелесе | Отснятый материал | [^5] |
+| 1984 | Покупка названия у Universal за $500 тыс. и 1% прибыли | Правовой контур | [^6] |
 | Июнь 1984 | Выпуск фильма | `W/O[ghostbusters]` | Дата релиза |
 | 1986 | The Real Ghostbusters дала Слаймеру имя и расширила мир | Анимационная серия | Производственная библиография |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Эйкройд, Рамис и Райтман переписывали друг друга. Эйкройд создавал ситуации и терминологию, Рамис уточнял шутки и голоса. Отдельные эпизоды вроде психиатрической лечебницы знаменитостей и хранилища привидений на заправке были удалены.
 
@@ -54,8 +54,6 @@
 Boss Film Studios создавалась одновременно с производством. Практические эффекты включали миниатюры, кукол, стоп-моушен и оптическое совмещение. Слаймер лепили шесть месяцев; Зефирный человек имел 18 костюмов, несколько голов и независимую подачу воздуха. Летающие книги висели на нитях, карточки каталога разлетались воздухом из медных труб, а зефирный дождь был кремом для бритья.
 
 Оборудование создавалось за шесть недель. Дэйн собирал протонные ранцы из пены и механических деталей так, чтобы они выглядели военным излишком, а не чистой фантастикой будущего. Это сделало технологию частью материальной повседневности мира.
-
-## Восприятие и производные произведения
 
 Зритель исходной разработки увидел бы другой мир: космические команды вместо трёх городских специалистов. Окончательный фильм не содержит эту версию как скрытую вселенную, а является новой формой.
 
@@ -71,9 +69,6 @@ H[aykroyd] -> +W/O[intergalactic_treatment]
 (H[1..n] <> W/O[boss_effects,equipment]) -> +W/O[ghostbusters]
 (H[viewer] <> W/O[ghostbusters]) => MAY?(+H[viewer].U/M[ghostbusters_local])
 (H[1..n] <> W/O[ghostbusters]) -> +W/O[real_ghostbusters]
-(M[intergalactic_treatment] = M[ghostbusters_local]) = UNKNOWN
-ACCESS?(H[viewer],H[aykroyd].U) = FALSE
-TRANSMIT?(H[aykroyd].U,H[viewer].U) = FALSE
 ```
 
 Первая разработка изменена в новый сценарий, а не показана как фильм. Студия эффектов, оборудование и куклы отделены от сценария. Мультсериал — новый след, а не перенос `U` или исходной межгалактической версии.
@@ -87,10 +82,11 @@ TRANSMIT?(H[aykroyd].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Vanity Fair, история создания](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) — концепция, сценарий и производство.
-- [The Hollywood Reporter, интервью Райтмана](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408) — реализм, бюджет и режиссура.
-- [Den of Geek о спецэффектах](https://www.denofgeek.com/movies/ghostbusters-saluting-the-effects-of-the-original-movie/) — Boss Film Studios и персонажи.
-- [Tested о технологии](https://web.archive.org/web/20200810223414/https://www.tested.com/art/movies/524482-putting-together-ghostbusters-special-effects/) — оборудование Дэйна.
-- [AFI, карточка фильма](https://catalog.afi.com/Catalog/moviedetails/57089) — титры и съёмки.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Ghostbusters) — хронология и производственные источники.
+[^1]: [Vanity Fair, история создания](https://www.vanityfair.com/hollywood/2014/06/ghostbusters-making-of) — концепция, сценарий и производство.
+[^2]: [The Hollywood Reporter, интервью Райтмана](https://www.hollywoodreporter.com/features/ghostbusters-director-ivan-reitman-making-911408) — реализм, бюджет и режиссура.
+[^3]: [Den of Geek о спецэффектах](https://www.denofgeek.com/movies/ghostbusters-saluting-the-effects-of-the-original-movie/) — Boss Film Studios и персонажи.
+[^4]: [Tested о технологии](https://web.archive.org/web/20200810223414/https://www.tested.com/art/movies/524482-putting-together-ghostbusters-special-effects/) — оборудование Дэйна.
+[^5]: [AFI, карточка фильма](https://catalog.afi.com/Catalog/moviedetails/57089) — титры и съёмки.
+[^7]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Ghostbusters) — хронология и производственные источники.
+[^6]: [The Atlantic](https://www.theatlantic.com/business/archive/2011/09/how-hollywood-accounting-can-make-a-450-million-movie-unprofitable/245134/).
 - [«Охотники за привидениями» в каталоге миров](../../worlds/ghostbusters/README.md) — анализ событий, а не источник истории создания.

@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Нил Бломкамп | Снял Alive in Joburg, выбрал элементы для развития, написал сценарий с Татчелл и снял полнометражный фильм | [Vice, история Halo](https://www.vice.com/en/article/the-complete-untold-history-of-halo-an-oral-history/), [Variety](https://variety.com/2009/film/news/interview-neill-blomkamp-1118007279/) | Авторские интервью и производственная история |
+| Нил Бломкамп | Снял Alive in Joburg, выбрал элементы для развития, написал сценарий с Татчелл и снял полнометражный фильм | [^1], [^2] | Авторские интервью и производственная история |
 | Терри Татчелл | Соавтор сценария | Титры фильма | Опубликованная роль |
-| Питер Джексон и Кэролин Каннингем | Продюсеры; Джексон предложил альтернативный проект после приостановки Halo | [Vice](https://www.vice.com/en/article/the-complete-untold-history-of-halo-an-oral-history/) | Производственная история |
-| Шарлто Копли, Джейсон Коуп и другие исполнители | Создавали персонажей в игровой и документальной форме | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2009-jun-19-et-district19-story.html) | Свидетельства производства |
-| Трент Опалок и техническая команда | Съёмка на RED One и отдельные камеры для CCTV-документального материала | [Definition Magazine](https://web.archive.org/web/20190831120400/https://www.definitionmagazine.com/journal/2009/11/1/attack-of-the-terabytes.html) | Техническая история |
-| QED International и TriStar | Финансирование и дистрибуция | [Variety](https://variety.com/2007/film/asia/sony-to-release-jackson-s-district-1117975365/) | Производственная роль |
+| Питер Джексон и Кэролин Каннингем | Продюсеры; Джексон предложил альтернативный проект после приостановки Halo | [^1] | Производственная история |
+| Шарлто Копли, Джейсон Коуп и другие исполнители | Создавали персонажей в игровой и документальной форме | [^3] | Свидетельства производства |
+| Трент Опалок и техническая команда | Съёмка на RED One и отдельные камеры для CCTV-документального материала | [^4] | Техническая история |
+| QED International и TriStar | Финансирование и дистрибуция | [^5] | Производственная роль |
 
 ## Предшествующие следы и условия
 
@@ -32,24 +32,22 @@ Alive in Joburg предложил документальный стиль, по
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | 2005 | Alive in Joburg | `W/O[alive_in_joburg]` | Короткометражка |
-| До 2007 | Работа над адаптацией Halo и создание реквизита | Материалы остановленного проекта | [Vice](https://www.vice.com/en/article/the-complete-untold-history-of-halo-an-oral-history/) |
-| 2007 | Выбор District 9 как альтернативы и финансирование QED | Новый проект и существующий реквизит | [Variety](https://variety.com/2007/film/markets-festivals/peter-jackson-gears-up-for-district-2-1117975244/) |
+| До 2007 | Работа над адаптацией Halo и создание реквизита | Материалы остановленного проекта | [^1] |
+| 2007 | Выбор District 9 как альтернативы и финансирование QED | Новый проект и существующий реквизит | [^6] |
 | Период сценария | Развитие выбранных элементов Alive in Joburg и исторических параллелей | Сценарий Бломкампа и Татчелл | Производственная история |
-| Июнь — июль 2008 | Шестьдесят дней съёмок в Чиавело и других локациях Йоханнесбурга | Отснятый материал | [The New York Times](https://www.nytimes.com/2009/08/06/movies/06district.html) |
-| Постпродукция | Обработка RED-материала и отдельного CCTV-видео, около 120 ТБ данных | Цифровые материалы | [Definition Magazine](https://web.archive.org/web/20190831120400/https://www.definitionmagazine.com/journal/2009/11/1/attack-of-the-terabytes.html) |
-| 2008–2009 | «Humans Only»: знаки, сайты MNU и оппозиционный блог, игра и телефонные сообщения | `D/O[viral_campaign]` | [FirstShowing](http://www.firstshowing.net/2008/07/30/next-big-viral-neill-blomkamps-district-9-for-humans-only/) |
+| Июнь — июль 2008 | Шестьдесят дней съёмок в Чиавело и других локациях Йоханнесбурга | Отснятый материал | [^7] |
+| Постпродукция | Обработка RED-материала и отдельного CCTV-видео, около 120 ТБ данных | Цифровые материалы | [^4] |
+| 2008–2009 | «Humans Only»: знаки, сайты MNU и оппозиционный блог, игра и телефонные сообщения | `D/O[viral_campaign]` | [^8] |
 | Август 2009 | Премьера и выпуск | `W/O[district_9]` | Дата релиза |
-| 2009 | DVD и Blu-ray с документальными материалами о дизайне и эффектах | Производственные документы | [Dread Central](https://www.dreadcentral.com/news/34090/district-9-blu-ray-and-dvd-art-hovers-over-us) |
+| 2009 | DVD и Blu-ray с документальными материалами о дизайне и эффектах | Производственные документы | [^9] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Зимний Йоханнесбург давал желаемую пустынную, почти постапокалиптическую картинку. Дополнительная растительность убиралась из кадра, чтобы сохранить мрачность. Использовались реальные образцы южноафриканской военной техники: Casspir, Ratel, Rooikat, Oryx и другие машины и винтовки.
 
 Основной материал снимался девятью камерами RED One с объективами Cooke S4 и Angenieux. Документальные и CCTV-фрагменты создавались на Sony EX1/EX3, разделяя визуальные формы внутри фильма. Обработка большого ежедневного объёма потребовала дополнительных ресурсов.
 
 Рекламная кампания перенесла сегрегационные знаки в реальные города, создала сайты MNU, оппозиционный блог Кристофера Джонсона и игру за людей или пришельцев. Эти объекты расширили мир, но не сделали его физически существующим: зритель мог взаимодействовать с ними как с пропагандой или опровержением.
-
-## Восприятие и производные произведения
 
 Человек, видевший «Humans Only» до фильма, мог столкнуться с миром через вымышленную дискриминационную пропаганду. После фильма те же знаки воспринимаются как самокритичная форма, что показывает зависимость смысла от последовательности следов.
 
@@ -65,9 +63,6 @@ H[blomkamp] -> +W/O[alive_in_joburg]
 (H[1..n] <> W/O[district_9]) -> +D/O[viral_campaign]
 (H[viewer] <> W/O[district_9]) => MAY?(+H[viewer].U/M[district_9_local])
 (H[viewer] <> D/O[viral_campaign]) => MAY?(~H[viewer].U/M[district_9_local])
-(M[district_9] = M[district_9_local]) = UNKNOWN
-ACCESS?(H[viewer],H[blomkamp].U) = FALSE
-TRANSMIT?(H[blomkamp].U,H[viewer].U) = FALSE
 ```
 
 `W/O[halo_props]` обозначает только материальный реквизит, а не мир Halo. Короткометражка, сценарий, фильм и рекламные сайты образуют отдельные следы; их псевдодокументальность не открывает понимания жителей Чиавело.
@@ -81,9 +76,14 @@ TRANSMIT?(H[blomkamp].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Vice, история Halo и District 9](https://www.vice.com/en/article/the-complete-untold-history-of-halo-an-oral-history/) — остановка проекта и альтернативный путь.
-- [The New York Times о съёмках](https://www.nytimes.com/2009/08/06/movies/06district.html) — Чиавело, сезон и визуальные решения.
-- [Definition Magazine о данных](https://web.archive.org/web/20190831120400/https://www.definitionmagazine.com/journal/2009/11/1/attack-of-the-terabytes.html) — камеры и постпродукция.
-- [FirstShowing о кампании Humans Only](http://www.firstshowing.net/2008/07/30/next-big-viral-neill-blomkamps-district-9-for-humans-only/) — расширение мира в маркетинге.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/District_9) — титры, производство и адаптации.
+[^1]: [Vice, история Halo и District 9](https://www.vice.com/en/article/the-complete-untold-history-of-halo-an-oral-history/) — остановка проекта и альтернативный путь.
+[^7]: [The New York Times о съёмках](https://www.nytimes.com/2009/08/06/movies/06district.html) — Чиавело, сезон и визуальные решения.
+[^4]: [Definition Magazine о данных](https://web.archive.org/web/20190831120400/https://www.definitionmagazine.com/journal/2009/11/1/attack-of-the-terabytes.html) — камеры и постпродукция.
+[^8]: [FirstShowing о кампании Humans Only](http://www.firstshowing.net/2008/07/30/next-big-viral-neill-blomkamps-district-9-for-humans-only/) — расширение мира в маркетинге.
+[^10]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/District_9) — титры, производство и адаптации.
+[^2]: [Variety](https://variety.com/2009/film/news/interview-neill-blomkamp-1118007279/).
+[^3]: [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2009-jun-19-et-district19-story.html).
+[^5]: [Variety](https://variety.com/2007/film/asia/sony-to-release-jackson-s-district-1117975365/).
+[^6]: [Variety](https://variety.com/2007/film/markets-festivals/peter-jackson-gears-up-for-district-2-1117975244/).
+[^9]: [Dread Central](https://www.dreadcentral.com/news/34090/district-9-blu-ray-and-dvd-art-hovers-over-us).
 - [«Район № 9» в каталоге миров](../../worlds/district-9/README.md) — анализ событий, а не источник истории создания.

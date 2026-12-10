@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Дэвид Гайдер | Ведущий сценарист, сначала построил мир и только затем сюжет | [Eurogamer](http://www.eurogamer.net/articles/dragon-age-origins-interview?page=2) | Интервью и производственная история |
-| Дэн Тадж и Марк Дарра | Режиссура и исполнительное продюсирование; Дарра позднее описал исходную самостоятельность игры | [PC Gamer](https://www.pcgamer.com/games/dragon-age/dragon-age-wasnt-meant-to-be-a-series-says-former-bioware-executive-producer-and-thats-why-origins-was-full-of-storylines-that-had-to-be-abandoned/) | Титры и ретроспективное свидетельство |
-| Брент Ноулз, Майк Лейдлоу, Джеймс Олен | Дизайн игры и решений | [Титры игры](https://en.wikipedia.org/wiki/Dragon_Age:_Origins) | Опубликованные роли |
-| Рэй Музика и Грег Зешук | Формулировали тёмное героическое фэнтези и социальный опыт одного игрока | [VentureBeat](https://venturebeat.com/2009/04/07/biowares-founders-envision-dragon-age-origins-as-dark-heroic-fantasy-universe/), [Kotaku](https://kotaku.com/bioware-reveals-dragon-ages-massively-single-player-d-5390868) | Интервью основателей BioWare |
-| Команда сценаристов и актёров | Перерабатывали персонажей, записали 68 260 строк диалога и 144 голосовых исполнения | [Engadget](https://www.engadget.com/2009/05/02/dragon-age-origins-voice-over-cast-144-strong/) | Производственные данные |
-| Инон Цур и звуковая команда | Оркестровая музыка с хором, низкими струнными и древними барабанами | [EA](https://www.ea.com/news/dragon-age-origins-soundtrack-composed-by-inon-zur) | Авторское описание и титры |
+| Дэвид Гайдер | Ведущий сценарист, сначала построил мир и только затем сюжет | [^1] | Интервью и производственная история |
+| Дэн Тадж и Марк Дарра | Режиссура и исполнительное продюсирование; Дарра позднее описал исходную самостоятельность игры | [^2] | Титры и ретроспективное свидетельство |
+| Брент Ноулз, Майк Лейдлоу, Джеймс Олен | Дизайн игры и решений | [^3] | Опубликованные роли |
+| Рэй Музика и Грег Зешук | Формулировали тёмное героическое фэнтези и социальный опыт одного игрока | [^4], [^5] | Интервью основателей BioWare |
+| Команда сценаристов и актёров | Перерабатывали персонажей, записали 68 260 строк диалога и 144 голосовых исполнения | [^6] | Производственные данные |
+| Инон Цур и звуковая команда | Оркестровая музыка с хором, низкими струнными и древними барабанами | [^7] | Авторское описание и титры |
 
 ## Предшествующие следы и условия
 
@@ -31,27 +31,25 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Ноябрь 2002 | Первое демо | Технический прототип | [IGN](http://www.ign.com/articles/2010/01/22/ign-presents-the-history-of-bioware) |
-| 2004 | Публичный показ Dragon Age на E3 | Ранняя презентация | [IGN](http://www.ign.com/articles/2004/05/13/e3-2004-dragon-age) |
-| Середина разработки | Переход на Eclipse Engine | Изменение технологии | [IGN](http://www.ign.com/articles/2010/01/22/ign-presents-the-history-of-bioware) |
-| Первый сценарный вариант | Мир без Порождений тьмы и Серых Стражей, двенадцать начал | Отброшенная структура | [Eurogamer](http://www.eurogamer.net/articles/2015-06-30-the-first-draft-of-dragon-age-origins-didnt-even-have-grey-wardens) |
-| Следующие версии | Шесть происхождений; Логэйн создан первым, затем Алистер и Морриган | Сценарные решения | [Eurogamer](http://www.eurogamer.net/articles/2015-06-30-the-first-draft-of-dragon-age-origins-didnt-even-have-grey-wardens) |
-| Период переработки | Морриган полностью переписана из варианта, похожего на Флемет, в резкую оппонентку матери | Новый характер | [Game Informer](https://www.gameinformer.com/b/features/archive/2013/08/12/dragon-age-inquisition-s-morrigan-past-and-present.aspx) |
-| 2008 | Повторный показ Dragon Age: Origins | Новый трейлер и название | [Eurogamer](http://www.eurogamer.net/articles/dragon-age-named-trailer-dated) |
-| После выбора названия | Драконы добавлены в мир, название которого было создано генератором | Изменение содержания | [IGN](https://www.ign.com/articles/dragon-age-origins-inquisition-random-name-generator-childish-gambino) |
+| Ноябрь 2002 | Первое демо | Технический прототип | [^8] |
+| 2004 | Публичный показ Dragon Age на E3 | Ранняя презентация | [^9] |
+| Середина разработки | Переход на Eclipse Engine | Изменение технологии | [^8] |
+| Первый сценарный вариант | Мир без Порождений тьмы и Серых Стражей, двенадцать начал | Отброшенная структура | [^10] |
+| Следующие версии | Шесть происхождений; Логэйн создан первым, затем Алистер и Морриган | Сценарные решения | [^10] |
+| Период переработки | Морриган полностью переписана из варианта, похожего на Флемет, в резкую оппонентку матери | Новый характер | [^11] |
+| 2008 | Повторный показ Dragon Age: Origins | Новый трейлер и название | [^12] |
+| После выбора названия | Драконы добавлены в мир, название которого было создано генератором | Изменение содержания | [^13] |
 | Ноябрь 2009 | Выпуск игры | `D/O[dragon_age_origins]` | Даты платформенных релизов |
 | 2010 | Awakening | `D/O[awakening]` | Библиография |
-| 2011 год и далее | Продолжения потребовали учитывать общую непрерывность | Новые игры и изменённые линии | [PC Gamer](https://www.pcgamer.com/games/dragon-age/dragon-age-wasnt-meant-to-be-a-series-says-former-bioware-executive-producer-and-thats-why-origins-was-full-of-storylines-that-had-to-be-abandoned/) |
+| 2011 год и далее | Продолжения потребовали учитывать общую непрерывность | Новые игры и изменённые линии | [^2] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Отказ от системы кармы был способом сохранить неоднозначность: игрок сам оценивает последствия, а игра не объявляет их простым добром или злом. Музика описывал это как социальный опыт одиночной игры: маршруты и знакомства различаются, а игроки могут обмениваться скриншотами и статистикой на сайте сообщества.
 
 Морриган получила новую личность после неудовлетворённости Гайдера исходным вариантом, а подходящий голос искали дольше, чем для других персонажей. Протагонист остался без озвучивания, чтобы решения звучали внутренним голосом игрока. Это создаёт разные следы персонажа: текст, актёрская работа и выбор игрока.
 
 Дарра отмечал, что изначально игра задумывалась как самостоятельная. Последствия вроде гномьей гражданской войны могли быть далеко идущими, потому что команде не нужно было сохранять общую серию. Позднейшие продолжения потребовали ограничить или переосмыслить часть таких исходов.
-
-## Восприятие и производные произведения
 
 Шесть начал создают разные маршруты в мир, а отсутствие кармы позволяет игроку строить собственную моральную модель. Обсуждение с другими игроками добавляет новые свидетельства о несовпадающих последствиях, но не объединяет их в один общий мир понимания.
 
@@ -67,9 +65,6 @@ H[gaider] -> +W/O[world_notes,twelve_origins]
 (H[1..n] <> W/O[six_origins,morrigan_draft]) -> +D/O[dragon_age_origins]
 (H[player] <> D/O[dragon_age_origins]) => MAY?(+H[player].U/M[the_das_local])
 (H[1..n] <> D/O[dragon_age_origins]) -> +D/O[sequels]
-(M[the_das] = M[the_das_local]) = UNKNOWN
-ACCESS?(H[player],H[gaider].U) = FALSE
-TRANSMIT?(H[gaider].U,H[player].U) = FALSE
 ```
 
 Мир в заметках Гайдера, двенадцать и шесть начал, переработанная Морриган и игра различаются как следы. Продолжения требуют новых решений о непрерывности, а не копирования мира игрока или команды.
@@ -83,10 +78,17 @@ TRANSMIT?(H[gaider].U,H[player].U) = FALSE
 
 ## Источники
 
-- [IGN, история BioWare](http://www.ign.com/articles/2010/01/22/ign-presents-the-history-of-bioware) — ранние этапы и смена движка.
-- [Eurogamer о первом варианте](http://www.eurogamer.net/articles/2015-06-30-the-first-draft-of-dragon-age-origins-didnt-even-have-grey-wardens) — двенадцать начал и отсутствие ключевых институтов.
-- [Eurogamer, интервью о мире](http://www.eurogamer.net/articles/dragon-age-origins-interview?page=2) — Гайдер и построение мира до сюжета.
-- [Game Informer о Морриган](https://www.gameinformer.com/b/features/archive/2013/08/12/dragon-age-inquisition-s-morrigan-past-and-present.aspx) — переработка персонажа.
-- [PC Gamer о самостоятельной игре](https://www.pcgamer.com/games/dragon-age/dragon-age-wasnt-meant-to-be-a-series-says-former-bioware-executive-producer-and-thats-why-origins-was-full-of-storylines-that-had-to-be-abandoned/) — последствия и продолжения.
-- [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Dragon_Age:_Origins) — титры и выпуск.
+[^8]: [IGN, история BioWare](http://www.ign.com/articles/2010/01/22/ign-presents-the-history-of-bioware) — ранние этапы и смена движка.
+[^10]: [Eurogamer о первом варианте](http://www.eurogamer.net/articles/2015-06-30-the-first-draft-of-dragon-age-origins-didnt-even-have-grey-wardens) — двенадцать начал и отсутствие ключевых институтов.
+[^1]: [Eurogamer, интервью о мире](http://www.eurogamer.net/articles/dragon-age-origins-interview?page=2) — Гайдер и построение мира до сюжета.
+[^11]: [Game Informer о Морриган](https://www.gameinformer.com/b/features/archive/2013/08/12/dragon-age-inquisition-s-morrigan-past-and-present.aspx) — переработка персонажа.
+[^2]: [PC Gamer о самостоятельной игре](https://www.pcgamer.com/games/dragon-age/dragon-age-wasnt-meant-to-be-a-series-says-former-bioware-executive-producer-and-thats-why-origins-was-full-of-storylines-that-had-to-be-abandoned/) — последствия и продолжения.
+[^3]: [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Dragon_Age:_Origins) — титры и выпуск.
+[^4]: [VentureBeat](https://venturebeat.com/2009/04/07/biowares-founders-envision-dragon-age-origins-as-dark-heroic-fantasy-universe/).
+[^5]: [Kotaku](https://kotaku.com/bioware-reveals-dragon-ages-massively-single-player-d-5390868).
+[^6]: [Engadget](https://www.engadget.com/2009/05/02/dragon-age-origins-voice-over-cast-144-strong/).
+[^7]: [EA](https://www.ea.com/news/dragon-age-origins-soundtrack-composed-by-inon-zur).
+[^9]: [IGN](http://www.ign.com/articles/2004/05/13/e3-2004-dragon-age).
+[^12]: [Eurogamer](http://www.eurogamer.net/articles/dragon-age-named-trailer-dated).
+[^13]: [IGN](https://www.ign.com/articles/dragon-age-origins-inquisition-random-name-generator-childish-gambino).
 - [Dragon Age в каталоге миров](../../worlds/dragon-age/README.md) — анализ событий, а не источник истории разработки.

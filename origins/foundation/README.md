@@ -12,11 +12,11 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Айзек Азимов | Автор замысла, рассказов и последующих книг | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html), [Early Asimov](https://archive.org/stream/earlyasimovorele00asim#page/384/mode/2up) | Публикационная и автобиографическая история |
-| Джон У. Кэмпбелл | Принял и развил идею в двухчасовом разговоре, публиковал рассказы, предложил религиозную линию | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) | Редакционная роль, не соавторство в полном смысле |
-| Фредерик Поль | Помог Азимову преодолеть творческий блок при написании продолжения | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) | Дружеская и профессиональная помощь |
+| Айзек Азимов | Автор замысла, рассказов и последующих книг | [^1], [^2] | Публикационная и автобиографическая история |
+| Джон У. Кэмпбелл | Принял и развил идею в двухчасовом разговоре, публиковал рассказы, предложил религиозную линию | [^1] | Редакционная роль, не соавторство в полном смысле |
+| Фредерик Поль | Помог Азимову преодолеть творческий блок при написании продолжения | [^1] | Дружеская и профессиональная помощь |
 | Gnome Press | Объединил журнальные рассказы в книги | Библиография | Публикационная роль |
-| Чарльз Р. Таннер и другие авторы future-historical | Предоставили формальный прецедент истории, написанной как будто она уже произошла | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) | Литературное влияние |
+| Чарльз Р. Таннер и другие авторы future-historical | Предоставили формальный прецедент истории, написанной как будто она уже произошла | [^1] | Литературное влияние |
 
 ## Предшествующие следы и условия
 
@@ -30,27 +30,25 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1931–1932 | Публикация «Tumithak of the Corridors» как формальный прецедент | Журнальный рассказ | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) |
-| 1939–1942 | «Pilgrimage» отклонён четыре раза и позднее опубликован как «Black Friar of the Flame» | Ранняя future-historical работа | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) |
-| 1 августа 1941 | Предложение истории падения империи и двухчасовое обсуждение серии | Замысел цикла | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) |
-| 8 сентября 1941 | Отправка «Foundation»; принятие 15 сентября | Рукопись и редакторское решение | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) |
+| 1931–1932 | Публикация «Tumithak of the Corridors» как формальный прецедент | Журнальный рассказ | [^1] |
+| 1939–1942 | «Pilgrimage» отклонён четыре раза и позднее опубликован как «Black Friar of the Flame» | Ранняя future-historical работа | [^1] |
+| 1 августа 1941 | Предложение истории падения империи и двухчасовое обсуждение серии | Замысел цикла | [^1] |
+| 8 сентября 1941 | Отправка «Foundation»; принятие 15 сентября | Рукопись и редакторское решение | [^1] |
 | Май 1942 | Публикация первого рассказа в Astounding | `W/O[foundation_story]` | Библиография |
-| Июнь 1942 | Bridle and Saddle; религиозная гегемония предложена Кэмпбеллом | Второй рассказ | [AsimovOnline](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) |
+| Июнь 1942 | Bridle and Saddle; религиозная гегемония предложена Кэмпбеллом | Второй рассказ | [^1] |
 | 1944 | The Big and the Little и The Wedge | Следующие журнальные рассказы | Библиография |
 | 1951 | Четыре рассказа и новый пролог The Psychohistorians объединены в Foundation | `W/O[foundation_1951]` | Gnome Press |
 | 1952–1953 | Foundation and Empire и Second Foundation | Завершение исходной трилогии | Gnome Press |
 | Поздние годы | Новые книги и соединение с другими циклами Азимова | Расширенная непрерывность | Библиография |
 | 1966 | Hugo Award for Best All-Time Series | Признание серии | Библиография |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Первый рассказ задаёт Хари Селдона и способ математически предсказать падение. Колония думает, что составляет энциклопедию, но должна стать ядром следующей империи. Каждый кризис требует единственного жизнеспособного действия, а финал первого рассказа оставляет решение нераскрытым, обещая продолжение.
 
 Продолжение задержалось: Кэмпбелл потребовал рассказ, и давление вызвало у Азимова блок. Разговор с Полем помог его преодолеть. Религиозная линия возникла по предложению редактора: научная помощь Фонда воспринимается соседями как магия и создаёт религиозную гегемонию.
 
 Книжная форма добавила новый пролог The Psychohistorians и переименовала журнальные рассказы: Foundation стал The Encyclopedists, Bridle and Saddle — The Mayors, The Big and the Little — The Merchant Princes, The Wedge — The Traders. Поэтому журнальная и книжная формы не тождественны по составу и названиям.
-
-## Восприятие и производные произведения
 
 Читатель журнала встречал мир через отдельные кризисы и ожидание следующего выпуска. Читатель книги получает новый пролог и собранную последовательность. Последующие романы меняют масштаб цикла и позднее связывают его с другими произведениями Азимова, поэтому непрерывность не была завершена одним планом 1941 года.
 
@@ -67,9 +65,6 @@ H[asimov] -> +W/O[big_and_little,wedge]
 (H[1..n] <> W/O[foundation_story,bridle_and_saddle,big_and_little,wedge]) -> +W/O[foundation_1951]
 (H[reader] <> W/O[foundation_story]) => MAY?(+H[reader].U/M[foundation_serial_local])
 (H[reader] <> W/O[foundation_1951]) => MAY?(+H[reader].U/M[foundation_local])
-(M[foundation_serial_local] = M[foundation_local]) = UNKNOWN
-ACCESS?(H[reader],H[asimov].U) = FALSE
-TRANSMIT?(H[asimov].U,H[reader].U) = FALSE
 ```
 
 Двухчасовое обсуждение обозначено как `<>`, а не как объект. Журнальные рассказы, новый пролог и книжная форма различаются; идея Кэмпбелла о религии создаёт новый след через совместную работу, а не передачу `U`.
@@ -83,7 +78,7 @@ TRANSMIT?(H[asimov].U,H[reader].U) = FALSE
 
 ## Источники
 
-- [AsimovOnline, история роботов и Foundation](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) — замысел, разговор, рассказы и редакторские решения.
-- [Early Asimov](https://archive.org/stream/earlyasimovorele00asim#page/384/mode/2up) — автобиографические материалы.
-- [Библиографическая запись Foundation](https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)) — состав книги и журнальные названия.
+[^1]: [AsimovOnline, история роботов и Foundation](http://www.asimovonline.com/oldsite/Robot_Foundation_history_1.html) — замысел, разговор, рассказы и редакторские решения.
+[^2]: [Early Asimov](https://archive.org/stream/earlyasimovorele00asim#page/384/mode/2up) — автобиографические материалы.
+[^3]: [Библиографическая запись Foundation](https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)) — состав книги и журнальные названия.
 - [«Основание» в каталоге миров](../../worlds/foundation/README.md) — анализ событий, а не источник истории создания.

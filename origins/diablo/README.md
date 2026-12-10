@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Дэвид Бревик | Сформулировал игру из D&D и roguelike, руководил программной реализацией, быстро собрал прототип реального времени | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) | Авторские воспоминания |
-| Эрих и Макс Шефер | Сооснователи Condor Games вместе с Бревиком; участвовали в дизайне и визуальной работе | [GameSpot](http://gamespot.com/gamespot/features/pc/blizzard/p2_06.html) | История студии и титры |
-| Аллен Адхам и Пат Уайатт | Оценили предложение Condor и предложили сотрудничество после Warcraft | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) | История переговоров |
-| Blizzard | Потребовала реальное время и мультиплеер, издала игру, разрабатывала Battle.net | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) | Производственная история |
-| Майк О’Брайен и сотрудники Irvine | Создали сетевой код и связь с Battle.net в последние месяцы | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) | Участие в позднем производственном этапе |
+| Дэвид Бревик | Сформулировал игру из D&D и roguelike, руководил программной реализацией, быстро собрал прототип реального времени | [^1] | Авторские воспоминания |
+| Эрих и Макс Шефер | Сооснователи Condor Games вместе с Бревиком; участвовали в дизайне и визуальной работе | [^2] | История студии и титры |
+| Аллен Адхам и Пат Уайатт | Оценили предложение Condor и предложили сотрудничество после Warcraft | [^1] | История переговоров |
+| Blizzard | Потребовала реальное время и мультиплеер, издала игру, разрабатывала Battle.net | [^1] | Производственная история |
+| Майк О’Брайен и сотрудники Irvine | Создали сетевой код и связь с Battle.net в последние месяцы | [^1] | Участие в позднем производственном этапе |
 | Мэтт Уэлмен, Крис Метцен и другие авторы | Создали музыку, сценарные и визуальные материалы | Титры игры | Опубликованные роли |
-| Кинематографическая команда | Предложила финал, отличный от исходного плана Бревика | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) | Авторское воспоминание о разногласии |
+| Кинематографическая команда | Предложила финал, отличный от исходного плана Бревика | [^1] | Авторское воспоминание о разногласии |
 
 ## Предшествующие следы и условия
 
@@ -32,18 +32,18 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1993 | Основание Condor Games Бревиком и Шеферами | Организация команды | [GameSpot](http://gamespot.com/gamespot/features/pc/blizzard/p2_06.html) |
-| 1994 | Предложения издателям на CES и отказы | Питч roguelike с современной графикой и звуком | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) |
-| Январь 1995 | Blizzard предложила сотрудничество при переходе к реальному времени и мультиплееру | Изменённые условия и контракт | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) |
-| Один уикенд 1995 года | Бревик собрал основу реального времени после голосования команды | Новый технический прототип | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) |
-| 1995–1996 | Работа с долгами, переход Condor в Blizzard и переименование в Blizzard North | Организационные изменения | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) |
-| Последние шесть месяцев | Сотрудники Irvine создали сетевой код и интеграцию Battle.net | `D/O[multiplayer,battlenet]` | [Ars Technica](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) |
+| 1993 | Основание Condor Games Бревиком и Шеферами | Организация команды | [^2] |
+| 1994 | Предложения издателям на CES и отказы | Питч roguelike с современной графикой и звуком | [^1] |
+| Январь 1995 | Blizzard предложила сотрудничество при переходе к реальному времени и мультиплееру | Изменённые условия и контракт | [^1] |
+| Один уикенд 1995 года | Бревик собрал основу реального времени после голосования команды | Новый технический прототип | [^1] |
+| 1995–1996 | Работа с долгами, переход Condor в Blizzard и переименование в Blizzard North | Организационные изменения | [^1] |
+| Последние шесть месяцев | Сотрудники Irvine создали сетевой код и интеграцию Battle.net | `D/O[multiplayer,battlenet]` | [^1] |
 | Декабрь 1996 — январь 1997 | Поставки магазинам и широкая доступность | `D/O[diablo]` | История выпуска: даты различаются |
 | 1997 | Hellfire от Synergistic Software | Отдельное дополнение | Библиография |
 | 1998 | PlayStation-версия с прямым управлением и локальной кооперацией | Платформенная адаптация | Библиография |
-| 2019 | Цифровой выпуск GOG с небольшими улучшениями | Новая форма распространения | [Blizzard](https://news.blizzard.com/en-us/diablo3/22887361/diablo-now-available-on-gog-com) |
+| 2019 | Цифровой выпуск GOG с небольшими улучшениями | Новая форма распространения | [^3] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Переход к реальному времени не занял ожидаемого длительного срока: Бревик начал эксперимент в пятницу и показал основу системы в понедельник. Команда некоторое время скрывала скорость изменения от Blizzard, затем приняла её как новое техническое состояние игры.
 
@@ -52,8 +52,6 @@
 Финал был предложен кинематографической командой и отклонялся от плана Бревика. Он сначала не принимал его, но через несколько дней изменил оценку. Это подтверждает независимость художественных решений от исходного сценарного контура.
 
 Shareware Diablo Spawn открывал только часть подземелья и ограничивал классы и персонажей. PlayStation-версия изменила управление и добавила локальную кооперацию, поэтому платформенные следы не тождественны.
-
-## Восприятие и производные произведения
 
 Игрок shareware получал урезанную версию мира, а сетевой игрок — дополнительный контур взаимодействия через Battle.net. Поздние продолжения пересматривают судьбы героев первой игры, но не изменяют уже испытанный игроком опыт.
 
@@ -69,9 +67,6 @@ H[brevik] -> +D/O[turn_based_prototype]
 (H[mike_obrien_team] <> D/O[diablo_singleplayer]) -> +D/O[multiplayer,battlenet]
 (H[player] <> D/O[diablo_singleplayer,multiplayer]) => MAY?(+H[player].U/M[diablo_local])
 (H[cinematic_team] <> W/O[story_outline]) -> ~W/O[ending]
-(M[diablo] = M[diablo_local]) = UNKNOWN
-ACCESS?(H[player],H[brevik].U) = FALSE
-TRANSMIT?(H[brevik].U,H[player].U) = FALSE
 ```
 
 `W/O[blizzard_requirements]` обозначает зафиксированные условия сотрудничества, а не понимание Blizzard. Одиночная игра, сетевой код, финал и платформенные версии различаются как отдельные следы.
@@ -85,9 +80,9 @@ TRANSMIT?(H[brevik].U,H[player].U) = FALSE
 
 ## Источники
 
-- [Ars Technica, история разработки](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) — переход в реальное время и Battle.net.
-- [GameSpot, история Blizzard](http://gamespot.com/gamespot/features/pc/blizzard/p2_06.html) — Condor и ранняя концепция.
-- [Eurogamer о возникновении action RPG](http://www.eurogamer.net/articles/2016-04-28-the-moment-diablo-and-the-action-rpg-genre-were-born) — интерфейс и влияние игры.
-- [Blizzard о выпуске GOG](https://news.blizzard.com/en-us/diablo3/22887361/diablo-now-available-on-gog-com) — последующая цифровая форма.
-- [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Diablo_(video_game)) — титры, выпуск и версии.
+[^1]: [Ars Technica, история разработки](https://arstechnica.com/gaming/2020/08/war-stories-how-diablo-was-almost-a-turn-based-strategy-game/) — переход в реальное время и Battle.net.
+[^2]: [GameSpot, история Blizzard](http://gamespot.com/gamespot/features/pc/blizzard/p2_06.html) — Condor и ранняя концепция.
+[^4]: [Eurogamer о возникновении action RPG](http://www.eurogamer.net/articles/2016-04-28-the-moment-diablo-and-the-action-rpg-genre-were-born) — интерфейс и влияние игры.
+[^3]: [Blizzard о выпуске GOG](https://news.blizzard.com/en-us/diablo3/22887361/diablo-now-available-on-gog-com) — последующая цифровая форма.
+[^5]: [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Diablo_(video_game)) — титры, выпуск и версии.
 - [Diablo в каталоге миров](../../worlds/diablo/README.md) — анализ событий, а не источник истории разработки.

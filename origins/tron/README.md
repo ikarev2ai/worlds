@@ -12,14 +12,14 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Стивен Лисбергер | Автор замысла, режиссёр и сценарист | [Den of Geek](https://www.denofgeek.com/movies/interview-justin-springer-and-steven-lisberger-co-producers-of-tron-legacy/) | Авторское интервью |
+| Стивен Лисбергер | Автор замысла, режиссёр и сценарист | [^1] | Авторское интервью |
 | Дональд Кушнер | Продюсер и сооснователь студии | Производственная история | Организационная роль |
-| Бонни Макбёрд | Соавтор ранних сценариев и разработчик персонажей | [Media Mikes](https://mediamikes.com/2011/09/interview-with-trons-bonnie-macbird/) | Авторское интервью и спор о титрах |
+| Бонни Макбёрд | Соавтор ранних сценариев и разработчик персонажей | [^2] | Авторское интервью и спор о титрах |
 | Алан Кей | Научный консультант по компьютерной графике | Производственная история | Техническая роль |
 | Жан Жиро (Moebius) | Основной дизайнер декораций и костюмов | Производственная история | Художественная роль |
 | Сид Мид | Дизайнер транспорта и части среды | Производственная история | Художественная роль |
 | Питер Ллойд | Дизайнер окружения | Производственная история | Художественная роль |
-| Ричард Тейлор | Руководитель компьютерных эффектов | [Tested](https://web.archive.org/web/20180512181521/http://www.tested.com/art/movies/520562-putting-original-trons-special-effects-together/) | Техническая роль |
+| Ричард Тейлор | Руководитель компьютерных эффектов | [^3] | Техническая роль |
 | Information International, MAGI, Robert Abel and Associates и Digital Effects | Компьютерная анимация разными стилями | Производственная история | Независимые технические контуры |
 | Фрэнк Серафин | Электронный звук | Производственная история | Звуковая роль |
 
@@ -37,10 +37,10 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1976 | Pong и MAGI вдохновили электронную арену | Ранняя анимация Трона | [Den of Geek](https://www.denofgeek.com/movies/interview-justin-springer-and-steven-lisberger-co-producers-of-tron-legacy/) |
+| 1976 | Pong и MAGI вдохновили электронную арену | Ранняя анимация Трона | [^1] |
 | 1977 | Создание студии Лисбергера и Кушнера | Раскадровка и ранние пробы | Производственная история |
 | 1977–1980 | Алан Кей советует компьютерную графику; частное финансирование исчерпано | `D/O[animation_tests]` | Производственная история |
-| 1980 | Disney приобрела проект после тестового ролика | Производственное решение | [Jim Hill Media](http://jimhillmedia.com/guest_writers1/b/leo_n_holzer/archive/2010/12/15/former-disney-ceo-ron-miller-recalls-his-own-quot-tron-quot-legacy.aspx) |
+| 1980 | Disney приобрела проект после тестового ролика | Производственное решение | [^4] |
 | 1981 | Основная съёмка в 65 мм | `D/O[film_footage]` | Производственная история |
 | 1981–1982 | Backlit-анимация, CGI, matte paintings и звук | `D/O[backlit,computer_effects,sound]` | Техническая история |
 | 9 июля 1982 | Премьера | `W/O[tron_1982]` | Библиография |
@@ -51,7 +51,7 @@
 | 2011 | Восстановленное Blu-ray с цифровой коррекцией мерцания | Новая редакция | Библиография |
 | 2025 | 8K-скан исходного 65 мм и 4K-издание | Новая техническая форма | Материалы реставрации |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Реальный мир снимался в цвете на 65 мм, электронный — в чёрно-белом для последующего цвета. Backlit-процесс переносил изображения на Kodalith, затем требовал ручного маскирования и повторных проходов под разными фильтрами. Обычная сцена требовала двенадцать проходов, сложная — до пятидесяти. Около трёхсот matte paintings добавляли пространство.
 
@@ -64,8 +64,6 @@ Kodak выпускала большие листы с номерами парт�
 Moebius создавал декорации и костюмы, Мид — световые циклы, танк и солнечный корабль, Ллойд — среду. Их роли пересекались: Moebius работал над кораблём, Мид — над ландшафтом и логотипом. Тайваньские художники были указаны китайскими иероглифами, а всего в постпроизводстве участвовали 569 человек.
 
 Лаборатория Lawrence Livermore предоставила SHIVA laser bay и рабочие помещения. Звук Серафина создавался только синтезаторами и электронными устройствами, Bit говорил через Votrax «да» и «нет». Pac-Man, Space Invaders и Asteroids существовали как игровые объекты на площадке и в кадре, а не только как реклама.
-
-## Восприятие и производные произведения
 
 Цветовая схема менялась: сначала добрые программы были жёлтыми, злые синими, затем добрые стали синими, злые красными. Некоторые кадры сохранили прежнюю схему и могут выглядеть зелёными. Это производственная история, а не обязательная символическая система всех зрителей.
 
@@ -81,9 +79,6 @@ Tron: Legacy развивала мир через другую цифровую 
 (H[cast,crew,backlit_team] <> W/O[storyboards]) -> +D/O[film_footage,backlit]
 (H[lisberger,editors] <> D/O[film_footage,backlit,computer_effects]) -> +W/O[tron_1982]
 (H[viewer] <> W/O[tron_1982]) => MAY?(+H[viewer].U/M[grid_local])
-(M[grid_lisberger] = M[grid_local]) = UNKNOWN
-ACCESS?(H[viewer],H[lisberger].U) = FALSE
-TRANSMIT?(H[lisberger].U,H[viewer].U) = FALSE
 ```
 
 Компьютерная программа и её эффекты не получают `U`; электронный мир создаётся через плёнку и цифровые следы. Команды фирм не объединяются в единое понимание, а ручные и вычислительные процессы остаются различимыми в истории производства.
@@ -97,10 +92,10 @@ TRANSMIT?(H[lisberger].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Den of Geek о Лисбергере](https://www.denofgeek.com/movies/interview-justin-springer-and-steven-lisberger-co-producers-of-tron-legacy/) — замысел и производство.
-- [Media Mikes о Бонни Макбёрд](https://mediamikes.com/2011/09/interview-with-trons-bonnie-macbird/) — ранние сценарии и спор о титрах.
-- [Tested о компьютерных эффектах](https://web.archive.org/web/20180512181521/http://www.tested.com/art/movies/520562-putting-original-trons-special-effects-together/) — backlit и CGI.
-- [NYTimes о революции эффектов](https://www.nytimes.com/1982/07/04/movies/special-effects-are-revolutionizing-film.html) — производственный контекст.
-- [Jim Hill Media о Роне Миллере](http://jimhillmedia.com/guest_writers1/b/leo_n_holzer/archive/2010/12/15/former-disney-ceo-ron-miller-recalls-his-own-quot-tron-quot-legacy.aspx) — решение Disney.
-- [Библиография фильма](https://en.wikipedia.org/wiki/Tron) — производство и продолжения.
+[^1]: [Den of Geek о Лисбергере](https://www.denofgeek.com/movies/interview-justin-springer-and-steven-lisberger-co-producers-of-tron-legacy/) — замысел и производство.
+[^2]: [Media Mikes о Бонни Макбёрд](https://mediamikes.com/2011/09/interview-with-trons-bonnie-macbird/) — ранние сценарии и спор о титрах.
+[^3]: [Tested о компьютерных эффектах](https://web.archive.org/web/20180512181521/http://www.tested.com/art/movies/520562-putting-original-trons-special-effects-together/) — backlit и CGI.
+[^5]: [NYTimes о революции эффектов](https://www.nytimes.com/1982/07/04/movies/special-effects-are-revolutionizing-film.html) — производственный контекст.
+[^4]: [Jim Hill Media о Роне Миллере](http://jimhillmedia.com/guest_writers1/b/leo_n_holzer/archive/2010/12/15/former-disney-ceo-ron-miller-recalls-his-own-quot-tron-quot-legacy.aspx) — решение Disney.
+[^6]: [Библиография фильма](https://en.wikipedia.org/wiki/Tron) — производство и продолжения.
 - [«Трон» в каталоге миров](../../worlds/tron/README.md) — анализ событий, а не источник истории производства.

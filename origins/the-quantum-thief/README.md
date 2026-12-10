@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Ханну Раяниеми | Автор замысла и текста, доктор стринг-теории и сооснователь ThinkTank Maths | [Locus](https://locusmag.com/feature/hannu-rajaniemi-posthuman-utopias/) и [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) | Авторские интервью |
-| Морис Леблан | Автор Арсена Люпена, исходной модели преобразований и самозваной идентичности | [Locus](https://locusmag.com/feature/hannu-rajaniemi-posthuman-utopias/) | Литературная опора |
-| Роберт Аксельрод | Автор The Evolution of Cooperation и дилеммы заключённого | [Locus](https://locusmag.com/feature/hannu-rajaniemi-posthuman-utopias/) | Теоретическая опора |
-| Джон Джаррольд | Литературный агент, предложил главу издателю | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) | Агентская роль |
-| Саймон Спэнтон и Gollancz | Издатель трёхкнижного договора | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) | Публикация с 2010 года |
-| Writers Bloc | Группа профессиональной критики, включая Чарльза Стросса и Алана Кэмпбелла | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) | Среда разработки ранних текстов |
+| Ханну Раяниеми | Автор замысла и текста, доктор стринг-теории и сооснователь ThinkTank Maths | [^1] и [^2] | Авторские интервью |
+| Морис Леблан | Автор Арсена Люпена, исходной модели преобразований и самозваной идентичности | [^1] | Литературная опора |
+| Роберт Аксельрод | Автор The Evolution of Cooperation и дилеммы заключённого | [^1] | Теоретическая опора |
+| Джон Джаррольд | Литературный агент, предложил главу издателю | [^2] | Агентская роль |
+| Саймон Спэнтон и Gollancz | Издатель трёхкнижного договора | [^2] | Публикация с 2010 года |
+| Writers Bloc | Группа профессиональной критики, включая Чарльза Стросса и Алана Кэмпбелла | [^2] | Среда разработки ранних текстов |
 
 ## Предшествующие следы и условия
 
@@ -31,19 +31,19 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 2002 | Серьёзное начало работы в Writers Bloc во время докторантуры | Ранние тексты и критика | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) |
+| 2002 | Серьёзное начало работы в Writers Bloc во время докторантуры | Ранние тексты и критика | [^2] |
 | 2003 | Shibuya No Love и дальнейшая короткая работа | Публикации | Библиография автора |
-| 2005 | Deus Ex Homine опубликован в Nova Scotia; знакомство с Джаррольдом | Сборник и агентский контакт | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) |
-| 2006 | Основан ThinkTank Maths | Математическая работа | [Locus](https://locusmag.com/feature/hannu-rajaniemi-posthuman-utopias/) |
-| Около трёх лет до 2008 | Работа над разными версиями романа | Черновики | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) |
-| 2008 | Джаррольд запросил идеи; первая глава показана Gollancz | `W/O[quantum_thief_chapter]` | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) |
-| 2008–2010 | Разделение большого плана на три части | Трилогия | [SciFiNow](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) |
+| 2005 | Deus Ex Homine опубликован в Nova Scotia; знакомство с Джаррольдом | Сборник и агентский контакт | [^2] |
+| 2006 | Основан ThinkTank Maths | Математическая работа | [^1] |
+| Около трёх лет до 2008 | Работа над разными версиями романа | Черновики | [^2] |
+| 2008 | Джаррольд запросил идеи; первая глава показана Gollancz | `W/O[quantum_thief_chapter]` | [^2] |
+| 2008–2010 | Разделение большого плана на три части | Трилогия | [^2] |
 | 2010 | Публикация в Великобритании | `W/O[the_quantum_thief]` | Gollancz |
 | 2011 | Публикация в США; номинации Locus и Campbell | Tor Books и награды | Библиография |
 | 2012 | The Fractal Prince | `W/O[the_fractal_prince]` | Библиография |
 | 2014 | The Causal Angel | `W/O[the_causal_angel]` | Библиография |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Запрет клонирования квантовой информации стал экономическим правилом: квантовое состояние нельзя идеально скопировать без его разрушения. В пост-дефицитном обществе вор должен красть нечто ограниченное, и квантовая информация подходит. Zoku аналогично строится вокруг ограниченной разделяемой запутанности.
 
@@ -52,8 +52,6 @@ Oubliette возникла из вопроса о приватности как 
 Постчеловеческие идентичности продолжают Люпена: изменение памяти позволяет не просто назваться другим, а перестроить себя. При этом Люпен остаётся ловушкой идентичности. Мир спрашивает, можно ли уйти от своей роли, если она закреплена внешними следами и ожиданиями других.
 
 Писательский английский как второй язык давал дистанцию и другой набор «игрушек». Раяниеми считал, что техническое обучение сюжету и диалогу стало легче из-за меньшей эмоциональной привязанности. Это не доказывает меньшей глубины мира, но отличает метод от автоматической записи родного внутреннего мира.
-
-## Восприятие и производные произведения
 
 Читатель получает мир через Люпена и правила, которые сначала не объяснены полностью. Один видит воровскую историю, другой — модель сотрудничества, приватности и идентичности. Эти уровни существуют одновременно, но не обязаны быть одинаково ясными при первом чтении.
 
@@ -68,9 +66,6 @@ The Fractal Prince продолжает Sobornost, а The Causal Angel заве�
 (H[rajaniemi] <> W/O[quantum_thief_chapter]) -> +W/O[trilogy_outline]
 (H[rajaniemi] <> W/O[trilogy_outline]) -> +W/O[the_quantum_thief]
 (H[reader] <> W/O[the_quantum_thief]) => MAY?(+H[reader].U/M[oubliette_local])
-(M[oubliette_rajaniemi] = M[oubliette_local]) = UNKNOWN
-ACCESS?(H[reader],H[rajaniemi].U) = FALSE
-TRANSMIT?(H[rajaniemi].U,H[reader].U) = FALSE
 ```
 
 Теория клонирования и дилемма являются внешними следами, а не готовым миром. Запрет идеального копирования внутри романа не относится к пониманию: `TRANSMIT? = FALSE` сохраняет невозможность перенести `U` автора читателю.
@@ -84,8 +79,8 @@ TRANSMIT?(H[rajaniemi].U,H[reader].U) = FALSE
 
 ## Источники
 
-- [Locus, интервью Раяниеми](https://locusmag.com/feature/hannu-rajaniemi-posthuman-utopias/) — Леблан, Аксельрод, Zoku и научная работа.
-- [SciFiNow, интервью Раяниеми](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) — глава, договор и приватность Oubliette.
-- [Singularity Weblog о трилогии](https://www.singularityweblog.com/hannu-rajaniemi-on-quantum-thief/) — научный и писательский контекст.
-- [Библиография романа](https://en.wikipedia.org/wiki/The_Quantum_Thief) — публикация и продолжения.
+[^1]: [Locus, интервью Раяниеми](https://locusmag.com/feature/hannu-rajaniemi-posthuman-utopias/) — Леблан, Аксельрод, Zoku и научная работа.
+[^2]: [SciFiNow, интервью Раяниеми](https://www.scifinow.co.uk/news/interview-hannu-rajaniemi/) — глава, договор и приватность Oubliette.
+[^3]: [Singularity Weblog о трилогии](https://www.singularityweblog.com/hannu-rajaniemi-on-quantum-thief/) — научный и писательский контекст.
+[^4]: [Библиография романа](https://en.wikipedia.org/wiki/The_Quantum_Thief) — публикация и продолжения.
 - [«Квантовый вор» в каталоге миров](../../worlds/the-quantum-thief/README.md) — анализ событий, а не источник истории написания.

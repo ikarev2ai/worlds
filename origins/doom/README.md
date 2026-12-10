@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Марти Стрэттон | Игровой директор перезапуска, ориентированного на наследие оригинала | [Shacknews](https://www.shacknews.com/article/99662/stairway-to-badass-the-making-and-remaking-of-doom) | Интервью и производственная история |
-| Хьюго Мартин | Креативный директор, участвовал в бою и поздней сценарной работе | [Shacknews](https://www.shacknews.com/article/99662/stairway-to-badass-the-making-and-remaking-of-doom) | Интервью участника |
-| Адам Гаскойн | Автор сценария с лёгким самоосознанным тоном | [GamesBeat](https://gamesbeat.com/how-doom-tells-players-part-of-the-story-and-leaves-them-guessing/) | Опубликованная роль |
-| Тьяго Соуза и команда id Tech 6 | Создание технологического контура игры | [Engadget](https://www.engadget.com/2014-07-19-eleven-year-crytek-engineer-veteran-joins-id-software.html) | Техническая роль |
-| Мик Гордон и Ричард Дивайн | Музыка и звуковой дизайн с синтезаторами, гитарами и отдельными ландшафтами Марса и Ада | [IGN](https://www.ign.com/articles/2016/12/12/pentagrams-and-partisans-mick-gordon-on-making-music-that-matters), [Revolver](https://www.revolvermag.com/culture/doom-inside-ultra-violent-video-games-brutally-heavy-soundtrack) | Авторские объяснения |
-| Certain Affinity, Escalation Studios, BattleCry | Мультиплеер, SnapMap и последующие обновления | [Game Informer](https://www.gameinformer.com/b/features/archive/2016/01/27/infinite-doom-why-snapmap-is-id-s-secret-weapon.aspx) | Отдельные производственные роли |
-| Грэм Джойс | Предполагавшийся автор истории Doom 4 | [Kotaku](http://kotaku.com/five-years-and-nothing-to-show-how-doom-4-got-off-trac-468097062) | Нереализованная версия, не сценарист выпуска 2016 года |
+| Марти Стрэттон | Игровой директор перезапуска, ориентированного на наследие оригинала | [^1] | Интервью и производственная история |
+| Хьюго Мартин | Креативный директор, участвовал в бою и поздней сценарной работе | [^1] | Интервью участника |
+| Адам Гаскойн | Автор сценария с лёгким самоосознанным тоном | [^2] | Опубликованная роль |
+| Тьяго Соуза и команда id Tech 6 | Создание технологического контура игры | [^3] | Техническая роль |
+| Мик Гордон и Ричард Дивайн | Музыка и звуковой дизайн с синтезаторами, гитарами и отдельными ландшафтами Марса и Ада | [^4], [^5] | Авторские объяснения |
+| Certain Affinity, Escalation Studios, BattleCry | Мультиплеер, SnapMap и последующие обновления | [^6] | Отдельные производственные роли |
+| Грэм Джойс | Предполагавшийся автор истории Doom 4 | [^7] | Нереализованная версия, не сценарист выпуска 2016 года |
 
 ## Предшествующие следы и условия
 
@@ -32,20 +32,20 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 2007–2008 | Начало Doom 4 и публичные вакансии | Ранняя производственная версия | [IGN](http://pc.ign.com/articles/872/872097p1.html) |
-| 2009 | ZeniMax приобрела id, что позволило разделить проекты на две команды | Организационное решение | [GameSpot](http://www.gamespot.com/news/6243433.html) |
-| До 2011 | Doom 4 на Земле со сценарием Джойса и механиками современных шутеров | Нереализованная версия | [Kotaku](http://kotaku.com/five-years-and-nothing-to-show-how-doom-4-got-off-trac-468097062) |
-| 2011 | Остановка исходного направления и начало перезапуска | Решение Bethesda и id | [IGN](https://www.ign.com/articles/why-development-stopped-on-doom-4-ign-unfiltered) |
-| 2011–2013 | «Rolling reboot», смена участников и назначение Стрэттона и Мартина | Новая команда | [Shacknews](https://www.shacknews.com/article/99662/stairway-to-badass-the-making-and-remaking-of-doom) |
-| 2013–2014 | Развитие push forward combat и id Tech 6 | Игровой и технический прототипы | [Shacknews](https://www.shacknews.com/article/99662/stairway-to-badass-the-making-and-remaking-of-doom), [Engadget](https://www.engadget.com/2014-07-19-eleven-year-crytek-engineer-veteran-joins-id-software.html) |
-| 2014 | Перезапуск представлен публично просто как Doom | Трейлеры E3 и QuakeCon | [Escapist](https://www.escapistmagazine.com/doom-reboot-revealed-by-bethesda/) |
-| Поздняя разработка | Гаскойн и Мартин завершили лёгкий самоосознанный сценарий после основной игровой формы | Сценарий | [GamesBeat](https://gamesbeat.com/how-doom-tells-players-part-of-the-story-and-leaves-them-guessing/) |
-| 2014–2016 | Музыка Гордона сначала без металла, затем с гитарами после экспериментов с синтезаторами | Аудиоматериалы | [IGN](https://www.ign.com/articles/2016/12/12/pentagrams-and-partisans-mick-gordon-on-making-music-that-matters) |
+| 2007–2008 | Начало Doom 4 и публичные вакансии | Ранняя производственная версия | [^8] |
+| 2009 | ZeniMax приобрела id, что позволило разделить проекты на две команды | Организационное решение | [^9] |
+| До 2011 | Doom 4 на Земле со сценарием Джойса и механиками современных шутеров | Нереализованная версия | [^7] |
+| 2011 | Остановка исходного направления и начало перезапуска | Решение Bethesda и id | [^10] |
+| 2011–2013 | «Rolling reboot», смена участников и назначение Стрэттона и Мартина | Новая команда | [^1] |
+| 2013–2014 | Развитие push forward combat и id Tech 6 | Игровой и технический прототипы | [^1], [^3] |
+| 2014 | Перезапуск представлен публично просто как Doom | Трейлеры E3 и QuakeCon | [^11] |
+| Поздняя разработка | Гаскойн и Мартин завершили лёгкий самоосознанный сценарий после основной игровой формы | Сценарий | [^2] |
+| 2014–2016 | Музыка Гордона сначала без металла, затем с гитарами после экспериментов с синтезаторами | Аудиоматериалы | [^4] |
 | Май 2016 | Выпуск игры | `D/O[doom_2016]` | Дата релиза |
-| После выпуска | Мультиплеер, SnapMap, фото-режим, классическая позиция оружия и Vulkan | Изменённые версии | [Eurogamer](https://www.eurogamer.net/watch-the-new-dooms-classic-screen-centred-weapon-pose-in-action), [AnandTech](https://www.anandtech.com/show/10483/doom-vulkan-patch-released) |
+| После выпуска | Мультиплеер, SnapMap, фото-режим, классическая позиция оружия и Vulkan | Изменённые версии | [^12], [^13] |
 | 2020 и 2025 | Eternal и The Dark Ages | Новые игровые произведения | Библиография серии |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Push forward combat использует Glory Kill и бензопилу для восстановления ресурсов, поэтому агрессия становится способом выживания. Уровни и противники проектировались для движения, а не укрытия. Ранняя sync melee из Doom 4 сохранилась, но была встроена в другой игровой контур.
 
@@ -54,8 +54,6 @@ Push forward combat использует Glory Kill и бензопилу для
 Гордону сначала предложили не писать металл и не использовать гитары. Он создавал аргент-энергию через синтезаторы и цепи эффектов, после чего убедил команду добавить гитары. Марс получил более человеческое звучание, Ад — атональное и диссонирующее. Спектрограммы и обратные сообщения стали дополнительными следами для исследования игроками.
 
 SnapMap позволяет игрокам создавать новые уровни, поэтому производство мира продолжается уже вне первоначальной команды. Обновления изменяют код и возможности, а не восстанавливают некое неизменное первоначальное состояние.
-
-## Восприятие и производные произведения
 
 Поклонник Doom 3 и игрок классических частей получают разные точки сравнения. Публичный образ «Call of Doom» фиксирует нереализованную версию, но не определяет выпуск 2016 года.
 
@@ -71,9 +69,6 @@ SnapMap позволяет создавать собственные уровн�
 (H[player] <> D/O[doom_2016]) => MAY?(+H[player].U/M[doom_local])
 (H[player] <> D/O[snapmap]) -> +D/O[player_levels]
 (H[gordon] <> D/O[doom_2016]) -> +W/O[soundtrack]
-(M[doom_2016] = M[doom_local]) = UNKNOWN
-ACCESS?(H[player],H[martin].U) = FALSE
-TRANSMIT?(H[martin].U,H[player].U) = FALSE
 ```
 
 `D/O[doom_4_prototype]` не отождествляется с перезапуском. Музыка Гордона и уровни игроков являются самостоятельными следами. Возможное изменение `U` игрока показано только через `MAY?`.
@@ -87,10 +82,18 @@ TRANSMIT?(H[martin].U,H[player].U) = FALSE
 
 ## Источники
 
-- [Shacknews, создание и пересоздание Doom](https://www.shacknews.com/article/99662/stairway-to-badass-the-making-and-remaking-of-doom) — перезапуск и игровой дизайн.
-- [IGN об остановке Doom 4](https://www.ign.com/articles/why-development-stopped-on-doom-4-ign-unfiltered) — причины смены направления.
-- [GamesBeat о сценарии](https://gamesbeat.com/how-doom-tells-players-part-of-the-story-and-leaves-them-guessing/) — поздняя сценарная работа.
-- [IGN о музыке Гордона](https://www.ign.com/articles/2016/12/12/pentagrams-and-partisans-mick-gordon-on-making-music-that-matters) — синтезаторы, гитары и скрытые следы.
-- [Game Informer о SnapMap](https://www.gameinformer.com/b/features/archive/2016/01/27/infinite-doom-why-snapmap-is-id-s-secret-weapon.aspx) — создание уровней игроками.
-- [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Doom_(2016_video_game)) — версии, выпуск и обновления.
+[^1]: [Shacknews, создание и пересоздание Doom](https://www.shacknews.com/article/99662/stairway-to-badass-the-making-and-remaking-of-doom) — перезапуск и игровой дизайн.
+[^10]: [IGN об остановке Doom 4](https://www.ign.com/articles/why-development-stopped-on-doom-4-ign-unfiltered) — причины смены направления.
+[^2]: [GamesBeat о сценарии](https://gamesbeat.com/how-doom-tells-players-part-of-the-story-and-leaves-them-guessing/) — поздняя сценарная работа.
+[^4]: [IGN о музыке Гордона](https://www.ign.com/articles/2016/12/12/pentagrams-and-partisans-mick-gordon-on-making-music-that-matters) — синтезаторы, гитары и скрытые следы.
+[^6]: [Game Informer о SnapMap](https://www.gameinformer.com/b/features/archive/2016/01/27/infinite-doom-why-snapmap-is-id-s-secret-weapon.aspx) — создание уровней игроками.
+[^14]: [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Doom_(2016_video_game)) — версии, выпуск и обновления.
+[^3]: [Engadget](https://www.engadget.com/2014-07-19-eleven-year-crytek-engineer-veteran-joins-id-software.html).
+[^5]: [Revolver](https://www.revolvermag.com/culture/doom-inside-ultra-violent-video-games-brutally-heavy-soundtrack).
+[^7]: [Kotaku](http://kotaku.com/five-years-and-nothing-to-show-how-doom-4-got-off-trac-468097062).
+[^8]: [IGN](http://pc.ign.com/articles/872/872097p1.html).
+[^9]: [GameSpot](http://www.gamespot.com/news/6243433.html).
+[^11]: [Escapist](https://www.escapistmagazine.com/doom-reboot-revealed-by-bethesda/).
+[^12]: [Eurogamer](https://www.eurogamer.net/watch-the-new-dooms-classic-screen-centred-weapon-pose-in-action).
+[^13]: [AnandTech](https://www.anandtech.com/show/10483/doom-vulkan-patch-released).
 - [DOOM в каталоге миров](../../worlds/doom/README.md) — анализ событий, а не источник истории разработки.

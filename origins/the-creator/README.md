@@ -12,10 +12,10 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Гарет Эдвардс | Режиссёр, соавтор сценария и оператор; разработал визуальный метод | [GamesRadar](https://www.gamesradar.com/gareth-edwards-the-creator-guerilla-filmmaking/) | Авторское интервью |
+| Гарет Эдвардс | Режиссёр, соавтор сценария и оператор; разработал визуальный метод | [^1] | Авторское интервью |
 | Крис Вайц | Соавтор сценария | Титры фильма | Сценарная роль |
-| Григ Фрейзер | Оператор предпроизводства и сопродюсер | [Uproxx](https://uproxx.com/movies/gareth-edwards-the-creator-greig-fraser-oren-soffer/) | Производственная роль |
-| Орен Соффер | Основной оператор натурных съёмок | [Uproxx](https://uproxx.com/movies/gareth-edwards-the-creator-greig-fraser-oren-soffer/) | Производственная роль |
+| Григ Фрейзер | Оператор предпроизводства и сопродюсер | [^2] | Производственная роль |
+| Орен Соффер | Основной оператор натурных съёмок | [^2] | Производственная роль |
 | Кири Харт и Джим Спенсер | Продюсеры | Титры фильма | Организационные роли |
 | Хэнк Корвин, Джо Уокер и Скотт Моррис | Монтаж | Титры фильма | Производственные роли |
 | Ханс Циммер | Композитор | Титры фильма | Музыкальная роль |
@@ -33,21 +33,21 @@ Sony FX3 выбрали как доступную потребительскую
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Ноябрь 2019 | Эдвардс и New Regency начали проект; проведены разведка и тестовая съёмка | `D/O[location_scouting]` | [Variety](https://variety.com/2020/film/news/gareth-edwards-rogue-one-new-regency-1203495962/) |
+| Ноябрь 2019 | Эдвардс и New Regency начали проект; проведены разведка и тестовая съёмка | `D/O[location_scouting]` | [^3] |
 | Февраль 2020 | Официальный анонс режиссёра | Производственное объявление | Variety |
 | Май 2021 | Джон Дэвид Вашингтон получил главную роль | Кастинговое соглашение | Производственная история |
 | 2021–2022 | Формирование остального актёрского состава | Кастинговые материалы | Публичные анонсы |
 | 17 января 2022 | Начало съёмок в Таиланде с мерами COVID-19 | `D/O[thailand_footage]` | Производственная хронология |
-| 2022 | Работа примерно в 80 локациях с малой группой, натуральным светом и Sony FX3 | `D/O[location_footage]` | [GamesRadar](https://www.gamesradar.com/gareth-edwards-the-creator-guerilla-filmmaking/) |
-| Производственный период | Фрейзер перешёл к Dune: Part Two; Соффер стал основным оператором | Изменение производственной роли | [Uproxx](https://uproxx.com/movies/gareth-edwards-the-creator-greig-fraser-oren-soffer/) |
-| Производственный период | Интерьеры и трюки сняты в Pinewood Studios | Павильонные кадры | [Pinewood Group](https://web.archive.org/web/20240807153059/https://pinewoodgroup.com/pinewood-today/credits/the-creator) |
-| 30 мая 2022 | Завершение основных съёмок | Отснятый материал | [Collider](https://collider.com/true-love-movie-gareth-edwards-filming-wraps/) |
-| Постпроизводство | Монтаж и добавление визуальной фантастики к реальным пространствам | `W/O[the_creator_film]` | [SlashFilm](https://www.slashfilm.com/1380771/how-the-creator-director-gareth-edwards-saved-hundreds-millions-budget/) |
+| 2022 | Работа примерно в 80 локациях с малой группой, натуральным светом и Sony FX3 | `D/O[location_footage]` | [^1] |
+| Производственный период | Фрейзер перешёл к Dune: Part Two; Соффер стал основным оператором | Изменение производственной роли | [^2] |
+| Производственный период | Интерьеры и трюки сняты в Pinewood Studios | Павильонные кадры | [^4] |
+| 30 мая 2022 | Завершение основных съёмок | Отснятый материал | [^5] |
+| Постпроизводство | Монтаж и добавление визуальной фантастики к реальным пространствам | `W/O[the_creator_film]` | [^6] |
 | 18–26 сентября 2023 | Показы в Лос-Анджелесе, Fantastic Fest и Лондоне | Фестивальные следы | Материалы фестивалей |
 | 29 сентября 2023 | Театральный выпуск | Публичный след | Библиография фильма |
 | Ноябрь — декабрь 2023 | Цифровые, дисковые и стриминговые выпуски с производственным фильмом | Дополнительные следы | Домашние издания |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Около восьмидесяти локаций заменяли декорации и StageCraft. Suvarnabhumi Airport, Ban Mung, Sangkhla Buri, Chiang Dao и Sam Phan Bok предоставляли архитектуру и ландшафты. Вместо построения вселенной в павильоне команда выбирала существующие пространства с близкой к замыслу формой, а затем добавляла визуальные элементы.
 
@@ -56,8 +56,6 @@ Sony FX3 выбрали как доступную потребительскую
 Фрейзер работал на раннем этапе и затем удалённо из-за «Дюны», Соффер выполнил основную съёмку. Эдвардс называл его восходящим специалистом с точным глазом. Малая группа, натуральный свет и ограниченная звукозапись уменьшали производственный след и позволяли оценить проект на уровне около 80 миллионов вместо предполагаемых 300. Эта оценка принадлежит режиссёру и не является универсальным правилом стоимости аналогичного производства.
 
 Интерьеры и трюки всё же требовали Pinewood. Следовательно, фильм не создан целиком герилья-методом: он соединяет павильонную и натурную работу. Визуальная фантастика добавлялась после утверждения монтажа, поэтому актёры и зрители получают разные уровни мира: съёмочная среда и готовое изображение.
-
-## Восприятие и производные произведения
 
 Натурная среда даёт зрителю ощущение реальности, но не гарантирует физическую правдоподобность интеллекта и оружия. Мир возникает из сопоставления знакомых ландшафтов и добавленных элементов. Зритель не обязан знать, какая часть кадра существовала на площадке, и реконструирует целое самостоятельно.
 
@@ -73,9 +71,6 @@ Sony FX3 выбрали как доступную потребительскую
 (H[soffer,cast,crew] <> W/O[the_creator_screenplay,world_locations]) -> +D/O[location_footage]
 (H[edwards,editors,vfx_team] <> D/O[location_footage]) -> +W/O[the_creator_film]
 (H[viewer] <> W/O[the_creator_film]) => MAY?(+H[viewer].U/M[creator_local])
-(M[creator_edwards] = M[creator_local]) = UNKNOWN
-ACCESS?(H[viewer],H[edwards].U) = FALSE
-TRANSMIT?(H[edwards].U,H[viewer].U) = FALSE
 ```
 
 Реальные пространства не получают `U` от создателей. Они взаимодействуют с группой и фиксируются в кадрах, а добавленные элементы образуют новый визуальный след. Мир зрителя не обязан совпадать с миром съёмочной разведки.
@@ -89,10 +84,12 @@ TRANSMIT?(H[edwards].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [GamesRadar о герилья-производстве](https://www.gamesradar.com/gareth-edwards-the-creator-guerilla-filmmaking/) — разведка, локации и метод.
-- [Uproxx о Фрейзере и Соффере](https://uproxx.com/movies/gareth-edwards-the-creator-greig-fraser-oren-soffer/) — операторские роли.
-- [No Film School о Sony FX3](https://nofilmschool.com/greig-fraser-gareth-edwards-sony-fx3) — техническое решение.
-- [SlashFilm о бюджете](https://www.slashfilm.com/1380771/how-the-creator-director-gareth-edwards-saved-hundreds-millions-budget/) — оценка Эдвардса.
-- [Pinewood Group](https://web.archive.org/web/20240807153059/https://pinewoodgroup.com/pinewood-today/credits/the-creator) — павильонная часть производства.
-- [Библиография фильма](https://en.wikipedia.org/wiki/The_Creator_(2023_film)) — участники и выпуск.
+[^1]: [GamesRadar о герилья-производстве](https://www.gamesradar.com/gareth-edwards-the-creator-guerilla-filmmaking/) — разведка, локации и метод.
+[^2]: [Uproxx о Фрейзере и Соффере](https://uproxx.com/movies/gareth-edwards-the-creator-greig-fraser-oren-soffer/) — операторские роли.
+[^7]: [No Film School о Sony FX3](https://nofilmschool.com/greig-fraser-gareth-edwards-sony-fx3) — техническое решение.
+[^6]: [SlashFilm о бюджете](https://www.slashfilm.com/1380771/how-the-creator-director-gareth-edwards-saved-hundreds-millions-budget/) — оценка Эдвардса.
+[^4]: [Pinewood Group](https://web.archive.org/web/20240807153059/https://pinewoodgroup.com/pinewood-today/credits/the-creator) — павильонная часть производства.
+[^8]: [Библиография фильма](https://en.wikipedia.org/wiki/The_Creator_(2023_film)) — участники и выпуск.
+[^3]: [Variety](https://variety.com/2020/film/news/gareth-edwards-rogue-one-new-regency-1203495962/).
+[^5]: [Collider](https://collider.com/true-love-movie-gareth-edwards-filming-wraps/).
 - [«Создатель» в каталоге миров](../../worlds/the-creator/README.md) — анализ событий, а не источник истории производства.

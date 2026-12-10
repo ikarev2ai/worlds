@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Майк Пондсмит | Автор настольной вселенной, консультант по связности, лицензирование и голос радиоведущего | [Eurogamer](https://www.eurogamer.net/making-cyberpunk-when-mike-pondsmith-met-cd-projekt-red) | Интервью и соглашение |
-| Адам Бадовский, Конрад Томашкевич, Габриэль Аматанджело | Режиссура разных этапов и частей производства | [Титры игры](https://en.wikipedia.org/wiki/Cyberpunk_2077) | Опубликованные роли |
-| Марцин Блаха, Томаш Мархевка и сценарная команда | Сценарий сначала на польском с последующим переводом | [GamePressure](https://www.gamepressure.com/newsroom/cyberpunk-2077-first-written-in-polish/z0de7) | Свидетельство квест-директора |
-| Марцин Янишевски и квест-команда | Связь с настольной вселенной, структура заданий и использование отброшенных сюжетных элементов | [Game Developer](https://www.gamedeveloper.com/design/-it-can-never-be-that-simple-designing-the-quests-of-i-cyberpunk-2077-i-) | Профессиональное объяснение |
-| Хироси Сакакибара и команда среды | Координация визуального строительства Найт-Сити | [IGN](https://www.ign.com/articles/cyberpunk-2077-environment-designer-explains-how-his-team-built-night-city) | Авторское описание дизайна |
-| Digital Scapes, Nvidia, QLOC и Jali Research | Инструменты, трассировка лучей, контроль качества и процедурная липсинхронизация | [GamesIndustry](https://www.gamesindustry.biz/cd-projekt-red-partners-with-digital-scapes-on-cyberpunk-2077), [Engadget](https://www.engadget.com/cyberpunk-2077-dialogue-language-lip-sync-artificial-intelligence-dubbing-154523977.html) | Технические партнёрства, не единое авторство |
-| Киану Ривз и команда локализации | Исполнение Джонни Сильверхенда через motion capture; тысячи актёров локализации | [Entertainment Weekly](https://ew.com/gaming/2019/06/12/keanu-reeves-cyberpunk-2077-interview/), [Polygon](https://www.polygon.com/gaming/506323/cyberpunk-2077-localization-data) | Свидетельства и производственные данные |
+| Майк Пондсмит | Автор настольной вселенной, консультант по связности, лицензирование и голос радиоведущего | [^1] | Интервью и соглашение |
+| Адам Бадовский, Конрад Томашкевич, Габриэль Аматанджело | Режиссура разных этапов и частей производства | [^2] | Опубликованные роли |
+| Марцин Блаха, Томаш Мархевка и сценарная команда | Сценарий сначала на польском с последующим переводом | [^3] | Свидетельство квест-директора |
+| Марцин Янишевски и квест-команда | Связь с настольной вселенной, структура заданий и использование отброшенных сюжетных элементов | [^4] | Профессиональное объяснение |
+| Хироси Сакакибара и команда среды | Координация визуального строительства Найт-Сити | [^5] | Авторское описание дизайна |
+| Digital Scapes, Nvidia, QLOC и Jali Research | Инструменты, трассировка лучей, контроль качества и процедурная липсинхронизация | [^6], [^7] | Технические партнёрства, не единое авторство |
+| Киану Ривз и команда локализации | Исполнение Джонни Сильверхенда через motion capture; тысячи актёров локализации | [^8], [^9] | Свидетельства и производственные данные |
 
 ## Предшествующие следы и условия
 
@@ -33,17 +33,17 @@
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | 1988 | Публикация настольной Cyberpunk | `W/O[cyberpunk_tabletop]` | Библиография |
-| Начало 2012 | Обращение CD Projekt Red к Пондсмиту и лицензионное разделение по дате 2077 | Соглашение | [Eurogamer](https://www.eurogamer.net/making-cyberpunk-when-mike-pondsmith-met-cd-projekt-red) |
-| 2013 | Ранние работы на REDengine 3; переход к разработке REDengine 4 из-за новых требований | Изменение технологического контура | [CD Projekt, отчёт 2017](https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/management-board-report-on-the-cd-projekt-capital-group-activity-in-2017-1.pdf) |
-| Многолетняя разработка | Создание среды и четырёх визуальных эпох Найт-Сити | Архитектура и дизайн-документы | [IGN](https://www.ign.com/articles/cyberpunk-2077-environment-designer-explains-how-his-team-built-night-city) |
-| 2018 | Приглашение Киану Ривза и запись Джонни Сильверхенда | Motion capture и сценарный материал | [Entertainment Weekly](https://ew.com/gaming/2019/06/12/keanu-reeves-cyberpunk-2077-interview/) |
+| Начало 2012 | Обращение CD Projekt Red к Пондсмиту и лицензионное разделение по дате 2077 | Соглашение | [^1] |
+| 2013 | Ранние работы на REDengine 3; переход к разработке REDengine 4 из-за новых требований | Изменение технологического контура | [^10] |
+| Многолетняя разработка | Создание среды и четырёх визуальных эпох Найт-Сити | Архитектура и дизайн-документы | [^5] |
+| 2018 | Приглашение Киану Ривза и запись Джонни Сильверхенда | Motion capture и сценарный материал | [^8] |
 | 10 декабря 2020 | Первый выпуск игры | `D/O[cyberpunk_2077_launch]` | Дата релиза |
 | Декабрь 2020 — июнь 2021 | Временное удаление из PlayStation Store и последующие исправления | Изменённые версии кода | Публичная история выпуска |
 | 2022 | Обновления для новых консолей и выход Edgerunners как отдельного аниме | `D/O[updates]`, `W/O[edgerunners]` | Библиография |
 | 2023 | Phantom Liberty | `D/O[phantom_liberty]` | Дата расширения |
 | 2025 | Версии Nintendo Switch 2 и macOS с Phantom Liberty | Новые платформенные следы | Даты релизов |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 От первого лица ожидалось более непосредственное присутствие в городе и взаимодействие с мегакорпорациями. Квесты допускали разный порядок прохождения, а повороты сохраняли важность. Элементы, исключённые из основной истории, могли становиться самостоятельными побочными заданиями, поэтому опубликованная игра содержит результаты перераспределения, а не только удаления материала.
 
@@ -52,8 +52,6 @@
 Дизайнеры опирались на Дитера Рамса, Сида Мида, Blade Runner, Ghost in the Shell, System Shock и Deus Ex. Старые здания получали новые технические элементы: например, деревянная дверь могла сочетаться со светодиодом системы безопасности. Градостроители консультировали планировку, а жёлтая айдентика отделяла игру от привычных образов жанра.
 
 Первый выпуск содержал технические проблемы, особенно на старых консолях. Последующие обновления, новые платформы, Phantom Liberty и Edgerunners образуют разные следы. Их нельзя ретроспективно считать одинаковым состоянием мира декабря 2020 года.
-
-## Восприятие и производные произведения
 
 Поклонник настольной игры может сравнивать новые события с правилами и историей Пондсмита, тогда как новый игрок знакомится с Найт-Сити через V. Выбор квестов и языковой версии дополнительно изменяет последовательность и форму восприятия.
 
@@ -70,9 +68,6 @@ H[pondsmith] -> +W/O[cyberpunk_tabletop]
 (H[player] <> D/O[cyberpunk_2077_launch,updates]) => MAY?(+H[player].U/M[night_city_local])
 (H[1..n] <> W/O[cyberpunk_tabletop,story_en]) -> +W/O[edgerunners]
 (H[player] <> D/O[phantom_liberty]) => MAY?(~H[player].U/M[night_city_local])
-(M[night_city_local] = M[pondsmith_cyberpunk]) = UNKNOWN
-ACCESS?(H[player],H[pondsmith].U) = FALSE
-TRANSMIT?(H[pondsmith].U,H[player].U) = FALSE
 ```
 
 Лицензия `W/O[license_2077]` отделена от содержания настольной игры. Польский и английский сценарии, первый код, обновления, расширение и аниме являются разными следами. `M[pondsmith_cyberpunk]` обозначает мир автора как интерпретацию UWI, не непосредственно измеренный объект.
@@ -86,10 +81,15 @@ TRANSMIT?(H[pondsmith].U,H[player].U) = FALSE
 
 ## Источники
 
-- [Eurogamer о встрече Пондсмита с CD Projekt Red](https://www.eurogamer.net/making-cyberpunk-when-mike-pondsmith-met-cd-projekt-red) — лицензия и консультации.
-- [IGN о строительстве Найт-Сити](https://www.ign.com/articles/cyberpunk-2077-environment-designer-explains-how-his-team-built-night-city) — визуальные источники и районы.
-- [GamesIndustry о визуальных эпохах](https://www.gamesindustry.biz/the-57-years-of-unseen-work-that-built-cyberpunk-2077s-night-city) — Entropism, Kitsch, Neomilitarism и Neokitsch.
-- [Game Developer о квестах](https://www.gamedeveloper.com/design/-it-can-never-be-that-simple-designing-the-quests-of-i-cyberpunk-2077-i-) — структура и переработка сюжета.
-- [Entertainment Weekly о Киану Ривзе](https://ew.com/gaming/2019/06/12/keanu-reeves-cyberpunk-2077-interview/) — исполнение Джонни.
-- [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Cyberpunk_2077) — титры, выпуск, обновления и расширения.
+[^1]: [Eurogamer о встрече Пондсмита с CD Projekt Red](https://www.eurogamer.net/making-cyberpunk-when-mike-pondsmith-met-cd-projekt-red) — лицензия и консультации.
+[^5]: [IGN о строительстве Найт-Сити](https://www.ign.com/articles/cyberpunk-2077-environment-designer-explains-how-his-team-built-night-city) — визуальные источники и районы.
+[^11]: [GamesIndustry о визуальных эпохах](https://www.gamesindustry.biz/the-57-years-of-unseen-work-that-built-cyberpunk-2077s-night-city) — Entropism, Kitsch, Neomilitarism и Neokitsch.
+[^4]: [Game Developer о квестах](https://www.gamedeveloper.com/design/-it-can-never-be-that-simple-designing-the-quests-of-i-cyberpunk-2077-i-) — структура и переработка сюжета.
+[^8]: [Entertainment Weekly о Киану Ривзе](https://ew.com/gaming/2019/06/12/keanu-reeves-cyberpunk-2077-interview/) — исполнение Джонни.
+[^2]: [Энциклопедическая статья об игре](https://en.wikipedia.org/wiki/Cyberpunk_2077) — титры, выпуск, обновления и расширения.
+[^3]: [GamePressure](https://www.gamepressure.com/newsroom/cyberpunk-2077-first-written-in-polish/z0de7).
+[^6]: [GamesIndustry](https://www.gamesindustry.biz/cd-projekt-red-partners-with-digital-scapes-on-cyberpunk-2077).
+[^7]: [Engadget](https://www.engadget.com/cyberpunk-2077-dialogue-language-lip-sync-artificial-intelligence-dubbing-154523977.html).
+[^9]: [Polygon](https://www.polygon.com/gaming/506323/cyberpunk-2077-localization-data).
+[^10]: [CD Projekt, отчёт 2017](https://www.cdprojekt.com/en/wp-content/uploads-en/2018/03/management-board-report-on-the-cd-projekt-capital-group-activity-in-2017-1.pdf).
 - [Cyberpunk 2077 в каталоге миров](../../worlds/cyberpunk-2077/README.md) — анализ событий, а не источник истории разработки.

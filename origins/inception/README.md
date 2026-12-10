@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Кристофер Нолан | Автор разработки и сценария, режиссёр и продюсер | [Telegraph](https://www.telegraph.co.uk/culture/film/filmmakersonfilm/7866677/Inception-Christopher-Nolan-interview.html), [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2010-apr-04-la-ca-inception4-2010apr04-story.html) | Авторские объяснения |
-| Эмма Томас | Продюсер и участник производства Syncopy | [Collider](https://collider.com/director-christopher-nolan-and-producer-emma-thomas-interview-inception-they-talk-3d-what-kind-of-cameras-they-used-pre-viz-wb-and-a-lot-more/) | Производственная роль |
-| Леонардо ДиКаприо | Исполнил Кобба, месяцами обсуждал сценарий и эмоциональную линию | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2010-apr-04-la-ca-inception4-2010apr04-story.html) | Автор и актёр о совместной работе |
+| Кристофер Нолан | Автор разработки и сценария, режиссёр и продюсер | [^1], [^2] | Авторские объяснения |
+| Эмма Томас | Продюсер и участник производства Syncopy | [^3] | Производственная роль |
+| Леонардо ДиКаприо | Исполнил Кобба, месяцами обсуждал сценарий и эмоциональную линию | [^2] | Автор и актёр о совместной работе |
 | Уолли Пфистер и команды шести стран | Создали визуальную форму съёмок в разных средах | Производственная библиография | Документированная работа |
-| Сью Кролл, Майкл Триттер и команда маркетинга | Разработали секретную вирусную кампанию и игровые объекты | [KCRW](http://www.kcrw.com/etc/programs/tb/tb100816finding_salt_marketi), [Wired](https://www.wired.com/2010/06/dream-share-manual/) | Производственная и маркетинговая роль |
-| Зак Хемси и Ханс Циммер | Музыка трейлера и фильма как разные звуковые следы | [Slashfilm](https://www.slashfilm.com/inception-trailer-composer-zack-hemsey-profiled/) | Различение вкладов, а не единый «braam» |
+| Сью Кролл, Майкл Триттер и команда маркетинга | Разработали секретную вирусную кампанию и игровые объекты | [^4], [^5] | Производственная и маркетинговая роль |
+| Зак Хемси и Ханс Циммер | Музыка трейлера и фильма как разные звуковые следы | [^6] | Различение вкладов, а не единый «braam» |
 
 ## Предшествующие следы и условия
 
@@ -31,27 +31,25 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 2001–2002 | Первая 80-страничная разработка после Insomnia | `W/O[dream_stealers_treatment]` | [Telegraph](https://www.telegraph.co.uk/culture/film/filmmakersonfilm/7866677/Inception-Christopher-Nolan-interview.html) |
-| Годы до 2008 | Откладывание ради опыта и влияние фильмов о ненастоящем мире | Другие произведения Нолана | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2010-apr-04-la-ca-inception4-2010apr04-story.html) |
-| После The Dark Knight | Шесть месяцев завершения сценария через идею совместного сна | Новый сценарий | [Telegraph](https://www.telegraph.co.uk/culture/film/filmmakersonfilm/7866677/Inception-Christopher-Nolan-interview.html) |
-| Несколько месяцев | Обсуждение с ДиКаприо и усиление эмоционального пути Кобба | Переработанный сценарий | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2010-apr-04-la-ca-inception4-2010apr04-story.html) |
-| Февраль 2009 | Warner купила спекулятивный сценарий | Соглашение | [Variety](https://variety.com/2009/film/features/nolan-tackles-inception-for-wb-1117999988/) |
+| 2001–2002 | Первая 80-страничная разработка после Insomnia | `W/O[dream_stealers_treatment]` | [^1] |
+| Годы до 2008 | Откладывание ради опыта и влияние фильмов о ненастоящем мире | Другие произведения Нолана | [^2] |
+| После The Dark Knight | Шесть месяцев завершения сценария через идею совместного сна | Новый сценарий | [^1] |
+| Несколько месяцев | Обсуждение с ДиКаприо и усиление эмоционального пути Кобба | Переработанный сценарий | [^2] |
+| Февраль 2009 | Warner купила спекулятивный сценарий | Соглашение | [^7] |
 | Июнь — ноябрь 2009 | Съёмки в шести странах от Токио до Канады | Отснятый материал | Производственная история |
-| Август 2009 — июнь 2010 | Секретная кампания: волчок, Mind Crime, PASIV-руководства, Cobol Job | `D/O[mind_crime,cobol_job,pasiv_manual]` | [Wired](https://www.wired.com/2010/06/dream-share-manual/), [UGO](https://web.archive.org/web/20120905110604/http://www.ugo.com/movies/new-inception-site-goes-viral) |
-| Май 2010 | Трейлер с Mind Heist Зака Хемси | `W/O[mind_heist]` | [Slashfilm](https://www.slashfilm.com/inception-trailer-composer-zack-hemsey-profiled/) |
+| Август 2009 — июнь 2010 | Секретная кампания: волчок, Mind Crime, PASIV-руководства, Cobol Job | `D/O[mind_crime,cobol_job,pasiv_manual]` | [^5], [^8] |
+| Май 2010 | Трейлер с Mind Heist Зака Хемси | `W/O[mind_heist]` | [^6] |
 | Июль 2010 | Премьера и выпуск | `W/O[inception]` | Дата релиза |
-| Ноябрь 2010 | Нолан упомянул возможную будущую игру | Заявленный, не реализованный проект | [Entertainment Weekly](http://insidemovies.ew.com/2010/11/30/christopher-nolan-batman-inception/) |
+| Ноябрь 2010 | Нолан упомянул возможную будущую игру | Заявленный, не реализованный проект | [^9] |
 | 2020 | Повторный показ к десятилетию | Новая форма доступа | Производственная история |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Совместный сон решал не только правила мира, но и драматургию: разные люди могут находиться в одном месте и менять его, поэтому понимание не передаётся как готовый объект. Эмоциональный путь Кобба перерабатывался с ДиКаприо до тех пор, пока он не стал движущей силой всей формы ограбления.
 
 Кампания повторяла устройство мира. Волчок сначала оставался единственным элементом сайта, затем падал и открывал Mind Crime. PASIV-чемодан получил QR-руководство, а Cobol Job — онлайн-приквел. Эти объекты позволяли исследовать мир без полного раннего раскрытия сюжета.
 
 Mind Heist создан отдельно от музыки фильма, поэтому звуковой тренд трейлеров нельзя приписывать одному композитору. Разные трейлеры и фильм имеют разных авторов звука.
-
-## Восприятие и производные произведения
 
 Зритель мог входить в мир через фильм, игру, руководство или комикс и получал разные его элементы. Секретность меняла не содержание фильма, а последовательность восприятия: сложная форма раскрывалась как игра, а не как заранее выданная схема.
 
@@ -67,9 +65,6 @@ H[nolan] -> +W/O[dream_stealers_treatment]
 (H[1..n] <> W/O[inception]) -> +D/O[mind_crime,cobol_job,pasiv_manual]
 (H[viewer] <> W/O[inception]) => MAY?(+H[viewer].U/M[inception_local])
 (H[viewer] <> D/O[mind_crime]) => MAY?(~H[viewer].U/M[inception_local])
-(M[dream_stealers_treatment] = M[inception_local]) = UNKNOWN
-ACCESS?(H[viewer],H[nolan].U) = FALSE
-TRANSMIT?(H[nolan].U,H[viewer].U) = FALSE
 ```
 
 Разработка и переработки отделены от фильма. Маркетинговые игры — новые цифровые следы, а не доказательство существования общего сна или доступа к `U` зрителя.
@@ -83,10 +78,14 @@ TRANSMIT?(H[nolan].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Telegraph, интервью Нолана](https://www.telegraph.co.uk/culture/film/filmmakersonfilm/7866677/Inception-Christopher-Nolan-interview.html) — ранняя разработка и совместный сон.
-- [Los Angeles Times о работе с ДиКаприо](https://www.latimes.com/archives/la-xpm-2010-apr-04-la-ca-inception4-2010apr04-story.html) — эмоциональная линия.
-- [Variety о покупке сценария](https://variety.com/2009/film/features/nolan-tackles-inception-for-wb-1117999988/) — решение Warner.
-- [Wired о PASIV-руководстве](https://www.wired.com/2010/06/dream-share-manual/) — материалы мира в маркетинге.
-- [Slashfilm о Mind Heist](https://www.slashfilm.com/inception-trailer-composer-zack-hemsey-profiled/) — отдельный звуковой след.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Inception) — производство и выпуск.
+[^1]: [Telegraph, интервью Нолана](https://www.telegraph.co.uk/culture/film/filmmakersonfilm/7866677/Inception-Christopher-Nolan-interview.html) — ранняя разработка и совместный сон.
+[^2]: [Los Angeles Times о работе с ДиКаприо](https://www.latimes.com/archives/la-xpm-2010-apr-04-la-ca-inception4-2010apr04-story.html) — эмоциональная линия.
+[^7]: [Variety о покупке сценария](https://variety.com/2009/film/features/nolan-tackles-inception-for-wb-1117999988/) — решение Warner.
+[^5]: [Wired о PASIV-руководстве](https://www.wired.com/2010/06/dream-share-manual/) — материалы мира в маркетинге.
+[^6]: [Slashfilm о Mind Heist](https://www.slashfilm.com/inception-trailer-composer-zack-hemsey-profiled/) — отдельный звуковой след.
+[^10]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Inception) — производство и выпуск.
+[^3]: [Collider](https://collider.com/director-christopher-nolan-and-producer-emma-thomas-interview-inception-they-talk-3d-what-kind-of-cameras-they-used-pre-viz-wb-and-a-lot-more/).
+[^4]: [KCRW](http://www.kcrw.com/etc/programs/tb/tb100816finding_salt_marketi).
+[^8]: [UGO](https://web.archive.org/web/20120905110604/http://www.ugo.com/movies/new-inception-site-goes-viral).
+[^9]: [Entertainment Weekly](http://insidemovies.ew.com/2010/11/30/christopher-nolan-batman-inception/).
 - [«Начало» в каталоге миров](../../worlds/inception/README.md) — анализ событий, а не источник истории создания.

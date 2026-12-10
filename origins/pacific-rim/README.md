@@ -12,14 +12,14 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Трэвис Бичем | Автор исходного образа, истории и подробного 25-страничного предложения; соавтор сценария | [Deadline](https://web.archive.org/web/20120512210325/http://www.deadline.com/2010/05/legendary-pictures-re-teams-with-clash-of-the-titans-scribe-on-pacific-rim/) | Авторская история и студийная сделка |
-| Гильермо дель Торо | Режиссёр, продюсер и соавтор сценария; провёл год совместной работы с Бичемом | [Deadline, интервью](https://deadline.com/2011/03/qa-guillermo-del-toro-on-why-he-will-direct-pacific-rim-after-at-the-mountains-of-madness-fell-apart-112413/) | Авторское интервью |
+| Трэвис Бичем | Автор исходного образа, истории и подробного 25-страничного предложения; соавтор сценария | [^1] | Авторская история и студийная сделка |
+| Гильермо дель Торо | Режиссёр, продюсер и соавтор сценария; провёл год совместной работы с Бичемом | [^2] | Авторское интервью |
 | Нил Кросс, Патрик Мелтон, Маркус Данстан и Дрю Пирс | Сценарные переработки без титрового указания | Производственная история | Вклад по сценам не установлен |
 | Гильермо Наварро | Оператор | Титры фильма | Производственная роль |
-| Уэйн Барлоу | Основной дизайнер кайдзю | [Los Angeles Times](http://herocomplex.latimes.com/movies/guillermo-del-toro-wants-pacific-rim-kaiju-to-start-from-scratch/) | Художественная роль |
-| Оскар Чикони, Дэвид Менг, Саймон Ли и Франсиско Руис Веласко | Дизайн существ и объектов | [Time Out](https://www.timeout.com/newyork/film/tony-q-a-pacific-rims-guillermo-del-toro) | Художественные роли |
-| Шейн Махан и Кейт Хоули | Костюмы пилотов | [HuffPost](https://www.huffpost.com/entry/pacific-rim-costumes_b_1663227) | Художественные роли |
-| Industrial Light & Magic | Визуальные эффекты | [USA Today](https://www.usatoday.com/story/life/movies/2013/07/09/pacific-rim-industrial-light-magic-del-toro-special-effects/2480799/) | Техническая роль |
+| Уэйн Барлоу | Основной дизайнер кайдзю | [^3] | Художественная роль |
+| Оскар Чикони, Дэвид Менг, Саймон Ли и Франсиско Руис Веласко | Дизайн существ и объектов | [^4] | Художественные роли |
+| Шейн Махан и Кейт Хоули | Костюмы пилотов | [^5] | Художественные роли |
+| Industrial Light & Magic | Визуальные эффекты | [^6] | Техническая роль |
 | Легендарные Pictures и Warner Bros. | Производство и дистрибуция | Студийные публикации | Организационные роли |
 
 ## Предшествующие следы и условия
@@ -34,19 +34,19 @@ Universal остановила «Хребты безумия» из-за бюд�
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 2007 | Образ боя робота и существа, идея двух пилотов и истории утраты | Ранние заметки Бичема | [Pacific Rim: Man, Machines & Monsters, фрагмент](https://web.archive.org/web/20130512184641/http://pacificrimbook.com/content/uploads/PacificRimSpread1.pdf) |
-| 28 мая 2010 | Legendary приобрела 25-страничное предложение | `W/O[pacific_rim_treatment]` | [Deadline](https://web.archive.org/web/20120512210325/http://www.deadline.com/2010/05/legendary-pictures-re-teams-with-clash-of-the-titans-scribe-on-pacific-rim/) |
+| 2007 | Образ боя робота и существа, идея двух пилотов и истории утраты | Ранние заметки Бичема | [^7] |
+| 28 мая 2010 | Legendary приобрела 25-страничное предложение | `W/O[pacific_rim_treatment]` | [^1] |
 | 2010 | Дель Торо согласился продюсировать и соавторствовать, сохраняя условную возможность режиссуры | Производственное соглашение | Студийная история |
-| 7 марта 2011 | «Хребты безумия» остановлены; вскоре дель Торо подтвердил режиссуру Pacific Rim | Смена производственного плана | [Deadline](https://deadline.com/2011/03/qa-guillermo-del-toro-on-why-he-will-direct-pacific-rim-after-at-the-mountains-of-madness-fell-apart-112413/) |
+| 7 марта 2011 | «Хребты безумия» остановлены; вскоре дель Торо подтвердил режиссуру Pacific Rim | Смена производственного плана | [^2] |
 | Год совместной работы | Бичем и дель Торо развивали сценарий; добавлены рождение кайдзю и взгляд ребёнка на атаку | `W/O[pacific_rim_screenplay]` | Интервью дель Торо |
-| До съёмок | Еженедельный отбор среди примерно ста кайдзю и ста егерей | Эскизы и дизайн-модели | [Los Angeles Times](http://herocomplex.latimes.com/movies/guillermo-del-toro-wants-pacific-rim-kaiju-to-start-from-scratch/) |
+| До съёмок | Еженедельный отбор среди примерно ста кайдзю и ста егерей | Эскизы и дизайн-модели | [^3] |
 | 14 ноября 2011 — апрель 2012 | Основные съёмки в Торонто под рабочими названиями Silent Seas и Still Seas | `D/O[film_footage]` | Производственные списки Торонто |
-| 103 съёмочных дня | Основная и дополнительная группы, интенсивный график дель Торо | Отснятый материал | [Variety](https://variety.com/2013/film/news/inside-pacific-rim-with-guillermo-del-toro-1200489073/) |
-| Постпроизводство | Удалено около часа материала; Иньярриту и Куарон помогали с монтажом | Монтажные версии | [Collider](https://collider.com/pacific-rim-deleted-scenes-blu-ray/) |
+| 103 съёмочных дня | Основная и дополнительная группы, интенсивный график дель Торо | Отснятый материал | [^8] |
+| Постпроизводство | Удалено около часа материала; Иньярриту и Куарон помогали с монтажом | Монтажные версии | [^9] |
 | Сорок недель дополнительной работы | Расширенная конверсия в 3D после первоначального отказа дель Торо | Стереоверсия | Интервью дель Торо |
 | 1 и 12 июля 2013 | Премьера в Мехико и выпуск в США | `W/O[pacific_rim_film]` | Библиография фильма |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Дель Торо хотел серьёзное, цветное приключение с ощущением воздуха и света, а не циничный тёмный летний фильм. Визуальными опорами были «Колосс» Гойи и боксёрские картины Джорджа Беллоуза. Хотя фильм посвящён Рэю Харрихаузену и Исиро Хонде, режиссёр просил дизайнеров не копировать «Годзиллу», «Гамеру» и другие готовые образы. Наследие жанра должно было ощущаться без набора прямых цитат.
 
@@ -55,8 +55,6 @@ Universal остановила «Хребты безумия» из-за бюд�
 Егери получали национальные и поведенческие признаки без простого географического орнамента. Gipsy Danger соединяла ар-деко Нью-Йорка с походкой стрелка Джона Уэйна, Cherno Alpha — формы советского танка и атомной установки, Crimson Typhoon — трёх пилотов и лакированное дерево, Striker Eureka — силуэт внедорожника и австралийский камуфляж. Запуски вдохновлялись сложными процедурами сериала «Thunderbirds».
 
 Съёмочная форма также влияла на восприятие масштаба. Дель Торо сначала отвергал 3D: при огромных размерах параллакс мог визуально уменьшить роботов и существ до человеческой модели. Позднее он согласился на конверсию, занявшую на сорок недель больше обычного. Это не доказывает одинаковый масштаб у всех зрителей, но показывает осознанную связь технологии и локального восприятия величины.
-
-## Восприятие и производные произведения
 
 Из смонтированного фильма удалили около часа материала, углублявшего персонажей. Дель Торо стремился сохранить примерно двухчасовую продолжительность и баланс между эмоциональными линиями и боевым приключением. Зритель прокатной версии получает более сжатую предысторию, чем зритель удалённых сцен, и может иначе объяснять мотивы героев.
 
@@ -71,9 +69,6 @@ Universal остановила «Хребты безумия» из-за бюд�
 (H[cast,crew,effects_team] <> W/O[pacific_rim_screenplay,kaiju_jaeger_designs]) -> +D/O[film_footage]
 (H[del_toro,editors] <> D/O[film_footage]) -> +W/O[pacific_rim_film]
 (H[viewer] <> W/O[pacific_rim_film]) => MAY?(+H[viewer].U/M[pacific_rim_local])
-(M[pacific_rim_beacham] = M[pacific_rim_local]) = UNKNOWN
-ACCESS?(H[viewer],H[beacham].U) = FALSE
-TRANSMIT?(H[beacham].U,H[viewer].U) = FALSE
 ```
 
 Образ на пляже фиксируется только по рассказу Бичема и не наблюдается напрямую. `W/O[santa_monica_environment]` обозначает материальную среду прогулки, а не её предполагаемое содержание в `U`. Совместный сценарий и дизайн не создают коллективного понимания.
@@ -87,10 +82,14 @@ TRANSMIT?(H[beacham].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Pacific Rim: Man, Machines & Monsters, фрагмент](https://web.archive.org/web/20130512184641/http://pacificrimbook.com/content/uploads/PacificRimSpread1.pdf) — исходный замысел Бичема.
-- [Deadline, приобретение предложения](https://web.archive.org/web/20120512210325/http://www.deadline.com/2010/05/legendary-pictures-re-teams-with-clash-of-the-titans-scribe-on-pacific-rim/) — ранняя студийная история.
-- [Deadline, интервью дель Торо](https://deadline.com/2011/03/qa-guillermo-del-toro-on-why-he-will-direct-pacific-rim-after-at-the-mountains-of-madness-fell-apart-112413/) — переход от «Хребтов безумия».
-- [Los Angeles Times о дизайне кайдзю](http://herocomplex.latimes.com/movies/guillermo-del-toro-wants-pacific-rim-kaiju-to-start-from-scratch/) — художественные правила.
-- [Variety о производстве](https://variety.com/2013/film/news/inside-pacific-rim-with-guillermo-del-toro-1200489073/) — съёмки и режиссёрский процесс.
-- [Библиография фильма](https://en.wikipedia.org/wiki/Pacific_Rim_(film)) — участники и выпуск.
+[^7]: [Pacific Rim: Man, Machines & Monsters, фрагмент](https://web.archive.org/web/20130512184641/http://pacificrimbook.com/content/uploads/PacificRimSpread1.pdf) — исходный замысел Бичема.
+[^1]: [Deadline, приобретение предложения](https://web.archive.org/web/20120512210325/http://www.deadline.com/2010/05/legendary-pictures-re-teams-with-clash-of-the-titans-scribe-on-pacific-rim/) — ранняя студийная история.
+[^2]: [Deadline, интервью дель Торо](https://deadline.com/2011/03/qa-guillermo-del-toro-on-why-he-will-direct-pacific-rim-after-at-the-mountains-of-madness-fell-apart-112413/) — переход от «Хребтов безумия».
+[^3]: [Los Angeles Times о дизайне кайдзю](http://herocomplex.latimes.com/movies/guillermo-del-toro-wants-pacific-rim-kaiju-to-start-from-scratch/) — художественные правила.
+[^8]: [Variety о производстве](https://variety.com/2013/film/news/inside-pacific-rim-with-guillermo-del-toro-1200489073/) — съёмки и режиссёрский процесс.
+[^10]: [Библиография фильма](https://en.wikipedia.org/wiki/Pacific_Rim_(film)) — участники и выпуск.
+[^4]: [Time Out](https://www.timeout.com/newyork/film/tony-q-a-pacific-rims-guillermo-del-toro).
+[^5]: [HuffPost](https://www.huffpost.com/entry/pacific-rim-costumes_b_1663227).
+[^6]: [USA Today](https://www.usatoday.com/story/life/movies/2013/07/09/pacific-rim-industrial-light-magic-del-toro-special-effects/2480799/).
+[^9]: [Collider](https://collider.com/pacific-rim-deleted-scenes-blu-ray/).
 - [«Тихоокеанский рубеж» в каталоге миров](../../worlds/pacific-rim/README.md) — анализ событий, а не источник истории производства.

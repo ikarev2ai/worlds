@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Хиронобу Сакагути | Автор исходной истории Gaia, режиссёр и продюсер | [Anime Dream](http://www.animedream.com/specials/ff-movie/interview_sakaguchi.shtml) | Авторское интервью и титры |
-| Эл Райнерт и Джефф Винтар | Переписали сценарий на основе истории Сакагути | [GameSpot](https://www.gamespot.com/articles/final-fantasy-the-movie/1100-2465389/) | Опубликованные роли |
+| Хиронобу Сакагути | Автор исходной истории Gaia, режиссёр и продюсер | [^1] | Авторское интервью и титры |
+| Эл Райнерт и Джефф Винтар | Переписали сценарий на основе истории Сакагути | [^2] | Опубликованные роли |
 | Мотонори Сакакибара | Сорежиссёр и оператор | Титры фильма | Опубликованная роль |
-| Джун Аида и Крис Ли | Продюсеры, организация Square Pictures и Columbia | [Animation World Network](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) | Производственная история |
-| Энди Джонс, Мэттью Хакетт и аниматоры | Анимация, ручные движения рук и лица, отдельные модели движения | [AWN](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) | Профессиональное свидетельство |
-| Минг-На Вен и другие актёры | Голосовые исполнения; Минг-На постепенно сформировала связь с Аки через голос | [Anime Dream](https://web.archive.org/web/20120722050813/http://www.animedream.com/ad/interviews/view/1802) | Свидетельство актрисы |
-| Команда Hawaii render farm | 960 рабочих станций и собственная производственная инфраструктура | [Hawaii Business](http://www.hawaiibusiness.com/finally-the-fantasy/) | Техническая история |
+| Джун Аида и Крис Ли | Продюсеры, организация Square Pictures и Columbia | [^3] | Производственная история |
+| Энди Джонс, Мэттью Хакетт и аниматоры | Анимация, ручные движения рук и лица, отдельные модели движения | [^3] | Профессиональное свидетельство |
+| Минг-На Вен и другие актёры | Голосовые исполнения; Минг-На постепенно сформировала связь с Аки через голос | [^4] | Свидетельство актрисы |
+| Команда Hawaii render farm | 960 рабочих станций и собственная производственная инфраструктура | [^5] | Техническая история |
 
 ## Предшествующие следы и условия
 
@@ -33,17 +33,17 @@
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | Исходная разработка | Сакагути написал историю Gaia | `W/O[gaia_story]` | Производственная библиография |
-| Следующие версии | Райнерт и Винтар переписали сценарий | Сценарий фильма | [GameSpot](https://www.gamespot.com/articles/final-fantasy-the-movie/1100-2465389/) |
-| Первые 18 месяцев | Создание SQFlesh и интеграция с Maya/RenderMan | `D/O[sqflesh]` | [AWN](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) |
-| Апрель 2000 | Партнёрство Square и Columbia Pictures | Производственное соглашение | [AWN](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) |
-| Основная анимация | Motion capture, ручная работа над руками и лицом, matte painting фонов | 1 327 сцен и цифровые материалы | [AWN](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) |
-| Около четырёх лет | Примерно 200 участников создали 141 964 кадра; среднее время кадра около 90 минут | `D/O[the_spirits_within]` | [Hawaii Business](http://www.hawaiibusiness.com/finally-the-fantasy/) |
-| Конец производства | Рост расходов и поиск новых источников финансирования | Финансовые решения | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2001-oct-05-fi-53689-story.html) |
+| Следующие версии | Райнерт и Винтар переписали сценарий | Сценарий фильма | [^2] |
+| Первые 18 месяцев | Создание SQFlesh и интеграция с Maya/RenderMan | `D/O[sqflesh]` | [^3] |
+| Апрель 2000 | Партнёрство Square и Columbia Pictures | Производственное соглашение | [^3] |
+| Основная анимация | Motion capture, ручная работа над руками и лицом, matte painting фонов | 1 327 сцен и цифровые материалы | [^3] |
+| Около четырёх лет | Примерно 200 участников создали 141 964 кадра; среднее время кадра около 90 минут | `D/O[the_spirits_within]` | [^5] |
+| Конец производства | Рост расходов и поиск новых источников финансирования | Финансовые решения | [^6] |
 | Июль 2001 | Премьера и выпуск | Публичный фильм | Дата релиза |
 | Август 2001 | Making of с концепт-артом, раскадровками и полным проектом сценария | Книга производственных материалов | BradyGames |
-| Январь 2002 | Закрытие Square Pictures | Организационное последствие | [Los Angeles Times](https://www.latimes.com/archives/la-xpm-2001-oct-05-fi-53689-story.html) |
+| Январь 2002 | Закрытие Square Pictures | Организационное последствие | [^6] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Фильм состоит из 141 964 кадров и около 15 терабайтов графических материалов. Для рендеринга использовались 960 рабочих станций Pentium III на Гавайях, а общий рабочий вклад оценивался примерно в 120 человеко-лет.
 
@@ -52,8 +52,6 @@ Motion capture не решал всё. Руки и мимика выполнял
 Голос Минг-На Вен был выбран за соответствие характеру Аки. Актриса описывала постепенное возникновение связи с персонажем и особую форму работы без присутствия других актёров. Это показывает, что цифровая Аки возникла из совместного следа сценария, модели, анимации и голоса, а не из одного алгоритма.
 
 Запланированное использование Аки в других фильмах не состоялось. Компьютерная модель не получила самостоятельной актёрской карьеры, а коммерческий результат и закрытие студии изменили производственную траекторию.
-
-## Восприятие и производные произведения
 
 Зритель может оценивать Аки как почти человеческую актрису или как неестественную цифровую маску. Эти противоположные отзывы относятся к разным локальным моделям и не доказывают наличие у Аки собственного понимания.
 
@@ -69,9 +67,6 @@ H[sakaguchi] -> +W/O[gaia_story]
 (H[animator,actor] <> D/O[models]) -> +D/O[the_spirits_within]
 (H[viewer] <> D/O[the_spirits_within]) => MAY?(+H[viewer].U/M[gaia_local])
 (H[viewer] <> D/O[making_of,commentaries]) => MAY?(~H[viewer].U/M[gaia_local])
-(M[gaia] = M[gaia_local]) = UNKNOWN
-ACCESS?(H[viewer],H[sakaguchi].U) = FALSE
-TRANSMIT?(H[sakaguchi].U,H[viewer].U) = FALSE
 ```
 
 `D/O[models]` не становится носителем `A` автоматически: здесь фиксируется цифровая форма персонажа, а не утверждается самостоятельное понимание Аки. Актриса, аниматоры и режиссёр сохраняют отдельные понимания.
@@ -85,10 +80,11 @@ TRANSMIT?(H[sakaguchi].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Animation World Network о производстве](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) — SQFlesh, анимация и инфраструктура.
-- [Hawaii Business о render farm](http://www.hawaiibusiness.com/finally-the-fantasy/) — рабочие станции и материалы.
-- [Anime Dream, интервью Сакагути](http://www.animedream.com/specials/ff-movie/interview_sakaguchi.shtml) — режиссёрское видение.
-- [Anime Dream, интервью Минг-На Вен](https://web.archive.org/web/20120722050813/http://www.animedream.com/ad/interviews/view/1802) — голосовая работа.
-- [Los Angeles Times о расходах](https://www.latimes.com/archives/la-xpm-2001-oct-05-fi-53689-story.html) — производственные последствия.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Final_Fantasy:_The_Spirits_Within) — титры и выпуск.
+[^3]: [Animation World Network о производстве](http://www.awn.com/animationworld/behind-scenes-final-fantasy-spirits-within) — SQFlesh, анимация и инфраструктура.
+[^5]: [Hawaii Business о render farm](http://www.hawaiibusiness.com/finally-the-fantasy/) — рабочие станции и материалы.
+[^1]: [Anime Dream, интервью Сакагути](http://www.animedream.com/specials/ff-movie/interview_sakaguchi.shtml) — режиссёрское видение.
+[^4]: [Anime Dream, интервью Минг-На Вен](https://web.archive.org/web/20120722050813/http://www.animedream.com/ad/interviews/view/1802) — голосовая работа.
+[^6]: [Los Angeles Times о расходах](https://www.latimes.com/archives/la-xpm-2001-oct-05-fi-53689-story.html) — производственные последствия.
+[^7]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Final_Fantasy:_The_Spirits_Within) — титры и выпуск.
+[^2]: [GameSpot](https://www.gamespot.com/articles/final-fantasy-the-movie/1100-2465389/).
 - [The Spirits Within в каталоге миров](../../worlds/final-fantasy-the-spirits-within/README.md) — анализ событий, а не источник истории создания.

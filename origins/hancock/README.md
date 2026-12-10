@@ -12,12 +12,12 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Винсент Нго | Написал Tonight, He Comes в 1996 году, желая перевернуть Superman в более реалистичную и сложную форму | [New York Post](https://web.archive.org/web/20110605222603/http://www.nypost.com/p/entertainment/movies/item_6MfynHMwe9FQoK4wJpd6RK;jsessionid=BE2E23C27E275122C261DE82D6E5D4E2) | Свидетельство друга автора |
-| Винс Гиллиган и Джон Огаст | Переписали исходный сценарий; Гиллиган создал следующий вариант после сделки Columbia | [Variety](https://variety.com/2005/film/markets-festivals/col-smith-get-hitched-to-hero-pic-1117918115/) | Производственная история |
-| Акива Голдсман | Поддержал приобретение и развитие сценария | [Variety](https://variety.com/2003/film/markets-festivals/goldsman-artisan-find-their-mann-for-tonight-1117884228/) | Продюсерская роль |
-| Майкл Манн, Джонатан Мостоу, Габриэле Муччино | Последовательно участвовали в разработке до выбора Берга | [Den of Geek](https://www.denofgeek.com/movies/the-troubled-development-of-hancock/) | Производственная хронология |
-| Питер Берг | Снял фильм, сравнивал исходный тон с Leaving Las Vegas и участвовал в его смягчении | [Philadelphia Inquirer](https://web.archive.org/web/20080804063054/http://www.philly.com/inquirer/columnists/steven_rea/20080629_On_Movies_.html) | Режиссёрское объяснение |
-| Уилл Смит | Исполнил роль и продюсировал, изменил очередь съёмок ради I Am Legend | [Variety](https://variety.com/2006/film/features/legend-reborn-again-at-warners-1200335002/) | Актёрская и производственная роль |
+| Винсент Нго | Написал Tonight, He Comes в 1996 году, желая перевернуть Superman в более реалистичную и сложную форму | [^1] | Свидетельство друга автора |
+| Винс Гиллиган и Джон Огаст | Переписали исходный сценарий; Гиллиган создал следующий вариант после сделки Columbia | [^2] | Производственная история |
+| Акива Голдсман | Поддержал приобретение и развитие сценария | [^3] | Продюсерская роль |
+| Майкл Манн, Джонатан Мостоу, Габриэле Муччино | Последовательно участвовали в разработке до выбора Берга | [^4] | Производственная хронология |
+| Питер Берг | Снял фильм, сравнивал исходный тон с Leaving Las Vegas и участвовал в его смягчении | [^5] | Режиссёрское объяснение |
+| Уилл Смит | Исполнил роль и продюсировал, изменил очередь съёмок ради I Am Legend | [^6] | Актёрская и производственная роль |
 | Колби Паркер и Пол Рубелл | Монтаж театральной и расширенной версий | Титры и домашние издания | Опубликованные роли |
 
 ## Предшествующие следы и условия
@@ -32,19 +32,19 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1996 | Нго написал Tonight, He Comes | `W/O[tonight_he_comes]` | [New York Post](https://web.archive.org/web/20110605222603/http://www.nypost.com/p/entertainment/movies/item_6MfynHMwe9FQoK4wJpd6RK;jsessionid=BE2E23C27E275122C261DE82D6E5D4E2) |
-| 2002 | Приобретение Artisan по рекомендации Голдсмана | Проект в разработке | [Variety](https://variety.com/2003/film/markets-festivals/goldsman-artisan-find-their-mann-for-tonight-1117884228/) |
-| Следующие версии | Переработка Гиллиганом и Огастом; смена режиссёра Манна на Мостоу | Новые тексты | [Den of Geek](https://www.denofgeek.com/movies/the-troubled-development-of-hancock/) |
-| Февраль 2005 | Columbia приобрела проект; Гиллиган написал второй вариант | Второй сценарий | [Variety](https://variety.com/2005/film/markets-festivals/col-smith-get-hitched-to-hero-pic-1117918115/) |
-| 2006 | Муччино заменил Мостоу; Смит сначала снялся в I Am Legend | Новый производственный план | [Variety](https://variety.com/2006/film/features/legend-reborn-again-at-warners-1200335002/) |
-| Октябрь 2006 | Берг назначен режиссёром и решил смягчить исследование самоубийственного алкоголика | Новая тональность | [Philadelphia Inquirer](https://web.archive.org/web/20080804063054/http://www.philly.com/inquirer/columnists/steven_rea/20080629_On_Movies_.html) |
-| Июль 2007 | Основные съёмки в Лос-Анджелесе | Отснятый материал | [Den of Geek](https://www.denofgeek.com/movies/the-troubled-development-of-hancock/) |
-| Май 2008 | Пересъёмки на Таймс-сквер | Дополнительный материал | [Philadelphia Inquirer](https://web.archive.org/web/20080804063054/http://www.philly.com/inquirer/columnists/steven_rea/20080629_On_Movies_.html) |
-| Два рейтинговых рассмотрения | MPAA дважды дал R, затем PG-13 после изменений и маркетинга действия и юмора | Изменённая форма | [The New York Times](https://www.nytimes.com/2008/05/04/movies/moviesspecial/04ciep.html) |
+| 1996 | Нго написал Tonight, He Comes | `W/O[tonight_he_comes]` | [^1] |
+| 2002 | Приобретение Artisan по рекомендации Голдсмана | Проект в разработке | [^3] |
+| Следующие версии | Переработка Гиллиганом и Огастом; смена режиссёра Манна на Мостоу | Новые тексты | [^4] |
+| Февраль 2005 | Columbia приобрела проект; Гиллиган написал второй вариант | Второй сценарий | [^2] |
+| 2006 | Муччино заменил Мостоу; Смит сначала снялся в I Am Legend | Новый производственный план | [^6] |
+| Октябрь 2006 | Берг назначен режиссёром и решил смягчить исследование самоубийственного алкоголика | Новая тональность | [^5] |
+| Июль 2007 | Основные съёмки в Лос-Анджелесе | Отснятый материал | [^4] |
+| Май 2008 | Пересъёмки на Таймс-сквер | Дополнительный материал | [^5] |
+| Два рейтинговых рассмотрения | MPAA дважды дал R, затем PG-13 после изменений и маркетинга действия и юмора | Изменённая форма | [^7] |
 | Июнь — июль 2008 | Премьера в Москве, 4K DCP и выпуск | `W/O[hancock]` | Дата релиза |
 | Ноябрь 2008 | DVD и Blu-ray с театральной 92-минутной и расширенной 102-минутной версиями | Два монтажных следа | Домашние издания |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Берг сравнивал исходный текст с Leaving Las Vegas: это было суровое исследование самоубийственного алкоголика-супергероя. Команда решила сделать его легче, поэтому финальный фильм имеет иную тональность, чем спекулятивный сценарий.
 
@@ -53,8 +53,6 @@
 MPAA дважды дала R. Для PG-13 убрали элемент statutory rape и переработали проблемные сцены, включая алкоголь, а маркетинг сместили к действию и юмору. Берг отмечал, что реклама дружелюбнее самого фильма, поэтому зритель мог формировать разные ожидания от исходного и финального тона.
 
 Домашние издания сохранили две версии: 92 и 102 минуты. Это позволяет сравнивать монтажные миры вместо предположения об одном обязательном финале.
-
-## Восприятие и производные произведения
 
 Зритель трейлера ожидал дружелюбный blockbuster, а читатель исходной истории мог ожидать мрачное исследование. Эти ожидания создают разные локальные миры, но не делают исходную разработку частью опубликованного фильма.
 
@@ -70,9 +68,6 @@ H[ngo] -> +W/O[tonight_he_comes]
 (H[1..n] <> W/O[hancock_r_cut]) -> +W/O[hancock_pg13,hancock_unrated]
 (H[viewer] <> W/O[hancock_pg13]) => MAY?(+H[viewer].U/M[hancock_local])
 (H[viewer] <> W/O[hancock_unrated]) => MAY?(+H[viewer].U/M[hancock_unrated_local])
-(M[hancock_local] = M[hancock_unrated_local]) = UNKNOWN
-ACCESS?(H[viewer],H[ngo].U) = FALSE
-TRANSMIT?(H[ngo].U,H[viewer].U) = FALSE
 ```
 
 Переработки Гиллигана и Огаста и изменение тона разделены. Две версии рейтинга и домашнего монтажа являются разными следами, а не автоматическим возвратом исходного замысла Нго.
@@ -86,9 +81,12 @@ TRANSMIT?(H[ngo].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [New York Post о замысле Нго](https://web.archive.org/web/20110605222603/http://www.nypost.com/p/entertainment/movies/item_6MfynHMwe9FQoK4wJpd6RK;jsessionid=BE2E23C27E275122C261DE82D6E5D4E2) — переворот Superman.
-- [Den of Geek о сложной разработке](https://www.denofgeek.com/movies/the-troubled-development-of-hancock/) — сценарии и режиссёры.
-- [Philadelphia Inquirer о Берге и съёмках](https://web.archive.org/web/20080804063054/http://www.philly.com/inquirer/columnists/steven_rea/20080629_On_Movies_.html) — тон и пересъёмки.
-- [The New York Times о рейтинге](https://www.nytimes.com/2008/05/04/movies/moviesspecial/04ciep.html) — MPAA и маркетинг.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Hancock_(film)) — производственная история и издания.
+[^1]: [New York Post о замысле Нго](https://web.archive.org/web/20110605222603/http://www.nypost.com/p/entertainment/movies/item_6MfynHMwe9FQoK4wJpd6RK;jsessionid=BE2E23C27E275122C261DE82D6E5D4E2) — переворот Superman.
+[^4]: [Den of Geek о сложной разработке](https://www.denofgeek.com/movies/the-troubled-development-of-hancock/) — сценарии и режиссёры.
+[^5]: [Philadelphia Inquirer о Берге и съёмках](https://web.archive.org/web/20080804063054/http://www.philly.com/inquirer/columnists/steven_rea/20080629_On_Movies_.html) — тон и пересъёмки.
+[^7]: [The New York Times о рейтинге](https://www.nytimes.com/2008/05/04/movies/moviesspecial/04ciep.html) — MPAA и маркетинг.
+[^8]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Hancock_(film)) — производственная история и издания.
+[^2]: [Variety](https://variety.com/2005/film/markets-festivals/col-smith-get-hitched-to-hero-pic-1117918115/).
+[^3]: [Variety](https://variety.com/2003/film/markets-festivals/goldsman-artisan-find-their-mann-for-tonight-1117884228/).
+[^6]: [Variety](https://variety.com/2006/film/features/legend-reborn-again-at-warners-1200335002/).
 - [«Хэнкок» в каталоге миров](../../worlds/hancock/README.md) — анализ событий, а не источник истории создания.

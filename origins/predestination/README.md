@@ -13,10 +13,10 @@
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
 | Роберт А. Хайнлайн | Автор рассказа 1959 года | Библиография рассказа | Исходный литературный след |
-| Майкл Спириг | Соавтор сценария, режиссёр и продюсер | [The Australian](https://www.theaustralian.com.au/culture/film/spierig-brothers-tackle-time-travel-in-their-new-movie-predestination/news-story/e5bef0e17c8234083a8d58fbaf2cfd80) | Авторское интервью и производственная роль |
-| Питер Спириг | Соавтор сценария, режиссёр, продюсер и композитор | [The Australian](https://www.theaustralian.com.au/culture/film/spierig-brothers-tackle-time-travel-in-their-new-movie-predestination/news-story/e5bef0e17c8234083a8d58fbaf2cfd80) | Авторское интервью и производственная роль |
+| Майкл Спириг | Соавтор сценария, режиссёр и продюсер | [^1] | Авторское интервью и производственная роль |
+| Питер Спириг | Соавтор сценария, режиссёр, продюсер и композитор | [^1] | Авторское интервью и производственная роль |
 | Сара Снук | Исполнительница центральной роли | Титры и интервью создателей | Актёрское воплощение |
-| Итан Хоук | Исполнитель агента и участник раннего чтения сценария | [The Guardian](https://www.theguardian.com/film/2014/nov/29/ethan-hawke-boyhood-before-midnight) | Авторское интервью |
+| Итан Хоук | Исполнитель агента и участник раннего чтения сценария | [^2] | Авторское интервью |
 | Бен Нотт | Оператор | Титры фильма | Производственная роль |
 | Мэтт Вилла | Монтажёр | Титры фильма | Производственная роль |
 | Wolfhound Pictures, Blacklab Entertainment, Screen Australia и Screen Queensland | Производство и поддержка | Титры и отчёты о съёмках | Организационные роли |
@@ -34,26 +34,24 @@
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
 | 1959 | Публикация «—All You Zombies—» | `W/O[all_you_zombies]` | Библиография рассказа |
-| До 14 мая 2012 | Спириги написали сценарий Predestination | `W/O[predestination_screenplay]` | [Variety](https://variety.com/2012/film/news/predestination-eyes-early-2013-shoot-1118053997/) |
-| 14 мая 2012 | Объявлены режиссура братьев и участие Хоука | Производственный план | [Variety](https://variety.com/2012/film/news/predestination-eyes-early-2013-shoot-1118053997/) |
-| Февраль 2013 | Подготовка к шестинедельным съёмкам в Мельбурне | Предпроизводственный план | [IF Magazine](https://web.archive.org/web/20160303223835/http://if.com.au/2013/02/19/article/EXCLUSIVE-Spierig-brothers-Predestination-to-shoot-in-April/HJUXVCUZJE.html) |
+| До 14 мая 2012 | Спириги написали сценарий Predestination | `W/O[predestination_screenplay]` | [^3] |
+| 14 мая 2012 | Объявлены режиссура братьев и участие Хоука | Производственный план | [^3] |
+| Февраль 2013 | Подготовка к шестинедельным съёмкам в Мельбурне | Предпроизводственный план | [^4] |
 | 8 апреля 2013 | Запланированное начало основных съёмок | Производственный график | IF Magazine |
-| Май 2013 | Подтверждены идущие съёмки и участие Ноя Тейлора | `D/O[film_footage]` | [IF Magazine](https://web.archive.org/web/20160402221715/http://if.com.au/2013/05/13/article/Noah-Taylor-joins-Hawke-Snook-in-Predestination-cast/TIJODGNVSJ.html) |
+| Май 2013 | Подтверждены идущие съёмки и участие Ноя Тейлора | `D/O[film_footage]` | [^5] |
 | Шесть недель | Работа преимущественно в Docklands Studios и на мельбурнских локациях | Павильонные и натурные кадры | Производственная хронология |
-| 8 марта 2014 | Мировая премьера на SXSW | `W/O[predestination_film]` | [Variety](https://variety.com/2014/film/reviews/sxsw-film-review-predestination-1201128430/) |
-| 31 июля и 28 августа 2014 | Открытие Melbourne International Film Festival и австралийский прокат | Фестивальные и прокатные следы | [Архив MIFF](https://web.archive.org/web/20140802165418/http://miff.com.au/openingnightgala2014) |
-| Декабрь 2014 — февраль 2015 | Семиминутный фрагмент, американский и британский выпуски | Рекламные и прокатные версии | [Collider](https://collider.com/predestination-opening-scene-clip/) |
+| 8 марта 2014 | Мировая премьера на SXSW | `W/O[predestination_film]` | [^6] |
+| 31 июля и 28 августа 2014 | Открытие Melbourne International Film Festival и австралийский прокат | Фестивальные и прокатные следы | [^7] |
+| Декабрь 2014 — февраль 2015 | Семиминутный фрагмент, американский и британский выпуски | Рекламные и прокатные версии | [^8] |
 | 2015 | Документальный фильм All You Zombies: Bringing Predestination to Life | Производственные интервью | Библиография документального фильма |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Фильм создавался преимущественно в Мельбурне. Docklands Studios дали павильонную базу, а Abbotsford Convent, фойе 333 Collins Street, старый квадрангл Мельбурнского университета и RMIT Design Hub предоставили разные архитектурные среды. Мировые эпохи фильма собраны из современных австралийских мест, а не из натурной Америки Хайнлайна.
 
 Выбор Сары Снук соответствовал предпочтению Спиригов работать с менее известными актёрами. Майкл сравнивал её способности с Кейт Бланшетт. Одна актриса связывает разные состояния центрального персонажа, поэтому телесная непрерывность исполнения становится частью способа рассказать временную идентичность. Точное распределение грима, голоса и актёрских приёмов требует отдельных производственных материалов; по одному фильму его нельзя восстановить полностью.
 
 Питер Спириг написал музыку, Нотт отвечал за изображение, Вилла — за монтаж. Для истории с причинной петлёй порядок раскрытия информации особенно важен: зритель конструирует модель событий последовательно и может перестраивать её после каждого откровения. Монтаж не передаёт готовую хронологию как единую схему с первой сцены.
-
-## Восприятие и производные произведения
 
 Хоук связывал фильм с вопросом идентичности, доступным не только любителям фантастики. Зритель может сосредоточиться на парадоксе, судьбе персонажа или самосоздании. Эти прочтения возникают из одного фильма, но не обязаны совпадать с намерением Спиригов.
 
@@ -69,9 +67,6 @@
 (H[cast,crew] <> W/O[predestination_screenplay,melbourne_locations]) -> +D/O[film_footage]
 (H[spierig_brothers,villa] <> D/O[film_footage]) -> +W/O[predestination_film]
 (H[viewer] <> W/O[predestination_film]) => MAY?(+H[viewer].U/M[time_loop_local])
-(M[time_loop_screenplay] = M[time_loop_local]) = UNKNOWN
-ACCESS?(H[viewer],H[peter_spierig].U) = FALSE
-TRANSMIT?(H[peter_spierig].U,H[viewer].U) = FALSE
 ```
 
 Изменение понимания актёров отмечено лишь как возможность, поскольку публичные заявления не измеряют его непосредственно. Мир сценария не приписывается обоим братьям как общий `U`; формула использует обозначение произведения, а не коллективное понимание.
@@ -85,9 +80,13 @@ TRANSMIT?(H[peter_spierig].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [The Australian, интервью Спиригов](https://www.theaustralian.com.au/culture/film/spierig-brothers-tackle-time-travel-in-their-new-movie-predestination/news-story/e5bef0e17c8234083a8d58fbaf2cfd80) — отношение к рассказу и съёмки.
-- [Variety, запуск проекта](https://variety.com/2012/film/news/predestination-eyes-early-2013-shoot-1118053997/) — сценарий и производственный план.
-- [IF Magazine, подготовка съёмок](https://web.archive.org/web/20160303223835/http://if.com.au/2013/02/19/article/EXCLUSIVE-Spierig-brothers-Predestination-to-shoot-in-April/HJUXVCUZJE.html) — мельбурнский производственный период.
-- [The Guardian, интервью Итана Хоука](https://www.theguardian.com/film/2014/nov/29/ethan-hawke-boyhood-before-midnight) — восприятие сценария актёром.
-- [Библиография фильма](https://en.wikipedia.org/wiki/Predestination_(film)) — участники, локации и выпуск.
+[^1]: [The Australian, интервью Спиригов](https://www.theaustralian.com.au/culture/film/spierig-brothers-tackle-time-travel-in-their-new-movie-predestination/news-story/e5bef0e17c8234083a8d58fbaf2cfd80) — отношение к рассказу и съёмки.
+[^3]: [Variety, запуск проекта](https://variety.com/2012/film/news/predestination-eyes-early-2013-shoot-1118053997/) — сценарий и производственный план.
+[^4]: [IF Magazine, подготовка съёмок](https://web.archive.org/web/20160303223835/http://if.com.au/2013/02/19/article/EXCLUSIVE-Spierig-brothers-Predestination-to-shoot-in-April/HJUXVCUZJE.html) — мельбурнский производственный период.
+[^2]: [The Guardian, интервью Итана Хоука](https://www.theguardian.com/film/2014/nov/29/ethan-hawke-boyhood-before-midnight) — восприятие сценария актёром.
+[^9]: [Библиография фильма](https://en.wikipedia.org/wiki/Predestination_(film)) — участники, локации и выпуск.
+[^5]: [IF Magazine](https://web.archive.org/web/20160402221715/http://if.com.au/2013/05/13/article/Noah-Taylor-joins-Hawke-Snook-in-Predestination-cast/TIJODGNVSJ.html).
+[^6]: [Variety](https://variety.com/2014/film/reviews/sxsw-film-review-predestination-1201128430/).
+[^7]: [Архив MIFF](https://web.archive.org/web/20140802165418/http://miff.com.au/openingnightgala2014).
+[^8]: [Collider](https://collider.com/predestination-opening-scene-clip/).
 - [«Патруль времени» в каталоге миров](../../worlds/predestination/README.md) — анализ событий, а не источник истории производства.

@@ -17,9 +17,9 @@
 | Wydawnictwo MON | Издатель книжного сборника 1964 года | Первое издание | Публикация |
 | Вендейн Акерман | Переводчик первого английского издания с немецкого | Seabury Press, 1973 | Промежуточная переводная цепочка |
 | Билл Джонстон | Переводчик прямого английского издания с польского | MIT Press, 2006 | Новая переводная форма |
-| Майкл Редстоун | Приобрёл права на нереализованную экранизацию конца 1960-х | [Лем о правах](https://solaris.lem.pl/home/czytelnia/wywiady/319-swiety-spokoj?start=2) | Нереализованный производственный след |
-| Керстин Экман | Создатель учебной игры Rymdresa 1991 года | [University of Gothenburg](https://web.archive.org/web/20261005075357/https://www.gu.se/en/news/with-a-digital-focus-on-humanities) | Отдельная интерактивная форма |
-| Рафал Миколайчик | Автор комикса 2019 года | [IGN Polska](https://pl.ign.com/komiks/25771/feature/wywiad-z-rafalem-mikolajczykiem-autorem-komiksu-niezwyciezony) | Графическая адаптация |
+| Майкл Редстоун | Приобрёл права на нереализованную экранизацию конца 1960-х | [^1] | Нереализованный производственный след |
+| Керстин Экман | Создатель учебной игры Rymdresa 1991 года | [^2] | Отдельная интерактивная форма |
+| Рафал Миколайчик | Автор комикса 2019 года | [^3] | Графическая адаптация |
 | Starward Industries | Разработчик игры 2023 года | Производственные материалы | Отдельная интерактивная адаптация |
 
 ## Предшествующие следы и условия
@@ -37,15 +37,15 @@
 | 1963 | Публикация частями в Gazeta Białostocka | `W/O[invincible_serial]` | Библиография |
 | 1964 | Книжный сборник Niezwyciężony i inne opowiadania | `W/O[the_invincible_polish]` | Wydawnictwo MON |
 | 1967 | Немецкий перевод | `W/O[invincible_german]` | Библиография |
-| Конец 1960-х | Редстоун приобрёл права, но не нашёл продюсеров | Нереализованный кинопроект | [Лем о правах](https://solaris.lem.pl/home/czytelnia/wywiady/319-swiety-spokoj?start=2) |
+| Конец 1960-х | Редстоун приобрёл права, но не нашёл продюсеров | Нереализованный кинопроект | [^1] |
 | 1973 | Английский перевод Акерман с немецкого | `W/O[invincible_english_1973]` | Seabury Press |
-| 1991 | Rymdresa Керстин Экман | `D/O[rymdresa]` | [University of Gothenburg](https://web.archive.org/web/20261005075357/https://www.gu.se/en/news/with-a-digital-focus-on-humanities) |
+| 1991 | Rymdresa Керстин Экман | `D/O[rymdresa]` | [^2] |
 | 2006 | Прямой английский перевод Джонстона | `W/O[invincible_english_2006]` | MIT Press |
 | 2019 | Комикс Миколайчика | `W/O[invincible_comic]` | Издательство комикса |
 | 2020 | Анонс игры Starward Industries | Производственный проект | Публичный анонс |
 | 6 ноября 2023 | Выпуск игры | `D/O[invincible_game]` | Платформенные материалы |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Рой нельзя понимать как одного гигантского робота с человеческой целью. Маленькие элементы взаимодействуют и создают поведение, которое люди пытаются классифицировать. Мир поэтому связан с пределами исследования: наблюдатель видит результат, но не обязан знать правила возникновения сложности.
 
@@ -54,8 +54,6 @@
 Первый английский перевод прошёл через немецкий, поэтому англоязычная реконструкция 1973 года зависела от двух переводных звеньев. Джонстон создал прямой перевод с польского в 2006 году. Сравнивать версии нужно как разные следы, а не как один нейтральный текст.
 
 Права на фильм не привели к производству. Лем иронично говорил, что фильм, вероятно, был бы плохим, но принёс много денег. Это свидетельство его отношения к сделке, а не к содержанию несуществующего фильма.
-
-## Восприятие и производные произведения
 
 Читатель может видеть рой как экологическую систему, технологию или независимую разумную среду. Эти модели отражают разные способы понимания и не доказывают наличие человеческого `U` у роя. Нельзя приписывать ему цель просто потому, что его поведение опасно.
 
@@ -71,9 +69,6 @@ H[lem] -> +W/O[invincible_serial]
 (H[johnston] <> W/O[the_invincible_polish]) -> +W/O[invincible_english_2006]
 (H[reader] <> W/O[the_invincible_polish]) => MAY?(+H[reader].U/M[necroevolution_local])
 (H[game_team] <> W/O[the_invincible_polish]) -> +D/O[invincible_game]
-(M[necroevolution_lem] = M[necroevolution_local]) = UNKNOWN
-ACCESS?(H[reader],H[lem].U) = FALSE
-TRANSMIT?(H[lem].U,H[reader].U) = FALSE
 ```
 
 Рой внутри произведения не получает автоматического `U`: роман ставит вопрос о категориях, а не даёт ответ о внутреннем понимании. В исследовании создания сам роман остаётся следом Лема, а не измерением понимания автора.
@@ -87,9 +82,9 @@ TRANSMIT?(H[lem].U,H[reader].U) = FALSE
 
 ## Источники
 
-- [Библиография романа](https://en.wikipedia.org/wiki/The_Invincible) — сериал, книга и переводы.
-- [Лем о нереализованной экранизации](https://solaris.lem.pl/home/czytelnia/wywiady/319-swiety-spokoj?start=2) — права и его оценка сделки.
-- [University of Gothenburg о Rymdresa](https://web.archive.org/web/20261005075357/https://www.gu.se/en/news/with-a-digital-focus-on-humanities) — ранняя цифровая адаптация.
-- [IGN Polska об авторе комикса](https://pl.ign.com/komiks/25771/feature/wywiad-z-rafalem-mikolajczykiem-autorem-komiksu-niezwyciezony) — графическая форма.
-- [The Gamer об игровой адаптации](https://www.thegamer.com/the-invincible-stanislaw-lem-game-witcher/) — современный интерактивный контур.
+[^4]: [Библиография романа](https://en.wikipedia.org/wiki/The_Invincible) — сериал, книга и переводы.
+[^1]: [Лем о нереализованной экранизации](https://solaris.lem.pl/home/czytelnia/wywiady/319-swiety-spokoj?start=2) — права и его оценка сделки.
+[^2]: [University of Gothenburg о Rymdresa](https://web.archive.org/web/20261005075357/https://www.gu.se/en/news/with-a-digital-focus-on-humanities) — ранняя цифровая адаптация.
+[^3]: [IGN Polska об авторе комикса](https://pl.ign.com/komiks/25771/feature/wywiad-z-rafalem-mikolajczykiem-autorem-komiksu-niezwyciezony) — графическая форма.
+[^5]: [The Gamer об игровой адаптации](https://www.thegamer.com/the-invincible-stanislaw-lem-game-witcher/) — современный интерактивный контур.
 - [«Непобедимый» в каталоге миров](../../worlds/the-invincible/README.md) — анализ событий, а не источник истории написания.

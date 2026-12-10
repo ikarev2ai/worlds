@@ -12,13 +12,13 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Орсон Скотт Кард | Автор рассказа, романа и последующих книг, соучастник адаптаций | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) | Авторские воспоминания и библиографическая история |
-| Бен Бова | Отклонил первую версию и принял изменённую для Analog | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) | Редакционная история |
-| Барбара Бова | Предложила обратиться к Тому Доэрти с Speaker for the Dead | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) | История контракта |
-| Том Доэрти и Tor Books | Принял Speaker for the Dead и согласился на отдельный роман об Эндере | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) | Издательское решение |
-| Бет Мичем и редакция Tor | Согласовала выход в январе с учётом периода номинирования | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) | Публикационная стратегия |
-| Гэвин Худ и производственная команда | Создали экранизацию при участии Карда как продюсера | [Los Angeles Times](https://latimesblogs.latimes.com/movies/2010/09/orson-scott-card-enders-game-gavin-hood.html) | Производственная роль |
-| Габриэль де Куир, Стефан Рудники и актёрский состав | Создали полную звуковую драму Ender’s Game Alive | [Skyboat Media](http://skyboatmedia.com/enders-game-alive/) | Готовое производное произведение |
+| Орсон Скотт Кард | Автор рассказа, романа и последующих книг, соучастник адаптаций | [^1] | Авторские воспоминания и библиографическая история |
+| Бен Бова | Отклонил первую версию и принял изменённую для Analog | [^1] | Редакционная история |
+| Барбара Бова | Предложила обратиться к Тому Доэрти с Speaker for the Dead | [^1] | История контракта |
+| Том Доэрти и Tor Books | Принял Speaker for the Dead и согласился на отдельный роман об Эндере | [^1] | Издательское решение |
+| Бет Мичем и редакция Tor | Согласовала выход в январе с учётом периода номинирования | [^1] | Публикационная стратегия |
+| Гэвин Худ и производственная команда | Создали экранизацию при участии Карда как продюсера | [^2] | Производственная роль |
+| Габриэль де Куир, Стефан Рудники и актёрский состав | Создали полную звуковую драму Ender’s Game Alive | [^3] | Готовое производное произведение |
 
 ## Предшествующие следы и условия
 
@@ -32,21 +32,21 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Юность Карда | Вопрос о подготовке солдат к микрогравитации | Замысел боевой комнаты | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/): воспоминание |
-| Июнь 1976 | Принятие изменённого рассказа Беном Бовой | Редакционное решение | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) |
+| Юность Карда | Вопрос о подготовке солдат к микрогравитации | Замысел боевой комнаты | [^1]: воспоминание |
+| Июнь 1976 | Принятие изменённого рассказа Беном Бовой | Редакционное решение | [^1] |
 | Август 1977 | Публикация рассказа в Analog | `W/O[enders_game_story]` | Библиография |
-| Начало 1980-х | Speaker for the Dead принят по наброску, но написание остановилось | Незавершённые главы | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) |
-| Встреча в Далласе | Решение сначала написать самостоятельную историю Эндера | Новый договор | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) |
-| Около недели | Написание первых глав | Черновик | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) |
-| Три недели после возвращения | Завершение остального романа | Полный черновик | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) |
+| Начало 1980-х | Speaker for the Dead принят по наброску, но написание остановилось | Незавершённые главы | [^1] |
+| Встреча в Далласе | Решение сначала написать самостоятельную историю Эндера | Новый договор | [^1] |
+| Около недели | Написание первых глав | Черновик | [^1] |
+| Три недели после возвращения | Завершение остального романа | Полный черновик | [^1] |
 | Январь 1985 | Публикация в твёрдой обложке с расчётом на период номинаций | `W/O[enders_game]` | Tor Books |
 | 1986 | Speaker for the Dead | Продолжение | Tor Books |
 | 1991 | Обновлённая политическая редакция после распада СССР и конца холодной войны | `W/O[enders_game_1991]` | Библиография |
-| 1991 и 1996 | Xenocide и Children of the Mind выросли из проекта Philotes | Две книги | [Kirkus](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) |
+| 1991 и 1996 | Xenocide и Children of the Mind выросли из проекта Philotes | Две книги | [^1] |
 | 1999 | Ender’s Shadow открыл параллельную линию Бина | Новая непрерывность | Библиография |
 | 2013 | Экранизация Худа и Ender’s Game Alive с более чем 30 актёрами и 100 ролями | Фильм и звуковая драма | Производственная библиография |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Кард писал первые главы за неделю, оставил работу ради тура по другой книге и закончил роман за три недели после возвращения. Присутствие почти шестилетнего сына было случайным источником наблюдений за детской речью, а не прямым прототипом всех детей Боевой школы.
 
@@ -55,8 +55,6 @@ Tor выбрал январь вместо декабрьского запуск
 Редакция 1991 года изменила политические сведения после распада СССР. Поэтому читатели разных лет получают разные тексты. Ender’s Shadow не является простым сокращением: Бин получает собственную параллельную линию.
 
 Фильм был долго откладывался из-за внутренней работы в сознании Эндера. Кард согласился на него при условии верности истории и оценил как результат работы заинтересованных людей, предупреждая, что полной буквальности не будет. Звуковая драма включает дополнительные связи с другими книгами и не ограничивается первым романом.
-
-## Восприятие и производные произведения
 
 Читатель рассказа получает концентрированную боевую комнату, а читатель романа — расширенную биографию. Редакция 1991 года создаёт другой политический фон. Параллельные книги позволяют перестроить одни события из-за другого носителя.
 
@@ -73,9 +71,6 @@ H[card] -> +W/O[enders_game_story_rejected]
 (H[reader] <> W/O[enders_game_story]) => MAY?(+H[reader].U/M[enders_story_local])
 (H[reader] <> W/O[enders_game]) => MAY?(+H[reader].U/M[enders_game_local])
 (H[1..n] <> W/O[enders_game]) -> +W/O[film_2013,audioplay_2013]
-(M[enders_story_local] = M[enders_game_local]) = UNKNOWN
-ACCESS?(H[reader],H[card].U) = FALSE
-TRANSMIT?(H[card].U,H[reader].U) = FALSE
 ```
 
 Отклонённая и опубликованная версии различаются, хотя их содержание известно не полностью. Роман, политическая редакция, фильм и звуковая драма создают отдельные следы; `W/O[political_history]` обозначает документированные события, а не время как переносчик `U`.
@@ -89,9 +84,9 @@ TRANSMIT?(H[card].U,H[reader].U) = FALSE
 
 ## Источники
 
-- [Kirkus, история Ender’s Game](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) — замысел, публикация и расширение романа.
-- [Hatrack River, текст рассказа 1977 года](http://www.hatrack.com/osc/stories/enders-game.shtml) — первичная опубликованная форма.
-- [Los Angeles Times об экранизации](https://latimesblogs.latimes.com/movies/2010/09/orson-scott-card-enders-game-gavin-hood.html) — производство и участие Карда.
-- [Skyboat Media, Ender’s Game Alive](http://skyboatmedia.com/enders-game-alive/) — звуковая адаптация.
-- [Энциклопедическая статья о романе](https://en.wikipedia.org/wiki/Ender%27s_Game) — редакции и другие версии.
+[^1]: [Kirkus, история Ender’s Game](https://www.kirkusreviews.com/news-and-features/articles/orson-scott-cards-career-defining-story-ienders-ga/) — замысел, публикация и расширение романа.
+[^4]: [Hatrack River, текст рассказа 1977 года](http://www.hatrack.com/osc/stories/enders-game.shtml) — первичная опубликованная форма.
+[^2]: [Los Angeles Times об экранизации](https://latimesblogs.latimes.com/movies/2010/09/orson-scott-card-enders-game-gavin-hood.html) — производство и участие Карда.
+[^3]: [Skyboat Media, Ender’s Game Alive](http://skyboatmedia.com/enders-game-alive/) — звуковая адаптация.
+[^5]: [Энциклопедическая статья о романе](https://en.wikipedia.org/wiki/Ender%27s_Game) — редакции и другие версии.
 - [«Игра Эндера» в каталоге миров](../../worlds/enders-game/README.md) — анализ событий, а не источник истории создания.

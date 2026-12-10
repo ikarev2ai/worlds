@@ -12,15 +12,15 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Джозеф Косински | Автор истории, режиссёр и продюсер; разрабатывал изображения и историю в течение нескольких лет | [Empire](https://www.empireonline.com/movies/news/joseph-kosinski-oblivion/) | Авторское интервью |
-| Арвид Нельсон | Заявленный соавтор невыпущенного графического романа | [Архив Comic Book Resources](https://web.archive.org/web/20160304063245/http://www.comicbookresources.com/?page=article&id=27355) | Проектная роль; объём фактического вклада не раскрыт |
+| Джозеф Косински | Автор истории, режиссёр и продюсер; разрабатывал изображения и историю в течение нескольких лет | [^1] | Авторское интервью |
+| Арвид Нельсон | Заявленный соавтор невыпущенного графического романа | [^2] | Проектная роль; объём фактического вклада не раскрыт |
 | Уильям Монахан | Автор ранней сценарной версии с Косински | История производства | Сценарная роль |
-| Карл Гайдушек | Первая переработка сценария | [The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/karl-gajdusek-tapped-write-disney-168437) | Сценарная роль |
+| Карл Гайдушек | Первая переработка сценария | [^3] | Сценарная роль |
 | Майкл Арндт, указанный как Майкл де Брюйн | Финальная переработка после перехода к Universal | История производства | Сценарная роль |
-| Дэниел Саймон | Ведущий дизайнер транспорта, включая Bubble Ship | [Core77](https://www.core77.com/posts/25297/Architecture-n-Design-in-the-Movies) | Дизайнерские объяснения |
-| Клаудио Миранда | Оператор; совместно с Косински разрабатывал проекционную систему Sky Tower | [Studio Daily](https://web.archive.org/web/20231012155506/https://www.studiodaily.com/2013/04/cinematographer-claudio-miranda-on-oblivion-and-life-of-pi/) | Авторское техническое интервью |
-| Digital Domain | Панорамные материалы и визуальные эффекты | [Art of VFX](https://web.archive.org/web/20130422050133/http://www.artofvfx.com/?p=4213) | Техническая роль |
-| Wild Factory | Изготовление полноразмерного Bubble Ship | [Core77](https://www.core77.com/posts/25297/Architecture-n-Design-in-the-Movies) | Производственная роль |
+| Дэниел Саймон | Ведущий дизайнер транспорта, включая Bubble Ship | [^4] | Дизайнерские объяснения |
+| Клаудио Миранда | Оператор; совместно с Косински разрабатывал проекционную систему Sky Tower | [^5] | Авторское техническое интервью |
+| Digital Domain | Панорамные материалы и визуальные эффекты | [^6] | Техническая роль |
+| Wild Factory | Изготовление полноразмерного Bubble Ship | [^4] | Производственная роль |
 
 ## Предшествующие следы и условия
 
@@ -34,19 +34,19 @@ Disney приобрела права после аукциона в август
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| Несколько лет до 2010 | Разработка истории и серии изображений в форме проекта графического романа | `W/O[oblivion_pitch_art]` | [Empire](https://www.empireonline.com/movies/news/joseph-kosinski-oblivion/): объяснение Косински |
-| Август 2010 | Disney приобрела права после аукциона | Студийное соглашение | [Deadline](https://web.archive.org/web/20120105211725/http://www.deadline.com/2010/08/toldja-disney-acquires-joe-kosinskis-oblivion/) |
-| Период Disney | Ранняя версия Косински и Монахана, затем переработка Гайдушека | `W/O[oblivion_screenplay_drafts]` | [The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/karl-gajdusek-tapped-write-disney-168437) |
-| 2011 | Universal приобрела права; финальная переработка Арндта; Том Круз закреплён в главной роли | Сценарий и производственные соглашения | [Deadline](https://web.archive.org/web/20120106201256/http://www.deadline.com/2011/05/tom-cruise-commits-to-100-million-universal-sci-fi-pic-oblivion-for-fall/) |
-| До съёмок | Саймон разработал Bubble Ship по мотивам Bell 47; Wild Factory построила разборный полноразмерный объект | `W/O[bubble_ship]` | [Core77](https://www.core77.com/posts/25297/Architecture-n-Design-in-the-Movies) |
+| Несколько лет до 2010 | Разработка истории и серии изображений в форме проекта графического романа | `W/O[oblivion_pitch_art]` | [^1]: объяснение Косински |
+| Август 2010 | Disney приобрела права после аукциона | Студийное соглашение | [^7] |
+| Период Disney | Ранняя версия Косински и Монахана, затем переработка Гайдушека | `W/O[oblivion_screenplay_drafts]` | [^3] |
+| 2011 | Universal приобрела права; финальная переработка Арндта; Том Круз закреплён в главной роли | Сценарий и производственные соглашения | [^8] |
+| До съёмок | Саймон разработал Bubble Ship по мотивам Bell 47; Wild Factory построила разборный полноразмерный объект | `W/O[bubble_ship]` | [^4] |
 | Январь 2012 | Digital Domain снимала панорамы с Халеакалы тремя камерами Red Epic в течение четырёх дней | `D/O[haleakala_plates]` | Техническая история производства |
 | 12 марта — 14 июля 2012 | Основные съёмки | `D/O[film_footage]` | Производственная хронология |
-| Март — май 2012 | 69 съёмочных дней в Луизиане, включая Sky Tower с фронтальной проекцией | Павильонные кадры | [Studio Daily](https://web.archive.org/web/20231012155506/https://www.studiodaily.com/2013/04/cinematographer-claudio-miranda-on-oblivion-and-life-of-pi/) |
+| Март — май 2012 | 69 съёмочных дней в Луизиане, включая Sky Tower с фронтальной проекцией | Павильонные кадры | [^5] |
 | Июнь 2012 | Съёмки в Нью-Йорке, Исландии и Калифорнии | Натурные кадры | Производственная история |
-| Апрель 2012 | Показ ранних концептов, черновой анимации и незавершённых кадров на CinemaCon | Рекламный фрагмент | [Entertainment Weekly](https://ew.com/article/2012/04/27/cinemacon-2012-tom-cruise-dives-from-heaven-to-hell-in-oblivion-footage/) |
+| Апрель 2012 | Показ ранних концептов, черновой анимации и незавершённых кадров на CinemaCon | Рекламный фрагмент | [^9] |
 | 26 марта и 19 апреля 2013 | Премьера в Буэнос-Айресе и выпуск в США | `W/O[oblivion_film]` | Библиография фильма |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Bubble Ship возник из наблюдения Косински за вертолётом Bell 47 в Музее современного искусства. Прозрачная кабина напомнила ему стрекозу. Саймон соединил эту форму с элементами боевого самолёта и функциональной эстетикой «2001 года» Кубрика. Дроны проектировались как представители того же визуального семейства.
 
@@ -55,8 +55,6 @@ Wild Factory построила аппарат длиной около 7,6 ме�
 Исландия дала вулканический ландшафт и почти круглосуточный свет. Косински специально использовал длинное вечернее освещение, чтобы вывести фантастику из тёмных корабельных интерьеров в дневной свет. Натурные условия не были пассивным фоном: время съёмки и доступность локаций определяли визуальную форму мира.
 
 Для Sky Tower команда отказалась от синего экрана, который создавал бы проблемы со стеклянными поверхностями. Двадцать один проектор выводил панораму на муслиновый экран размером около 152 на 13 метров, охватывавший декорацию на 270 градусов. Проецируемое окружение обеспечивало до 90 процентов освещения и позволяло актёрам видеть рассветы и закаты. Панорамы снимались тремя камерами и сшивались в изображения по 26 мегапикселей на кадр. Технология объединила реальную декорацию и заранее записанный пейзаж в момент съёмки.
-
-## Восприятие и производные произведения
 
 Актёры взаимодействовали с физическим кораблём и видимой панорамой, а зритель получает уже смонтированное изображение. Их среды восприятия различны, хотя связаны одними производственными следами. Это особенно важно для анализа мира: экранная убедительность не требует, чтобы вся среда существовала одновременно как единое физическое место.
 
@@ -74,9 +72,6 @@ Wild Factory построила аппарат длиной около 7,6 ме�
 (H[cast,crew] <> W/O[oblivion_screenplay,bubble_ship,iceland]) -> +D/O[film_footage]
 (H[kosinski,editors] <> D/O[film_footage,haleakala_plates]) -> +W/O[oblivion_film]
 (H[viewer] <> W/O[oblivion_film]) => MAY?(+H[viewer].U/M[oblivion_local])
-(M[oblivion_kosinski] = M[oblivion_local]) = UNKNOWN
-ACCESS?(H[viewer],H[kosinski].U) = FALSE
-TRANSMIT?(H[kosinski].U,H[viewer].U) = FALSE
 ```
 
 `W/O[haleakala]` обозначает доступную съёмочной группе материальную среду, а `D/O[haleakala_plates]` — созданные из неё цифровые записи. Понимание ландшафта участниками съёмок не измеряется и не переносится в кадры автоматически.
@@ -90,10 +85,14 @@ TRANSMIT?(H[kosinski].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Empire, интервью Джозефа Косински](https://www.empireonline.com/movies/news/joseph-kosinski-oblivion/) — назначение графического романа и разработка истории.
-- [Core77, дизайн Bubble Ship](https://www.core77.com/posts/25297/Architecture-n-Design-in-the-Movies) — Bell 47, Саймон и полноразмерный объект.
-- [Studio Daily, интервью Клаудио Миранды](https://web.archive.org/web/20231012155506/https://www.studiodaily.com/2013/04/cinematographer-claudio-miranda-on-oblivion-and-life-of-pi/) — камеры и проекционная съёмка.
-- [Art of VFX](https://web.archive.org/web/20130422050133/http://www.artofvfx.com/?p=4213) — Digital Domain и визуальные эффекты.
-- [Deadline о приобретении проекта Disney](https://web.archive.org/web/20120105211725/http://www.deadline.com/2010/08/toldja-disney-acquires-joe-kosinskis-oblivion/) — ранняя студийная история.
-- [Библиография фильма](https://en.wikipedia.org/wiki/Oblivion_(2013_film)) — участники, съёмки и выпуск.
+[^1]: [Empire, интервью Джозефа Косински](https://www.empireonline.com/movies/news/joseph-kosinski-oblivion/) — назначение графического романа и разработка истории.
+[^4]: [Core77, дизайн Bubble Ship](https://www.core77.com/posts/25297/Architecture-n-Design-in-the-Movies) — Bell 47, Саймон и полноразмерный объект.
+[^5]: [Studio Daily, интервью Клаудио Миранды](https://web.archive.org/web/20231012155506/https://www.studiodaily.com/2013/04/cinematographer-claudio-miranda-on-oblivion-and-life-of-pi/) — камеры и проекционная съёмка.
+[^6]: [Art of VFX](https://web.archive.org/web/20130422050133/http://www.artofvfx.com/?p=4213) — Digital Domain и визуальные эффекты.
+[^7]: [Deadline о приобретении проекта Disney](https://web.archive.org/web/20120105211725/http://www.deadline.com/2010/08/toldja-disney-acquires-joe-kosinskis-oblivion/) — ранняя студийная история.
+[^10]: [Библиография фильма](https://en.wikipedia.org/wiki/Oblivion_(2013_film)) — участники, съёмки и выпуск.
+[^2]: [Архив Comic Book Resources](https://web.archive.org/web/20160304063245/http://www.comicbookresources.com/?page=article&id=27355).
+[^3]: [The Hollywood Reporter](https://www.hollywoodreporter.com/heat-vision/karl-gajdusek-tapped-write-disney-168437).
+[^8]: [Deadline](https://web.archive.org/web/20120106201256/http://www.deadline.com/2011/05/tom-cruise-commits-to-100-million-universal-sci-fi-pic-oblivion-for-fall/).
+[^9]: [Entertainment Weekly](https://ew.com/article/2012/04/27/cinemacon-2012-tom-cruise-dives-from-heaven-to-hell-in-oblivion-footage/).
 - [«Обливион» в каталоге миров](../../worlds/oblivion/README.md) — анализ событий, а не источник истории производства.

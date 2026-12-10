@@ -12,15 +12,15 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Олег Шпильчевский | Руководитель Owlcat Games на этапе создания Kingmaker | [PlayGround.ru, интервью](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) | Авторское интервью |
-| Александр Мишулин | Креативный директор и директор игры | Титры и [интервью Owlcat](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) | Производственная роль |
-| Крис Авеллон | Участник сценарной разработки и знаток настольной Pathfinder | [PlayGround.ru](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) | Производственная роль |
-| Команда Paizo | Владельцы исходной системы и сеттинга; ежедневное обсуждение дизайна и ресурсов с Owlcat | [PlayGround.ru](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) | Координация по свидетельству разработчика |
+| Олег Шпильчевский | Руководитель Owlcat Games на этапе создания Kingmaker | [^1] | Авторское интервью |
+| Александр Мишулин | Креативный директор и директор игры | Титры и [^1] | Производственная роль |
+| Крис Авеллон | Участник сценарной разработки и знаток настольной Pathfinder | [^1] | Производственная роль |
+| Команда Paizo | Владельцы исходной системы и сеттинга; ежедневное обсуждение дизайна и ресурсов с Owlcat | [^1] | Координация по свидетельству разработчика |
 | Алексей Дробышевский и техническая команда | Программирование и собственный инструментарий на Unity | Титры и интервью | Производственная роль |
 | Виктор Сурков и художники | Визуальная форма полностью трёхмерного мира | Титры и интервью | Производственная роль |
 | Инон Зур и Дмитрий В. Силантьев | Музыка | Титры игры | Производственные роли |
 | Deep Silver | Издатель первого выпуска | Платформенные материалы | Организационная роль |
-| Более 18 000 участников Kickstarter | Финансирование дополнительного содержания и промежуточных целей | [Кампания Kickstarter](https://www.kickstarter.com/projects/owlcatgames/pathfinder-kingmaker/updates) | Поддержка расширения, а не базового финансирования целиком |
+| Более 18 000 участников Kickstarter | Финансирование дополнительного содержания и промежуточных целей | [^2] | Поддержка расширения, а не базового финансирования целиком |
 
 ## Предшествующие следы и условия
 
@@ -36,17 +36,17 @@ Baldur's Gate служила образцом ощущения приключе�
 |-----------------|---------|------|-------------------|
 | 2009–2010 | Paizo опубликовала систему Pathfinder и приключение Kingmaker | `W/O[pathfinder_tabletop,kingmaker_module]` | Библиография Paizo |
 | Июнь 2016 | Начало работы Owlcat над проектом | Ранний дизайн и код | Производственная хронология |
-| Май 2017 | Анонс Kingmaker при участии Авеллона | Публичное описание | [Rock Paper Shotgun](https://www.rockpapershotgun.com/2017/05/17/pathfinder-kingmaker-annouced/) |
-| Июнь 2017 | Kickstarter для расширения уже финансируемой базовой игры | Кампания и обещанные цели | [GamesBeat](https://gamesbeat.com/pathfinder-kingmaker-launches-500000-kickstarter-for-extra-content-not-the-base-game/) |
-| Конец июня 2017 | Собрано 909 057 долларов от более чем 18 000 участников | Финансирование дополнительного содержания | [Кампания Kickstarter](https://www.kickstarter.com/projects/owlcatgames/pathfinder-kingmaker/updates) |
-| 2017 | Около 30 офисных и 20 удалённых участников; ежедневная связь с Paizo | Производственные версии | [PlayGround.ru](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) |
+| Май 2017 | Анонс Kingmaker при участии Авеллона | Публичное описание | [^3] |
+| Июнь 2017 | Kickstarter для расширения уже финансируемой базовой игры | Кампания и обещанные цели | [^4] |
+| Конец июня 2017 | Собрано 909 057 долларов от более чем 18 000 участников | Финансирование дополнительного содержания | [^2] |
+| 2017 | Около 30 офисных и 20 удалённых участников; ежедневная связь с Paizo | Производственные версии | [^1] |
 | Разработка | Собственный движок и инструментарий на Unity для полностью трёхмерного мира | `D/O[owlcat_engine,tools]` | Интервью Шпильчевского |
-| 25 сентября 2018 | Выпуск на Windows, macOS и Linux | `D/O[kingmaker_2018]` | [Steam](https://steamcommunity.com/games/Pathfinder_Kingmaker/announcements/detail/1618395407155600410) |
+| 25 сентября 2018 | Выпуск на Windows, macOS и Linux | `D/O[kingmaker_2018]` | [^5] |
 | 6 июня 2019 | Enhanced Edition | `D/O[kingmaker_enhanced]` | Официальное обновление |
 | 18 августа 2020 | Definitive Edition на PlayStation 4 и Xbox One, Enhanced Plus на компьютерах | Платформенные версии | Официальные публикации |
 | 2021 | Pathfinder: Wrath of the Righteous | Отдельный игровой след | Библиография продолжения |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Owlcat рассматривала доступные движки, включая Infinity Engine на Unity, но выбрала собственную технологию из-за требований к полностью трёхмерному миру и художественным ресурсам. По объяснению Шпильчевского, чужой движок ускоряет старт, а собственные инструменты дают гибкость на протяжении всего проекта. Это решение связывает форму мира с кодом и производственными правилами, а не только с изображением.
 
@@ -55,8 +55,6 @@ Owlcat рассматривала доступные движки, включа�
 Kingmaker добавил управление королевством к классическому приключению. Строительство и события государства связывали последствия выбора с долговременной средой игрока. Это центральная переработка модуля: королевство существует как вычислительное состояние, меняющееся решениями игрока, а не только как описание в сценарии.
 
 Ежедневная связь с Paizo включала дизайн, художественные и звуковые ресурсы. Такая координация снижала риск самостоятельного противоречия исходному сеттингу, но не создавала общего понимания двух команд. Стороны обменивались конкретными материалами и согласованиями.
-
-## Восприятие и производные произведения
 
 Настольная партия создаёт уникальный мир действиями ведущего и игроков. Компьютерная Kingmaker ограничивает варианты реализованным кодом и сценарием, но даёт возможность повторять выборы, управлять королевством и получать разные концовки. Локальная модель игрока зависит от его партии, решений и версии игры и не тождественна ни конкретной настольной партии, ни замыслу Авеллона.
 
@@ -73,9 +71,6 @@ Kickstarter позволил расширить содержание и доба
 (H[kickstarter_backers] <> W/O[campaign_materials]) -> +W/O[crowdfunding_pledges]
 (H[owlcat_team] <> D/O[owlcat_engine,tools]) -> +D/O[kingmaker_2018]
 (H[player] <> D/O[kingmaker_2018]) => MAY?(+H[player].U/M[stolen_lands_local])
-(M[stolen_lands_design] = M[stolen_lands_local]) = UNKNOWN
-ACCESS?(H[player],H[avellone].U) = FALSE
-TRANSMIT?(H[avellone].U,H[player].U) = FALSE
 ```
 
 Согласование с Paizo записано как изменение общих следа дизайна, а не слияние `U`. Краудфандинг не показан как прямая причина каждого игрового решения: подтверждены ресурсы и цели, но распределение конкретных решений требует отдельных свидетельств.
@@ -89,10 +84,10 @@ TRANSMIT?(H[avellone].U,H[player].U) = FALSE
 
 ## Источники
 
-- [PlayGround.ru, интервью Олега Шпильчевского](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) — команда, Paizo, Unity, бой и влияния.
-- [GamesBeat о целях Kickstarter](https://gamesbeat.com/pathfinder-kingmaker-launches-500000-kickstarter-for-extra-content-not-the-base-game/) — назначение кампании.
-- [Кампания Kickstarter](https://www.kickstarter.com/projects/owlcatgames/pathfinder-kingmaker/updates) — обещания и производственные обновления.
-- [Rock Paper Shotgun, анонс](https://www.rockpapershotgun.com/2017/05/17/pathfinder-kingmaker-annouced/) — ранняя публичная форма.
-- [Steam, выпуск Enhanced Edition](https://steamcommunity.com/games/Pathfinder_Kingmaker/announcements/detail/1618395407155600410) — последующая редакция.
-- [Библиография игры](https://en.wikipedia.org/wiki/Pathfinder:_Kingmaker) — участники и выпуски.
+[^1]: [PlayGround.ru, интервью Олега Шпильчевского](https://www.playground.ru/pathfinder_kingmaker/opinion/intervyu_s_owlcat_games_pathfinder_kingmaker-260378) — команда, Paizo, Unity, бой и влияния.
+[^4]: [GamesBeat о целях Kickstarter](https://gamesbeat.com/pathfinder-kingmaker-launches-500000-kickstarter-for-extra-content-not-the-base-game/) — назначение кампании.
+[^2]: [Кампания Kickstarter](https://www.kickstarter.com/projects/owlcatgames/pathfinder-kingmaker/updates) — обещания и производственные обновления.
+[^3]: [Rock Paper Shotgun, анонс](https://www.rockpapershotgun.com/2017/05/17/pathfinder-kingmaker-annouced/) — ранняя публичная форма.
+[^5]: [Steam, выпуск Enhanced Edition](https://steamcommunity.com/games/Pathfinder_Kingmaker/announcements/detail/1618395407155600410) — последующая редакция.
+[^6]: [Библиография игры](https://en.wikipedia.org/wiki/Pathfinder:_Kingmaker) — участники и выпуски.
 - [Pathfinder в каталоге миров](../../worlds/pathfinder/README.md) — анализ событий, а не источник истории разработки.

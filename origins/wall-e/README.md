@@ -12,15 +12,15 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Эндрю Стэнтон | Автор исходной идеи, режиссёр и соавтор сценария | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) | Авторские объяснения |
-| Пит Доктер | Соавтор исходной истории и ранней разработки Trash Planet | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) | Ранняя авторская роль |
+| Эндрю Стэнтон | Автор исходной идеи, режиссёр и соавтор сценария | [^1] | Авторские объяснения |
+| Пит Доктер | Соавтор исходной истории и ранней разработки Trash Planet | [^1] | Ранняя авторская роль |
 | Джим Рирдон | Соавтор сценария | Титры фильма | Сценарная роль |
-| Джим Моррис | Продюсер; привлёк Роджера Дикинса и Денниса Мюрена | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) | Производственная роль |
-| Ральф Эгглстон | Художник-постановщик; свет и визуальные системы Земли и Аксиомы | [Animation World Network](http://mag.awn.com/index.php?ltype=pageone&article_no=3601&page=1) | Авторские объяснения |
-| Роджер Дикинс и Деннис Мюрен | Консультация по свету и интеграции цифровой съёмки | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) | Технические роли |
-| Бен Бёртт | Голоса и роботизированные звуки ВАЛЛ-И, ЕВЫ и других персонажей | [Rotten Tomatoes](http://uk.rottentomatoes.com/m/wall_e/news/1756410/rt_au_interview_andrew_stanton_and_ben_burtt_talk_wall_e) | Актёрская и звуковая роль |
+| Джим Моррис | Продюсер; привлёк Роджера Дикинса и Денниса Мюрена | [^1] | Производственная роль |
+| Ральф Эгглстон | Художник-постановщик; свет и визуальные системы Земли и Аксиомы | [^2] | Авторские объяснения |
+| Роджер Дикинс и Деннис Мюрен | Консультация по свету и интеграции цифровой съёмки | [^1] | Технические роли |
+| Бен Бёртт | Голоса и роботизированные звуки ВАЛЛ-И, ЕВЫ и других персонажей | [^3] | Актёрская и звуковая роль |
 | Томас Ньюман | Композитор | Титры фильма | Музыкальная роль |
-| Джим Капобьянко | Анимация титров в разных исторических стилях | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) | Художественная роль |
+| Джим Капобьянко | Анимация титров в разных исторических стилях | [^1] | Художественная роль |
 
 ## Предшествующие следы и условия
 
@@ -34,20 +34,20 @@
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 1994 | Идея последнего робота на покинутой Земле | Разговорный замысел | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
-| 1995 | Два месяца Trash Planet и откладывание | Ранняя версия | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
-| 2002 | Возвращение к сценарию во время «Немо» | `W/O[wall_e_drafts]` | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
-| Конец 2003 | Story reel первых двадцати минут | `D/O[story_reel]` | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
-| 2004–2007 | Разработка Gels и переход к «большим младенцам» | Сценарные и визуальные версии | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
-| Производство | 125 000 раскадровок, консультации Мюрена и Дикинса | Раскадровка и оптические тесты | [AWN](http://mag.awn.com/index.php?ltype=pageone&article_no=3601&page=1) |
-| Производство | Свет Земли, Аксиомы и исследование 70 мм | `D/O[visual_tests]` | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
-| 2007 | Тестовый показ привёл к изменению спасения Евы и потери памяти ВАЛЛ-И | Изменённая сцена | [Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) |
+| 1994 | Идея последнего робота на покинутой Земле | Разговорный замысел | [^1] |
+| 1995 | Два месяца Trash Planet и откладывание | Ранняя версия | [^1] |
+| 2002 | Возвращение к сценарию во время «Немо» | `W/O[wall_e_drafts]` | [^1] |
+| Конец 2003 | Story reel первых двадцати минут | `D/O[story_reel]` | [^1] |
+| 2004–2007 | Разработка Gels и переход к «большим младенцам» | Сценарные и визуальные версии | [^1] |
+| Производство | 125 000 раскадровок, консультации Мюрена и Дикинса | Раскадровка и оптические тесты | [^2] |
+| Производство | Свет Земли, Аксиомы и исследование 70 мм | `D/O[visual_tests]` | [^1] |
+| 2007 | Тестовый показ привёл к изменению спасения Евы и потери памяти ВАЛЛ-И | Изменённая сцена | [^1] |
 | 23 и 27 июня 2008 | Премьера и выпуск | `W/O[wall_e]` | Библиография |
 | Ноябрь 2008 | Домашние издания с BURN-E и The Pixar Story | Дополнительные следы | Библиография |
-| 2015 | Одобренная модель Lego Ideas Ангуса Маклейна | `W/O[wall_e_lego]` | [Lego Ideas](https://ideas.lego.com/blogs/1-blog/post/26) |
-| 2022 | Criterion 4K с дополнительными материалами | Новая издательская форма | [Criterion](https://www.criterion.com/films/33246-wall-e) |
+| 2015 | Одобренная модель Lego Ideas Ангуса Маклейна | `W/O[wall_e_lego]` | [^4] |
+| 2022 | Criterion 4K с дополнительными материалами | Новая издательская форма | [^5] |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Ранние сцены почти не используют речь. Скобки в сценарии обозначали содержание звуков, а Бёртт превращал их в роботизированную речь. Мир познаётся через движение, работу и предметы, а не через объяснение истории Земли. Это визуальное правило, а не отсутствие сценария.
 
@@ -58,8 +58,6 @@
 Дикинс советовал не перегружать камеру и свет, Мюрен делился интеграцией цифровой среды с живой съёмкой. Панавизион 1970-х использовался для ручных дефектов и расфокусированного фона. Тест включал 3D-реплику ВАЛЛ-И, снятую на 70 мм и воспроизведённую вычислительно. Углы выбирались так, будто съёмка идёт на реальной площадке.
 
 Версия Gels была переработана до фетусоподобных людей с носами, ушами, пальцами, одеждой и ногами. Титры Капобьянко используют разные исторические стили, чтобы яснее показать оптимистическое возвращение человечества. Это не просто украшение, а дополнительное повествовательное звено после фильма.
-
-## Восприятие и производные произведения
 
 Тестовые зрители думали, что люди не выживут после возвращения, поэтому титры ясно обозначили оптимистическое продолжение. Это меняет локальную модель мира: до титров можно было сомневаться, а после них увидеть историю развития общества.
 
@@ -74,9 +72,6 @@
 (H[eggleston,deakins,muren] <> W/O[wall_e_drafts]) -> +D/O[visual_tests]
 (H[animators,actors] <> W/O[wall_e_drafts,visual_tests]) -> +D/O[wall_e_animation]
 (H[viewer] <> W/O[wall_e]) => MAY?(+H[viewer].U/M[wall_e_local])
-(M[wall_e_stanton] = M[wall_e_local]) = UNKNOWN
-ACCESS?(H[viewer],H[stanton].U) = FALSE
-TRANSMIT?(H[stanton].U,H[viewer].U) = FALSE
 ```
 
 Оптика и звук не переносят внутренний мир Стэнтона напрямую. Отброшенные Gels не входят в опубликованный мир, а титры добавляют новый след развития человечества.
@@ -90,9 +85,10 @@ TRANSMIT?(H[stanton].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Официальные Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) — замысел, сценарий и производство.
-- [AWN о дизайне](http://mag.awn.com/index.php?ltype=pageone&article_no=3601&page=1) — Эгглстон и визуальные системы.
+[^1]: [Официальные Production Notes](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) — замысел, сценарий и производство.
+[^2]: [AWN о дизайне](http://mag.awn.com/index.php?ltype=pageone&article_no=3601&page=1) — Эгглстон и визуальные системы.
 - [Production Notes о свете](http://adisney.go.com/disneyvideos/animatedfilms/wall-e/media/downloads/WALLEProductionNotes.pdf) — Дикинс, Мюрен и 70 мм.
-- [Rotten Tomatoes о Стэнтоне и Бёртте](http://uk.rottentomatoes.com/m/wall_e/news/1756410/rt_au_interview_andrew_stanton_and_ben_burtt_talk_wall_e) — звуковая работа.
-- [Criterion о фильме](https://www.criterion.com/films/33246-wall-e) — издание и дополнительные материалы.
+[^3]: [Rotten Tomatoes о Стэнтоне и Бёртте](http://uk.rottentomatoes.com/m/wall_e/news/1756410/rt_au_interview_andrew_stanton_and_ben_burtt_talk_wall_e) — звуковая работа.
+[^5]: [Criterion о фильме](https://www.criterion.com/films/33246-wall-e) — издание и дополнительные материалы.
+[^4]: [Lego Ideas](https://ideas.lego.com/blogs/1-blog/post/26).
 - [«ВАЛЛ-И» в каталоге миров](../../worlds/wall-e/README.md) — анализ событий, а не источник истории производства.

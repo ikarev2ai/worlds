@@ -12,11 +12,11 @@
 
 | Участник | Документированная роль | Источник | Статус сведений |
 |----------|------------------------|----------|-----------------|
-| Нил Бломкамп | Создал ранние короткометражные образы, написал сценарий с Татчелл и снял фильм | [Rolling Stone](https://www.rollingstone.com/tv-movies/tv-movie-news/neill-blomkamp-on-chappie-a-i-and-a-district-9-sequel-58537/2/) | Авторские объяснения и титры |
-| Терри Татчелл | Соавтор сценария | [Титры фильма](https://en.wikipedia.org/wiki/Chappie_(film)) | Опубликованная роль |
-| Шарлто Копли | Исполнил Чаппи через актёрскую и голосовую работу | [Los Angeles Times](http://herocomplex.latimes.com/movies/trailer-chappie-brings-neill-blomkamps-childlike-robot-to-life/) | Производственное свидетельство |
-| Image Engine | Создавала визуальные эффекты и экранного робота | [HD Video Pro](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot) | Техническая история |
-| Трент Опалок и техническая команда | Съёмка в Йоханнесбурге на Red Epic и Panavision с несколькими вспомогательными системами | [HD Video Pro](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot/page-2) | Профессиональное свидетельство |
+| Нил Бломкамп | Создал ранние короткометражные образы, написал сценарий с Татчелл и снял фильм | [^1] | Авторские объяснения и титры |
+| Терри Татчелл | Соавтор сценария | [^2] | Опубликованная роль |
+| Шарлто Копли | Исполнил Чаппи через актёрскую и голосовую работу | [^3] | Производственное свидетельство |
+| Image Engine | Создавала визуальные эффекты и экранного робота | [^4] | Техническая история |
+| Трент Опалок и техническая команда | Съёмка в Йоханнесбурге на Red Epic и Panavision с несколькими вспомогательными системами | [^5] | Профессиональное свидетельство |
 
 ## Предшествующие следы и условия
 
@@ -28,23 +28,21 @@ Tetra Vaal показал полицейского робота в Йоханн�
 
 | Дата или период | Событие | След | Источник и статус |
 |-----------------|---------|------|-------------------|
-| 2003–2004 | Tetra Vaal представил образ полицейского робота | Короткометражка | [HD Video Pro](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot): год в источниках различается |
+| 2003–2004 | Tetra Vaal представил образ полицейского робота | Короткометражка | [^4]: год в источниках различается |
 | 2005–2006 | Tempbot и Yellow исследовали обучающегося робота в обществе | Две короткометражные формы | Производственная библиография |
-| Во время работы над Elysium | Бломкамп и Татчелл написали сценарий за две недели | Сценарий | [Rolling Stone](https://www.rollingstone.com/tv-movies/tv-movie-news/neill-blomkamp-on-chappie-a-i-and-a-district-9-sequel-58537/2/) |
-| Октябрь 2013 — февраль 2014 | Основные съёмки в Йоханнесбурге, включая здание Ponte | Отснятый материал | [ComingSoon](http://www.firstshowing.net/2013/production-begins-on-blomkamps-chappie-adds-sigourney-weaver/) |
+| Во время работы над Elysium | Бломкамп и Татчелл написали сценарий за две недели | Сценарий | [^1] |
+| Октябрь 2013 — февраль 2014 | Основные съёмки в Йоханнесбурге, включая здание Ponte | Отснятый материал | [^6] |
 | Апрель 2014 | Пересъёмки в Британской Колумбии | Дополнительный материал | Производственная хронология |
-| Постпродукция | Image Engine и актёрская работа сформировали экранного Чаппи | Цифровые и актёрские следы | [HD Video Pro](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot) |
+| Постпродукция | Image Engine и актёрская работа сформировали экранного Чаппи | Цифровые и актёрские следы | [^4] |
 | Март 2015 | Премьера и выпуск, включая IMAX | `W/O[chappie]` | Дата релиза |
 
-## Экстернализация мира
+## Следы и реконструкции
 
 Двухнедельная работа над сценарием произошла параллельно с Elysium и не равна всей истории развития образа: визуальные и тематические заготовки существовали годами. Сценарий Бломкампа и Татчелл объединил их в новую историю, а не расширил Tetra Vaal буквально.
 
 Экранный Чаппи возник из сочетания исполнения Копли, голоса и цифровой работы Image Engine. Это важно для различения автора персонажа: дизайн Бломкампа, сценарий двух авторов, актёрская работа и визуальные эффекты создают разные следы одного публичного образа.
 
 Йоханнесбургские локации и съёмочная техника формировали телесную и материальную среду истории. Дополнительные пересъёмки в Канаде не следует считать частью исходного географического замысла без дальнейшего анализа сцен.
-
-## Восприятие и производные произведения
 
 Зритель ранних короткометражек может распознать элементы дизайна и обучения робота, но не получает заранее историю Чаппи. Зритель только полнометражного фильма формирует её заново.
 
@@ -60,9 +58,6 @@ H[blomkamp] -> +H[blomkamp].U/M[chappie_blomkamp]
 (H[copley,image_engine_team] <> W/O[chappie_screenplay,chappie_design]) -> +W/O[chappie_performance]
 (H[1..n] <> W/O[chappie_performance]) -> +W/O[chappie]
 (H[viewer] <> W/O[chappie]) => MAY?(+H[viewer].U/M[chappie_local])
-(M[chappie_blomkamp] = M[chappie_local]) = UNKNOWN
-ACCESS?(H[viewer],H[blomkamp].U) = FALSE
-TRANSMIT?(H[blomkamp].U,H[viewer].U) = FALSE
 ```
 
 Ранние короткометражки, сценарий, дизайн и экранное исполнение различаются. `~W/O[chappie_design]` обозначает развитие визуального следа, а не изменение прошлых фильмов или перенос понимания Бломкампа.
@@ -76,8 +71,10 @@ TRANSMIT?(H[blomkamp].U,H[viewer].U) = FALSE
 
 ## Источники
 
-- [Rolling Stone, интервью Бломкампа](https://www.rollingstone.com/tv-movies/tv-movie-news/neill-blomkamp-on-chappie-a-i-and-a-district-9-sequel-58537/2/) — замысел и сценарная работа.
-- [HD Video Pro о производстве](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot) — ранние образы, техника и визуальные эффекты.
-- [Los Angeles Times о Чаппи](http://herocomplex.latimes.com/movies/trailer-chappie-brings-neill-blomkamps-childlike-robot-to-life/) — экранная форма персонажа.
-- [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Chappie_(film)) — титры, съёмки и выпуск.
+[^1]: [Rolling Stone, интервью Бломкампа](https://www.rollingstone.com/tv-movies/tv-movie-news/neill-blomkamp-on-chappie-a-i-and-a-district-9-sequel-58537/2/) — замысел и сценарная работа.
+[^4]: [HD Video Pro о производстве](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot) — ранние образы, техника и визуальные эффекты.
+[^3]: [Los Angeles Times о Чаппи](http://herocomplex.latimes.com/movies/trailer-chappie-brings-neill-blomkamps-childlike-robot-to-life/) — экранная форма персонажа.
+[^2]: [Энциклопедическая статья о фильме](https://en.wikipedia.org/wiki/Chappie_(film)) — титры, съёмки и выпуск.
+[^5]: [HD Video Pro](http://www.hdvideopro.com/film-and-tv/feature-films/i-robot/page-2).
+[^6]: [ComingSoon](http://www.firstshowing.net/2013/production-begins-on-blomkamps-chappie-adds-sigourney-weaver/).
 - [«Робот по имени Чаппи» в каталоге миров](../../worlds/chappie/README.md) — анализ событий, а не источник истории производства.
