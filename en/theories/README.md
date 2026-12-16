@@ -10,7 +10,7 @@ Each theory is placed in a separate `theories/<slug>/README.md` directory using 
 
 | Theory | Directory | Description version | Scope | Main result |
 |--------|------------|-----------------|---------|--------------------|
-| [Theory of World Interaction](world-interaction/README.md) | `world-interaction/` | UWI v1.26 | Coordination of actions across different environments and forms of existence | Three research hypotheses; mapping to UWI; real confirmations and limitations |
+| [Theory of World Interaction](world-interaction/README.md) | `world-interaction/` | UWI v1.26 | Coordination of actions across different environments and forms of existence | Four research hypotheses; mapping to UWI; real confirmations and limitations |
 | [Ken Wilber's integral approach](integral-theory/README.md) | `integral-theory/` | UWI v1.26 | Quadrants, development, body, mind, soul, spirit, and Shadow | AQAL's five elements as an external map of description; partial mapping without dividing `U` |
 | [Integral Life Practice](integral-life-practice/README.md) | `integral-life-practice/` | UWI v1.26 | Body, mind, spirit, and Shadow in human development | Partial mapping of four modules to `H`, `V/O`, `L/τ`, `~H.U`; the Spirit module alone does not create `Basis[field]` |
 | [Michio Kaku. The God Equation](god-equation/README.md) | `god-equation/` | UWI v1.26 | Unification of fundamental interactions, string theory, and the multiverse | The quest for a physical theory is distinguished from explanations of `U`, `V`, `Civ`, and proof of `G` |

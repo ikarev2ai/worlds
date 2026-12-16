@@ -73,6 +73,12 @@ Civ[x]/Basis[...]
 
 **`T` — Time.** An axis of ticks (`@t[0]`, `@t[1]`, `@now`) and intervals (`dT`); reversibility is established by the world's contour. In the basic `Uni/W`, a human `H` has an irreversible stake in time.
 
+**`T[X]` — Personal time of bearer `X`.** The path, duration, and sequence of interactions `X <> τ` and changes `~X.U` within the shared causal graph. It is neither a copy of `T` nor an independent time axis: different sequences may realize the same causal graph and lead to different `~X.U`. A coordinated `T` is a model of coordination, not a necessary absolute time for all bearers.
+
+```
+T[X] = (X <> τ[1])@t[0] -> (X <> τ[2])@t[1]
+```
+
 **`S(...)` — World simulation.** An isolated contour reproducing an environment with reversible local time: `S(M[i])`, including `S(W)` and `S(D)`. A digital world `D` is not automatically an `S(...)` and does not inherit reversibility by its nature.
 
 **Bearer topology.** The correspondence of bodies or digital nodes (`V/O`) with bearers of `U`: `1 → 1` — one body and one bearer; `1 → N` — one body is connected with several integral `U`; `N → 1` — several bodies form the contour of one bearer; a swarm has a dynamic composition and may be a single bearer or a network of `<>`.
