@@ -76,7 +76,7 @@ MISMATCH?(Y.U,Y <> τ[check,expected_result])@t[1] = UNKNOWN => (Y -> τ[clarifi
 (X <> τ[clarification])@t[3] => MAY?(~X.U@t[4])
 ```
 
-`M[1] <> M[2]` applies Axiom 4; `X <> Y` expresses Hypothesis 1; `τ[interworld]` and `MAY?(~X.U)` express Hypothesis 3. The `check — clarification — new_check` cycle expresses Hypothesis 2; `MISMATCH? = FALSE` does not assert correspondence between understandings. The difference of bases `(B[1] = B[2]) = FALSE` and the membership of `X` and `Y` in different `Civ` set the condition of Hypothesis 1 and remain the investigated case of the Hypothesis 2 cycle. For the `τ[interworld]` line, a bearer `Y` in the second world is not required. `T[X]` specifies the sequence of a bearer's interactions; Hypothesis 4 connects it with the formation of `X.U` but does not create an external measurement of understanding.
+`M[1] <> M[2]` applies Axiom 4; `X <> Y` expresses Hypothesis 1; `τ[interworld]` and `MAY?(~X.U)` express Hypothesis 3. The cycle of `check`, `clarification`, and `new_check` expresses Hypothesis 2; `MISMATCH? = FALSE` does not assert correspondence between understandings. The difference of bases `(B[1] = B[2]) = FALSE` and the membership of `X` and `Y` in different `Civ` set the condition of Hypothesis 1 and remain the investigated case of the Hypothesis 2 cycle. For the `τ[interworld]` line, a bearer `Y` in the second world is not required. `T[X]` specifies the sequence of a bearer's interactions; Hypothesis 4 connects it with the formation of `X.U` but does not create an external measurement of understanding.
 
 ## Ontology applicability check
 
