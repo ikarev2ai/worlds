@@ -121,3 +121,4 @@ The command `python3 scripts/validate_uwi.py` checks every world and work: manda
 | Moonfall | `moonfall/` | UWI v1.26 | Axioms 1–4 | Key questions 4, 6 (Questions 1, 13) |
 | Spellbinder: Land of the Dragon Lord | `spellbinder-dragon-lord/` | UWI v1.26 | Axioms 1–4 | Key questions 1, 2 (Question 11) |
 | The 10th Kingdom | `the-10th-kingdom/` | UWI v1.26 | Axioms 1–4 | Key question 4 (Question 13) |
+| Monday Begins on Saturday | `monday-begins-on-saturday/` | UWI v1.26 | Axioms 1–4 | Key question 5 (Questions 3, 14) |

@@ -14,6 +14,9 @@ Each theory is placed in a separate `theories/<slug>/README.md` directory using 
 | [Ken Wilber's integral approach](integral-theory/README.md) | `integral-theory/` | UWI v1.26 | Quadrants, development, body, mind, soul, spirit, and Shadow | AQAL's five elements as an external map of description; partial mapping without dividing `U` |
 | [Integral Life Practice](integral-life-practice/README.md) | `integral-life-practice/` | UWI v1.26 | Body, mind, spirit, and Shadow in human development | Partial mapping of four modules to `H`, `V/O`, `L/τ`, `~H.U`; the Spirit module alone does not create `Basis[field]` |
 | [Michio Kaku. The God Equation](god-equation/README.md) | `god-equation/` | UWI v1.26 | Unification of fundamental interactions, string theory, and the multiverse | The quest for a physical theory is distinguished from explanations of `U`, `V`, `Civ`, and proof of `G` |
+| [H. P. Blavatsky's The Secret Doctrine](secret-doctrine/README.md) | `secret-doctrine/` | UWI v1.26 | The Absolute, cyclic cosmogony, the monad, and anthropogenesis | Partial mapping: the Over-Soul does not become a shared `U`, the monad receives only a conditional `An`, and a root race is not equal to `Civ` |
+| [Wolfram Physics Project](wolfram-physics-project/README.md) | `wolfram-physics-project/` | UWI v1.26 | Hypergraph rewriting, causality, multisystems, the ruliad, and the observer | Partial mapping without equating the computational model with `D`, branches with independent `M[i]`, or equivalencing with the structure of `X.U` |
+| [Theory of Understanding Time](understanding-time/README.md) | `understanding-time/` | UWI v1.26 | Process, history, symmetry, integrity, periodicity, and temporal models of different bearers | An extension of the Theory of World Interaction: process and traces as a foundation; three principles organizing the measurement and understanding of time; interaction across different temporal models |
 
 ## Description rules
 
